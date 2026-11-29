@@ -1,0 +1,14 @@
+{"source": "daily page scan", "tags": [], "events": [
+  {"title": "Caregivers and AI: Opportunities, Challenges, and Threats", "start": "2026-12-02 15:30", "end": null,
+   "location": "SD-G50, Dirksen Senate Office Building, Washington, DC", "virtual": false,
+   "url": "https://www.aging.senate.gov/hearings/caregivers-and-ai-opportunities-challenges-and-threats",
+   "host": "Senate Special Committee on Aging", "description": "Full committee hearing on how AI tools can support family caregivers and the risks they pose, including fraud and privacy threats to older Americans.",
+   "speakers": [], "topics": ["AI", "data/privacy"], "fit": 3,
+   "why": "A Senate hearing on consumer-facing AI policy, open to the public on the Hill.", "tags": ["hill"]},
+  {"title": "From Discovery to Care: Scientific AI & Healthcare Breakfast", "start": "2026-12-03 08:00", "end": "2026-12-03 10:30",
+   "location": "Washington, DC (address on registration)", "virtual": false,
+   "url": "https://luma.com/nebius-3dl2", "host": "Nebius / NVIDIA Inception",
+   "description": "GTC DC side event: networking breakfast for startups in scientific AI, drug discovery, biology and digital health. Registration needs host approval.",
+   "speakers": [], "topics": ["AI", "biotech"], "fit": 2,
+   "why": "Industry networking around GTC DC; little policy content.", "tags": ["public"]}
+]}
