@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:37:31-05:00",
+ "generated_at": "2026-11-30T09:08:56-05:00",
  "today": "2026-11-30",
  "window_start": "2026-11-30",
  "window_days": 14,
@@ -7871,6 +7871,37 @@
    "in_dc": true,
    "time": "11:00 AM",
    "where": "Stimson Center, 1211 Connecticut Ave NW, Washington, DC"
+  },
+  {
+   "id": 778,
+   "title": "Advancing America's Interests in Asia: Progress in 2026 and Priorities for 2027",
+   "start": "2026-12-03T12:30:00-05:00",
+   "end": "2026-12-03T14:00:00-05:00",
+   "host": "Global Security and Conflict Management at SAIS",
+   "source": "SAIS CampusGroups",
+   "location": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW",
+   "virtual": false,
+   "url": "https://jhu.campusgroups.com/rsvp_boot?id=1998287",
+   "topics": [
+    "Japan-Korea",
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "sais",
+    "sais-internal"
+   ],
+   "fit": 3,
+   "why": "State Department official on Northeast Asia policy, where tech competition is central.",
+   "description": "David Wilezol, Deputy Assistant Secretary for Northeast Asia, on the administration's 2026 progress and 2027 priorities in Asia. Lunch provided.",
+   "speakers": [
+    "David Wilezol"
+   ],
+   "lat": 38.894,
+   "lon": -77.0203,
+   "in_dc": true,
+   "time": "12:30 PM–2:00 PM",
+   "where": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW"
   },
   {
    "id": 549,
