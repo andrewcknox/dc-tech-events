@@ -1,6 +1,6 @@
 # Hopkins Bloomberg Center
 # https://hub.jhu.edu/tags/555-Penn/events/feed/
-# fetched 2026-11-19T10:48:16.628141-05:00
+# fetched 2026-11-30T08:28:25.152971-05:00
 # tags: jhu, university
 
 ### Stories That Matter Presents "The Cycle of Love"
@@ -16,3 +16,21 @@ The White Helmets
 The screening will be followed by a panel discussion featuring director von Einsiedel and Anand Pandian, the Krieger-Eisenhower Professor of Anthropology and Director of Graduate Studies at the Johns Hopkins Krieger School of Arts and Sciences. The discussion will be moderated by Sig Libowitz, director of the Johns Hopkins Graduate Film and Media Program.
 Please note:
  Registration does not guarantee admission. Theater seating is limited and first come, first served. Overflow seating may be available.
+
+### Authors &amp; Insights: Arts Edition featuring Laurie Anderson
+Link: https://hub.jhu.edu/events/2026/12/09/authors-and-insights-laurie-anderson/
+Published: 
+When: December 9th 6:30pm - 8:30pm
+Where: Hopkins Bloomberg Center
+Presented in collaboration with 
+Johns Hopkins University
+ and the 
+Hirshhorn Museum and Sculpture Garden
+, the 
+inaugural Authors & Insights: Arts Edition features legendary artist and Grammy Award-winning musician Laurie Anderson
+, who will be in conversation with Sam Pluta, chair of the Music, Technology, and Media Department at the Peabody Institute of The Johns Hopkins University.
+Their conversation will center on Anderson's new memoir, 
+Laurie Anderson: The Weather and Other Stories
+, a sweeping, image-rich reflection on five decades of her multimedia work, from performance and music to experimental tech.
+Authors & Insights <https://washingtondc.jhu.edu/events/series-forums/authors-insights/>
+ is a series of in-depth conversations with compelling authors and thinkers exploring some of the most important issues of today.

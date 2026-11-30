@@ -1,6 +1,6 @@
 # Asia Society Policy Institute
 # https://asiasociety.org/policy-institute/events
-# fetched 2026-11-29T07:14:08.539666-05:00
+# fetched 2026-11-30T08:28:25.152971-05:00
 # tags: think-tank
 
 Upcoming Events <https://asiasociety.org/policy-institute/events>
@@ -80,5 +80,15 @@ Thursday 10 Dec 2026
 Calculate your local time » <https://www.thetimezoneconverter.com/>
 Join the Asia Society Policy Institute in New York for an expert panel discussion on the opportunities and challenges to U.S.-ROK cooperation on emerging and critical technologies.
 Buy Tickets <https://join.asiasociety.org/orders/513/tickets?cdEventIds=6ada5179a16fae39d6744faf&date=2026-12-10T08:30:00-05:00&eventId=6ada5179a16fae39d6744faf>
+ Online
+Panel Discussion
+China's Global Clean Tech Investments: Opportunities, Tradeoffs, and Lessons for Host Countries <https://asiasociety.org/policy-institute/events/chinas-global-clean-tech-investments-opportunities-tradeoffs-and-lessons-host-countries>
+Tuesday 15 Dec 2026 
+ 8 - 9 a.m.
+ New York
+ Time
+Calculate your local time » <https://www.thetimezoneconverter.com/>
+Join us for a discussion on how countries can harness Chinese clean tech investment while strengthening domestic industries and advancing the clean energy transition.
+Register Now <https://asiasociety.zoom.us/webinar/register/WN_mGRApxcZQPOxztFKg8Bl9g>
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>

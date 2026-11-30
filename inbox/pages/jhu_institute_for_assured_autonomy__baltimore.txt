@@ -1,6 +1,6 @@
 # JHU Institute for Assured Autonomy (Baltimore)
 # https://iaa.jhu.edu/events/
-# fetched 2026-11-19T10:48:16.628141-05:00
+# fetched 2026-11-30T08:28:25.152971-05:00
 # tags: jhu, university, baltimore
 
 Events
@@ -12,56 +12,10 @@ IAAResearchSummit2022 <https://iaa.jhu.edu/events/action~agenda/request_format~j
  Agenda
 Agenda <https://iaa.jhu.edu/events/action~agenda/request_format~json/>
 Month <https://iaa.jhu.edu/events/action~month/request_format~json/>
-November – December 2026
-Nov – Dec 2026
+December 2026
+Dec 2026
  Collapse All
  Expand All
-Nov
- 19
- Thu <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-11-19/>
- IAA Seminar — Rahul Mangharam
-@ Johns Hopkins University, Hackerman B-17
-Tickets
- Nov 19 @ 10:45 am – 12:00 pm
-Title: 
-MAD Games: Multi-Agent Dynamic Games – Lessons from the Limits of Autonomous Racing
-Abstract
-: 
-The critical challenge in deploying autonomous systems is achieving peak performance without compromising safety. Autonomous racing crystallizes this challenge, as it punishes timid policies and demands robust, adaptive strategies in multi-agent settings. Current approaches often fail by either oversimplifying the behavior of other agents or lacking mechanisms for real-time adaptation.
-This talk presents research that pushes the boundaries of perception, planning, and control. We will explore how to develop highly competitive agents through:
-Adversarial Training:
- Leveraging game theory and distributionally robust online adaptation to create agents that dynamically balance safety and assertiveness.
-Adaptive Safety:
- Using conformal prediction, control barrier function and imitation learning we show how multiple imperfect experts train an AI to perform better than any single expert.
-Learning Invariant Sets from Failure and Success:
- introduces an information-theoretic MPC framework using normalizing flows alongside a model-free method that directly carves out certified control-invariant sets from closed-loop failure data.
-All research is implemented on our RoboRacer.ai platform—1/10th the size, but 10x the fun. The key takeaway is a deeper understanding of how to build and validate safe autonomous systems for complex, interactive environments.
-Bio
-: 
-Rahul Mangharam is Professor of Electrical & Systems Engineering and Computer & Information Science at the University of Pennsylvania. His research is on Trustworthy AI for safe autonomous systems. His work bridges formal methods, machine learning, and control theory to create provably safe systems for applications including autonomous vehicles, urban air mobility, and life-critical medical devices.
-For his contributions to life-critical systems, he received the Presidential Early Career Award for Scientists and Engineers (PECASE) from President Obama. His work has also been recognized with the NSF CAREER Award, the Intel Early Faculty Career Award, IEEE Benjamin Franklin Key Award, multiple best paper awards from ACM and IEEE, and selection to the National Academy of Engineering’s US Frontiers of Engineering.
-Dr. Mangharam serves as the Penn Director for the $20 million Safety21 National University Transportation Center, a US Department of Transportation center for safe and efficient mobility. He also directs the Autoware Center of Excellence, an open-source autonomous driving consortium of over 33 academic partners, and is the founder of the RoboRacer/F1TENTH Autonomous Racing Community, now active in over 90 universities worldwide.
-Zoom: 
-https://wse.zoom.us/j/95926650506?pwd=ed4uegu5pJI6jKygkB9FyVu8Pga0ra.1 <https://wse.zoom.us/j/95926650506?pwd=ed4uegu5pJI6jKygkB9FyVu8Pga0ra.1>
-Meeting ID: 959 2665 0506
-Passcode: 611091
-Read more <https://iaa.jhu.edu/event/iaa-seminar-rahul-mangharam/?instance_id=436>
- IAA Seminar Series — Craig Lennon
-@ Johns Hopkins University Applied Physics Laboratory
-Tickets
- Nov 19 @ 3:00 pm – 4:00 pm
-Title:
- Autonomy T&E and V&V Progress and Challenges
-Abstract
-: Trends in autonomy, including low-cost drones, rapidly evolving capabilities, and expanding AI application at the edge have changed the defense autonomy landscape, and the needs for test, evaluation (T&E), verification, and validation (V&V) of autonomy. This presentation reviews progress made toward T&E and V&V of autonomy and the new challenges presented by the changing defense landscape.
-Bio
-: 
-Dr. Craig Lennon is a senior research scientist at the Army Research Laboratory where he specializes in experimentation with and evaluation of low technology readiness level research in autonomy and AI, including assessments of research by university and industry working in cooperative research agreements with ARL, and internal Army applied autonomy research.  He co-leads the DoD Autonomy Community of Interest working group on test, evaluation, verification and validation of autonomy and AI, which identifies and finds solutions for challenges related to test and evaluation of autonomy and AI.  Previously, he has been chief for the Human and Intelligent Agent Integration branch at ARL and an assistant professor of mathematics at the United States Military Academy.  Prior to working at ARL, he was an Army officer in the 2
-nd
- Cavalry Regiment.
-Zoom: 
-Available upon request. Please email Veronica Koch (Veronica [dot] Koch [at] jhuapl [dot] edu) to request the link.
-Read more <https://iaa.jhu.edu/event/iaa-seminar-series-craig-lennon/?instance_id=439>
 Dec
  7
  Mon <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-7/>
@@ -72,8 +26,8 @@ Tickets
 Event details and registration info: 
 https://www.eventbrite.com/e/third-washington-operations-workshop-wow-3-agentic-and-autonomous-ai-tickets-2004000276774?aff=oddtdtcreator <https://www.eventbrite.com/e/third-washington-operations-workshop-wow-3-agentic-and-autonomous-ai-tickets-2004000276774?aff=oddtdtcreator>
 Read more <https://iaa.jhu.edu/event/wow-3-0-the-third-washington-operations-workshop-agentic-and-autonomous-ai-in-operations/?instance_id=442>
-November – December 2026
-Nov – Dec 2026
+December 2026
+Dec 2026
  Subscribe
 Add to Timely Calendar <http://iaa.jhu.edu/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events>
 Add to Google <https://www.google.com/calendar/render?cid=http%3A%2F%2Fiaa.jhu.edu%2F%3Fplugin%3Dall-in-one-event-calendar%26controller%3Dai1ec_exporter_controller%26action%3Dexport_events%26no_html%3Dtrue%26%26>

@@ -1,6 +1,6 @@
 # NIST events
 # https://www.nist.gov/news-events/events/rss.xml
-# fetched 2026-11-29T07:14:08.539666-05:00
+# fetched 2026-11-30T08:28:25.152971-05:00
 # tags: government
 
 ### NICE Webinar - Breaking into Cyber: Gateway Roles and the Skills that Matter

@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-11-29T07:14:08.539666-05:00
+# fetched 2026-11-30T08:28:25.152971-05:00
 # tags: think-tank
 
 Events
@@ -12,21 +12,21 @@ November 30, 2026 • 9:00 – 10:00 am EST
  Upcoming Events
 Image
 Photo: LLUIS GENE/AFP/Getty Images
-The Future of Technology and Human Rights <https://www.csis.org/index%2ephp/events/future-technology-and-human-rights>
+The Future of Technology and Human Rights <https://www.csis.org/events/future-technology-and-human-rights>
 December 1, 2026 • 1:00 – 2:00 pm EST
 Webcast
  Hosted by 
 Human Rights Initiative
 Image
 Photo: CDC
-Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/index%2ephp/events/director-erica-schwartzs-vision-cdc>
+Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/index%2Ephp/events/director-erica-schwartzs-vision-cdc>
 December 2, 2026 • 4:30 – 5:15 pm EST
 Webcast
  Hosted by 
 The CSIS Bipartisan Alliance for Global Health Security
 Image
 Photo: Kim Jae-Hwan/SOPA Images/LightRocket via Getty Images
-CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/index%2ephp/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
+CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
 December 3, 2026 • 9:30 am – 12:30 pm EST
 Webcast
  Hosted by 
@@ -54,7 +54,7 @@ November 24, 2026 • 9:15 – 10:00 am EST
 Global Development
 Image
 Photo: CSIS
-Restoring State Sovereignty in Lebanon: Progress, Challenges, and the Road Ahead <https://www.csis.org/index%2Ephp/events/restoring-state-sovereignty-lebanon-progress-challenges-and-road-ahead>
+Restoring State Sovereignty in Lebanon: Progress, Challenges, and the Road Ahead <https://www.csis.org/index%2ephp/events/restoring-state-sovereignty-lebanon-progress-challenges-and-road-ahead>
 November 23, 2026 • 9:00 – 10:00 am EST
  Hosted by 
 Middle East Program
@@ -66,19 +66,19 @@ November 20, 2026 • 10:00 – 11:00 am EST
 Strategic Technologies Program
 Image
 Photo: CSIS
-India’s Data Moment: A Conversation with Secretary Saurabh Garg on India’s AI-Ready Data Push <https://www.csis.org/events/indias-data-moment-conversation-secretary-saurabh-garg-indias-ai-ready-data-push>
+India’s Data Moment: A Conversation with Secretary Saurabh Garg on India’s AI-Ready Data Push <https://www.csis.org/index%2ephp/events/indias-data-moment-conversation-secretary-saurabh-garg-indias-ai-ready-data-push>
 November 19, 2026 • 4:00 – 6:30 pm EST
  Hosted by 
 Chair on India and Emerging Asia Economics
 Image
 Photo: CSIS
-The Next Energy Order: Featuring Dr. Sarah Kapnick, Global Head of Climate Advisory, J.P. Morgan | Betting on America <https://www.csis.org/index%2Ephp/events/next-energy-order-featuring-dr-sarah-kapnick-global-head-climate-advisory-jp-morgan-betting>
+The Next Energy Order: Featuring Dr. Sarah Kapnick, Global Head of Climate Advisory, J.P. Morgan | Betting on America <https://www.csis.org/index%2ephp/events/next-energy-order-featuring-dr-sarah-kapnick-global-head-climate-advisory-jp-morgan-betting>
 November 19, 2026 • 10:00 – 11:00 am EST
  Hosted by 
 Economic Security and Technology
 Image
 Photo: CSIS
-Traffic Jams in Space | Space Strategic Dialogue <https://www.csis.org/index%2Ephp/events/traffic-jams-space-space-strategic-dialogue>
+Traffic Jams in Space | Space Strategic Dialogue <https://www.csis.org/events/traffic-jams-space-space-strategic-dialogue>
 November 19, 2026 • 9:00 – 10:00 am EST
  Hosted by 
 Aerospace Security Project
@@ -151,11 +151,11 @@ The Future of Technology and Human Rights <https://www.csis.org/events/future-te
 Join the Human Rights Initiative for a conversation on what the future holds for technology and human rights. 
  Event
 — December 1, 2026
-Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/index%2Ephp/events/director-erica-schwartzs-vision-cdc>
+Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/events/director-erica-schwartzs-vision-cdc>
 Dr. Schwartz will discuss her strategy for dealing with the core challenges before the agency, including measles outbreaks, biosurveillance gaps, global surge capability, and damaged trust.
  Event
 — December 2, 2026
-CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
+CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/index%2ephp/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
 Please join the Center for the Industrial Base at CSIS for a livestream broadcast of the 2026 CSIS-DAPA Keynote Session and Public Panel, exploring themes of cooperation and coproduction between the United States and Republic of Korea.
  Event
 — December 3, 2026

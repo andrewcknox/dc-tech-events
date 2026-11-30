@@ -1,6 +1,6 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-11-29T07:14:08.539666-05:00
+# fetched 2026-11-30T08:28:25.152971-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
@@ -88,6 +88,6 @@ Go to New Power Players <https://events.punchbowl.news/npp_sherrill>
 Presented by Arnold Ventures
 New Power Players
 Presented by Arnold Ventures
- Presented by American Investment Council 
-Eighty-five percent of private equity investment in the U.S. goes to small businesses with fewer than 500 employees. By pairing long-term capital with hands-on operational expertise, private equity helps local companies expand, create jobs, and drive economic growth. 
-See how private equity supports small businesses. <https://www.investmentcouncil.org/powering-small-businesses/>
+ Presented by One Voice Against Cancer 
+Whether you knew one of the 660,000 people lost or are one of the 2.1 million diagnosed this year, cancer affects us all. But by supporting funding that helps find cancer cures, you can be the difference for the millions impacted by the disease. Congress: 
+Invest in cancer research. <https://www.ovaconline.org/?utm_source=acs_can&utm_medium=punchbowl&utm_campaign=brandcampaign_site_takeover_2026&utm_content=ovac>

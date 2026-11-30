@@ -1,0 +1,46 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 772,
+   "title": "Quantum Ternary Computing for Lean \u2013 Hanah Rahman",
+   "start": "2026-11-30T22:00:00-05:00",
+   "location": "Mox, 1680 Mission St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "Mox SF (Luma)",
+   "source": "Mox SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/djqpgaqm Address: Mox San Francisco, CA United States Hosted by Adi Baradwaj & Alok Singh",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-nfkEvDFat3zN1fe",
+   "fit": 1,
+   "topics": [
+    "quantum"
+   ],
+   "why": "Technical Lean/quantum computing talk in SF; no policy content."
+  },
+  {
+   "id": 771,
+   "title": "AI Governance Club",
+   "start": "2026-12-03T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-TnaYbvAJVbV5S8A",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/eh6hqp8t Hosted by Mmachukwu Osisioma, Christen Rao & Mariana Hungria",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Online BlueDot AI governance discussion group; not DC-specific."
+  }
+ ]
+}
