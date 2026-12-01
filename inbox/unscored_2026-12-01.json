@@ -1,0 +1,528 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 784,
+   "title": "NEW WORLDS FAIRE/TSAS: ARTEMIS ACCORDS IN ACTION, Dec 1-3, 2026, Houston",
+   "start": "2026-12-01T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The 2026 New Worlds Faire & Transnational Space Alliance Summit (TSAS) will take place at the George R. Brown Convention Center in Houston, TX from December 1-3, 2026. The theme is “Artemis Accords in Action.” More information is on the",
+   "url": "https://spacepolicyonline.com/events/new-worlds-faire-tsas-artemis-accords-in-action-dec-1-3-2026-houston/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Space conference in Houston, not DC."
+  },
+  {
+   "id": 785,
+   "title": "CONFERGENCE, Dec 1-3, 2026, Fairfax, VA",
+   "start": "2026-12-01T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "CONFERGENCE — a combination of the COSMIC and CONFERS forums — will take place December 1-3, 2026 at the Fairfax Marriott at Fair Oaks, Fairfax, VA. COSMIC is the Consortium for Space Mobility and ISAM Capabilities. CONFERS is the Consortium",
+   "url": "https://spacepolicyonline.com/events/confergence-dec-1-3-2026-fairfax-va/",
+   "fit": 2,
+   "topics": [
+    "space"
+   ],
+   "why": "Space-sector forum in Fairfax; mostly industry/technical."
+  },
+  {
+   "id": 780,
+   "title": "AI Safety Reading Group",
+   "start": "2026-12-01T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-wxn8jTmMWIyyfdq",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/kegdclo8 Address: Check event page for more details. Hosted by Andreas Turanski & Nange",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Global online reading group, not a DC event."
+  },
+  {
+   "id": 786,
+   "title": "2026 SPACE NEWS ICON AWARDS, Dec 1, 2026, DC, 4:30-7:00 pm ET",
+   "start": "2026-12-01T16:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "Space News will present its 2026 ICON Awards on December 1, 2026 from 4:30-7:00 pm ET at the Johns Hopkins Bloomberg Center, 555 Pennsylvania Ave., NW, Washington, DC. More information and registration instructions are on the event’s website.",
+   "url": "https://spacepolicyonline.com/events/2026-space-news-icon-awards-dec-1-2026-dc-430-700-pm-et/",
+   "fit": 2,
+   "topics": [
+    "space"
+   ],
+   "why": "Space industry awards ceremony in DC; networking rather than policy."
+  },
+  {
+   "id": 779,
+   "title": "AI After Dark: DC Happy Hour",
+   "start": "2026-12-01T18:00:00-05:00",
+   "location": "SUCCOTASH, 915 F St NW, Washington, DC 20004, USA",
+   "virtual": false,
+   "host": "NVIDIA GTC DC side events (Luma)",
+   "source": "NVIDIA GTC DC side events (Luma)",
+   "tags": [
+    "public",
+    "industry"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/f1garrsi Address: SUCCOTASH Washington, DC United States Hosted by Ragan Pape & 4 others",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-IGTUtC9M8rJP1tb",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "GTC DC side-event happy hour; social."
+  },
+  {
+   "id": 787,
+   "title": "2nd EUROPEAN INTERSTELLAR SYMPOSIUM (IRG/IAA), Dec 2-4, 2026, Venice, Italy",
+   "start": "2026-12-02T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The Interstellar Research Group (IRG) and the International Academy of Astronautics (IAA) will hold the 2nd European Interstellar Symposium from December 2-4, 2026 in Venice, Italy. More information is on the event’s website, which says: The Interstellar Research Group is",
+   "url": "https://spacepolicyonline.com/events/2nd-european-interstellar-symposium-irg-dec-2-4-2026-venice-italy/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Scientific symposium in Venice."
+  },
+  {
+   "id": 788,
+   "title": "ASGSR, Dec 2-5, 2026, Arlington VA",
+   "start": "2026-12-02T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The annual meeting of the American Society for Gravitational and Space Research (ASGSR) will take place December 2-5, 2026 at the Crystal Gateway Marriott in Crystal City, Arlington, VA. The theme this year is: From Atoms to Astronauts: Transformative Science",
+   "url": "https://spacepolicyonline.com/events/asgsr-dec-2-5-2026-arlington-va/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Scientific society meeting."
+  },
+  {
+   "id": 789,
+   "title": "PLANETARY RESEARCH PROGRAM METRICS, Mtg 5 (Natl Acad), Dec 2, 2026, virtual, 12:00-2:00 pm ET",
+   "start": "2026-12-02T12:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The Committee on Astrobiology and Planetary Sciences — Meeting 5 on Planetary Research Program Metrics, will take place virtually on December 2, 2026 from 12:00-2:00 pm ET. The agenda was not posted as of November 29. Check the meeting’s website",
+   "url": "https://spacepolicyonline.com/events/planetary-research-program-metrics-mtg-5-natl-acad-dec-2-2026-virtual-1200-200-pm-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Technical National Academies committee meeting."
+  },
+  {
+   "id": 790,
+   "title": "VOYAGER INVESTOR DAY, ?, Pittsburgh, PA, time TBA",
+   "start": "2026-12-03T08:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "Update, November 29: Voyager announced during its Q3 earnings call that the event has been postponed so the team can focus on the upcoming launch of Griffin-1. Original Entry: Voyager Technologies will hold its 2026 Investors Day in Pittsburgh, PA",
+   "url": "https://spacepolicyonline.com/events/voyager-investor-day-dec-3-2026-pittsburgh-pa-time-tba/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Corporate investor event in Pittsburgh."
+  },
+  {
+   "id": 791,
+   "title": "FINANCING THE FUTURE OF SPACE (GSOA), Dec 3, 2026, virtual, 10:00 am ET",
+   "start": "2026-12-03T10:00:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "GSOA will hold a webinar on Financing the Future of Space on December 3, 2026 at 10:00 am ET. More information is on the event’s website, which says: Financing the Future of Space: Investment, Consolidation & Sustainable Business Models As",
+   "url": "https://spacepolicyonline.com/events/financing-the-future-of-space-gsoa-dec-3-2026-virtual-1000-am-et/",
+   "fit": 2,
+   "topics": [
+    "space"
+   ],
+   "why": "Industry webinar on space finance."
+  },
+  {
+   "id": 802,
+   "title": "27th Annual Berkeley-Stanford Advanced Patent Law Institute",
+   "start": "2026-12-03T11:15:00-05:00",
+   "location": "Stanford – Paul Brest Hall, 555 Salvatierra Walk, Stanford, CA, 94305, United States",
+   "virtual": false,
+   "host": "Berkeley Law BCLT",
+   "source": "Berkeley Law BCLT",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "The Berkeley-Stanford APLI is the premier patent law event in the US. APLI convenes an unparalleled roster of the leading academics, litigators, patent prosecutors, senior IP counsel from major corporations, and judges to deliver a timely, in-depth, results-oriented look at",
+   "url": "https://www.law.berkeley.edu/event/27th-annual-berkeley-stanford-advanced-patent-law-institute/",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Patent-law institute at Stanford; niche IP practice event."
+  },
+  {
+   "id": 792,
+   "title": "REAGAN NATIONAL DEFENSE FORUM, Dec 4-5, 2026, Simi Valley, CA",
+   "start": "2026-12-04T07:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The 2026 Reagan National Defense Forum (RNDF) will take place December 4-5, 2026 at the Ronald Reagan Presidential Library in Simi Valley, CA. President Trump gives a keynote address on December 4 at 7:00 pm ET (4:00 pm PT). On",
+   "url": "https://spacepolicyonline.com/events/reagan-national-defense-forum-dec-4-5-2026-simi-valley-ca/",
+   "fit": 3,
+   "topics": [
+    "tech-geopolitics",
+    "AI"
+   ],
+   "why": "Top-tier defense forum with officials on defense tech, though in California."
+  },
+  {
+   "id": 793,
+   "title": "PUBLIC BFG ON ASSESSMENT OF TECH & SCI CAPABILITIES AT GODDARD (Natl Acad), Dec 4, 2026, virtual, 1:00-2:30 pm ET",
+   "start": "2026-12-04T13:00:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The National Academies of Sciences, Engineering, and Medicine will provide a virtual public briefing on their congressionally-mandated Assessment of the Technical and Scientific Capabilities at NASA Goddard Space Flight Center on December 4, 2026 from 1:00-2:30 pm ET. More information",
+   "url": "https://spacepolicyonline.com/events/public-bfg-on-assessment-of-tech-sci-capabilities-at-goddard-natl-acad-dec-4-2026-virtual-100-230-pm-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Technical briefing on NASA Goddard capabilities."
+  },
+  {
+   "id": 794,
+   "title": "LATIN AMERICAN LUNAR SYMPOSIUM, Dec 7-11, 2026, Bogota, Colombia",
+   "start": "2026-12-07T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The first Latin American Lunar Symposium (SLL) will take place December 7-11, 2026 in Bogota, Colombia at the National University of Colombia’s Bogota campus. More information is on the event’s website, which says it is “inspired by the European Lunar",
+   "url": "https://spacepolicyonline.com/events/latin-american-lunar-symposium-dec-7-11-2026-bogota-colombia/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Science symposium in Bogota."
+  },
+  {
+   "id": 781,
+   "title": "Sacramento Rally: Ban RSI",
+   "start": "2026-12-07T14:00:00-05:00",
+   "location": "1315 10th St, Sacramento, CA 95814, USA",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society",
+    "bay-area"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/f0kasd58 Address: 1315 10th St Sacramento, CA United States Hosted by Sydney",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Sacramento activist rally."
+  },
+  {
+   "id": 795,
+   "title": "NASA RELEASES FIRST IMAGES FROM NANCY GRACE ROMAN SPACE TELESCOPE, Dec 7, 2026, San Francisco/online, 3:30 pm ET",
+   "start": "2026-12-07T15:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "NASA will release the first images from the Nancy Grace Roman Space Telescope on December 7, 2026 at 3:30 pm ET in conjunction with the American Geophysical Union (AGU) meeting in San Francisco, CA. The telescope was launched on August",
+   "url": "https://spacepolicyonline.com/events/nasa-releases-first-images-from-nancy-grace-roman-space-telescope-dec-7-2026-san-francisco-online-330-pm-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Science image release."
+  },
+  {
+   "id": 796,
+   "title": "SPACEPOWER CONFERENCE (Space Force Assn), Dec 8-10, 2026, Orlando, FL",
+   "start": "2026-12-08T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The Space Force Association’s 2026 SPACEPOWER Conference will take place December 8-10, 2026 at the Hilton Orlando in Orlando, FL. More information is on the event’s website.",
+   "url": "https://spacepolicyonline.com/events/spacepower-conference-space-force-assn-dec-8-10-2026-orlando-fl/",
+   "fit": 2,
+   "topics": [
+    "space"
+   ],
+   "why": "Space Force Association conference in Orlando."
+  },
+  {
+   "id": 782,
+   "title": "AI Safety Reading Group",
+   "start": "2026-12-08T19:00:00-05:00",
+   "location": "https://luma.com/event/evt-QN8xkhW3wCghlJH",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/usnagbct Address: Check event page for more details. Hosted by Andreas Turanski",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Global online reading group."
+  },
+  {
+   "id": 803,
+   "title": "Townhall - V2",
+   "start": "2026-12-08T20:00:00-05:00",
+   "location": "Frontier Tower 🧑‍🚀, 995 Market St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/frontier-qlu4 Address: Frontier Tower 🧑‍🚀 San Francisco, CA United States Hosted by Jakob Drzazga",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Community town hall at Frontier Tower SF."
+  },
+  {
+   "id": 783,
+   "title": "Better AI Futures | Collectives and Institutions",
+   "start": "2026-12-08T21:30:00-05:00",
+   "location": "Mox, 1680 Mission St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society",
+    "bay-area"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/a5kjrwd9 Address: Mox San Francisco, CA United States Hosted by Ksusha Miliutinskaia",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "AI futures discussion at Mox SF."
+  },
+  {
+   "id": 797,
+   "title": "BEPICOLOMBO'S ESA AND JAXA SPACECRAFT SEPARATE IN MERCURY ORBIT, Dec 9, 2026 EST & CET/Dec 10 JST, Mercury, time TBA",
+   "start": "2026-12-09T16:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The ESA/JAXA BepiColombo spacecraft entered orbit around Mercury on November 21, 2026. The thruster burn was shorter than expected, but ESA reports the orbit is “safe and stable.” BepiColombo, named after Italian scientist and engineer Giuseppe Colombo, has two spacecraft",
+   "url": "https://spacepolicyonline.com/events/bepicolombos-esa-and-jaxa-spacecraft-separate-in-mercury-orbit-dec-9-2026-est-cet-dec-10-jst-mercury-time-tba/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Spacecraft milestone, not an event to attend."
+  },
+  {
+   "id": 798,
+   "title": "22nd DOW COMMERCIAL SATCOM WORKSHOP (SIA/US Space Command), Dec 15-17, 2026, Arlington, VA",
+   "start": "2026-12-15T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The Satellite Industry Association (SIA) and U.S. Space Command will co-sponsor the 22nd annual DoW Commercial SATCOM Workshop from December 15-17, 2026 at the Crystal Gateway Marriott in Arlington, VA. More information is on the event’s website.",
+   "url": "https://spacepolicyonline.com/events/22nd-dow-commercial-satcom-workshop-sia-us-space-command-dec-15-17-2026-arlington-va/",
+   "fit": 3,
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "why": "DoW-Space Command commercial satcom workshop in Arlington; space security policy."
+  },
+  {
+   "id": 799,
+   "title": "ESA INTERMEDIATE MINISTERIAL MEETING (IMM26), Dec 15, 2026, Rome",
+   "start": "2026-12-15T08:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "Update, October 9: The location of the “IMM26” meeting is La Nuvola – Rome Convention Center, Viale Asia 40, Rome, Italy. A press conference will be held at the end of the meeting at 18:00-19:00 Central European Time (12:00-1:00 pm",
+   "url": "https://spacepolicyonline.com/events/esa-intermediate-ministerial-meeting-dec-15-2026-rome/",
+   "fit": 2,
+   "topics": [
+    "space",
+    "EU"
+   ],
+   "why": "ESA ministerial in Rome; European space policy decisions."
+  },
+  {
+   "id": 800,
+   "title": "FCC OPEN COMMISSION MEETING, Dec 17, 2026, DC/online, 10:30 am-12:30 pm ET",
+   "start": "2026-12-17T10:30:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The FCC will hold its next open commission meeting on December 17, 2026 from 10:30 am-12:30 pm ET at 45 L St., NE, Washington, DC and online. Two satellite-related topics will be considered: Ensuring Satellite Market Access Reciprocity – The",
+   "url": "https://spacepolicyonline.com/events/fcc-open-commission-meeting-dec-17-2026-dc-online-1030-am-1230-pm-et/",
+   "fit": 3,
+   "topics": [
+    "data/privacy",
+    "AI"
+   ],
+   "why": "FCC open meeting in DC on telecom and spectrum policy."
+  },
+  {
+   "id": 801,
+   "title": "CHRISTMAS DAY, December 25, 2026",
+   "start": "2026-12-25T08:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "December 25, 2026 is a U.S. Federal holiday in observance of Christmas. Government offices will be closed.",
+   "url": "https://spacepolicyonline.com/events/christmas-day-december-25-2026/",
+   "fit": 1,
+   "topics": [],
+   "why": "Federal holiday."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T09:08:56-05:00",
- "today": "2026-11-30",
- "window_start": "2026-11-30",
+ "generated_at": "2026-12-01T09:01:11-05:00",
+ "today": "2026-12-01",
+ "window_start": "2026-12-01",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -14,10 +14,6 @@
    "failures": 10
   },
   {
-   "name": "Berkeley Law BCLT",
-   "failures": 10
-  },
-  {
    "name": "Berkeley Risk & Security Lab",
    "failures": 10
   },
@@ -27,119 +23,6 @@
   }
  ],
  "events": [
-  {
-   "id": 45,
-   "title": "House Energy & Commerce CMT Subcommittee Markup (Memory Chip Competitiveness, Open-Source AI Leadership, Chip EQUIP, American Quantum Competitiveness Acts)",
-   "start": "2026-09-01T10:15:00-04:00",
-   "end": null,
-   "host": "House Energy & Commerce Committee",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "2123 Rayburn House Office Building",
-   "virtual": false,
-   "url": "https://energycommerce.house.gov/events/cmt-subcommittee-markup",
-   "topics": [
-    "semiconductors",
-    "AI",
-    "quantum",
-    "industrial-policy"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 4,
-   "why": "Markup of a slate of chip, quantum and open-source AI bills; the House's emerging-tech agenda in one sitting.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "10:15 AM",
-   "where": "2123 Rayburn House Office Building"
-  },
-  {
-   "id": 46,
-   "title": "House Energy & Commerce C&T Subcommittee Markup (AI for Secure Networks Act)",
-   "start": "2026-09-01T10:15:00-04:00",
-   "end": null,
-   "host": "House Energy & Commerce Committee",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "2123 Rayburn House Office Building",
-   "virtual": false,
-   "url": "https://energycommerce.house.gov/events/c-and-t-subcommittee-markup",
-   "topics": [
-    "AI",
-    "cyber"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Markup of the AI for Secure Networks Act.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "10:15 AM",
-   "where": "2123 Rayburn House Office Building"
-  },
-  {
-   "id": 49,
-   "title": "Inside the FRONTIER Act: A Bipartisan AI Framework From Congress",
-   "start": "2026-09-01T12:00:00-04:00",
-   "end": null,
-   "host": "Fathom",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "2043 Rayburn House Office Building",
-   "virtual": false,
-   "url": "https://luma.com/00q0ieeo",
-   "topics": [
-    "AI",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 5,
-   "why": "Briefing on the FRONTIER Act, the leading bipartisan frontier-AI bill; ideal for students following AI governance.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "12:00 PM",
-   "where": "2043 Rayburn House Office Building"
-  },
-  {
-   "id": 50,
-   "title": "Beyond the Bill: FRONTIER Act Happy Hour",
-   "start": "2026-09-01T17:30:00-04:00",
-   "end": null,
-   "host": "Fathom",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Smoke & Mirrors, Washington, DC",
-   "virtual": false,
-   "url": "https://luma.com/zgs82ixi",
-   "topics": [
-    "AI"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Networking follow-on to the FRONTIER Act briefing.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8803905,
-   "lon": -77.00585,
-   "in_dc": true,
-   "time": "5:30 PM",
-   "where": "Smoke & Mirrors, Washington, DC"
-  },
   {
    "id": 47,
    "title": "Strategic Partnerships to Secure Critical Resources and Supply Chains",
@@ -6875,7 +6758,10 @@
    ],
    "tags": [
     "jhu",
-    "maryland"
+    "maryland",
+    "aggregator",
+    "space",
+    "public"
    ],
    "fit": 3,
    "why": "JHU-hosted space security conference; registration required.",
@@ -7873,6 +7759,34 @@
    "where": "Stimson Center, 1211 Connecticut Ave NW, Washington, DC"
   },
   {
+   "id": 807,
+   "title": "Navigating Local Data Center Growth: A New Toolkit for Local Government",
+   "start": "2026-12-03T12:00:00-05:00",
+   "end": null,
+   "host": "Progressive Policy Institute",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.progressivepolicy.org/event/navigating-local-data-center-growth-a-new-toolkit-for-local-government/",
+   "topics": [
+    "AI",
+    "energy-tech",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Data center siting is where AI policy meets energy and local politics.",
+   "description": "PPI launches a toolkit for local governments handling AI-driven data center growth.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "12:00 PM",
+   "where": "Virtual"
+  },
+  {
    "id": 778,
    "title": "Advancing America's Interests in Asia: Progress in 2026 and Priorities for 2027",
    "start": "2026-12-03T12:30:00-05:00",
@@ -7964,6 +7878,35 @@
    "in_dc": true,
    "time": "4:30 PM PT",
    "where": "Hoover Institution, Stanford University, Stanford, CA"
+  },
+  {
+   "id": 792,
+   "title": "REAGAN NATIONAL DEFENSE FORUM, Dec 4-5, 2026, Simi Valley, CA",
+   "start": "2026-12-04T07:00:00-05:00",
+   "end": "2026-12-05T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": false,
+   "url": "https://spacepolicyonline.com/events/reagan-national-defense-forum-dec-4-5-2026-simi-valley-ca/",
+   "topics": [
+    "tech-geopolitics",
+    "AI"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "Top-tier defense forum with officials on defense tech, though in California.",
+   "description": "The 2026 Reagan National Defense Forum (RNDF) will take place December 4-5, 2026 at the Ronald Reagan Presidential Library in Simi Valley, CA. President Trump gives a keynote address on December 4 at 7:00 pm ET (4:00 pm PT). On",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "7:00 AM–11:00 PM",
+   "where": "location TBD"
   },
   {
    "id": 219,
@@ -8105,6 +8048,60 @@
    "where": "Johns Hopkins University Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC"
   },
   {
+   "id": 804,
+   "title": "Examining China's narrative infrastructure and global influence",
+   "start": "2026-12-07T09:00:00-05:00",
+   "end": null,
+   "host": "Atlantic Council",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.atlanticcouncil.org/event/examining-chinas-narrative-infrastructure-and-global-influence/",
+   "topics": [
+    "China",
+    "tech-geopolitics",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "China's digital influence and disinformation infrastructure is core tech-geopolitics for ETI.",
+   "description": "Online event on China's information and media infrastructure and its global influence operations; tagged digital policy, disinformation and technology.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "9:00 AM",
+   "where": "Virtual"
+  },
+  {
+   "id": 806,
+   "title": "How do Americans view China?",
+   "start": "2026-12-07T10:00:00-05:00",
+   "end": "2026-12-07T11:30:00-05:00",
+   "host": "Brookings",
+   "source": "daily page scan",
+   "location": "Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.brookings.edu/events/how-do-americans-view-china/",
+   "topics": [
+    "China"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Public opinion shapes US China tech policy; a short walk from SAIS.",
+   "description": "Brookings discussion of US public opinion on China.",
+   "speakers": [],
+   "lat": 38.9093,
+   "lon": -77.041,
+   "in_dc": true,
+   "time": "10:00 AM–11:30 AM",
+   "where": "Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC"
+  },
+  {
    "id": 501,
    "title": "Mission-Ready Insight: Impact of AI",
    "start": "2026-12-07T13:00:00-05:00",
@@ -8208,6 +8205,37 @@
    "in_dc": true,
    "time": "8:30 AM",
    "where": "NIST, Gaithersburg, MD"
+  },
+  {
+   "id": 805,
+   "title": "More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others",
+   "start": "2026-12-08T09:00:00-05:00",
+   "end": "2026-12-08T10:00:00-05:00",
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others",
+   "topics": [
+    "industrial-policy",
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 5,
+   "why": "Flagship CSIS data on China and global industrial-policy subsidies, squarely ETI's economic-security beat.",
+   "description": "Scott Kennedy and Ryan Featherston present a new report finding other economies narrowing China's lead in industrial policy spending.",
+   "speakers": [
+    "Scott Kennedy",
+    "Ryan Featherston"
+   ],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "9:00 AM–10:00 AM",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
   },
   {
    "id": 561,
@@ -8858,6 +8886,35 @@
    "where": "location TBD"
   },
   {
+   "id": 798,
+   "title": "22nd DOW COMMERCIAL SATCOM WORKSHOP (SIA/US Space Command), Dec 15-17, 2026, Arlington, VA",
+   "start": "2026-12-15T07:30:00-05:00",
+   "end": "2026-12-17T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": false,
+   "url": "https://spacepolicyonline.com/events/22nd-dow-commercial-satcom-workshop-sia-us-space-command-dec-15-17-2026-arlington-va/",
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "DoW-Space Command commercial satcom workshop in Arlington; space security policy.",
+   "description": "The Satellite Industry Association (SIA) and U.S. Space Command will co-sponsor the 22nd annual DoW Commercial SATCOM Workshop from December 15-17, 2026 at the Crystal Gateway Marriott in Arlington, VA. More information is on the event’s website.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "7:30 AM–11:00 PM",
+   "where": "location TBD"
+  },
+  {
    "id": 774,
    "title": "China's Global Clean Tech Investments: Opportunities, Tradeoffs, and Lessons for Host Countries",
    "start": "2026-12-15T08:00:00-05:00",
@@ -8983,7 +9040,8 @@
    "tags": [
     "bay-area",
     "meetup",
-    "public"
+    "public",
+    "civil-society"
    ],
    "fit": 3,
    "why": "AI safety reading group on short timelines, relevant to Bay Area AI policy followers.",
@@ -9023,6 +9081,35 @@
    "in_dc": false,
    "time": "10:30 AM–12:30 PM",
    "where": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554"
+  },
+  {
+   "id": 800,
+   "title": "FCC OPEN COMMISSION MEETING, Dec 17, 2026, DC/online, 10:30 am-12:30 pm ET",
+   "start": "2026-12-17T10:30:00-05:00",
+   "end": "2026-12-17T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": true,
+   "url": "https://spacepolicyonline.com/events/fcc-open-commission-meeting-dec-17-2026-dc-online-1030-am-1230-pm-et/",
+   "topics": [
+    "data/privacy",
+    "AI"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "FCC open meeting in DC on telecom and spectrum policy.",
+   "description": "The FCC will hold its next open commission meeting on December 17, 2026 from 10:30 am-12:30 pm ET at 45 L St., NE, Washington, DC and online. Two satellite-related topics will be considered: Ensuring Satellite Market Access Reciprocity – The",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "10:30 AM–11:00 PM",
+   "where": "Virtual"
   },
   {
    "id": 769,

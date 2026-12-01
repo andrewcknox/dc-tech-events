@@ -1,6 +1,6 @@
 # Consumer Technology Association
 # https://www.cta.tech/events
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: industry
 
 CES 2027
@@ -18,14 +18,6 @@ Unwrapping the 2026 Holiday Tech Season
 Wed December 2, 2026
 2 PM ET
 Join us for a virtual roundtable to share details from CTA’s annual Consumer Technology Holiday Purchase Patterns study, as well as touch on the impact of memory supply shortages, tariffs, and economic trends
-Register
-Event Type: 
-Member only
-Virtual Roundtable
-Trade Tech in Practice: Tools for a Changing Trade Landscape
-Thu December 3, 2026
-2-3 PM ET
-Join CTA for a member-only Virtual Roundtable exploring how data, AI and emerging technologies can help businesses navigate today's trade challenges. 
 Register
 Event Type: 
 Member only

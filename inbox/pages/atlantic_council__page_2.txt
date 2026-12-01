@@ -1,10 +1,17 @@
 # Atlantic Council (page 2)
 # https://www.atlanticcouncil.org/events/?ac-page=2
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
+Public Event
+ Mon, December 7, 2026 • 3:00 pm ET
+ Tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base <https://www.atlanticcouncil.org/event/tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base/>
+Defense Industry <https://www.atlanticcouncil.org/issue/defense-industry/>
+Maritime Security <https://www.atlanticcouncil.org/issue/maritime-security/>
+Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
+United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
 Online Event
  Wed, December 9, 2026 • 9:30 am ET
  The new geopolitics of religious soft power <https://www.atlanticcouncil.org/event/the-new-geopolitics-of-religious-soft-power/>
@@ -26,11 +33,7 @@ Digital Policy <https://www.atlanticcouncil.org/issue/digital-policy/>
 Economy & Business <https://www.atlanticcouncil.org/issue/economy-business/>
 Europe & Eurasia <https://www.atlanticcouncil.org/region/europe-eurasia/>
 European Union <https://www.atlanticcouncil.org/region/european-union/>
-Public Event
- Thu, December 17, 2026 • 2:00 pm ET
- General Adrian Spain on regaining air superiority in a contested era <https://www.atlanticcouncil.org/event/general-adrian-spain-on-regaining-air-superiority-in-a-contested-era/>
-Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
-United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
+Load More <https://www.atlanticcouncil.org/events/?ac-page=3>
 #ACFrontPage <https://www.atlanticcouncil.org/acfrontpage/>
  harnesses the convening power and expertise of the Council’s sixteen programs and centers to spotlight the world’s most prominent leaders and the most compelling ideas across sectors. The virtual platform engages new audiences eager for nonpartisan and constructive solutions to current global challenges. This widely promoted forty-five-minute program features the Council’s most important guests and content serving as the highlight of our programming each week.
 Past event

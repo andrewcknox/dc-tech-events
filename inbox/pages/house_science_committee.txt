@@ -1,6 +1,6 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: hill
 
 ### Research and Technology Subcommittee Hearing - Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery

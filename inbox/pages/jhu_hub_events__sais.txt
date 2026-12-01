@@ -1,6 +1,6 @@
 # JHU Hub Events (SAIS)
 # https://hub.jhu.edu/events/feed/
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: jhu, university
 
 ### Dreams of Scholarship: 150 Years of Discovery
@@ -23,33 +23,6 @@ In conjunction with the 250th anniversary of the U.S. and
 the 150th anniversary of Johns Hopkins University <https://150.jhu.edu/>
 , this housewide exhibition explores Homewood's 224-year history, from its 1801 construction for the family of Declaration of Independence signer and enslaver Charles Carroll of Carrollton, through its 1902 acquisition by Johns Hopkins University, to its 1980s restoration and launch as a historic house museum. Using archival photography, textiles, student diaries, historic documents, furniture, oral histories, and more, the exhibition amplifies the voices of those who lived, worked, or learned at Homewood, allowing visitors to understand how individual histories contribute to a larger story of the house, the university, and the U.S.
 The exhibition, available Tuesday–Sunday, 11 a.m.–4 p.m., is on view through Jan. 10, 2027.
-
-### Health Disparities Speaker Series: Elyse Lasser and Hossein Zare
-Link: https://hub.jhu.edu/events/2026/11/30/health-disparities-speaker-series-elyse-lasser-and-hossein-zare/
-Published: 
-When: November 30th 3:30pm - 5:30pm
-Where: East Baltimore Campus
-Elyse Lasser <https://publichealth.jhu.edu/faculty/2638/elyse-lasser>
- followed by 
-Hossein Zare <https://publichealth.jhu.edu/faculty/3873/hossein-zare>
-, both assistant research professors in the Department of Health Policy and Management at the Bloomberg School of Public Health, will give a talk as part of the Health Disparities Speaker Series.
-The Health Disparities Speaker Series, presented by the 
-Center for Health Disparities Solutions <https://publichealth.jhu.edu/center-for-health-disparities-solutions>
-, showcases real-world perspectives and solutions to address gaps in care that affect our communities.
-
-### Stories That Matter Presents "The Cycle of Love"
-Link: https://hub.jhu.edu/events/2026/11/30/stories-that-matter-film-screening-the-cycle-of-love/
-Published: 
-When: November 30th 6:00pm - 8:30pm
-Where: Hopkins Bloomberg Center
-Stories that Matter presents a special screening of 
-The Cycle of Love
-, an inspiring, heartwarming and epic true-life adventure directed by Oscar-winning filmmaker Orlando von Einsiedel (
-The White Helmets
-). In the film, a young Indian street artist embarks on an extraordinary 6,000-mile bicycle journey from India to Sweden in 1977 to demonstrate his love and devotion. The film explores the depth of love, the courage to overcome social and cultural barriers, and what it means to risk everything for what your heart tells you.
-The screening will be followed by a panel discussion featuring director von Einsiedel and Anand Pandian, the Krieger-Eisenhower Professor of Anthropology and Director of Graduate Studies at the Johns Hopkins Krieger School of Arts and Sciences. The discussion will be moderated by Sig Libowitz, director of the Johns Hopkins Graduate Film and Media Program.
-Please note:
- Registration does not guarantee admission. Theater seating is limited and first come, first served. Overflow seating may be available.
 
 ### The Healthy, Human Workplace: Teaming HI and AI
 Link: https://hub.jhu.edu/events/2026/12/01/the-healthy-human-workplace-teaming-hi-and-ai/
@@ -173,9 +146,9 @@ Published:
 When: December 2nd 4:00pm - 5:30pm
 Where: Shriver Hall, Homewood Campus
 How can we better understand public health emergencies, health risks, and the wellbeing of vulnerable populations? How do public health laws and regulations affect our lives, and how might legal structures better support the public? And what have we learned from the COVID-19 pandemic and what can we do better?
-Join a conversation with 
+Join a conversation with Provost 
 Lainie Rutkow <https://provost.jhu.edu/members/lainie-rutkow/>
-, professor of health policy and management and interim provost of the Johns Hopkins University; 
+, professor of health policy and management at Johns Hopkins University; 
 Keshia Pollack Porter <https://publichealth.jhu.edu/faculty/1814/keshia-pollack-porter>
 , professor of health policy and management and dean of the Bloomberg School of Public Health; and 
 Ahmed Ragab <https://hopkinshistoryofmedicine.org/people/ahmed-ragab-md-phd/>
@@ -183,6 +156,26 @@ Ahmed Ragab <https://hopkinshistoryofmedicine.org/people/ahmed-ragab-md-phd/>
 This event is the inaugural event of the 10th anniversary celebration of the 
 Johns Hopkins Program in Medicine, Science and the Humanities <https://krieger.jhu.edu/msh/>
  (MSH). MSH is an interdisciplinary, humanities-based major and a community of engaged scholars in the medical humanities and science and technology studies who are dedicated to the rigorous analysis of the roles of science, medicine, and technology in contemporary global society. MSH offers opportunities through transdisciplinary course work, independent research, and community-engaged inquiry to analyze and propose creative solutions to pressing challenges in science, medicine, and technology.
+
+### Health Policy, Society, and the Humanities: Shaping Healthier Futures
+Link: https://hub.jhu.edu/events/2026/12/02/health-policy-society-and-the-humanities-shaping-healthier-futures/
+Published: 
+When: December 2nd 4:00pm - 5:30pm
+Where: Shriver Hall, Homewood Campus
+How can the medical humanities help us understand the future of community health? How can we better understand public health emergencies, health risks, and the well-being of vulnerable populations? How do public health laws, policies, and regulations affect our lives, and how might legal structures better support the public? What have we learned from the COVID-19 pandemic, and what can we do better? How can we inform health policy by attending to narratives, experiences, and perspectives of impacted populations using health humanities frameworks?
+Join a conversation with 
+Lainie Rutkow <https://provost.jhu.edu/members/lainie-rutkow/>
+, professor of Health Policy and Management and interim provost of Johns Hopkins University; 
+Keshia Pollack Porter <https://publichealth.jhu.edu/faculty/1814/keshia-pollack-porter>
+, professor of Health Policy and Management and dean of the Bloomberg School of Public Health; and 
+Ahmed Ragab <https://hopkinshistoryofmedicine.org/people/ahmed-ragab-md-phd/>
+, associate professor of the History of Medicine, to answer these questions and explore how the intersection of science, medicine, the humanities, and social sciences can help us formulate a vision for a healthier and safer society.
+This event is the inaugural event of the 10th anniversary celebration of the 
+Johns Hopkins Program in Medicine, Science and the Humanities <https://krieger.jhu.edu/msh/>
+ (MSH). MSH is an interdisciplinary, humanities-based major and a community of engaged scholars in the medical humanities and science and technology studies who are dedicated to the rigorous analysis of the roles of science, medicine, and technology in contemporary global society. MSH offers opportunities through transdisciplinary course work, independent research, and community-engaged inquiry to analyze and propose creative solutions to pressing challenges in science, medicine, and technology.
+This event is presented by MSH and 
+Hopkins at Home <https://hopkinsathome.jhu.edu/>
+.
 
 ### Peabody Super Sax Ensemble
 Link: https://hub.jhu.edu/events/2026/12/02/peabody-fall-2026-peabody-super-sax-ensemble/
@@ -240,3 +233,22 @@ This seminar presents a cohesive research philosophy for applying ICME to human 
 Biography:
 Based at NASA Johnson Space Center (JSC), Raj Prabhu currently serves as an independent consultant and technical program coordinator for the space technology research grants and innovation program office within the research and technology mission directorate at NASA headquarters. In these roles, he guides multidisciplinary teams of scientists, engineers, and clinicians in advancing research and technology development for human-centric engineered systems. Prabhu's consulting expertise spans across integrated computational biomedical modeling, injury biomechanics, and research strategy for human-centric design and innovation.
 Prabhu previously served as chief of the biomedical sciences branch in the biomedical research and environmental sciences division at NASA JSC, and deputy project scientist for the NASA Human Research Program's computational initiatives at NASA Glenn Research Center. His academic appointments include associate professor of biomedical engineering and associate director at the Center for Advanced Vehicular Systems at Mississippi State University (MSU). Prabhu holds a doctorate and Master of Science in mechanical and computational engineering from MSU and a bachelor's degree in chemical engineering from the Indian Institute of Technology-Madras. He is an American Institute for Medical and Biological Engineering fellow and recognized for his pioneering work in computational modeling for human spaceflight biomedical support, multiscale injury biomechanics, and human-centric system design.
+
+### Idea to Industry: Two Roads, One Plan: Aligning FDA and Reimbursement from Day One
+Link: https://hub.jhu.edu/events/2026/12/03/idea-to-industry-two-roads-one-plan-aligning-fda-and-reimbursement-from-day-one/
+Published: 
+When: December 3rd 12:00pm - 1:00pm
+Regulatory approval and reimbursement are often treated as separate considerations, but the decisions you make for one shape your success with the other. FDA decides whether your device can be marketed. Insurers, hospitals, and physicians decide whether it will be bought, used, and paid for. Each decision maker requires different evidence, so a plan built only for FDA can leave you without what you need to succeed commercially.
+The best time to align these paths is early, while your device is still at the idea or prototype stage. That's when changes are easiest and cost the least. This session covers the basics and needs no prior experience in either area:
+Regulatory basics: The main FDA pathways and what each one asks of you
+Reimbursement basics: The three parts of getting paid (coding, coverage, and payment) and who makes each decision
+Where the paths connect: How choices like your intended use, study design, and evidence plan affect both FDA and payers
+Why planning together matters: How early alignment can help you avoid repeat studies and delays, and give investors a clearer, more credible plan
+Led by experts from PRIA Healthcare, which helps medical device companies navigate FDA pathways, quality readiness, coverage, and reimbursement, providing practical plans for long-term commercial success.
+Moderator
+Suzy Engwall, Senior Director, Global Business Development and Strategic Growth
+Speakers
+Kristofer Munroe, JD, Director of Compliance, Reimbursement, Health Economics, and Market Access 
+Tonya Dowd, Executive Vice President, Reimbursement, Health Economics, Market Access, and Corporate Development 
+Sam Murray, Head of Regulatory and Quality 
+Ryan Nolan, Senior Director of Reimbursement, Health Economics, and Market Access

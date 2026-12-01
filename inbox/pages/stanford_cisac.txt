@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -26,12 +26,11 @@ Jacquelyn Schneider <https://cisac.fsi.stanford.edu/people/jacquelyn-schneider>
 ,
  Rose McDermott 
  Seminars
-When a “Salami Slice” Becomes a Maritime Blockade: China’s Maritime Disruptions in the Indo-Pacific and Consequences for Human Populations <https://cisac.fsi.stanford.edu/events/when-salami-slice-becomes-maritime-blockade-chinas-maritime-disruptions-indo-pacific-and>
+Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson <https://cisac.fsi.stanford.edu/events/maritime-disruptions-blockades-and-cascading-humanitarian-impacts-ruth-gibson>
 Thursday, December 3, 2026
 3:30 PM - 5:00 PM
 (Pacific)
-Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_06bNCPcPq05VVxY>
-Register to attend online <https://stanford.zoom.us/webinar/register/WN_afXWg6B2RSOUEZtJaL4hHQ>
+Register to attend in person or online <https://stanforduniversity.qualtrics.com/jfe/form/SV_06bNCPcPq05VVxY>
 William J. Perry Conference Room 
  Speaker: 
 Ruth Gibson <https://cisac.fsi.stanford.edu/people/ruth-gibson>

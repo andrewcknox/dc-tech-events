@@ -1,26 +1,29 @@
 # Council on Foreign Relations
 # https://www.cfr.org/events
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: think-tank
 
 Archive
-4867
+4868
  result
 s
+Meeting
+Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
+November 19, 2026
 Meeting
 Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
 November 18, 2026
 Meeting
-Screening and Discussion of "The Fight to Fight" <https://www.cfr.org/event/screening-and-discussion-of-the-fight-to-fight>
+A Veteran’s View of the Global War on Terror: A Conversation With Jack Carr <https://www.cfr.org/event/a-veterans-view-of-the-global-war-on-terror-a-conversation-with-jack-carr>
 November 18, 2026
 Meeting
 Media Briefing: Trump, Xi, Putin, and What to Expect <https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect>
 November 18, 2026
 Meeting
-Global Rules and Risks Shaping AI Policy <https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy>
+Screening and Discussion of "The Fight to Fight" <https://www.cfr.org/event/screening-and-discussion-of-the-fight-to-fight>
 November 17, 2026
 Meeting
-C. Peter McColough Series on International Economics With Michelle Bowman <https://www.cfr.org/event/c-peter-mccolough-series-on-international-economics-with-michelle-bowman>
+CFR Fellows’ Book Launch Series: The Realist <https://www.cfr.org/event/cfr-fellows-book-launch-series-the-realist>
 November 16, 2026
 Meeting
 A Veteran’s View of the Global War on Terror: A Conversation With Jack Carr <https://www.cfr.org/event/a-veterans-view-of-the-global-war-on-terror-a-conversation-with-jack-carr>
@@ -32,10 +35,10 @@ Meeting
 Screening and Discussion of "The Fight to Fight" <https://www.cfr.org/event/screening-and-discussion-of-the-fight-to-fight>
 November 10, 2026
 Meeting
-C. Peter McColough Series on International Economics With Michelle Bowman <https://www.cfr.org/event/c-peter-mccolough-series-on-international-economics-with-michelle-bowman>
+CFR Fellows’ Book Launch Series—Germany Rearmed: The Return of War and the End of Illusions <https://www.cfr.org/event/cfr-fellows-book-launch-series-germany-rearmed-the-return-of-war-and-the-end-of-illusions>
 November 10, 2026
 Meeting
-A Conversation With Former Secretary of Veterans Affairs David Shulkin <https://www.cfr.org/event/a-conversation-with-former-secretary-of-veterans-affairs-david-shulkin>
+CFR Fellows’ Book Launch Series—Germany Rearmed: The Return of War and the End of Illusions <https://www.cfr.org/event/cfr-fellows-book-launch-series-germany-rearmed-the-return-of-war-and-the-end-of-illusions>
 November 9, 2026
 Meeting
 A Conversation With Former Secretary of Veterans Affairs David Shulkin <https://www.cfr.org/event/a-conversation-with-former-secretary-of-veterans-affairs-david-shulkin>
@@ -76,6 +79,3 @@ October 26, 2026
 Meeting
 A Conversation With Kuwait Petroleum Corporation CEO Sheikh Nawaf Saud Al-Sabah <https://www.cfr.org/event/a-conversation-with-kuwait-petroleum-corporation-ceo-shaikh-nawaf-saud-al-sabah>
 October 23, 2026
-Meeting
-Midterm Elections and Implications for U.S. Foreign Policy <https://www.cfr.org/event/local-journalists-webinar-midterm-elections-and-implications-for-u-s-foreign-policy>
-October 22, 2026

@@ -1,66 +1,91 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
 Events
 Explore Stimson events where experts, policymakers, and practitioners come together to tackle global challenges and advance practical solutions.
-Upcoming Event 
- So You Want a Nuclear Energy Renaissance? Time to Solve the US Nuclear Waste Management Problem 
- A fireside chat with nuclear waste policy expert Dr. Daniel S. Metlay on his new book, High-Activity Nuclear Waste Management Policy: Becoming a Responsible Ancestor.
- December 3, 2026
- 11:00 AM (US Eastern)
- Online or In-Person <https://www.stimson.org/event/so-you-want-a-nuclear-energy-renaissance-time-to-solve-the-us-nuclear-waste-management-problem/>
-Upcoming Event 
- Ukraine and the Future of Transatlantic Defense: A Conversation with LTG Ben Hodges (Ret.) 
- December 9, 2026
- 3:00 PM (US Eastern)
- Online or In-Person <https://www.stimson.org/event/ukraine-and-the-future-of-transatlantic-defense-a-conversation-with-ltg-ben-hodges-ret/>
+Upcoming Event
+So You Want a Nuclear Energy Renaissance? Time to Solve the US Nuclear Waste Management Problem <https://www.stimson.org/event/so-you-want-a-nuclear-energy-renaissance-time-to-solve-the-us-nuclear-waste-management-problem/>
+Unlike other pluralist democracies with mature nuclear power programs, the United States lacks a permanent management strategy for its high-activity nuclear waste. With the largest number of operating nuclear power plants in the…
+ December 3, 2026 
+ 11:00 AM (US Eastern) 
+ Online or In-Person 
+Upcoming Event
+Ukraine and the Future of Transatlantic Defense: A Conversation with LTG Ben Hodges (Ret.) <https://www.stimson.org/event/ukraine-and-the-future-of-transatlantic-defense-a-conversation-with-ltg-ben-hodges-ret/>
+ December 9, 2026 
+ 3:00 PM (US Eastern) 
+ Online or In-Person 
+Upcoming Event
+Latin America and the “Godzilla” El Niño: Managing Agriculture, Energy, and Migration Risks <https://www.stimson.org/event/latin-america-and-the-godzilla-el-nino-managing-agriculture-energy-and-migration-risks/>
+ December 18, 2026 
+ 11:00 AM (US Eastern) 
+ Online Only 
 Interact With Us Live
 Pose your questions live at 
 stimson.org/questions <https://www.stimson.org/questions>
 —we want to hear from you.
 Be part of the exchange as Stimson experts and global leaders unpack the issues shaping international security, shared prosperity, and the future of global affairs.
-Other Upcoming Events
-Recent Events
-Past
-Neurotechnologies, AI, and the Right to Mental Privacy: Can the Law Save us from Losing our Minds? <https://www.stimson.org/event/neurotechnologies-ai-and-the-right-to-mental-privacy-can-the-law-save-us-from-losing-our-minds/>
-The Washington Foreign Law Society and the Stimson Center host experts to explore how AI and neurotechnologies are redefining mental privacy and testing the limits of international law.
-February 19, 2026
+Past Events
+Showing 1–12 of 1,337 results
 Past Event
 T20 US Summit: Harnessing Knowledge and Ensuring Continuity for Better Policymaking in Uncertain Times <https://www.stimson.org/event/harnessing-knowledge-and-ensuring-continuity-for-better-policymaking-in-uncertain-times-t20-us-summit/>
-November 18, 2026
+ November 18, 2026 
+ 9:30 AM (US Eastern) 
+ Online Only 
 Past Event
 Sustainable Mining and Energy in Latin America <https://www.stimson.org/event/sustainable-mining-and-energy-in-latin-america/>
-November 11, 2026
+ November 11, 2026 
+ 9:00 AM (Peru Standard Time) 
+ In-Person 
 Past Event
 Breaking the Impasse: Seeking New Approaches to Nuclear Negotiations and Coexistence on the Korean Peninsula <https://www.stimson.org/event/breaking-the-impasse-seeking-new-approaches-to-nuclear-negotiations-and-coexistence-on-the-korean-peninsula/>
-November 9, 2026
+ November 9, 2026 
+ 1:30 PM (US Eastern) 
+ Online or In-Person 
 Past Event
 The Iran War, Eight Months On: Reassessing Costs, Consequences, and US Interests <https://www.stimson.org/event/the-iran-war-eight-months-on-reassessing-costs-consequences-and-us-interests/>
-November 5, 2026
+ November 5, 2026 
+ 1:30 PM (US Eastern) 
+ Online or In-Person 
 Past Event
 Trends in Global Arms Trade Transparency <https://www.stimson.org/event/trends-in-global-arms-trade-transparency/>
-November 4, 2026
+ November 4, 2026 
+ 9:30 AM (US Eastern) 
+ Online Only 
 Past Event
 A Vision for the Future of Multilateralism: A Conversation with Rebeca Grynspan <https://www.stimson.org/event/a-vision-for-the-future-of-multilateralism-a-conversation-with-rebeca-grynspan/>
-October 28, 2026
+ October 28, 2026 
+ 4:00 PM (US Eastern) 
+ Online or In-Person 
 Past Event
 Inside the Biden Administration’s Role in Gaza: A Talk with Journalist and Author Akbar Shahid Ahmed <https://www.stimson.org/event/inside-the-biden-administrations-role-in-gaza-a-talk-with-journalist-and-author-akbar-shahid-ahmed/>
-October 27, 2026
+ October 27, 2026 
+ 12:00 PM (US Eastern) 
+ Online or In-Person 
 Past Event
 Critical Minerals, Contaminated Rivers: Confronting Unregulated Mining in Mainland Southeast Asia <https://www.stimson.org/event/critical-minerals-contaminated-rivers-confronting-unregulated-mining-in-mainland-southeast-asia/>
-October 27, 2026
+ October 27, 2026 
+ 9:30 AM (US Eastern) 
+ Online or In-Person 
 Past Event
 US–ROK Shipbuilding Cooperation: Taking Stock and Charting the Next Steps <https://www.stimson.org/event/us-rok-shipbuilding-cooperation-taking-stock-and-charting-the-next-steps/>
-October 26, 2026
+ October 26, 2026 
+ 2:00 to 4:00 PM (US Eastern) 
+ Online or In-Person 
 Past Event
 Recovery, Resettlement, and Risk in the Aftermath of Nepal’s Bhotekoshi-Trishuli Disaster <https://www.stimson.org/event/recovery-resettlement-and-risk-in-the-aftermath-of-nepals-bhotekoshi-trishuli-disaster/>
-October 26, 2026
+ October 26, 2026 
+ 9:45 AM (US Eastern) 
+ Online Only 
 Past Event
 The US Munitions Shortfall: Realities and Options <https://www.stimson.org/event/the-us-munitions-shortfall-realities-and-options/>
-October 21, 2026
+ October 21, 2026 
+ 9:15 AM (US Eastern) 
+ Online Only 
 Past Event
 Democracy and the Future of Transatlantic Relations After Trump <https://www.stimson.org/event/democracy-and-the-future-of-transatlantic-relations-after-trump/>
-October 20, 2026
+ October 20, 2026 
+ 10:00 AM (US Eastern) 
+ Online or In-Person

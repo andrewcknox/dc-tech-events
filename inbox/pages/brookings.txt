@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-11-30T08:28:25.152971-05:00
+# fetched 2026-12-01T08:51:40.626314-05:00
 # tags: think-tank
 
 Events
@@ -9,19 +9,10 @@ By registering for or attending a Brookings event, you indicate that you agree t
 Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads/2024/05/Event-Terms-and-Conditions-2024.pdf>
 .
  Featured Events
-November
-30
-2026
-Energy, trade, and the US-Canada partnership: A conversation with Canada’s minister of energy and natural resources <https://www.brookings.edu/events/energy-trade-and-the-us-canada-partnership-a-conversation-with-canadas-minister-of-energy-and-natural-resources/>
- The Brookings Institution, Washington DC
- Monday, 9:00 am - 10:15 am EST
-Preparing young people for an AI-driven future: Lessons from California <https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/>
- Upcoming Event
 December
 01
 2026
-Education Policy <https://www.brookings.edu/topics/education-policy/>
- Preparing young people for an AI-driven future: Lessons from California
+Preparing young people for an AI-driven future: Lessons from California <https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/>
  Online only
  Tuesday, 1:30 pm - 2:30 pm EST
 The working person’s bank account: A new proposal for universal banking <https://www.brookings.edu/events/the-working-persons-bank-account-a-new-proposal-for-universal-banking/>
@@ -42,16 +33,16 @@ Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligenc
  Can AI build more shared power and trust in health for Black communities?
  The Brookings Institution, Washington D.C.
  Wednesday, 9:30 am - 11:00 am EST
+How do Americans view China? <https://www.brookings.edu/events/how-do-americans-view-china/>
+ Upcoming Event
+December
+07
+2026
+U.S. Foreign Policy <https://www.brookings.edu/topics/u-s-foreign-policy/>
+ How do Americans view China?
+ The Brookings Institution, Washington D.C.
+ Monday, 10:00 am - 11:30 am EST
 Upcoming
-Energy, trade, and the US-Canada partnership: A conversation with Canada’s minister of energy and natural resources <https://www.brookings.edu/events/energy-trade-and-the-us-canada-partnership-a-conversation-with-canadas-minister-of-energy-and-natural-resources/>
- Upcoming Event
-November
-30
-2026
-Climate & Energy <https://www.brookings.edu/topics/climate-energy/>
- Energy, trade, and the US-Canada partnership: A conversation with Canada’s minister of energy and natural resources
- The Brookings Institution, Washington DC
- Monday, 9:00 am - 10:15 am EST
 Preparing young people for an AI-driven future: Lessons from California <https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/>
  Upcoming Event
 December
@@ -79,6 +70,15 @@ Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligenc
  Can AI build more shared power and trust in health for Black communities?
  The Brookings Institution, Washington D.C.
  Wednesday, 9:30 am - 11:00 am EST
+How do Americans view China? <https://www.brookings.edu/events/how-do-americans-view-china/>
+ Upcoming Event
+December
+07
+2026
+U.S. Foreign Policy <https://www.brookings.edu/topics/u-s-foreign-policy/>
+ How do Americans view China?
+ The Brookings Institution, Washington D.C.
+ Monday, 10:00 am - 11:30 am EST
 Reimagining global economic governance: Challenges and opportunities in a shifting geopolitical and technological landscape <https://www.brookings.edu/events/reimagining-global-economic-governance-challenges-and-opportunities-in-a-shifting-geopolitical-and-technological-landscape/>
  Upcoming Event
 December
@@ -107,6 +107,15 @@ Health Care Policy <https://www.brookings.edu/topics/health-care-policy/>
  The Brookings Institution, Washington D.C.
  Wednesday, 9:00 am - 11:00 am EST
 Recent Past Events
+Energy, trade, and the US-Canada partnership: A conversation with Canada’s minister of energy and natural resources <https://www.brookings.edu/events/energy-trade-and-the-us-canada-partnership-a-conversation-with-canadas-minister-of-energy-and-natural-resources/>
+ Past Event
+November
+30
+2026
+Climate & Energy <https://www.brookings.edu/topics/climate-energy/>
+ Energy, trade, and the US-Canada partnership: A conversation with Canada’s minister of energy and natural resources
+ The Brookings Institution, Washington DC
+ Monday, 9:00 am - 10:15 am EST
 What is next for the US-China AI safety dialogue? <https://www.brookings.edu/events/what-is-next-for-the-us-china-ai-safety-dialogue/>
  Past Event
 November
@@ -134,13 +143,4 @@ Energy Markets & Governance <https://www.brookings.edu/topics/energy-markets-and
  AI and energy costs: Market and policy solutions
  The Brookings Institution, Washington D.C.
  Thursday, 2:15 pm - 3:45 pm EST
-America’s role in European security <https://www.brookings.edu/events/americas-role-in-european-security/>
- Past Event
-November
-19
-2026
-Defense & Security <https://www.brookings.edu/topics/national-security/>
- America’s role in European security
- The Brookings Institution, Washington DC
- Thursday, 10:00 am - 11:30 am EST
 See all past events <https://www.brookings.edu/past-events/>
