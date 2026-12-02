@@ -1,21 +1,12 @@
 # Simons Institute (public lectures)
 # https://simons.berkeley.edu/events
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: bay-area, university
 
 Public Lectures
  All Public Lectures
 Upcoming
 Past
-Local and Global: PCPs Meet High-Dimensional Expanders | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/local-global-pcps-meet-high-dimensional-expanders-richard-m-karp-distinguished-lecture>
-Tuesday, Dec. 1, 2026
- | 
-3:30 – 4:30 p.m.
-Local and Global: PCPs Meet High-Dimensional Expanders | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/local-global-pcps-meet-high-dimensional-expanders-richard-m-karp-distinguished-lecture>
-Calvin Lab auditorium
-Speakers: 
-Irit Dinur (Weizmann Institute) <https://www.wisdom.weizmann.ac.il/~dinuri/>
-ofLocal and Global: PCPs Meet High-Dimensional Expanders | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/local-global-pcps-meet-high-dimensional-expanders-richard-m-karp-distinguished-lecture>
 Existence of Thin Trees | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/existence-thin-trees-richard-m-karp-distinguished-lecture>
 Tuesday, Dec. 8, 2026
  | 
@@ -25,6 +16,15 @@ Calvin Lab auditorium
 Speakers: 
 Shayan Oveis Gharan (University of Washington) <https://homes.cs.washington.edu/~shayan/>
 ofExistence of Thin Trees | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/existence-thin-trees-richard-m-karp-distinguished-lecture>
+Local and Global: PCPs Meet High-Dimensional Expanders | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/local-global-pcps-meet-high-dimensional-expanders-richard-m-karp-distinguished-lecture>
+Tuesday, Dec. 1, 2026
+ | 
+3:30 – 4:30 p.m.
+Local and Global: PCPs Meet High-Dimensional Expanders | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/local-global-pcps-meet-high-dimensional-expanders-richard-m-karp-distinguished-lecture>
+Calvin Lab auditorium
+Speakers: 
+Irit Dinur (Weizmann Institute) <https://www.wisdom.weizmann.ac.il/~dinuri/>
+ofLocal and Global: PCPs Meet High-Dimensional Expanders | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/local-global-pcps-meet-high-dimensional-expanders-richard-m-karp-distinguished-lecture>
 Accelerating Research and Engineering with AI | Theoretically Speaking <https://simons.berkeley.edu/events/accelerating-research-engineering-ai-theoretically-speaking>
 Thursday, Nov. 19, 2026
  | 
@@ -109,18 +109,6 @@ Speakers:
 Brendan McMahan (Google) <https://research.google/people/author35837/?&type=google>
 ofResponsibly Improving AI with Privacy-Sensitive Data: Principles, Theory, and Practice | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/responsibly-improving-ai-privacy-sensitive-data-principles-theory-practice-richard-m-karp>
 Video <https://youtube.com/live/goUGCS2PCd0?feature=share>
-Alignment Problems in AI Governance <https://simons.berkeley.edu/events/alignment-problems-ai-governance>
-Thursday, Feb. 5, 2026
- | 
-3:30 – 4:30 p.m.
-Alignment Problems in AI Governance <https://simons.berkeley.edu/events/alignment-problems-ai-governance>
-Calvin Lab auditorium
-Speakers: 
-Rui-Jie Yew (Brown University) <https://simons.berkeley.edu/people/rui-jie-yew>
-, 
-Greg Demirchyan (Fairlogic) <https://simons.berkeley.edu/people/greg-demirchyan>
-ofAlignment Problems in AI Governance <https://simons.berkeley.edu/events/alignment-problems-ai-governance>
-Video <https://youtube.com/live/rV2PFHQzj48?feature=share>
 Series
 Richard M. Karp Distinguished Lectures <https://simons.berkeley.edu/programs-events/public-lectures/richard-m-karp-distinguished-lectures>
 Theoretically Speaking <https://simons.berkeley.edu/programs-events/public-lectures/theoretically-speaking>

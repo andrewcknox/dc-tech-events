@@ -1,6 +1,6 @@
 # JHU Institute for Assured Autonomy (Baltimore)
 # https://iaa.jhu.edu/events/
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: jhu, university, baltimore
 
 Events
@@ -17,6 +17,29 @@ Dec 2026
  Collapse All
  Expand All
 Dec
+ 4
+ Fri <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-4/>
+ IAA & Berman Seminar Series – Imogen Rivers, “Against the Gaps: Moral and Legal Responsibility for Accidents Involving Lethal Autonomous Weapons”
+Tickets
+ Dec 4 @ 11:00 am – 12:00 pm
+Seminar Zoom Link <https://bit.ly/imogen-rivers>
+Title: “Against the Gaps: Moral and Legal Responsibility for Accidents Involving Lethal Autonomous Weapons”
+Abstract: 
+The debate surrounding the ascription of legal personhood—viz., the capacity to hold legal rights and/or to bear legal responsibilities—to autonomous AI systems has focused on developing an appropriate legal framework to regulate wrongs caused by those systems. This has generated a growing literature on so-called ‘responsibility gaps’ where an autonomous AI system causes harm for which no agent appears to bear responsibility. This paper focuses on lethal autonomous weapons (LAWs)—viz., weapons systems which can select and engage targets without human intervention. I argue that the legal personification of LAWs would form part of an appropriate legal response to the risk of lethal accidents which the imminent proliferation of LAWs introduces. The ascription of a legal duty to LAWs not to direct attacks against civilians is justified by appeal to the role which LAWs play as quasi-employees of a military enterprise. Additionally, I argue for reforms to strict product liability mechanisms, reflecting the role which LAWs play in the space of legal obligations as both ‘products’ and ‘persons.’
+Bio:
+ Imogen graduated in 2021 with a first class degree in Physics and Philosophy from Balliol College, Oxford, including first-class marks in a thesis on causation and responsibility in collective action problems. As an undergraduate, she won the Newman Scholarship twice and the Uehiro Prize in Practical Ethics. An extract from her thesis was published in Practical Ethics in the News.
+Imogen was awarded the Ertegun Graduate Scholarship in 2021 which enabled her to study for the BPhil in Philosophy, graduating with Distinction in 2023. Her paper on symmetries in physical theories was published in Synthese in 2024.
+Imogen was awarded the Institute for Ethics in AI Scholarship at Oxford to study for the DPhil in Philosophy. She won the David Karmel Scholarship at Gray’s Inn to study for the Graduate Diploma in Law, which she completed alongside the DPhil, graduating in 2025 with the Outstanding Academic Achievement Award.
+Imogen has lectured on AI ethics and legal philosophy at LMU Munich, supervised an undergraduate thesis on AI ethics and feminist philosophy and taught tutorials for the Ethics of AI and Digital Technology course at Oxford.
+Imogen submitted her DPhil in January 2026 and passed with no corrections. She then completed the Bar Practice Course in July 2026 as a Bedingfield Scholar at Gray’s Inn. Imogen was called to the bar of England and Wales in October 2026 and is working as a pupil barrister at Three Raymond Buildings in London, a chambers with specialisms in criminal, public and international law.
+Zoom: 
+https://jhuapl.zoomgov.com/j/1654727607?pwd=26aYzGZvuH0tMtbVo1dN3ykMOg787D.1&from=addon <https://jhuapl.zoomgov.com/j/1654727607?pwd=26aYzGZvuH0tMtbVo1dN3ykMOg787D.1&from=addon>
+Meeting ID:
+ 165 472 7607
+Passcode:
+ 238344
+Read more <https://iaa.jhu.edu/event/iaa-berman-seminar-series-imogen-rivers-against-the-gaps-moral-and-legal-responsibility-for-accidents-involving-lethal-autonomous-weapons/?instance_id=448>
+Dec
  7
  Mon <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-7/>
  WOW 3.0: The Third Washington Operations Workshop — Agentic and Autonomous AI in Operations
@@ -26,6 +49,29 @@ Tickets
 Event details and registration info: 
 https://www.eventbrite.com/e/third-washington-operations-workshop-wow-3-agentic-and-autonomous-ai-tickets-2004000276774?aff=oddtdtcreator <https://www.eventbrite.com/e/third-washington-operations-workshop-wow-3-agentic-and-autonomous-ai-tickets-2004000276774?aff=oddtdtcreator>
 Read more <https://iaa.jhu.edu/event/wow-3-0-the-third-washington-operations-workshop-agentic-and-autonomous-ai-in-operations/?instance_id=442>
+Dec
+ 18
+ Fri <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-18/>
+ AI & Society Symposium: Responsibility, Trust, and Autonomy in Human-AI-Dependent Contexts
+@ Johns Hopkins University, Clipper Room, Shriver Hall
+Tickets
+ Dec 18 @ 10:00 am – 4:00 pm
+As AI systems become more capable and more involved in everyday life, they increasingly interact with people whose autonomy varies by age, ability, circumstance, and context. This symposium explores human-computer interaction in these mixed-autonomy settings, where AI agents may have substantial capacity while the people they assist or engage with, including children, older adults, and people with disabilities, may have different or changing levels of independence. During the symposium, speakers and attendees will examine how AI systems can support people whose autonomy is emerging, changing, or compromised without diminishing their agency or dignity. Participants will also consider how to protect privacy and support moral, intellectual, and skills development. Bringing together perspectives on interaction design, ethics, and autonomy, the symposium aims to identify principles and challenges for creating AI that assists people while respecting their individuality, relationships, and capacity to grow.
+Registration: 
+https://www.eventbrite.com/e/ai-society-symposium-tickets-2004253210305?aff=oddtdtcreator <https://www.eventbrite.com/e/ai-society-symposium-tickets-2004253210305?aff=oddtdtcreator>
+JHU faculty, students, and staff are invited to attend.
+Confirmed speakers and panelists include:
+Anjalie Field, Johns Hopkins University
+Batya Friedman, University of Washington
+Shiyan Jiang, University of Pennsylvania
+Hernisa Kacorri, University of Maryland
+Niharika Mathur, Johns Hopkins University
+Kirubel Mussie, Johns Hopkins University
+Samantha Reig, University of Massachusetts, Lowell
+Nathan Stenberg, Johns Hopkins University
+Additional speakers will be announced.
+This event is co-sponsored by IAA and the Bloomberg Distinguished Professorships Program.
+Read more <https://iaa.jhu.edu/event/ai-society-symposium-responsibility-trust-and-autonomy-in-human-ai-dependent-contexts/?instance_id=451>
 December 2026
 Dec 2026
  Subscribe

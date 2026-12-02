@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -12,32 +12,6 @@ Event Recordings <https://www.youtube.com/FSIStanford>
 Filter:
 Filter results
 Close
- Seminars
-Coalition Impossible? Inside the Race to Form Israel's Next Government <https://fsi.stanford.edu/events/coalition-impossible-inside-race-form-israels-next-government>
-Tuesday, December 1, 2026
-10:00 AM - 10:45 AM
-(Pacific)
-Register Now <https://app.smartsheet.com/b/form/01a1f0030e7e71178e01edb6b69a1332>
-Virtual Only Event.
- Speaker: 
- Yohanan Plesner 
- Moderator: 
-Amichai Magen <https://fsi.stanford.edu/people/Amichai_Magen>
- Panel Discussions
-Emerging Technologies and Strategic Stability <https://fsi.stanford.edu/events/emerging-technologies-and-strategic-stability>
-Tuesday, December 1, 2026
-12:00 PM - 1:30 PM
-(Pacific)
-Register to attend online <https://stanford.zoom.us/webinar/register/WN_nNsA1DA4Qde9Pue8clSTnQ>
-William J. Perry Conference Room
- Speaker: 
-Harold Trinkunas <https://fsi.stanford.edu/people/harold-trinkunas>
-,
-Herbert Lin <https://fsi.stanford.edu/people/herbert_lin>
-,
-Jacquelyn Schneider <https://fsi.stanford.edu/people/jacquelyn-schneider>
-,
- Rose McDermott 
  Seminars
 Ji Yeon (Jean) Hong | Beyond the Bench: Prosecutors, Lawyers, and Repression in Autocratic Courts <https://fsi.stanford.edu/events/ji-yeon-jean-hong-beyond-bench-prosecutors-lawyers-and-repression-autocratic-courts>
 Wednesday, December 2, 2026
@@ -265,3 +239,21 @@ Friday, March 5, 2027
 Register <https://app.smartsheet.com/b/form/019fce8bf31d7dad967415018e817961>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
+ Seminars
+Han Zhang | SCCEI Seminar <https://fsi.stanford.edu/events/han-zhang-sccei-seminar>
+Friday, March 12, 2027
+12:00 PM - 1:20 PM
+(Pacific)
+Register <https://app.smartsheet.com/b/form/01a18498d96f77ddbbd57b4b530d55c2>
+Goldman Room E409, Encina Hall
+ Speaker: 
+ Han Zhang, Assistant Professor of Sociology and International and Public Affairs, Brown University 
+ Seminars
+Daniel Mattingly | SCCEI Seminar <https://fsi.stanford.edu/events/daniel-mattingly-sccei-seminar>
+Friday, April 2, 2027
+12:00 PM - 1:20 PM
+(Pacific)
+Register <https://app.smartsheet.com/b/form/019faf09296b74df9a4ac196c83e701c>
+Goldman Room E409, Encina Hall
+ Speaker: 
+ Daniel Mattingly, Associate Professor of Political Science at Yale University

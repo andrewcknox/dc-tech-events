@@ -1,6 +1,6 @@
 # Asia Society Northern California
 # https://asiasociety.org/northern-california/events
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: bay-area, think-tank
 
 Upcoming Events <https://asiasociety.org/northern-california/events>
@@ -11,15 +11,6 @@ Game Changers West Gala <https://asiasociety.org/northern-california/asia-game-c
 Signature Arts Programming <https://asiasociety.org/northern-california/signature-arts-programming>
 Tech Series <https://asiasociety.org/northern-california/tech-series>
 Upcoming Events
- In-person and Online
-Discussion
-Executive Roundtable - U.S.-China Relations: From APEC Summit Outcomes to Strategic Realities <https://asiasociety.org/northern-california/events/executive-roundtable-us-china-relations-apec-summit-outcomes-strategic-realities>
-Tuesday 1 Dec 2026 
- 11 a.m. - 1 p.m.
- San Francisco
- Time
-Calculate your local time » <https://www.thetimezoneconverter.com/>
-EXECUTIVE ROUNDTABLE | Join us for a new installment of our Seeking Truth Through Facts Series with an Executive Roundtable with Vice President of the Asia Society Policy Institute David Shullman on U.S.-China relations
  In-person
 Special Event
 Asia Society Holiday Classic - Golf, Mahjong & Dinner <https://asiasociety.org/northern-california/events/asia-society-holiday-classic-golf-mahjong-dinner>

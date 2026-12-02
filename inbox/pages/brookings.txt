@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: think-tank
 
 Events
@@ -10,27 +10,9 @@ Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads
 .
  Featured Events
 December
-01
-2026
-Preparing young people for an AI-driven future: Lessons from California <https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/>
- Online only
- Tuesday, 1:30 pm - 2:30 pm EST
-The working person’s bank account: A new proposal for universal banking <https://www.brookings.edu/events/the-working-persons-bank-account-a-new-proposal-for-universal-banking/>
- Upcoming Event
-December
-01
-2026
-Banking & Finance <https://www.brookings.edu/topics/banking-finance/>
- The working person’s bank account: A new proposal for universal banking
- The Brookings Institution, Washington D.C.
- Tuesday, 3:00 pm - 5:00 pm EST
-Can AI build more shared power and trust in health for Black communities? <https://www.brookings.edu/events/can-ai-build-more-shared-power-and-trust-in-health-for-black-communities/>
- Upcoming Event
-December
 02
 2026
-Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligence/>
- Can AI build more shared power and trust in health for Black communities?
+Can AI build more shared power and trust in health for Black communities? <https://www.brookings.edu/events/can-ai-build-more-shared-power-and-trust-in-health-for-black-communities/>
  The Brookings Institution, Washington D.C.
  Wednesday, 9:30 am - 11:00 am EST
 How do Americans view China? <https://www.brookings.edu/events/how-do-americans-view-china/>
@@ -42,25 +24,25 @@ U.S. Foreign Policy <https://www.brookings.edu/topics/u-s-foreign-policy/>
  How do Americans view China?
  The Brookings Institution, Washington D.C.
  Monday, 10:00 am - 11:30 am EST
-Upcoming
-Preparing young people for an AI-driven future: Lessons from California <https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/>
+Reimagining global economic governance: Challenges and opportunities in a shifting geopolitical and technological landscape <https://www.brookings.edu/events/reimagining-global-economic-governance-challenges-and-opportunities-in-a-shifting-geopolitical-and-technological-landscape/>
  Upcoming Event
 December
-01
+08
 2026
-Education Policy <https://www.brookings.edu/topics/education-policy/>
- Preparing young people for an AI-driven future: Lessons from California
+Diplomacy & Multilateralism <https://www.brookings.edu/topics/diplomacy-multilateralism/>
+ Reimagining global economic governance: Challenges and opportunities in a shifting geopolitical and technological landscape
+ The Brookings Institution, Washington DC
+ Tuesday, 10:00 am - 11:45 am EST
+How can we protect consumers from AI-enabled fraud, scams, and other abuses? <https://www.brookings.edu/events/how-can-we-protect-consumers-from-ai-enabled-fraud-scams-and-other-abuses/>
+ Upcoming Event
+December
+08
+2026
+Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligence/>
+ How can we protect consumers from AI-enabled fraud, scams, and other abuses?
  Online only
- Tuesday, 1:30 pm - 2:30 pm EST
-The working person’s bank account: A new proposal for universal banking <https://www.brookings.edu/events/the-working-persons-bank-account-a-new-proposal-for-universal-banking/>
- Upcoming Event
-December
-01
-2026
-Banking & Finance <https://www.brookings.edu/topics/banking-finance/>
- The working person’s bank account: A new proposal for universal banking
- The Brookings Institution, Washington D.C.
- Tuesday, 3:00 pm - 5:00 pm EST
+ Tuesday, 2:00 pm - 3:00 pm EST
+Upcoming
 Can AI build more shared power and trust in health for Black communities? <https://www.brookings.edu/events/can-ai-build-more-shared-power-and-trust-in-health-for-black-communities/>
  Upcoming Event
 December
@@ -107,6 +89,24 @@ Health Care Policy <https://www.brookings.edu/topics/health-care-policy/>
  The Brookings Institution, Washington D.C.
  Wednesday, 9:00 am - 11:00 am EST
 Recent Past Events
+The working person’s bank account: A new proposal for universal banking <https://www.brookings.edu/events/the-working-persons-bank-account-a-new-proposal-for-universal-banking/>
+ Past Event
+December
+01
+2026
+Banking & Finance <https://www.brookings.edu/topics/banking-finance/>
+ The working person’s bank account: A new proposal for universal banking
+ The Brookings Institution, Washington D.C.
+ Tuesday, 3:00 pm - 5:00 pm EST
+Preparing young people for an AI-driven future: Lessons from California <https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/>
+ Past Event
+December
+01
+2026
+Education Policy <https://www.brookings.edu/topics/education-policy/>
+ Preparing young people for an AI-driven future: Lessons from California
+ Online only
+ Tuesday, 1:30 pm - 2:30 pm EST
 Energy, trade, and the US-Canada partnership: A conversation with Canada’s minister of energy and natural resources <https://www.brookings.edu/events/energy-trade-and-the-us-canada-partnership-a-conversation-with-canadas-minister-of-energy-and-natural-resources/>
  Past Event
 November
@@ -125,22 +125,4 @@ Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligenc
  What is next for the US-China AI safety dialogue?
  Online only
  Monday, 10:00 am - 11:00 am EST
-Coming of age in an uncertain era <https://www.brookings.edu/events/coming-of-age-in-an-uncertain-era/>
- Past Event
-November
-20
-2026
-Society & Culture <https://www.brookings.edu/topics/social-issues/>
- Coming of age in an uncertain era
- The Brookings Institution, Washington D.C.
- Friday, 10:00 am - 11:30 am EST
-AI and energy costs: Market and policy solutions <https://www.brookings.edu/events/ai-and-energy-costs-market-and-policy-solutions/>
- Past Event
-November
-19
-2026
-Energy Markets & Governance <https://www.brookings.edu/topics/energy-markets-and-governance/>
- AI and energy costs: Market and policy solutions
- The Brookings Institution, Washington D.C.
- Thursday, 2:15 pm - 3:45 pm EST
 See all past events <https://www.brookings.edu/past-events/>

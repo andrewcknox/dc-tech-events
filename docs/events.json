@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T09:01:27-05:00",
- "today": "2026-12-01",
- "window_start": "2026-12-01",
+ "generated_at": "2026-12-02T09:44:57-05:00",
+ "today": "2026-12-02",
+ "window_start": "2026-12-02",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,92 +23,6 @@
   }
  ],
  "events": [
-  {
-   "id": 47,
-   "title": "Strategic Partnerships to Secure Critical Resources and Supply Chains",
-   "start": "2026-09-02T10:00:00-04:00",
-   "end": null,
-   "host": "House Ways & Means Committee",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "390 Cannon House Office Building",
-   "virtual": false,
-   "url": "https://waysandmeans.house.gov/event/full-committee-hearing-on-strategic-partnerships-to-secure-critical-resources-and-supply-chains/",
-   "topics": [
-    "tech-geopolitics",
-    "industrial-policy",
-    "China"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 4,
-   "why": "Critical minerals and supply-chain security hearing; core to the China tech-competition brief.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "10:00 AM",
-   "where": "390 Cannon House Office Building"
-  },
-  {
-   "id": 48,
-   "title": "Powering the Nuclear Renaissance: Accelerating U.S. Leadership in Advanced Nuclear Reactors",
-   "start": "2026-09-02T10:00:00-04:00",
-   "end": null,
-   "host": "House Science, Space & Technology Committee",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "2318 Rayburn House Office Building",
-   "virtual": false,
-   "url": "https://science.house.gov/2026/9/energy-subcommittee-hearing-nuclear-renaissance",
-   "topics": [
-    "energy-tech"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Advanced nuclear as the energy backbone for AI compute.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "10:00 AM",
-   "where": "2318 Rayburn House Office Building"
-  },
-  {
-   "id": 85,
-   "title": "Strat & Tech Open Meeting",
-   "start": "2026-09-02T12:00:00-04:00",
-   "end": "2026-09-02T14:00:00-04:00",
-   "host": "SAIS Strat & Tech focus areas",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "The Link (Rooms 426/428/430), Hopkins Bloomberg Center",
-   "virtual": false,
-   "url": null,
-   "topics": [
-    "AI",
-    "cyber",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "campusgroups",
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 4,
-   "why": "Semester kickoff for all Strategy, Security, Tech and Intelligence programming at SAIS; lunch provided.",
-   "description": "Introductory open meeting covering focus areas, faculty, affiliated centers and student clubs.",
-   "speakers": [],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "12:00 PM–2:00 PM",
-   "where": "The Link (Rooms 426/428/430), Hopkins Bloomberg Center"
-  },
   {
    "id": 52,
    "title": "Internally Deployed AI Models: Implications, Risks, and Gaps",
@@ -7966,6 +7880,34 @@
    "where": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Kenney Link (Rooms 426/428/430)"
   },
   {
+   "id": 823,
+   "title": "IAA & Berman Seminar: Imogen Rivers, \"Against the Gaps: Moral and Legal Responsibility for Accidents Involving Lethal Autonomous Weapons\"",
+   "start": "2026-12-04T11:00:00-05:00",
+   "end": "2026-12-04T12:00:00-05:00",
+   "host": "JHU Institute for Assured Autonomy",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://iaa.jhu.edu/event/iaa-berman-seminar-series-imogen-rivers-against-the-gaps-moral-and-legal-responsibility-for-accidents-involving-lethal-autonomous-weapons/?instance_id=448",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "university"
+   ],
+   "fit": 3,
+   "why": "Legal accountability for autonomous weapons, an online Hopkins seminar.",
+   "description": "Zoom seminar on responsibility gaps when lethal autonomous weapons cause accidents, and how law should assign liability.",
+   "speakers": [
+    "Imogen Rivers"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "11:00 AM–12:00 PM",
+   "where": "Virtual"
+  },
+  {
    "id": 411,
    "title": "SVLG Tech & Innovation Summit",
    "start": "2026-12-04T09:00:00-08:00",
@@ -8128,6 +8070,40 @@
    "where": "location TBD"
   },
   {
+   "id": 818,
+   "title": "Preserving American and Allied Leadership in Semiconductors (launch of 'Tools of Leverage' report)",
+   "start": "2026-12-07T14:00:00-05:00",
+   "end": "2026-12-07T15:00:00-05:00",
+   "host": "Hudson Institute",
+   "source": "daily page scan",
+   "location": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.hudson.org/events/preserving-american-allied-leadership-semiconductors",
+   "topics": [
+    "semiconductors",
+    "China",
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 5,
+   "why": "Chip-equipment export controls and allied supply chains, in person a short walk from SAIS.",
+   "description": "Launch of Jason Hsu and Heberto Limas-Villers' report on US and allied semiconductor equipment makers and how China is moving to replace them.",
+   "speakers": [
+    "Jonathan Hoganson",
+    "Mario Palacios",
+    "Paul Threadgold",
+    "Jason Hsu"
+   ],
+   "lat": 38.896,
+   "lon": -77.0286,
+   "in_dc": true,
+   "time": "2:00 PM–3:00 PM",
+   "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
+  },
+  {
    "id": 632,
    "title": "Tomorrow's fleet: Revitalizing US shipbuilding and the maritime industrial base",
    "start": "2026-12-07T15:00:00-05:00",
@@ -8178,6 +8154,34 @@
    "in_dc": false,
    "time": "time TBD",
    "where": "Washington, DC"
+  },
+  {
+   "id": 820,
+   "title": "The Future of the U.S.-Republic of Korea (ROK) Economic Partnership",
+   "start": "2026-12-08T00:00:00-05:00",
+   "end": null,
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership",
+   "topics": [
+    "Japan-Korea",
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "US-Korea economic security and tech-competition alliance agenda at CSIS.",
+   "description": "Senior government and business leaders on revitalizing the US-ROK economic alliance for an era of geopolitical and technology competition.",
+   "speakers": [],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
   },
   {
    "id": 240,
@@ -8431,6 +8435,33 @@
    "in_dc": false,
    "time": "3:00 PM",
    "where": "Virtual (+ virtual)"
+  },
+  {
+   "id": 821,
+   "title": "Homeland security lessons from Ukraine's defense of energy infrastructure",
+   "start": "2026-12-08T16:45:00-05:00",
+   "end": null,
+   "host": "Atlantic Council",
+   "source": "daily page scan",
+   "location": "Atlantic Council, 1400 L St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.atlanticcouncil.org/event/homeland-security-lessons-from-ukraines-defense-of-energy-infrastructure/",
+   "topics": [
+    "energy-tech",
+    "cyber"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Critical-infrastructure protection lessons relevant to grid cyber and physical security.",
+   "description": "What Ukraine's defense of its energy grid teaches US homeland security about protecting critical infrastructure.",
+   "speakers": [],
+   "lat": 38.903,
+   "lon": -77.0345,
+   "in_dc": true,
+   "time": "4:45 PM",
+   "where": "Atlantic Council, 1400 L St NW, Washington, DC"
   },
   {
    "id": 250,
@@ -8971,6 +9002,37 @@
    "where": "Online (+ virtual)"
   },
   {
+   "id": 819,
+   "title": "Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly",
+   "start": "2026-12-15T13:30:00-05:00",
+   "end": "2026-12-15T14:30:00-05:00",
+   "host": "Hudson Institute",
+   "source": "daily page scan",
+   "location": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.hudson.org/events/energy-dominance-american-strength-conversation-deputy-secretary-energy-james-p-danly",
+   "topics": [
+    "energy-tech",
+    "AI",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Senior DOE official on powering AI data centers and grid build-out.",
+   "description": "Keynote by Deputy Energy Secretary Danly on power supply, surging electricity demand from AI and data centers, grid modernization and energy exports.",
+   "speakers": [
+    "James P. Danly",
+    "Jeremy Hunt"
+   ],
+   "lat": 38.896,
+   "lon": -77.0286,
+   "in_dc": true,
+   "time": "1:30 PM–2:30 PM",
+   "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
+  },
+  {
    "id": 254,
    "title": "Defense Tech DC 022",
    "start": "2026-12-15T18:00:00-05:00",
@@ -9163,6 +9225,39 @@
    "in_dc": false,
    "time": "time TBD",
    "where": "FCC Headquarters, 45 L Street NE, Washington, DC 20554"
+  },
+  {
+   "id": 824,
+   "title": "AI & Society Symposium: Responsibility, Trust, and Autonomy in Human-AI-Dependent Contexts",
+   "start": "2026-12-18T10:00:00-05:00",
+   "end": "2026-12-18T16:00:00-05:00",
+   "host": "JHU Institute for Assured Autonomy",
+   "source": "daily page scan",
+   "location": "Clipper Room, Shriver Hall, Johns Hopkins University, Baltimore, MD",
+   "virtual": false,
+   "url": "https://iaa.jhu.edu/event/ai-society-symposium-responsibility-trust-and-autonomy-in-human-ai-dependent-contexts/?instance_id=451",
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "university"
+   ],
+   "fit": 3,
+   "why": "Hopkins-wide AI trust and safety symposium in Baltimore, open to SAIS students.",
+   "description": "Symposium on AI agents interacting with children, older adults and people with disabilities; open to JHU faculty, students and staff.",
+   "speakers": [
+    "Anjalie Field",
+    "Batya Friedman",
+    "Shiyan Jiang",
+    "Hernisa Kacorri",
+    "Samantha Reig"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "10:00 AM–4:00 PM",
+   "where": "Clipper Room, Shriver Hall, Johns Hopkins University, Baltimore, MD"
   },
   {
    "id": 566,
@@ -9391,6 +9486,34 @@
    "in_dc": true,
    "time": "12:00 PM–1:15 PM PT",
    "where": "William J. Perry Conference Room, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 811,
+   "title": "Defense Tech DC 023",
+   "start": "2027-01-26T17:30:00-05:00",
+   "end": "2027-01-26T20:00:00-05:00",
+   "host": "Defense Tech DC (Luma)",
+   "source": "Defense Tech DC (Luma)",
+   "location": "https://luma.com/event/evt-HU0QGbY9Dl46gcX",
+   "virtual": false,
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-9cB78glcBH8tHvA",
+   "topics": [
+    "AI",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "fit": 4,
+   "why": "Defense Tech DC meetup: defense-tech founders and officials networking in DC.",
+   "description": "Get up-to-date information at: https://luma.com/dtdc023 Address: Check event page for more details. Hosted by Margaret Roth",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "5:30 PM–8:00 PM",
+   "where": "https://luma.com/event/evt-HU0QGbY9Dl46gcX"
   },
   {
    "id": 115,

@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -10,21 +10,6 @@ Events
 Filter:
 Filter results
 Close
- Panel Discussions
-Emerging Technologies and Strategic Stability <https://cisac.fsi.stanford.edu/events/emerging-technologies-and-strategic-stability>
-Tuesday, December 1, 2026
-12:00 PM - 1:30 PM
-(Pacific)
-Register to attend online <https://stanford.zoom.us/webinar/register/WN_nNsA1DA4Qde9Pue8clSTnQ>
-William J. Perry Conference Room
- Speaker: 
-Harold Trinkunas <https://cisac.fsi.stanford.edu/people/harold-trinkunas>
-,
-Herbert Lin <https://cisac.fsi.stanford.edu/people/herbert_lin>
-,
-Jacquelyn Schneider <https://cisac.fsi.stanford.edu/people/jacquelyn-schneider>
-,
- Rose McDermott 
  Seminars
 Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson <https://cisac.fsi.stanford.edu/events/maritime-disruptions-blockades-and-cascading-humanitarian-impacts-ruth-gibson>
 Thursday, December 3, 2026

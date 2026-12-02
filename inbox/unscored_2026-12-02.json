@@ -1,0 +1,162 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 815,
+   "title": "human preservation: a positive vision for the future",
+   "start": "2026-12-03T22:00:00-05:00",
+   "location": "1680 Mission St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "Mox SF (Luma)",
+   "source": "Mox SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/qu9adigs Address: 1680 Mission St 3rd Floor! San Francisco, CA United States Hosted by Aurelia Song & Mox SF",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-nfkEvDFat3zN1fe",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "AI-futures community talk at Mox SF."
+  },
+  {
+   "id": 816,
+   "title": "Weekly Accountabili-tea Circle: Reflection & Planning #44",
+   "start": "2026-12-07T16:00:00-05:00",
+   "location": "Frontier Tower @ 16th Floor Coffee Meetup 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/xklejy4x Address: Frontier Tower @ 16th Floor Coffee Meetup 995 Market Street, San Francisco Hosted by Laurence Ion",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Productivity meetup, not policy."
+  },
+  {
+   "id": 814,
+   "title": "Dissertation Talk: Representational Principles of Spoken Language in Artificial and Biological Intelligence",
+   "start": "2026-12-08T16:00:00-05:00",
+   "location": "Gateway 4355",
+   "virtual": false,
+   "host": "Berkeley campus calendar - artificial intelligence search",
+   "source": "Berkeley campus calendar - artificial intelligence search",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Representation shapes intelligence. Yet the structure of representations in artificial and natural intelligence remains poorly understood, limiting both the science of natural intelligence and the engineering of efficient, interpretable AI systems. In this talk, I will present my work on",
+   "url": "https://events.berkeley.edu/eecs/event/339653-dissertation-talk-representational-principles-of",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Technical dissertation talk, not policy."
+  },
+  {
+   "id": 817,
+   "title": "Merry Shipmas · San Francisco",
+   "start": "2026-12-12T13:00:00-05:00",
+   "location": "Frontier Tower 🧑‍🚀, 995 Market St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/5623x3ae Address: Frontier Tower 🧑‍🚀 2nd Floor, Spaceship San Francisco, CA United States Hosted by NERDCONF & 4 others",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Social/shipping party, not policy."
+  },
+  {
+   "id": 810,
+   "title": "DC Founders & Funders Open House",
+   "start": "2026-12-15T10:00:00-05:00",
+   "location": "STATION DC, 1323 4th St NE Ste 200, Washington, DC 20002, USA",
+   "virtual": false,
+   "host": "STATION DC (Luma)",
+   "source": "STATION DC (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/b0eard2y Address: STATION DC Washington, DC United States Hosted by STATION DC",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-AAO2oyuqOv3LHFu",
+   "fit": 2,
+   "topics": [
+    "industrial-policy"
+   ],
+   "why": "Startup founders/funders open house, light policy content."
+  },
+  {
+   "id": 812,
+   "title": "Robert P. Jones in Conversation with Ruth Braunstein: Backslide",
+   "start": "2026-12-15T18:00:00-05:00",
+   "location": "SNF Parkway Theatre, 5 W North Ave, Baltimore, MD, 21201, United States",
+   "virtual": false,
+   "host": "SNF Agora Institute (JHU, Baltimore)",
+   "source": "SNF Agora Institute (JHU, Baltimore)",
+   "tags": [
+    "jhu",
+    "university",
+    "baltimore"
+   ],
+   "description": "What happens when the church trades faith for power? Join us for an evening with Robert P. Jones, founder of the Public Religion Research Institute and New York Times bestselling author of The End of White Christian America and White",
+   "url": "https://snfagora.jhu.edu/event/robert-p-jones-in-conversation-with-ruth-braunstein-backslide/",
+   "fit": 1,
+   "topics": [],
+   "why": "Religion and politics, not tech."
+  },
+  {
+   "id": 811,
+   "title": "Defense Tech DC 023",
+   "start": "2027-01-26T17:30:00-05:00",
+   "location": "https://luma.com/event/evt-HU0QGbY9Dl46gcX",
+   "virtual": false,
+   "host": "Defense Tech DC (Luma)",
+   "source": "Defense Tech DC (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/dtdc023 Address: Check event page for more details. Hosted by Margaret Roth",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-9cB78glcBH8tHvA",
+   "fit": 4,
+   "topics": [
+    "AI",
+    "tech-geopolitics"
+   ],
+   "why": "Defense Tech DC meetup: defense-tech founders and officials networking in DC."
+  },
+  {
+   "id": 813,
+   "title": "The Enduring Legacy of Libraries: Memory, Community, and the Future of Information",
+   "start": "2027-02-10T03:00:00-05:00",
+   "location": "Online",
+   "virtual": true,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Dorothy Lazard — A conversation with Dorothy Lazard about her 4 decades as a public librarian, the enduring values of librarianship, and the future of information. More info: https://www.ischool.berkeley.edu/events/legacywebinars/2027/enduring-legacy-libraries-memory-community-and-future-information",
+   "url": "https://www.ischool.berkeley.edu/events/legacywebinars/2027/enduring-legacy-libraries-memory-community-and-future-information",
+   "fit": 1,
+   "topics": [],
+   "why": "Librarianship talk, not tech policy."
+  }
+ ]
+}

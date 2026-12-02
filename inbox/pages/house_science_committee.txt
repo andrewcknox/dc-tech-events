@@ -1,12 +1,50 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: hill
 
 ### Research and Technology Subcommittee Hearing - Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery
 Link: https://science.house.gov/2026/12/research-and-technology-subcommittee-hearing-innovation-at-work
 Published: Tue, 335 Dec 2026 02:00:00 EST
 
+
+### Opening Statement of Chairman Jay Obernolte at Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery
+Link: https://science.house.gov/2026/12/opening-statement-of-chairman-jay-obernolte-at-ai-innovation-at-work
+Published: Tue, 335 Dec 2026 12:00:00 EST
+Good afternoon, and welcome to today's hearing, "Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery." I want to thank our witnesses for being here.
+Much of the public conversation about artificial intelligence focuses on what could go wrong. Those conversations matter, and this Committee, has, and will continue to, spend substantial time focusing on how best to ensure that emerging technologies produce a net positive for our research enterprise, national security, and American economy.
+Far too often, these conversations crowd out something equally important: what is already going right. Today, we're going to have that discussion.
+I believe that the United States must remain the global leader in AI development in deployment for a reason.
+Before being elected to Congress, I studied artificial intelligence in graduate school and spent my career building software. I can tell you that when you look under the hood, AI isn't magic – it is simply math. AI is a tool, albeit an extraordinarily powerful one, and like any tool, its value depends on how we choose to use it.
+While cybersecurity incidents make national headlines, we often fail to appreciate the notable use cases AI is making in industries across our nation. In health care, medicine, agriculture, manufacturing, and small business, AI is helping people spot problems sooner, work smarter, and take on challenges that once seemed out of reach. It's giving doctors and patients more time and more options. It's helping scientists move from discovery to treatment faster. And it's helping farmers and small business owners do more with less, so they can grow and compete.
+It's reaching Americans at every stage of life, from expectant parents to older Americans who want to stay safe and independent in their own homes. For a lot of people, AI isn't something they read about in the headlines – it's something that's quietly making their everyday lives a little easier.
+None of this happened by accident. These breakthroughs rest on decades of federally supported research at agencies within this Committee's jurisdiction, such as the National Science Foundation. American industry has taken that base and run with it, investing hundreds of billions of dollars to turn research into products that improve people's lives.
+AI will undoubtedly be disruptive. But disruption need not be detrimental. I believe AI will be the next great catalyst for economic prosperity in this country, with the potential to add trillions of dollars to the global economy over the next decade. Those gains won't show up just in economic statistics. They'll also show up as diseases caught earlier, cures found faster, and small businesses that can now compete with big companies. That's why I believe that being pro-AI means being pro-science and pro-innovation. Every new AI tool that aids a researcher in making a discovery, or helps an entrepreneur bring a better product to market, makes our economy stronger. If we support American innovation, we must also support the technology that's driving so much of it.
+We also must be clear-eyed about the competition. The Chinese Communist Party has made no secret of its goal to become the world's leader in AI by 2030, and the gap between American and Chinese models has narrowed. We won't stay ahead by standing still, and we won't stay ahead by burying our innovators under a patchwork of fifty different state regulatory regimes.
+The question before us isn't whether AI will transform our economy and our lives. It already has. The question is whether that transformation will be led by the United States, built on American values, and shared by Americans of every generation. I believe it will be, and I hope today's hearing demonstrates why.
+I look forward to hearing from our witnesses about how they're putting AI to work. I yield back.
+
+### Opening Statement of Chairman Brian Babin at Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery
+Link: https://science.house.gov/2026/12/opening-statement-of-chairman-brian-babin-at
+Published: Tue, 335 Dec 2026 12:00:00 EST
+Good afternoon. I want to thank Chairman Obernolte for holding this hearing, as well as our witnesses for traveling here to join us in today’s discussion about how super intelligence is improving American lives. 
+America’s leadership in super intelligence rests on decades of federally supported research conducted at the Department of Energy, the National Science Foundation, and the National Institute of Standards and Technology. These investments have strengthened our research enterprise and paved the way for the private sector to flourish.  
+American innovation in science and technology has always been vital to our nation’s success, and super intelligence represents one of the most consequential technological advances of our time. Maintaining our competitive edge in this area is a matter of economic and national security, and we must ensure America continues to lead. 
+Recently, many of the loudest voices in the debate surrounding SI have come from the “doomers” and those pushing policies that could lead to regulatory capture.  
+We are here today to set the record straight. SI is already making a positive difference in Americans’ lives, often in ways we may not immediately recognize. 
+SI is powering innovation across industries throughout the country. Its applications are helping businesses of all sizes operate more efficiently, boost productivity, improve customer service, and pursue new opportunities.
+Beyond the workplace, SI is making a meaningful difference in people’s daily lives. It is helping doctors detect diseases earlier, giving blind veterans new tools to navigate their surroundings, and allowing older Americans to live more safely and independently in their own homes. These are real advances that are improving the health, safety, and quality of life of Americans across the country.
+There are also benefits of SI that are, quite literally, out of this world. Researchers are developing new tools to improve forecasts of solar flares and other space weather events, helping reduce the risk of satellite disruptions. NASA is also constructing SI-powered robots to handle cargo and assist with medical care for astronauts. 
+I’m especially proud that much of this work is happening in the great state of Texas. In fact, the Greater Houston Partnership, which represents more than 800 members across the Houston region, noted in a letter to our Committee yesterday that “AI is strengthening Houston's position in the energy, aerospace, and healthcare sectors, as well as many others.”
+My district, Texas’s 36th Congressional District, is home to NASA’s Johnson Space Center, where SI is helping prepare our astronauts for the long journeys back to the Moon and onward to Mars. 
+Of course, space exploration is just one of the industries that make my district unique. We also have more petrochemical refining facilities than any other congressional district in the country. The men and women who operate these facilities are among the most skilled and innovative workers in the nation. 
+As SI makes its way into our plants and our ports, we can build on the expertise of our skilled workforce. At San Jacinto College near Houston, students are preparing for the high-skilled biomanufacturing jobs that will help produce the medicines SI is designing. 
+From Mission Control to the lab to the plant floor, Southeast Texans aren’t just watching this technology evolve. They are helping shape its future.
+Throughout our history, Americans have embraced new technologies that transformed our economy and improved our way of life. 
+Super intelligence presents another such opportunity, and we cannot afford to let fear or unnecessary government regulation stand in the way of American progress.
+We must ensure the United States wins the super intelligence race against China. Doing so will bolster our economic competitiveness, protect our national security, and uphold the principles of liberty and opportunity that define our nation. 
+I look forward to hearing from our witnesses about the great work they are doing with super intelligence.
+ With that, I yield back the balance of my time.
 
 ### Full Committee Hearing - Weathering the Solar Storm: Advancing America’s Space Weather Capabilities
 Link: https://science.house.gov/2026/11/weathering-the-solar-storm-advancing-america-s-space-weather-capabilities
@@ -299,36 +337,3 @@ This Committee has an important role to play in ensuring American innovations le
 In closing, I want to echo Chairman Weber’s comments about the truly historic moment this sector is experiencing, made possible by the bold and aggressive vision of the current Administration and its recognition of the potential advanced nuclear reactors hold for our nation in the coming years.
 I want to thank our witnesses for their testimony today, and I look forward to a productive discussion.
 Thank you, Chairman Weber. I yield back the balance of my time.
-
-### Opening Statement of Chairman Randy Weber at Powering the Nuclear Renaissance: Accelerating U.S. Leadership in Advanced Nuclear Reactors
-Link: https://science.house.gov/2026/9/opening-statement-of-weber-powering-the-nuclear-renaissance-accelerating-u-s-leadership-in-advanced-nuclear-reactors
-Published: Wed, 245 Sep 2026 12:00:00 EST
-Welcome to today’s Energy Subcommittee hearing, “Powering the Nuclear Renaissance: Accelerating U.S. Leadership in Advanced Nuclear Reactors.”
-We are in the “Golden Era of Nuclear Power,” thanks in large part to the Administration’s leadership. The United States is the world’s largest producer of nuclear power, accounting for more than 30 percent of the world’s nuclear electricity generation.
-Decades of research at the Department of Energy (DOE) national laboratories, combined with renewed interest in more cost-effective, flexible, and fuel-efficient designs, have positioned advanced nuclear energy technologies to transform how we produce and manage power. These technologies could open the door to new applications, from providing reliable, around-the-clock electricity to meet the growing needs of data centers to supplying electricity and industrial heat for energy-intensive sectors such as manufacturing, chemical production, and mining.
-Idaho National Laboratory and Oak Ridge National Laboratory, represented by one of our witnesses today, play a critical role in advancing nuclear innovation. From developing and testing new reactor technologies and fuels to providing the research and infrastructure needed to move these technologies toward deployment, their work provides an essential foundation for America’s next generation of nuclear energy.
-In the last 15 months since President Trump signed four executive orders on nuclear energy, we have seen a historic shift in the nation’s approach to expanding nuclear power capacity. President Trump and DOE have moved quickly and decisively to usher in an American nuclear renaissance.
-That leadership has produced tangible results. Last spring, the Trump Administration set an ambitious goal of achieving criticality for at least three advanced reactor concepts outside a national laboratory by July 4, 2026. With support from DOE through the Reactor Pilot Program and the Nuclear Energy Launch Pad, that goal was not only met, but exceeded, with four advanced reactor projects successfully demonstrating zero-power fueled criticality by America’s 250th birthday.
-Today, we are joined by representatives from three of the companies that achieved these milestones: Antares Nuclear, Valar Atomics, and Aalo Atomics. These demonstrations represent significant progress in testing advanced nuclear technologies and moving advanced nuclear reactors closer to commercial deployment.
-Despite this remarkable progress, significant gaps remain, particularly in securing the nuclear fuel supply needed to support advanced reactors. Many advanced reactors will require High-Assay Low-Enriched Uranium (HALEU), which is not yet available at the scale needed for widespread deployment. Expanding domestic enrichment and fuel fabrication capacity will be vital to supporting future demonstrations and commercialization.
-Additionally, the Nuclear Regulatory Commission (NRC) must modernize its regulatory framework to keep pace with advanced nuclear technologies. Outdated processes, lengthy licensing timelines, and unnecessary regulatory burdens can slow innovation and drive up costs. We must ensure the NRC has a modern, risk-informed framework that enables the safe and timely deployment of advanced reactors.
-Nuclear energy plays a vital role in America’s energy security and long-term energy independence. By providing a reliable and secure source of baseload power, nuclear energy can help meet our nation’s growing energy demands.
-We should build on this momentum and continue to foster an environment where American nuclear innovation can move from demonstration to deployment. I look forward to hearing from our witnesses about the lessons learned from these demonstrations and what more we can do to advance safe, commercially viable reactors that strengthen our energy security and technological leadership.
-Thank you for your participation and your contributions to this great nation. I yield back the balance of my time.
-
-### Chairman Babin, Ranking Member Lofgren Request GAO Review of NOAA Weather Satellites
-Link: https://science.house.gov/2026/8/chairman-babin-ranking-member-lofgren-request-gao-review-of-noaa-weather-satellites
-Published: Fri, 240 Aug 2026 12:00:00 EST
-(Washington, D.C.) – Today, House Science, Space, and Technology Committee 
-Chairman Brian Babin
- and 
-Ranking Member Zoe Lofgren
- sent a 
-letter <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001lPOq3YH1CPVnH1AdMMlTpSrX181SXCW4sQgy8p37FN8TnIy19ABSvAAsBmbQIoyMTf3LvMEfVamFKoQXxjLmejBFvTSJR3QOs2kvCfB5ePrdtdPfneOXk5l-Qi6rX0ebP61mh5xLuCHiH4II6D51TK_iZn7rkSOxAo5rEJ1ZwfARDLw97AsGJCjae1uCLjC_r6gQDGzUbtiBtS12MWvnX4wUk3VJW0kvm6tguW6q-iV7aisLpJX13U-0gPOoSNxuBZM0ZM3lG_C2FKmjh7ZHzk-QQrBEukr95hAmoktbZTW6bD-b0hGhCFBXw1jZ2tw5mmYKRYvXHNiDlZZI0_clz4XqKumZJ3U9sYpXEE7UWa9nDSFIW1PPpzDHG1cwXdqtE6mMcag2SyY=&c=7y7zJGFKwU5LCc8kawi_wAjvG0pO7MAL60kSihtVGsXyFd4seklTBA==&ch=D1ISNdG6yk3NF-J6qbCVKqjjc7TIv75UpwuV9sfr4SNb4yG4URsTXA==__;!!BSgrhSFG!CdAj3EAoEihNnIeQ_VGZ2WARxaJjRkv8Xr_o10GDVsGxhBJgIge587e49i7ztft8RK0HcBP4dMIj2OyKxXDaLh_s9N1iUi_AtVp5r8yU4jsvOA$>
-to the Government Accountability Office (GAO) requesting recurring reviews of the National Oceanic and Atmospheric Administration’s (NOAA) weather satellite programs, including its next-generation Geostationary Extended Observations (GeoXO) program.
-In the letter, the bipartisan leaders emphasize that weather satellite data "is vital for enhancing severe weather forecasts, improving tornado and hurricane warnings, detecting wildfires, and monitoring flash floods."
-The letter comes as NOAA restructures the GeoXO program, reducing its planned constellation from six satellites to four and lowering its projected life-cycle cost from $19.6 billion to $12 billion. However, the Chairman and Ranking Member note that "these changes and their cost and schedule implications have not been finalized."
-The Members ask GAO to assess GeoXO’s cost, schedule, performance, data continuity, and program risks, as well as the oversight and governance of NOAA’s weather satellite programs and its partnership with NASA.
-To read the full letter, please click 
-here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001lPOq3YH1CPVnH1AdMMlTpSrX181SXCW4sQgy8p37FN8TnIy19ABSvAAsBmbQIoyMTf3LvMEfVamFKoQXxjLmejBFvTSJR3QOs2kvCfB5ePrdtdPfneOXk5l-Qi6rX0ebP61mh5xLuCHiH4II6D51TK_iZn7rkSOxAo5rEJ1ZwfARDLw97AsGJCjae1uCLjC_r6gQDGzUbtiBtS12MWvnX4wUk3VJW0kvm6tguW6q-iV7aisLpJX13U-0gPOoSNxuBZM0ZM3lG_C2FKmjh7ZHzk-QQrBEukr95hAmoktbZTW6bD-b0hGhCFBXw1jZ2tw5mmYKRYvXHNiDlZZI0_clz4XqKumZJ3U9sYpXEE7UWa9nDSFIW1PPp0rUvRoE_rBZNU_AeUu44Dg=&c=7y7zJGFKwU5LCc8kawi_wAjvG0pO7MAL60kSihtVGsXyFd4seklTBA==&ch=D1ISNdG6yk3NF-J6qbCVKqjjc7TIv75UpwuV9sfr4SNb4yG4URsTXA==__;!!BSgrhSFG!CdAj3EAoEihNnIeQ_VGZ2WARxaJjRkv8Xr_o10GDVsGxhBJgIge587e49i7ztft8RK0HcBP4dMIj2OyKxXDaLh_s9N1iUi_AtVp5r8wTtIn4BQ$>
-.

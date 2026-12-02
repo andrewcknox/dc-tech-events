@@ -1,24 +1,17 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: think-tank
 
 Events
 CSIS organizes & hosts a variety of international relations & policy events featuring expert speakers. Register for live events, webinars, series & conferences.
  Next Up
 Webcast
-The Future of Technology and Human Rights <https://www.csis.org/events/future-technology-and-human-rights>
-Presented by
-Human Rights Initiative <https://www.csis.org/programs/human-rights-initiative>
-December 1, 2026 • 1:00 – 2:00 pm EST
- Upcoming Events
-Image
-Photo: CDC
 Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/events/director-erica-schwartzs-vision-cdc>
+Presented by
+The CSIS Bipartisan Alliance for Global Health Security <https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global-health-security>
 December 2, 2026 • 4:30 – 5:15 pm EST
-Webcast
- Hosted by 
-The CSIS Bipartisan Alliance for Global Health Security
+ Upcoming Events
 Image
 Photo: Kim Jae-Hwan/SOPA Images/LightRocket via Getty Images
 CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
@@ -27,6 +20,12 @@ Webcast
  Hosted by 
 Center for the Industrial Base
 Image
+The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
+December 3, 2026 • 11:00 – 11:45 am EST
+Webcast
+ Hosted by 
+Korea Chair
+Image
  Photo: ADEK BERRY / AFP via Getty Images
  CSIS Event
  Webcast
@@ -34,14 +33,25 @@ Image
 December 8, 2026 • 9:00 – 10:00 am EST
  Hosted by Chinese Business and Economics <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 Image
-Photo: Javier TORRES/AFP/Getty Images
-Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
-December 9, 2026 • 12:00 – 1:00 pm EST
+The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
+December 8, 2026 • 9:00 – 9:45 am EST
 Webcast
  Hosted by 
-Americas Program
+Global Development
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
+Image
+Photo: VCG/Getty Images
+Kim Goes to Beijing: What Happened? | The Capital Cable #148 <https://www.csis.org/events/kim-goes-beijing-what-happened-capital-cable-148>
+December 1, 2026 • 5:15 – 6:00 pm EST
+ Hosted by 
+Korea Chair
+Image
+Photo: LLUIS GENE/AFP/Getty Images
+The Future of Technology and Human Rights <https://www.csis.org/events/future-technology-and-human-rights>
+December 1, 2026 • 1:00 – 2:00 pm EST
+ Hosted by 
+Human Rights Initiative
 Image
 Photo: Lance Cpl. Jashua Hernandez Ramos/DVIDS
 All About the Base | The Right to Repair: Rethinking Data Rights in Defense <https://www.csis.org/events/all-about-base-right-repair-rethinking-data-rights-defense>
@@ -76,18 +86,6 @@ Understanding the Memory Chip Crunch & the Way Ahead <https://www.csis.org/event
 November 20, 2026 • 10:00 – 11:00 am EST
  Hosted by 
 Strategic Technologies Program
-Image
-Photo: CSIS
-India’s Data Moment: A Conversation with Secretary Saurabh Garg on India’s AI-Ready Data Push <https://www.csis.org/events/indias-data-moment-conversation-secretary-saurabh-garg-indias-ai-ready-data-push>
-November 19, 2026 • 4:00 – 6:30 pm EST
- Hosted by 
-Chair on India and Emerging Asia Economics
-Image
-Photo: CSIS
-The Next Energy Order: Featuring Dr. Sarah Kapnick, Global Head of Climate Advisory, J.P. Morgan | Betting on America <https://www.csis.org/events/next-energy-order-featuring-dr-sarah-kapnick-global-head-climate-advisory-jp-morgan-betting>
-November 19, 2026 • 10:00 – 11:00 am EST
- Hosted by 
-Economic Security and Technology
 See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
@@ -95,23 +93,29 @@ Filter by
 Conference
  (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
- (7) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+ (9) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Americas
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
 Asia
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
+ (4) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
 Australia, New Zealand, and Pacific
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A807>
 China
  (2) <https://www.csis.org/events?f%5B0%5D=regions%3A801>
 Korea
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
+ (2) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
+Middle East
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A785>
 North America
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A800>
+ (2) <https://www.csis.org/events?f%5B0%5D=regions%3A800>
 South America
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A793>
 Venezuela
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A3123>
+Allies and Partners
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3091>
+Artificial Intelligence
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Asian Economics
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A853>
 Defense and Security
@@ -125,42 +129,40 @@ Defense Industry, Acquisition, and Innovation
 Defense Strategy and Capabilities
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
 Economic Security
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+Gender and International Security
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3058>
 Geopolitics and International Security
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
 Global Governance and Institutions
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3090>
 Global Health
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
 Health and Security
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A840>
 Human Rights
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
 International Development
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
+Maritime Issues and Oceans
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3060>
 Multilateral Health Institutions
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A841>
 Nuclear Issues
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
-Technology
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A822>
 Trade and International Business
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A851>
+ (3) <https://www.csis.org/events?f%5B0%5D=topics%3A851>
 2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
  (3) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
 Economic Security and Technology
- (1) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
+ (2) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
 Geopolitics and Foreign Policy
- (2) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
+ (3) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
 Global Development
  (2) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-The Future of Technology and Human Rights <https://www.csis.org/events/future-technology-and-human-rights>
-Join the Human Rights Initiative for a conversation on what the future holds for technology and human rights. 
- Event
-— December 1, 2026
 Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/events/director-erica-schwartzs-vision-cdc>
 Dr. Schwartz will discuss her strategy for dealing with the core challenges before the agency, including measles outbreaks, biosurveillance gaps, global surge capability, and damaged trust.
  Event
@@ -169,14 +171,27 @@ CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the
 Please join the Center for the Industrial Base at CSIS for a livestream broadcast of the 2026 CSIS-DAPA Keynote Session and Public Panel, exploring themes of cooperation and coproduction between the United States and Republic of Korea.
  Event
 — December 3, 2026
+The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
+In this episode of The Impossible State, we discuss whether Washington has stopped paying attention to North Korean human rights.
+ Event
+— December 3, 2026
 More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 Scott Kennedy and Ryan Featherston present their new report, 
 More Red Ink: The Industrial Policy Spending Arms Race by China and Others
 , arguing that while China is still the world's largest industrial policy spender, other economies have gradually narrowed China's lead, and the world is witnessing an industrial policy spending arms race.
  Event
 — December 8, 2026
+The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
+Dr. Alaa Murabit 
+discusses how faith-aligned capital, sovereign wealth funds, and private investment can be better mobilized to finance public priorities. 
+ Event
+— December 8, 2026
+The Future of the U.S.-Republic of Korea (ROK) Economic Partnership <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>
+This event will convene senior leaders in government and business to explore how Washington and Seoul can revitalize an economic alliance for the era of geopolitical and technology competition.
+ Event
+— December 8, 2026
 Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
-Join Americas Program Nonresident Senior Associate Mark Feierstein for a presentation of recent public opinion polling results from Venezuela, followed by a discussion with a panel of experts examining what the findings reveal about Venezuelans' views, priorities, and expectations for the country's future.
+Join Americas Program Nonresident Senior Adviser Mark Feierstein for a presentation of recent public opinion polling results from Venezuela, followed by a discussion with a panel of experts examining what the findings reveal about Venezuelans' views, priorities, and expectations for the country's future.
  Event
 — December 9, 2026
 Taiwan and the Pacific <https://www.csis.org/events/taiwan-and-pacific>

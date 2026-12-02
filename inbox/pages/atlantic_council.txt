@@ -1,24 +1,17 @@
 # Atlantic Council
 # https://www.atlanticcouncil.org/events/
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
-Public Event
- Tue, December 1, 2026 • 1:30 pm ET
- Polar Opposites? Geopolitics in the Arctic and Antarctic <https://www.atlanticcouncil.org/event/polar-opposites-geopolitics-in-the-arctic-and-antarctic/>
-Energy & Environment <https://www.atlanticcouncil.org/issue/energy-environment/>
-Politics & Diplomacy <https://www.atlanticcouncil.org/issue/politics-diplomacy/>
-Resilience & Society <https://www.atlanticcouncil.org/issue/resilience-society/>
-Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
 Online Event
  Wed, December 2, 2026 • 11:00 am ET
  How investment in health drives economic growth in Latin America <https://www.atlanticcouncil.org/event/how-investment-in-health-drives-economic-growth-in-latin-america/>
 Americas <https://www.atlanticcouncil.org/region/americas/>
 Latin America <https://www.atlanticcouncil.org/region/latin-america/>
 Resilience & Society <https://www.atlanticcouncil.org/issue/resilience-society/>
-Public Event
+Online Event
  Wed, December 2, 2026 • 2:00 pm ET
  Powering abundance 2027 <https://www.atlanticcouncil.org/event/public-powering-abundance-2027/>
 Energy & Environment <https://www.atlanticcouncil.org/issue/energy-environment/>
@@ -29,6 +22,13 @@ Online Event
 Digital Policy <https://www.atlanticcouncil.org/issue/digital-policy/>
 Disinformation <https://www.atlanticcouncil.org/issue/disinformation/>
 Technology & Innovation <https://www.atlanticcouncil.org/issue/technology-innovation/>
+Public Event
+ Mon, December 7, 2026 • 3:00 pm ET
+ Tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base <https://www.atlanticcouncil.org/event/tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base/>
+Defense Industry <https://www.atlanticcouncil.org/issue/defense-industry/>
+Maritime Security <https://www.atlanticcouncil.org/issue/maritime-security/>
+Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
+United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
 Load More <https://www.atlanticcouncil.org/events/?ac-page=2>
 #ACFrontPage <https://www.atlanticcouncil.org/acfrontpage/>
  harnesses the convening power and expertise of the Council’s sixteen programs and centers to spotlight the world’s most prominent leaders and the most compelling ideas across sectors. The virtual platform engages new audiences eager for nonpartisan and constructive solutions to current global challenges. This widely promoted forty-five-minute program features the Council’s most important guests and content serving as the highlight of our programming each week.

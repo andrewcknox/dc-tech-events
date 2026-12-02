@@ -1,6 +1,6 @@
 # JHU Hub Events (SAIS)
 # https://hub.jhu.edu/events/feed/
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: jhu, university
 
 ### Dreams of Scholarship: 150 Years of Discovery
@@ -23,45 +23,6 @@ In conjunction with the 250th anniversary of the U.S. and
 the 150th anniversary of Johns Hopkins University <https://150.jhu.edu/>
 , this housewide exhibition explores Homewood's 224-year history, from its 1801 construction for the family of Declaration of Independence signer and enslaver Charles Carroll of Carrollton, through its 1902 acquisition by Johns Hopkins University, to its 1980s restoration and launch as a historic house museum. Using archival photography, textiles, student diaries, historic documents, furniture, oral histories, and more, the exhibition amplifies the voices of those who lived, worked, or learned at Homewood, allowing visitors to understand how individual histories contribute to a larger story of the house, the university, and the U.S.
 The exhibition, available Tuesday–Sunday, 11 a.m.–4 p.m., is on view through Jan. 10, 2027.
-
-### The Healthy, Human Workplace: Teaming HI and AI
-Link: https://hub.jhu.edu/events/2026/12/01/the-healthy-human-workplace-teaming-hi-and-ai/
-Published: 
-When: December 1st 9:00am - 11:00am
-Where: Hopkins Bloomberg Center
-The 
-Human Capital Development Lab <https://hcdlab.carey.jhu.edu/>
- at Johns Hopkins hosts the Society for Human Resource Management Washington, DC, Chapter for a morning of exploring, learning, and sharing on key topics facing HR leaders.
-D. Jill Green, senior associate dean of student experience and strategic initiatives at the Carey Business School, and Rick Smith, professor of practice and executive advisor to the dean at the Carey Business School and faculty director at the Human Capital Development Lab, will provide remarks.
-Panel topics include "Healthy, Human Workplaces" and "Teaming Human Intelligence and Artificial Intelligence."
-
-### Preparing for an Active Assailant
-Link: https://hub.jhu.edu/events/2026/12/01/preparing-for-an-active-assailant/
-Published: 
-When: December 1st 1:00pm - 3:00pm
-Where: Scott-Bates Commons, Homewood Campus
-This training teaches survival techniques for an active-assailant scenario, including what to expect when the police arrive. The course is delivered by the 
-Johns Hopkins Public Safety <https://publicsafety.jhu.edu/>
- training team and is built on the "
-Run. Hide. Fight. <https://www.fbi.gov/how-we-can-help-you/active-shooter-safety-resources#:~:text=Guide%20(Spanish)-,Run.%20Hide.%20Fight.,-These%20training%20videos>
-" strategy.
-
-### Christmas Dinner
-Link: https://hub.jhu.edu/events/2026/12/01/christmas-dinner/
-Published: 
-When: December 1st 5:30pm - 7:30pm
-Where: Glass Pavilion, Homewood Campus
-All Johns Hopkins affiliates are invited to attend Christmas Dinner. Join the 
-Office of Religious & Spiritual Life <https://studentaffairs.jhu.edu/religious-spiritual-life/>
- for a time of community and celebration to acknowledge the start of Advent, the holy season of waiting. Share a meal, learn about the Christmas story, and celebrate the Christmas season.
-
-### Beyond the Telescope: The Story of the Space Telescope Science Institute
-Link: https://hub.jhu.edu/events/2026/12/01/beyond-the-telescope-the-story-of-the-space-telescope-science-institute/
-Published: 
-When: December 1st 6:00pm - 7:00pm
-Fifty years ago, a bold vision for space-based astronomy laid the foundation for the Space Telescope Science Institute (STScl), established on Johns Hopkins University's Homewood Campus in 1981. Explore the institute's origins, its pivotal role in NASA's Hubble Space Telescope mission, and the groundbreaking discoveries that transformed our understanding of the universe.
-Herring leads strategic communications and public engagement efforts to share the awe and excitement of exploring the universe with the public. He is a senior science communicator with more than 30 years of experience working within the Earth, climate, and space science communities.
-Admission is free. Complimentary light bites will be served, and drinks will be available for purchase. RSVPs are requested, though walk-ins are welcome on a space-available basis.
 
 ### Student Groups Involvement Fair
 Link: https://hub.jhu.edu/events/2026/12/02/student-groups-involvement-fair/
@@ -177,6 +138,15 @@ This event is presented by MSH and
 Hopkins at Home <https://hopkinsathome.jhu.edu/>
 .
 
+### MS in Global Innovation and Leadership through Engineering Info Session
+Link: https://hub.jhu.edu/events/2026/12/02/ms-in-global-innovation-and-leadership-through-engineering-info-session/
+Published: 
+When: December 2nd 4:00pm - 5:00pm
+Where: Imagine Center, Homewood Campus
+Join an info session to learn more about applying to and attending the 
+Johns Hopkins MS in Global Innovation and Leadership through Engineering <https://msil.engineering.jhu.edu/>
+ (MSIL) program. Meet MSIL Director Sarah Harrison Smith and other MSIL representatives, and enjoy free pizza. Bring your questions and learn more about prerequisites, courses and curricula, the admissions process, application tips, and more.
+
 ### Peabody Super Sax Ensemble
 Link: https://hub.jhu.edu/events/2026/12/02/peabody-fall-2026-peabody-super-sax-ensemble/
 Published: 
@@ -252,3 +222,38 @@ Kristofer Munroe, JD, Director of Compliance, Reimbursement, Health Economics, a
 Tonya Dowd, Executive Vice President, Reimbursement, Health Economics, Market Access, and Corporate Development 
 Sam Murray, Head of Regulatory and Quality 
 Ryan Nolan, Senior Director of Reimbursement, Health Economics, and Market Access
+
+### Cell Biology Seminar Series: The Plantar Niche Instructs an Acral-Like Transcriptional State and Metastatic Competence
+Link: https://hub.jhu.edu/events/2026/12/03/jhu-school-of-medicine-department-of-cell-biology-seminar-series/
+Published: 
+When: December 3rd 12:00pm - 1:00pm
+Where: 1830 Building, East Baltimore Campus
+Vito W. Rebecca <https://publichealth.jhu.edu/faculty/4074/vito-rebecca>
+, an associate professor in the Department of Biochemistry and Molecular Biology at the Johns Hopkins Bloomberg School of Public Health, will give a talk titled "The Plantar Niche Instructs an Acral-Like Transcriptional State and Metastatic Competence" for the 
+Cell Biology Department <https://cellbio.jhmi.edu/>
+.
+
+### Crafternoon
+Link: https://hub.jhu.edu/events/2026/12/03/crafternoon/
+Published: 
+When: December 3rd 3:00pm - 6:00pm
+Where: Bunting-Meyerhoff Interfaith Center, Homewood Campus
+All Johns Hopkins affiliates are welcome to attend Crafternoon. Drop by the 
+Interfaith Center <https://studentaffairs.jhu.edu/religious-spiritual-life/about-the-interfaith-center/>
+ every Thursday for a fun afternoon of crafting. Painting, crocheting, drawing, jewelry making, and everything in between—all crafts covered. Chat with the chaplains, be creative, and enjoy a soul care break. There will also be an amazing new craft of the month to kick off the semester. Take a break and just create.
+Crafternoon is sponsored by 
+Religious & Spiritual Life <https://studentaffairs.jhu.edu/religious-spiritual-life>
+ and 
+Arts & Innovation <https://students.jhu.edu/student-life/get-involved/arts-innovation/>
+.
+
+### Leading Change: Perspectives from Outside of Medicine | A Conversation with Caryn Seidman Becker
+Link: https://hub.jhu.edu/events/2026/12/03/leading-change-perspectives-from-outside-of-medicine-conversation-series-2026-2027-presents-caryn-seidman-becker-on-thu-dec-3rd-at-515pm-via-zoom/
+Published: 
+When: December 3rd 5:15pm - 6:00pm
+Caryn Seidman Becker <https://ir.clearme.com/company-information/management-team>
+, chair and CEO at identity security company Clear, will give a talk titled "Being Indefatigable" for the Leading Change: Perspectives from Outside of Medicine Conversation Series 2026–27, followed by a Q&A session.
+Please attend the event by 
+using the Zoom link <https://jhjhm.zoom.us/j/95884842647?pwd=jhrW6yaCNxbx37bbvMeycbqDQUbBp3.1>
+ (Passcode: 539536).
+The goal of the series is to help participants think about ways to improve the patient experience at Johns Hopkins by learning from experts in other fields and disciplines.

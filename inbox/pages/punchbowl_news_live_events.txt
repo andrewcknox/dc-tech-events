@@ -1,30 +1,21 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
 Featured Event
 Featured Event
-Crypto Summit: Washington, D.C.
-Tuesday, December 1, 2026
+Pop-Up Conversation with Rep. Raul Ruiz
+Thursday, December 3, 2026
 •
-8 a.m. ET
+12:30 p.m. ET
 •
-Washington, D.C.
-Join Punchbowl News on Tuesday, Dec. 1, at 8 a.m. ET for a summit on the future of cryptocurrency. Punchbowl News Founder and CEO Anna Palmer will sit down with Sen.-elect Andy Barr (R-Ky.) to discuss what’s next for crypto policy and how Congress can secure financial systems while also protecting consumers and safeguarding innovation. Following the discussion, Anna will be joined by Reps. Josh Gottheimer (D-N.J.) and Steven Horsford (D-Nev.) to continue the discussion on the future of crypto policy. To close out the event, Punchbowl News Congress Editor Rachel Witkowski will sit down with Luke Martin, partner at Impact Research, and a panel of crypto advocates from across the country to discuss the future of crypto.
-RSVP <https://events.punchbowl.news/CryptoSummit_12_1_26>
+Washinton, D.C.
+Join Punchbowl News for a conversation with Rep. Raul Ruiz (D-Calif.) on Thursday, Dec. 3, at 12:30 p.m. ET. Punchbowl News Senior Health Policy Reporter Peter Sullivan will sit down with Rep. Ruiz to discuss the news of the day and the interconnected challenges facing the healthcare system. Afterward, Craig Thompson, CEO of Golden Valley Memorial Healthcare, will join Punchbowl News Policy Editor Dave Clarke for a fireside chat.
+Sign Up for Premium <https://punchbowl.news/pricing>
 Browse
 Upcoming Events
-Go to Crypto Summit: Washington, D.C. <https://events.punchbowl.news/CryptoSummit_12_1_26>
-Presented by Stand with Crypto
-Crypto Summit: Washington, D.C.
-Tuesday, December 1, 2026
-•
-8 a.m. ET
-•
- Washington, D.C. 
-Presented by Stand with Crypto
 Go to Pop-Up Conversation with Rep. Raul Ruiz <https://events.bizzabo.com/PopUp_RepRuiz_12_3>
 Presented by CSAH
 Pop-Up Conversation with Rep. Raul Ruiz
@@ -64,6 +55,10 @@ Log In <https://punchbowl.news/wp-json/pb-idm/v1/login>
 Confirmed for Thursday, Jan. 28 event at 1:00 PM EST
 Browse
 Past Events
+Go to Crypto Summit: Washington, D.C. <https://events.punchbowl.news/CryptoSummit_12_1_26>
+Presented by Stand with Crypto
+Crypto Summit: Washington, D.C.
+Presented by Stand with Crypto
 Go to Pop-Up Conversation with Rep. Josh Gottheimer <https://events.punchbowl.news/pop-up_Gottheimer>
 Presented by CLEAR
 Pop-Up Conversation with Rep. Josh Gottheimer
@@ -84,10 +79,6 @@ Go to Tech Summit: San Francisco <https://events.punchbowl.news/TechSummit2026>
 Presented by American Edge Project
 Tech Summit: San Francisco
 Presented by American Edge Project
-Go to New Power Players <https://events.punchbowl.news/npp_sherrill>
-Presented by Arnold Ventures
-New Power Players
-Presented by Arnold Ventures
  Presented by One Voice Against Cancer 
 Whether you knew one of the 660,000 people lost or are one of the 2.1 million diagnosed this year, cancer affects us all. But by supporting funding that helps find cancer cures, you can be the difference for the millions impacted by the disease. Congress: 
 Invest in cancer research. <https://www.ovaconline.org/?utm_source=acs_can&utm_medium=punchbowl&utm_campaign=brandcampaign_site_takeover_2026&utm_content=ovac>

@@ -1,16 +1,9 @@
 # Carnegie Endowment
 # https://carnegieendowment.org/events
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: think-tank
 
 Global - Events
-DECEMBER
-2
-2026
-Conference
-2026 Global Technology Summit <https://carnegieendowment.org/india/events/2026/07/2026-global-technology-summit>
-December 2, 2026
-8:00 AM - 8:00 PM GMT+5:30
 DECEMBER
 9
 2026
@@ -19,7 +12,7 @@ Global Shifts, Regional Stakes: Looking Ahead to 2027 <https://carnegieendowment
 December 9, 2026
 9:00 AM - 2:00 PM GMT+2
 +
-24
+22
 Avril Haines
 , 
 Nabil Fahmy
@@ -27,6 +20,16 @@ Nabil Fahmy
 Mustafa Al‑Kadhimi
 , 
 …
+DECEMBER
+16
+2026
+Event
+A Conversation with Senator Blunt: Congress, the Presidency, and the Shifting Balance of Power <https://carnegieendowment.org/events/2026/12/a-conversation-with-senator-blunt-congress-the-presidency-and-the-shifting-balance-of-power>
+December 16, 2026
+11:00 AM - 12:00 PM EST
+Avril Haines
+, 
+Senator Roy Blunt
 JUNE
 7
 2027

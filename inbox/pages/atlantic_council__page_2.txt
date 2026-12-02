@@ -1,17 +1,22 @@
 # Atlantic Council (page 2)
 # https://www.atlanticcouncil.org/events/?ac-page=2
-# fetched 2026-12-01T08:51:40.626314-05:00
+# fetched 2026-12-02T09:40:33.921300-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
 Public Event
- Mon, December 7, 2026 • 3:00 pm ET
- Tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base <https://www.atlanticcouncil.org/event/tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base/>
-Defense Industry <https://www.atlanticcouncil.org/issue/defense-industry/>
-Maritime Security <https://www.atlanticcouncil.org/issue/maritime-security/>
+ Tue, December 8, 2026 • 11:00 am ET
+ What’s behind the power shift in North Africa? <https://www.atlanticcouncil.org/event/whats-behind-the-power-shift-in-north-africa/>
+Middle East <https://www.atlanticcouncil.org/region/middle-east/>
+North Africa <https://www.atlanticcouncil.org/region/north-africa/>
+Public Event
+ Tue, December 8, 2026 • 4:45 pm ET
+ Homeland security lessons from Ukraine’s defense of energy infrastructure <https://www.atlanticcouncil.org/event/homeland-security-lessons-from-ukraines-defense-of-energy-infrastructure/>
+Europe & Eurasia <https://www.atlanticcouncil.org/region/europe-eurasia/>
+Geopolitics & Energy Security <https://www.atlanticcouncil.org/issue/geopolitics-energy-security/>
+Infrastructure Protection <https://www.atlanticcouncil.org/issue/infrastructure-protection/>
 Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
-United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
 Online Event
  Wed, December 9, 2026 • 9:30 am ET
  The new geopolitics of religious soft power <https://www.atlanticcouncil.org/event/the-new-geopolitics-of-religious-soft-power/>
@@ -20,19 +25,12 @@ Middle East <https://www.atlanticcouncil.org/region/middle-east/>
 National Security <https://www.atlanticcouncil.org/issue/national-security/>
 Politics & Diplomacy <https://www.atlanticcouncil.org/issue/politics-diplomacy/>
 Public Event
- Thu, December 10, 2026 • 12:30 am ET
- Women in Finance: Accelerators of Invention <https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/>
-Economy & Business <https://www.atlanticcouncil.org/issue/economy-business/>
-Middle East <https://www.atlanticcouncil.org/region/middle-east/>
-Women <https://www.atlanticcouncil.org/issue/women/>
-Flagship Event
- Fri, December 11, 2026 • 8:00 am ET
- 2026 Transatlantic Forum on GeoEconomics
- The Transatlantic Forum on GeoEconomics is an annual flagship convening focused on issues at the nexus of economics, finance, foreign policy, and national security. <https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/>
-Digital Policy <https://www.atlanticcouncil.org/issue/digital-policy/>
-Economy & Business <https://www.atlanticcouncil.org/issue/economy-business/>
-Europe & Eurasia <https://www.atlanticcouncil.org/region/europe-eurasia/>
-European Union <https://www.atlanticcouncil.org/region/european-union/>
+ Wed, December 9, 2026 • 3:00 pm ET
+ Strengthening collective security and nuclear deterrence in the Pacific <https://www.atlanticcouncil.org/event/strengthening-collective-security-and-nuclear-deterrence-in-the-pacific/>
+Indo-Pacific <https://www.atlanticcouncil.org/region/indo-pacific/>
+Nuclear Deterrence <https://www.atlanticcouncil.org/issue/nuclear-deterrence/>
+Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
+Security Partnerships <https://www.atlanticcouncil.org/issue/security-partnerships/>
 Load More <https://www.atlanticcouncil.org/events/?ac-page=3>
 #ACFrontPage <https://www.atlanticcouncil.org/acfrontpage/>
  harnesses the convening power and expertise of the Council’s sixteen programs and centers to spotlight the world’s most prominent leaders and the most compelling ideas across sectors. The virtual platform engages new audiences eager for nonpartisan and constructive solutions to current global challenges. This widely promoted forty-five-minute program features the Council’s most important guests and content serving as the highlight of our programming each week.
