@@ -1,6 +1,6 @@
 # Consumer Technology Association
 # https://www.cta.tech/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: industry
 
 CES 2027
@@ -11,14 +11,6 @@ Sign up
 Join our community of innovators and shape the future of technology.
 Become a member <https://www.cta.tech/Membership/Join>
 Why Join CTA <https://www.cta.tech/Membership>
-Event Type: 
-Member only
-Virtual Roundtable
-Unwrapping the 2026 Holiday Tech Season
-Wed December 2, 2026
-2 PM ET
-Join us for a virtual roundtable to share details from CTA’s annual Consumer Technology Holiday Purchase Patterns study, as well as touch on the impact of memory supply shortages, tariffs, and economic trends
-Register
 Event Type: 
 Member only
 Virtual Roundtable
@@ -33,6 +25,14 @@ Seeing Behind the Meter with CalPlug: Project SIGNAL and the Future of Grid Fore
 Wed December 9, 2026
 12-1 PM ET
 Join industry experts for a discussion on Project SIGNAL, a California Energy Commission-funded initiative exploring how advanced forecasting, data and technology can help grid operators better anticipate changing electricity demand and respond to increasingly variable conditions.
+Register
+Event Type: 
+Member only
+Virtual Roundtable
+Trade Tech in Practice: Tools for a Changing Trade Landscape
+Thu January 21, 2027
+2-3 PM ET
+Join CTA for a member-only Virtual Roundtable exploring how data, AI and emerging technologies can help businesses navigate today's trade challenges. 
 Register
 Event
 Winter Break
@@ -56,6 +56,14 @@ Why Join CTA <https://www.cta.tech/Membership>
 CTA Member Benefits at CES <https://www.ces.tech/attend/cta-member-benefits-at-ces/>
 Benefits and Pricing <https://www.cta.tech/Membership/Membership-Pricing>
 Member Hub <https://www.cta.tech/Membership/Benefits/Member-Hub>
+Event Type: 
+Member only
+Virtual Roundtable
+Unwrapping the 2026 Holiday Tech Season
+Wed December 2, 2026
+2 PM ET
+Join us for a virtual roundtable to share details from CTA’s annual Consumer Technology Holiday Purchase Patterns study, as well as touch on the impact of memory supply shortages, tariffs, and economic trends
+Learn More
 EVENT
 Powering Innovation: Exploring the Intersection of Technology and Energy
 Tue November 17, 2026
@@ -165,15 +173,7 @@ Join CTA and its research partners, Access Living, CommunicationFIRST and Disabi
 ™
  for a discussion on key findings from CTA’s AI & Accessibility white paper. 
 Learn More
-Event Type: 
-Invite only
-Event
-CEO Summit
-June 21-25, 2026
-Warsaw, Poland
-This invitation-only Summit will provide unique and exclusive opportunities to make valuable face-to-face connections with peers and memorable cultural experiences not available to most travelers.
-Learn More
- 1 - 16 of 39 items
+ 1 - 16 of 40 items
 1
 2
 3

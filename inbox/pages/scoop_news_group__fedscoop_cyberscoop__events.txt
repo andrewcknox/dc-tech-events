@@ -1,19 +1,15 @@
 # Scoop News Group (FedScoop/CyberScoop) events
 # https://cyberscoop.com/attend/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: media, industry
 
 Advertisement
 Get our latest cybersecurity news first on Google.
 Click here! <https://google.com/preferences/source?q=cyberscoop.com>
-Beyond Cyber Vulnerability Scores <https://afsfedcyber.upgather.com>
-Dec 3, 2026 <https://afsfedcyber.upgather.com>
-VIRTUAL EVENT <https://afsfedcyber.upgather.com>
-Register <https://afsfedcyber.upgather.com>
 Safeguarding Federal Grants <https://digitalsciencesafeguardingfedgrants.upgather.com>
-Dec 8, 2026
-Virtual Event
-Register
+Dec 8, 2026 <https://digitalsciencesafeguardingfedgrants.upgather.com>
+Virtual Event <https://digitalsciencesafeguardingfedgrants.upgather.com>
+Register <https://digitalsciencesafeguardingfedgrants.upgather.com>
 Emerge: Health Transformation <https://gdithealthtransformation.upgather.com/>
 Dec 9, 2026
 Waldorf Astoria, Washington, D.C.
@@ -38,6 +34,10 @@ DefenseTalks <https://defensetalks.upgather.com>
 Sept 2027 | Ritz-Carlton, Pentagon City
 Register
 On Demand Events
+Beyond Cyber Vulnerability Scores <https://afsfedcyber.upgather.com>
+Dec 2, 2026
+VIRTUAL EVENT
+Watch Again
 Webinar: Unleashing the Genesis Mission – Human-Machine Teaming in Nuclear Security <https://genesismission.upgather.com>
 Nov 18, 2026
 VIRTUAL EVENT
@@ -73,9 +73,5 @@ Watch Again
 EMERGE: Modern Government <https://gditmoderngov.upgather.com/>
 Feb 12, 2026
 Waldorf Astoria, Washington, D.C.
-Watch Again
-IT Modernization Summit <https://itmodernizationsummit.upgather.com/2025>
-Dec 11, 2025
-Virtual Event
 Watch Again
 No events found.

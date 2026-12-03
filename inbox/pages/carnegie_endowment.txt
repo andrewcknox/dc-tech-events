@@ -1,9 +1,25 @@
 # Carnegie Endowment
 # https://carnegieendowment.org/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
 Global - Events
+DECEMBER
+8
+2026
+Event
+Transformers in the Age of Electricity <https://carnegieendowment.org/events/2026/11/transformers-in-the-age-of-electricity>
+December 8, 2026
+10:00 AM - 11:00 AM EST
++
+1
+Noah Gordon
+, 
+Benjamin Carlson
+, 
+Alice Wu
+, 
+…
 DECEMBER
 9
 2026
@@ -12,7 +28,7 @@ Global Shifts, Regional Stakes: Looking Ahead to 2027 <https://carnegieendowment
 December 9, 2026
 9:00 AM - 2:00 PM GMT+2
 +
-22
+23
 Avril Haines
 , 
 Nabil Fahmy
@@ -20,6 +36,42 @@ Nabil Fahmy
 Mustafa Al‑Kadhimi
 , 
 …
+DECEMBER
+9
+2026
+Event
+America at 250: A Conversation with Ken Burns <https://carnegieendowment.org/events/2026/12/america-at-250-a-conversation-with-ken-burns>
+December 9, 2026
+2:00 PM - 2:45 PM EST
+Aaron David Miller
+, 
+Ken Burns
+DECEMBER
+10
+2026
+Event
+Israeli Society After the 2026 Election: Beyond the Four Tribes <https://carnegieendowment.org/events/2026/12/israeli-society-after-the-2026-election-beyond-the-four-tribes>
+December 10, 2026
+9:30 AM - 10:45 AM EST
++
+2
+Thalia Assan
+, 
+Rivka Neriya-Ben Shahar
+, 
+Anwar Mhajne
+, 
+…
+DECEMBER
+10
+2026
+Event
+Beyond Cynicism and Nostalgia: A Foreign Policy Worthy of America With Senator Michael Bennet <https://carnegieendowment.org/events/2026/12/beyond-nostalgia-and-cynicism-a-foreign-policy-worthy-of-america-with-senator-michael-bennet>
+December 10, 2026
+4:00 PM - 5:00 PM EST
+Dan Baer
+, 
+Senator Michael Bennet
 DECEMBER
 16
 2026

@@ -1,14 +1,10 @@
 # AAAS events
 # https://www.aaas.org/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: science
 
 AAAS is committed to making its events inclusive spaces for sharing ideas and knowledge.
 AAAS Event Policies <https://www.aaas.org/events/policies>
-2 December 2026
- Center for Scientific Evidence in Public Issues
-The Future of Advanced Nuclear and the Role for State Policy <https://www.aaas.org/events/future-advanced-nuclear-and-role-state-policy>
-More <https://www.aaas.org/events/future-advanced-nuclear-and-role-state-policy>
 16 December 2026
  Center for Scientific Evidence in Public Issues
 Automatic License Plate Readers: Technologies, Impacts and Policy Responses <https://www.aaas.org/events/automatic-license-plate-readers-technologies-impacts-and-policy-responses>

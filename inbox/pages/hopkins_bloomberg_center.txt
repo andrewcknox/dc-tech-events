@@ -1,6 +1,6 @@
 # Hopkins Bloomberg Center
 # https://hub.jhu.edu/tags/555-Penn/events/feed/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: jhu, university
 
 ### Authors &amp; Insights: Arts Edition featuring Laurie Anderson

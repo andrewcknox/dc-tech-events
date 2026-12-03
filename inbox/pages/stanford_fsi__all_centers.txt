@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -12,30 +12,6 @@ Event Recordings <https://www.youtube.com/FSIStanford>
 Filter:
 Filter results
 Close
- Seminars
-Ji Yeon (Jean) Hong | Beyond the Bench: Prosecutors, Lawyers, and Repression in Autocratic Courts <https://fsi.stanford.edu/events/ji-yeon-jean-hong-beyond-bench-prosecutors-lawyers-and-repression-autocratic-courts>
-Wednesday, December 2, 2026
-12:00 PM - 1:20 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019faf054f117a0494b30fb7b9b922e0>
-Goldman Room E409, Encina Hall
- Speaker: 
- Ji Yeon (Jean) Hong, Associate Professor of Political Science, University of Michigan 
- Seminars
-After the Midterms: What’s Next for America’s Korea Policy? <https://fsi.stanford.edu/events/after-midterms-whats-next-americas-korea-policy>
-Wednesday, December 2, 2026
-3:00 PM - 4:30 PM
-(Pacific)
-Register to Attend in Person <https://forms.gle/iWYKnaXuy6KL5coT8>
-Philippines Conference Room (C330)
-Encina Hall, 3rd Floor
-616 Jane Stanford Way, Stanford, CA 94305
- Speaker: 
- Michael L. Beeman, Visiting Assistant Professor, Loyola Marymount University
-,
-Mark Lambert, China Policy Fellow, APARC, Stanford University <https://fsi.stanford.edu/people/mark-lambert>
-,
- Sydney Seiler, Senior Adviser (Non-resident), Korea Chair, Center for Strategic and International Studies 
  Seminars
 Jana Hunter | The Child of Freedom: Temporal Sovereignty in Habsburg Bohemia <https://fsi.stanford.edu/events/hunter>
 Thursday, December 3, 2026
@@ -130,6 +106,21 @@ Tuesday, January 5, 2027
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_07nmBdJS2u13LOm>
 William J. Perry Conference Room
  Seminars
+Kathryn Stoner — Winter Seminar Series Kickoff <https://fsi.stanford.edu/events/kathryn-stoner-winter-seminar-series-kickoff>
+Thursday, January 7, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
+Virtual to Public. If prompted for a password, use: 123456
+Only those with an active Stanford ID with access to 
+William J. Perry
+Conference Room, 2nd Floor, Encina Hall Central,
+ may attend in person.
+ Speaker: 
+Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
+ Moderator: 
+Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
+ Seminars
 Rachel George — The "Bureaucratic Smokescreen" of Aid System Reform: Global Lessons <https://fsi.stanford.edu/events/rachel-george-bureaucratic-smokescreen-aid-system-reform-global-lessons>
 Thursday, January 14, 2027
 12:00 PM - 1:15 PM
@@ -181,6 +172,21 @@ Wednesday, January 20, 2027
 REGISTER TO ATTEND ONLINE <https://stanford.zoom.us/webinar/register/WN_wTzuSChQRWWs4ItOR2ZekA>
 Zoom
  Seminars
+Susan Hyde — Trends in Elections and (Eroding) Global Support for Democracy <https://fsi.stanford.edu/events/susan-hyde-trends-elections-and-eroding-global-support-democracy>
+Thursday, January 21, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
+Virtual to Public. If prompted for a password, use: 123456
+Only those with an active Stanford ID with access to 
+William J. Perry
+Conference Room, 2nd Floor, Encina Hall Central,
+ may attend in person.
+ Speaker: 
+ Susan Hyde 
+ Moderator: 
+Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
+ Seminars
 Xiaobo Lü | SCCEI Seminar <https://fsi.stanford.edu/events/xiaobo-lu-sccei-seminar>
 Friday, January 22, 2027
 12:00 PM - 1:20 PM
@@ -196,6 +202,21 @@ Tuesday, January 26, 2027
 (Pacific)
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
 William J. Perry Conference Room
+ Seminars
+Bethany Lacena — Migration Politics in a Local's World <https://fsi.stanford.edu/events/bethany-lacena-migration-politics-locals-world>
+Thursday, January 28, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
+Virtual to Public. If prompted for a password, use: 123456
+Only those with an active Stanford ID with access to 
+Philippines
+Conference Room, 3rd Floor, Encina Hall Central,
+ may attend in person.
+ Speaker: 
+ Bethany Lacena 
+ Moderator: 
+Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
  Seminars
 Student Seminar | January 29, 2027 <https://fsi.stanford.edu/events/student-seminar-january-29-2027>
 Friday, January 29, 2027
@@ -214,6 +235,21 @@ Register to attend online <https://stanford.zoom.us/webinar/register/WN_eiAwi-xI
 William J. Perry Conference Room
  Speaker: 
  Daniel Sobelman 
+ Seminars
+Lina Skogland — The Revolution Will Not Be Telegraphed: Information and Political Realignment During the Eighteenth Brumaire of Louis Bonaparte <https://fsi.stanford.edu/events/lina-skogland-revolution-will-not-be-telegraphed-information-and-political-realignment>
+Thursday, February 11, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
+Virtual to Public. If prompted for a password, use: 123456
+Only those with an active Stanford ID with access to 
+Encina Hall East, Conference Room E-008,
+Garden Level,
+ may attend in person.
+ Speaker: 
+ Lina Skogland 
+ Moderator: 
+Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
  Seminars
 Student Seminar | February 12, 2027 <https://fsi.stanford.edu/events/student-seminar-february-12-2027>
 Friday, February 12, 2027
@@ -239,21 +275,3 @@ Friday, March 5, 2027
 Register <https://app.smartsheet.com/b/form/019fce8bf31d7dad967415018e817961>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
- Seminars
-Han Zhang | SCCEI Seminar <https://fsi.stanford.edu/events/han-zhang-sccei-seminar>
-Friday, March 12, 2027
-12:00 PM - 1:20 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/01a18498d96f77ddbbd57b4b530d55c2>
-Goldman Room E409, Encina Hall
- Speaker: 
- Han Zhang, Assistant Professor of Sociology and International and Public Affairs, Brown University 
- Seminars
-Daniel Mattingly | SCCEI Seminar <https://fsi.stanford.edu/events/daniel-mattingly-sccei-seminar>
-Friday, April 2, 2027
-12:00 PM - 1:20 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019faf09296b74df9a4ac196c83e701c>
-Goldman Room E409, Encina Hall
- Speaker: 
- Daniel Mattingly, Associate Professor of Political Science at Yale University

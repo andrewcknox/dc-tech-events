@@ -1,6 +1,6 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
 Events
@@ -8,7 +8,7 @@ Hoover hosts academic conferences and gatherings featuring talks by our fellows.
 0
 Featured Events
 Read More <https://www.hoover.org/events/securing-freedom-innovation-industry-and-future-deterrence>
- <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-11/250_Graphic-Dec3_update.png?h=5055962e&amp;itok=BzmwwyB1" width="680" height="740" alt="Securing Freedom: Innovation, Industry, And The Future Of Deterrence" />
+ <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-11/250_Graphic-Dec3.png?h=5055962e&amp;itok=PXyujyyT" width="680" height="740" alt="Securing Freedom: Innovation, Industry, and the Future of Deterrence" />
 Events
 Securing Freedom: Innovation, Industry, And The Future Of Deterrence
 An advance screening of Deterrence: Winning the 2nd Cold War and a conversation with Shyam Sankar and H.R. McMaster…
@@ -88,52 +88,48 @@ June 18, 2026
 Hoover Institution in DC
 [Edit] <https://www.hoover.org/node/387293/edit>
 Upcoming Events
-Choosing Freedom: Lives That Defied Tyranny <https://www.hoover.org/events/choosing-freedom-lives-defied-tyranny>
+Choosing Freedom: Lives That Defied Tyranny <https://www.hoover.org/index%2ephp/events/choosing-freedom-lives-defied-tyranny>
 Wednesday, June 17, 2026 
 Choosing Freedom: Lives That Defied Tyranny 
 Uncover personal stories of courage in the pursuit of freedom in a new exhibition from the Hoover Institution Library & Archives 
 Lou Henry Hoover Gallery, Hoover Tower
-Higher Education, Research Investment, And The Public Interest <https://www.hoover.org/events/higher-education-research-investment-and-public-interest>
-Wednesday, December 2, 2026 
-Higher Education, Research Investment, And The Public Interest 
-The Hoover Institution's Center for Revitalizing American Institutions invites you to attend Higher Education, Research Investment, and the Public… 
-Securing Freedom: Innovation, Industry, And The Future Of Deterrence <https://www.hoover.org/events/securing-freedom-innovation-industry-and-future-deterrence>
+Securing Freedom: Innovation, Industry, And The Future Of Deterrence <https://www.hoover.org/index%2ephp/events/securing-freedom-innovation-industry-and-future-deterrence>
 Thursday, December 3, 2026 
 4:30 PM PT
 Securing Freedom: Innovation, Industry, And The Future Of Deterrence 
 An advance screening of Deterrence: Winning the 2nd Cold War and a conversation with Shyam Sankar and H.R. McMaster
 Register To Attend 
 Hoover Institution, Stanford University
-Coffee, Donuts, & Doughboys At Hoover Tower <https://www.hoover.org/events/coffee-donuts-doughboys-hoover-tower>
+Coffee, Donuts, & Doughboys At Hoover Tower <https://www.hoover.org/index%2ephp/events/coffee-donuts-doughboys-hoover-tower>
 Monday, December 7, 2026 
 8:30 AM 
 Coffee, Donuts, & Doughboys At Hoover Tower 
 Celebrate the American Library Association’s 150th anniversary at Hoover Tower, where historic photos of librarians delivering books to WWI soldiers… 
 Hoover Tower, Stanford, California
-Strengthening American Institutions For The Next 250 Years <https://www.hoover.org/events/strengthening-american-institutions-next-250-years>
+Strengthening American Institutions For The Next 250 Years <https://www.hoover.org/index%2ephp/events/strengthening-american-institutions-next-250-years>
 Tuesday, December 8, 2026 
 4:30 PM PT
 Strengthening American Institutions For The Next 250 Years 
 What will it take to sustain the American experiment for the next 250 years?
 Register To Attend 
 Hoover Institution, Stanford University
-The World Trading System: A View from the WTO <https://www.hoover.org/events/world-trading-system-view-wto>
+The World Trading System: A View from the WTO <https://www.hoover.org/index%2ephp/events/world-trading-system-view-wto>
 Wednesday, December 9, 2026 
 The World Trading System: A View from the WTO 
 The Hoover Institution invites you to attend The World Trading System: A View from the WTO with Robert Staiger on Wednesday, December 9, 2026 from 1:… 
 Shultz Auditorium, George P. Shultz Building
-D.C. Film Screening: The Barbie Tapes <https://www.hoover.org/events/dc-film-screening-barbie-tapes>
+D.C. Film Screening: The Barbie Tapes <https://www.hoover.org/index%2ephp/events/dc-film-screening-barbie-tapes>
 Tuesday, December 15, 2026 
 5:00 PM Eastern Time
 D.C. Film Screening: The Barbie Tapes 
 The Hoover Institution Library & Archives invites you to an in-person film screening and discussion featuring the Gerd Heidemann collection:The… 
 1399 New York Ave NW • Suite 500 • Washington, DC 20005
-Unsettled Foundations: Greek And Roman Classics In Civic Life <https://www.hoover.org/events/unsettled-foundations-greek-and-roman-classics-civic-life>
+Unsettled Foundations: Greek And Roman Classics In Civic Life <https://www.hoover.org/index%2ephp/events/unsettled-foundations-greek-and-roman-classics-civic-life>
 Thursday, December 17, 2026 
 Unsettled Foundations: Greek And Roman Classics In Civic Life 
 The Alliance for Civics in the Academy held "Unsettled Foundations: Greek and Roman Classics in Civic Life" with Naomi Campa, Avshalom Schwartz,… 
 Hoover Institution, Stanford University
-Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
+Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/index%2ephp/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
 Thursday, February 18, 2027 
 Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology 
 The Hoover Institution's Bio-Strategies and Leadership Congressional Leadership Accelerator for Biotechnology (C-LAB) is an intensive two-day program… 
@@ -149,4 +145,4 @@ Additional Filters
 Filtering By:
 Showing
 Join the Hoover Institution’s community of supporters in ideas advancing freedom.
-Support <https://www.hoover.org/get-involved>
+Support <https://www.hoover.org/index%2ephp/get-involved>

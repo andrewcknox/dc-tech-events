@@ -1,6 +1,6 @@
 # Stanford Shorenstein APARC
 # https://aparc.fsi.stanford.edu/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: bay-area, university
 
 Shorenstein Asia-Pacific Research Center Events
@@ -13,21 +13,6 @@ Explore: Events Series <https://aparc.fsi.stanford.edu/content/aparc-events-seri
 Filter:
 Filter results
 Close
- Seminars
-After the Midterms: What’s Next for America’s Korea Policy? <https://aparc.fsi.stanford.edu/events/after-midterms-whats-next-americas-korea-policy>
-Wednesday, December 2, 2026
-3:00 PM - 4:30 PM
-(Pacific)
-Register to Attend in Person <https://forms.gle/iWYKnaXuy6KL5coT8>
-Philippines Conference Room (C330)
-Encina Hall, 3rd Floor
-616 Jane Stanford Way, Stanford, CA 94305
- Speaker: 
- Michael L. Beeman, Visiting Assistant Professor, Loyola Marymount University
-,
-Mark Lambert, China Policy Fellow, APARC, Stanford University <https://aparc.fsi.stanford.edu/people/mark-lambert>
-,
- Sydney Seiler, Senior Adviser (Non-resident), Korea Chair, Center for Strategic and International Studies 
  Seminars
 Reflections on the Latest Shifts in the U.S.-China Relationship: A Perspective from Shanghai <https://aparc.fsi.stanford.edu/events/reflections-latest-shifts-us-china-relationship-perspective-shanghai>
 Friday, December 4, 2026

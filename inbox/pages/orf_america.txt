@@ -1,6 +1,6 @@
 # ORF America
 # https://orfamerica.org/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
 Events
@@ -24,12 +24,40 @@ December 9, 2026
 09:30 – 11:30
 9:30 AM – 11:30 AM
 Nov
+ 24 <https://orfamerica.org/recent-events/powering-the-global-south-manufacturing-trade-and-energy-partnerships>
+November 24, 2026
+Powering the Global South: Manufacturing, Trade and Energy Partnerships <https://orfamerica.org/recent-events/powering-the-global-south-manufacturing-trade-and-energy-partnerships>
+November 24, 2026
+Read more → <https://orfamerica.org/recent-events/powering-the-global-south-manufacturing-trade-and-energy-partnerships>
+November 24, 2026
+Nov
+ 23 <https://orfamerica.org/recent-events/forging-a-new-compact-for-development-finance-partnerships-and-growth>
+November 23, 2026
+Forging a New Compact for Development: Finance, Partnerships and Growth <https://orfamerica.org/recent-events/forging-a-new-compact-for-development-finance-partnerships-and-growth>
+November 23, 2026
+Read more → <https://orfamerica.org/recent-events/forging-a-new-compact-for-development-finance-partnerships-and-growth>
+November 23, 2026
+Nov
+ 19 <https://orfamerica.org/recent-events/india-the-indo-pacific-and-the-global-south>
+November 19, 2026
+Private Roundtable with WACA: India, the Indo-Pacific, and the Global South <https://orfamerica.org/recent-events/india-the-indo-pacific-and-the-global-south>
+November 19, 2026
+Read more → <https://orfamerica.org/recent-events/india-the-indo-pacific-and-the-global-south>
+November 19, 2026
+Nov
  17 <https://orfamerica.org/recent-events/talent-mobility-us-india-relations>
 November 17, 2026
 Private Roundtable: High Skilled Talent Mobility in U.S.-India Relations <https://orfamerica.org/recent-events/talent-mobility-us-india-relations>
 November 17, 2026
 Read more → <https://orfamerica.org/recent-events/talent-mobility-us-india-relations>
 November 17, 2026
+Nov
+ 14 <https://orfamerica.org/recent-events/fair-and-resilient-critical-mineral-value-chains-united-nations-side-event-at-cop31>
+November 14, 2026
+Piyush Verma Speaks on Fair and Resilient Critical Mineral Value Chains at UN Side Event at COP31 <https://orfamerica.org/recent-events/fair-and-resilient-critical-mineral-value-chains-united-nations-side-event-at-cop31>
+November 14, 2026
+Read more → <https://orfamerica.org/recent-events/fair-and-resilient-critical-mineral-value-chains-united-nations-side-event-at-cop31>
+November 14, 2026
 Nov
  11 <https://orfamerica.org/recent-events/orfamerica-at-cop31>
 November 11, 2026 – November 14, 2026
@@ -205,31 +233,3 @@ Private Roundtable: Operationalizing the U.S.-India Tech Corridor on AI Infrastr
 June 12, 2026
 Read more → <https://orfamerica.org/recent-events/us-india-tech-corridor-ai-supplychains-roundtable>
 June 12, 2026
-Jun
- 11 <https://orfamerica.org/recent-events/the-west-and-the-rest-rising-energy-powers-and-new-energy-diplomacy>
-June 11, 2026
-The West and the Rest: Rising Energy Powers and New Energy Diplomacy <https://orfamerica.org/recent-events/the-west-and-the-rest-rising-energy-powers-and-new-energy-diplomacy>
-June 11, 2026
-Read more → <https://orfamerica.org/recent-events/the-west-and-the-rest-rising-energy-powers-and-new-energy-diplomacy>
-June 11, 2026
-Jun
- 4 <https://orfamerica.org/recent-events/global-webinar-forging-the-future-of-low-emissions-steel>
-June 4, 2026
-Global Webinar: Forging the Future of Low-Emissions Steel <https://orfamerica.org/recent-events/global-webinar-forging-the-future-of-low-emissions-steel>
-June 4, 2026
-Read more → <https://orfamerica.org/recent-events/global-webinar-forging-the-future-of-low-emissions-steel>
-June 4, 2026
-May
- 29 <https://orfamerica.org/recent-events/think-tanks-and-the-indian-diaspora>
-May 29, 2026
-Private Lunch Discussion: Think Tanks and the Indian Diaspora <https://orfamerica.org/recent-events/think-tanks-and-the-indian-diaspora>
-May 29, 2026
-Read more → <https://orfamerica.org/recent-events/think-tanks-and-the-indian-diaspora>
-May 29, 2026
-May
- 21 <https://orfamerica.org/recent-events/india-and-pakistan-after-operation-sindoor>
-May 21, 2026
-India and Pakistan: One Year after Operation Sindoor <https://orfamerica.org/recent-events/india-and-pakistan-after-operation-sindoor>
-May 21, 2026
-Read more → <https://orfamerica.org/recent-events/india-and-pakistan-after-operation-sindoor>
-May 21, 2026

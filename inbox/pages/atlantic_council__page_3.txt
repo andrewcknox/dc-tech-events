@@ -1,16 +1,16 @@
 # Atlantic Council (page 3)
 # https://www.atlanticcouncil.org/events/?ac-page=3
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
 Public Event
- Thu, December 10, 2026 • 12:30 am ET
- Women in Finance: Accelerators of Invention <https://www.atlanticcouncil.org/event/women-in-finance-accelerators-of-invention/>
-Economy & Business <https://www.atlanticcouncil.org/issue/economy-business/>
-Middle East <https://www.atlanticcouncil.org/region/middle-east/>
-Women <https://www.atlanticcouncil.org/issue/women/>
+ Thu, December 10, 2026 • 9:00 am ET
+ Unlocking US commercial competitiveness in nuclear energy <https://www.atlanticcouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-energy/>
+Energy & Environment <https://www.atlanticcouncil.org/issue/energy-environment/>
+Nuclear Energy <https://www.atlanticcouncil.org/issue/nuclear-energy/>
+United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
 Flagship Event
  Fri, December 11, 2026 • 8:00 am ET
  2026 Transatlantic Forum on GeoEconomics

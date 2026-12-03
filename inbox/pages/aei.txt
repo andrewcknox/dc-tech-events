@@ -1,19 +1,9 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
 Events
-Online Event
-December 2, 2026
-The Myth of Transferable Skills <https://www.aei.org/events/the-myth-of-transferable-skills/>
-with 
-Robert Pondiscio <https://www.aei.org/profile/robert-pondiscio/>
-Online Event  ·  December 2, 2026
-The Myth of Transferable Skills
-Join AEI’s Robert Pondiscio and a panel of experts as they discuss why schools should teach domain-specific knowledge rather than generic skills.
-4:00 PM to 5:15 PM ET
-Learn More <https://www.aei.org/events/the-myth-of-transferable-skills/>
 In-Person Event
 December 3, 2026
 The Second Annual Laurence H. Silberman Lecture on Constitutional Governance with Judge Jeffrey S. Sutton <https://www.aei.org/events/the-second-annual-laurence-h-silberman-lecture-on-constitutional-governance-with-judge-jeffrey-s-sutton/>
@@ -32,7 +22,7 @@ Heather A. Conley <https://www.aei.org/profile/heather-a-conley/>
 In-Person Event  ·  December 7, 2026
 The New Great Game in the Arctic
 Walk-ins will not be accepted. You must be pre-registered in order to attend. It has been an impactful year for US Arctic policy. The US, Denmark, and Greenland have signed a new defense agreement; new…
-3:00 PM to 5:00 PM ET
+4:00 PM to 5:30 PM ET
 Learn More <https://www.aei.org/events/the-new-great-game-in-the-arctic/>
 In-Person Event
 December 9, 2026
@@ -66,6 +56,14 @@ Ronald Reagan Institute Director Roger Zakheim joins AEI’s Mackenzie Eaglen fo
 Learn More <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>
 Events Calendar
 Past Events
+December 2, 2026
+The Myth of Transferable Skills <https://www.aei.org/events/the-myth-of-transferable-skills/>
+with 
+Robert Pondiscio <https://www.aei.org/profile/robert-pondiscio/>
+December 2, 2026
+The Myth of Transferable Skills
+Join AEI’s Robert Pondiscio and a panel of experts as they discuss why schools should teach domain-specific knowledge rather than generic skills.
+Watch Recording <https://www.aei.org/events/the-myth-of-transferable-skills/>
 November 23, 2026
 Harnessing Technology and Policy to Advance Disability Employment and Economic Mobility <https://www.aei.org/events/harnessing-technology-and-policy-to-advance-disability-employment-and-economic-mobility/>
 with 
@@ -142,11 +140,3 @@ November 4, 2026
 What Will the 2026 Midterm Elections Mean for Education?
 Please join education policy experts to delve into what the 2026 midterm elections mean for early childhood, K–12, and higher education.
 Watch Recording <https://www.aei.org/events/what-will-the-2026-midterm-elections-mean-for-education/>
-November 2, 2026
-Beneath the Fab: Securing the Semiconductor Materials Layer <https://www.aei.org/events/beneath-the-fab-securing-the-semiconductor-materials-layer/>
-with 
-Chris Miller <https://www.aei.org/profile/chris-miller/>
-November 2, 2026
-Beneath the Fab: Securing the Semiconductor Materials Layer
-Advanced chips depend on materials few firms make, and China is spending heavily to become a major player. Experts discuss how the US can secure its chemicals and materials supply chain.
-Watch Recording <https://www.aei.org/events/beneath-the-fab-securing-the-semiconductor-materials-layer/>

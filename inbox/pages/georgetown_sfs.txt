@@ -1,6 +1,6 @@
 # Georgetown SFS
 # https://sfs.georgetown.edu/events-news/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: university, georgetown
 
 News & Events
@@ -52,27 +52,27 @@ Read more <https://sfs.georgetown.edu/news/sfs-celebrates-student-veterans/>
 Upcoming events 
 View all upcoming events <https://events.georgetown.edu/sfs>
 Dec
-1
-Sixth Annual AI in Action Conference: Who Does What? AI, Trade, and Work
-Fisher Colloquium
-9:00am
+3
+Between the Belliphonic and the (Musical) Enactment of Humanity in Israel/Palestine
+McGhee Library
+5:00pm
+ – 
+6:30pm
+View Event <https://events.georgetown.edu/live/events/44116-between-the-belliphonic-and-the-musical-enactment>
+Dec
+4
+Georgetown Business and Global Affairs Conference: AI, Technology, and the Common Good
+Fisher Colloquium, Rafik B. Hariri Building
+8:30am
  – 
 5:30pm
-View Event <https://events.georgetown.edu/live/events/43110-sixth-annual-ai-in-action-conference-who-does-what>
+View Event <https://events.georgetown.edu/sfs/event/44138-georgetown-business-and-global-affairs-conference-ai-t>
 Dec
-2
-Policies to Put Workers First in the AI Era with U.S. Senator Mark Kelly (D-Ariz)
-McCourt School of Public Policy
-9:30am
- – 
-11:00am
-View Event <https://events.georgetown.edu/live/events/45523-policies-to-put-workers-first-in-the-ai-era-with-us-se>
-Dec
-2
-The Quest for Democracy in Saudi Arabia: A Controversy in the Making?
-ACMCU Boardroom (ICC 270)
+7
+Prince Harry: A life of service
+Gaston Hall
 12:00pm
-View Event <https://events.georgetown.edu/live/events/45387-the-quest-for-democracy-in-saudi-arabia-a>
+View Event <https://events.georgetown.edu/sfs/event/45502-prince-harry-a-life-of-service>
 Dean’s Coffee Chats
 Coffee Chats provide a unique opportunity to engage directly with influential professionals and successful alumni who have made significant impacts in their fields. During these informal gatherings, you can ask questions about their experiences and gain valuable insights.
 Explore previous guests <https://sfs.georgetown.edu/news-events/coffee-chats/>

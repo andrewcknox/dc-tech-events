@@ -1,14 +1,10 @@
 # MeriTalk events
 # https://www.meritalk.com/events/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: media, industry
 
 Events <https://www.meritalk.com/events>
 Upcoming Events
-Dec 2, 2026 9:00 am - 1:25 pm
-GDIT Emerge: Zero Trust <https://zerotrust.billingtonevents.com/#new_tab>
-Emerge: Zero Trust takes participants beyond theory. Across sessions with government leaders and technology partners, we will discuss the mission imperative of Zero Trust, break down the core elements of our architecture and explore what implementation takes for any mission environment.
-[…] <https://zerotrust.billingtonevents.com/#new_tab>
 On-Demand Events
 Aug 18, 2026 1:00 pm - 2:00 pm
 Turning Data Insights Into Mission Outcomes <https://www.meritalk.com/event/turning-data-insights-into-mission-outcomes/>
@@ -23,6 +19,10 @@ IBM Think Gov 2026 <https://www.meritalk.com/event/ibm-think-gov-2026/>
 Explore recordings from Think Gov and access the insights, perspectives, and conversations shared by industry and government leaders. Watch sessions on demand to revisit key takeaways or catch up on content you may have missed.
 […] <https://www.meritalk.com/event/ibm-think-gov-2026/>
 Past Events
+Dec 2, 2026 9:00 am - 1:25 pm
+GDIT Emerge: Zero Trust <https://zerotrust.billingtonevents.com/#new_tab>
+Emerge: Zero Trust takes participants beyond theory. Across sessions with government leaders and technology partners, we will discuss the mission imperative of Zero Trust, break down the core elements of our architecture and explore what implementation takes for any mission environment.
+[…] <https://zerotrust.billingtonevents.com/#new_tab>
 Dec 1, 2026 1:00 pm - 4:00 pm
 Tech Tonic December 2026 <https://web.cvent.com/event/d01e87ba-4432-4317-8ba9-cda48495dd20/summary?RefId=MTeventspage#new_tab>
 Join Nutanix for Tech Tonic: GTC Keynote Watch Party to watch the NVIDIA GTC Washington, D.C. keynote alongside government and industry peers. Hear insights from Kanuj Behl, principal enterprise architect, on how Nutanix and NVIDIA are helping organizations put AI to work. 
@@ -165,7 +165,3 @@ Feb 25, 2025 1:00 pm - 2:00 pm
 Mission Software Unleashed <https://www.meritalk.com/event/mission-software-unleashed/>
 In this webinar, hosted by MeriTalk and Leidos, we will explore how mission software is central to achieving this goal and what innovations can be applied for better mission outcomes. 
 […] <https://www.meritalk.com/event/mission-software-unleashed/>
-Feb 12, 2025 7:00 am - 5:00 pm
-ServiceNow Federal Forum 2025 <https://www.nowfedforum.com/?campaign=mt-events#new_tab>
-Discover how AI, data, and workflows serve as innovation accelerators, illuminating the path to cost savings and efficiencies. Hear from visionary leaders within government as they share their transformative journeys to enhance mission effectiveness.?
-[…] <https://www.nowfedforum.com/?campaign=mt-events#new_tab>

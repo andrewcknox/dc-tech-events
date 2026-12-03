@@ -1,7 +1,28 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: hill
+
+### Chairman Babin Introduces Research Security Act of 2026 to Strengthen Protections Against Foreign Interference
+Link: https://science.house.gov/2026/12/chairman-babin-introduces-research-security-act-of-2026-to-strengthen-protections-against-foreign-interference
+Published: Wed, 336 Dec 2026 12:00:00 EST
+(Washington, D.C.) — House Science, Space, and Technology Committee 
+Chairman Brian Babin
+ issued the following statement on his newly introduced 
+Research Security Act of 2026 (H.R. 11144) <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001d4Qx5SEhCxsvsGHwj-y3YwQmRj3XxqVVCfYYZf3vMbwafW_81ZG_Vpf7XvQIc-oJDqBcxEXElEVe4sYkj0-izJQUKX6pFjNh9MV-zUNnV2t7Vm0Uyx66lTzZ7hi9_-T3XdFjgUyz8E8_AlOMGHkWBku9X-8NJdILCyegYCyuCuoVWxZm7ag5-6gb_bzwc1FOwu9F8gi6JJFszUelp9OQ0QCuCgZW-P63hREKH3oDQoc=&c=RBUD91dpafJM6eB_2zU9unIWeoloNYdmNSmp3sFalIaL4mf5DgP6Cg==&ch=X5arTqazkMbk3KHfECLNRNMgCdOtaBn_6hReCvi8En-8aeWgV4Anrw==__;!!BSgrhSFG!G6JlqoxzKBe1aaJyOm8z2IJAefl2eNODTkxqa84MmmPRR9coTIDVTLtygN4Lx2KX0Rd5kqOWdaj17MJcYHlFqLnIltkiJrG9LOjEEtXZCoP_tg$>
+, legislation to protect federally funded research and development from undue foreign influence and exploitation by increasing transparency, enhancing security safeguards, and bolstering accountability across America’s research enterprise.
+“America’s research enterprise is a cornerstone of our economic prosperity, technological leadership, and national security,” 
+said Chairman Babin
+. “We cannot allow our foreign adversaries to exploit the openness of our research institutions or benefit from the scientific and technological advancements made possible by American taxpayers. The Research Security Act puts critical safeguards in place to protect our nation’s intellectual property, preserve the integrity of our research institutions, and ensure the United States remains the global leader in science and technology.”
+Highlights of H.R. 11144:
+Strengthens disclosure requirements for federal research award applicants, including foreign affiliations, certain contractual arrangements, participation in foreign talent recruitment programs, and foreign-funded research travel.
+Requires institutions receiving more than $50 million annually in federal research funding to implement security programs to safeguard research data, laboratory systems, and intellectual property.
+Establishes foreign travel reporting, security briefing, and annual training requirements to mitigate research security risks.
+Enhances federal oversight and accountability to identify, prevent, and address foreign interference in federally funded research.
+Bolsters protections for the peer-review process to preserve the integrity of federally funded research.
+To read the bill text, click 
+here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001d4Qx5SEhCxsvsGHwj-y3YwQmRj3XxqVVCfYYZf3vMbwafW_81ZG_Vpf7XvQIc-oJDeMYYLhoo4W_o7_J5RmbaNosGfVJOuPdPsHB7WaTHwOMxVyXioOJcRx6QxAB5ye2l95D-0KRwvzbeDnSiE9KG9odLR968r0mAwdgPkMy9UOuu49uTZcc-UAedaH0uuHJyAlduX6xs7y_AkidThi9doQ0bnHp6gsf&c=RBUD91dpafJM6eB_2zU9unIWeoloNYdmNSmp3sFalIaL4mf5DgP6Cg==&ch=X5arTqazkMbk3KHfECLNRNMgCdOtaBn_6hReCvi8En-8aeWgV4Anrw==__;!!BSgrhSFG!G6JlqoxzKBe1aaJyOm8z2IJAefl2eNODTkxqa84MmmPRR9coTIDVTLtygN4Lx2KX0Rd5kqOWdaj17MJcYHlFqLnIltkiJrG9LOjEEtWDXeWJwg$>
+.
 
 ### Research and Technology Subcommittee Hearing - Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery
 Link: https://science.house.gov/2026/12/research-and-technology-subcommittee-hearing-innovation-at-work
@@ -141,23 +162,6 @@ Link: https://science.house.gov/2026/9/investigations-and-oversight-subcommittee
 Published: Wed, 259 Sep 2026 10:00:00 EST
 
 
-### Opening Statement of Chairman Brian Babin at Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global
-Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-balancing-biotechnology-innovation-and-biosecurity
-Published: Wed, 259 Sep 2026 12:00:00 EST
-Thank you, Chairman McCormick, for holding this hearing on an issue with significant implications for our country.
-Today, we are here to address a field that is increasingly consequential to our national security, economic competitiveness, and scientific leadership.
-Biotechnology is a term that many of us hear frequently, but may not fully grasp just how many industries it touches. Biotechnology uses biological systems to develop products, processes, and solutions. As these technologies advance, the field is reaching into an expanding range of industries, including healthcare, agriculture, chemical manufacturing, fuel development, and even artificial intelligence.
-Developments in biotechnology can provide tremendous benefits to our communities, industries, and economy. But these advances also present significant risks. Laboratory accidents, deliberate misuse, inadequate oversight, or the release of information or biological materials that could be used to harm the public pose serious threats to our national security and public health. Maintaining leadership in this field therefore requires not only sustained support for research and development, but also strong and effective safeguards.
-In May 2025, President Trump signed Executive Order 14292, 
-Improving the Safety and Security of Biological Research
-, which strengthened federal oversight of high-risk biological research, particularly dangerous gain-of-function research. The order seeks to distinguish legitimate and beneficial biological research from activities that could pose unacceptable risks to public health or national security.
-Not every country—or every company operating within it—shares the same concerns about biosafety and biosecurity. That is one reason Congress enacted the BIOSECURE Act last December. The Act establishes restrictions on federal procurement and contracting involving equipment, services, or other capabilities provided by identified biotechnology companies of concern. These actions are critical steps, but more work remains. We must continue developing policies, procedures, and oversight mechanisms that balance American leadership in biotechnology with the responsibility to protect our country from serious risks.
-China is not standing still. The CCP is rapidly expanding its biotechnology capabilities. Its biomanufacturing capacity, research and development efforts, and workforce continue to grow. The United States must strengthen and expand our own capabilities—and move faster to stay ahead.
-Biotechnology is one of the fastest-growing areas of scientific research and manufacturing. The United States must support this growth because it is critical to our economy, national security, and communities. We will only maintain our leadership in the face of strategic competition if we adopt policies that strengthen our domestic capabilities while protecting our research, resources, and people from bad actors.
-I look forward to hearing from our witnesses about what more we can do to advance American biotechnology research, domestic biomanufacturing, supply chain security, and innovation while ensuring the United States remains competitive with China.
-Thank you to our witnesses for being here today and for sharing your knowledge and expertise. And thank you again, Chairman McCormick, for holding this hearing.
-I yield back.
-
 ### Opening Statement of Chairman Rich McCormick at Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global Race
 Link: https://science.house.gov/2026/9/opening-statement-of-chairman-rich-mccormick-at-balancing biotechnology-innovation-and-biosecurity
 Published: Wed, 259 Sep 2026 12:00:00 EST
@@ -188,6 +192,23 @@ I also introduced the Biotechnology Diplomacy Leadership Act to ensure the Unite
 I welcome our witnesses today, who will help us examine whether federal biosecurity policy and oversight have kept pace with the challenges, how the convergence of AI and biotechnology is reshaping both opportunities and risks, and what additional steps Congress must take to keep
 America's biotechnology enterprise secure, competitive, and worthy of the American people's trust.
 With that, I yield back the balance of my time
+
+### Opening Statement of Chairman Brian Babin at Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global
+Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-balancing-biotechnology-innovation-and-biosecurity
+Published: Wed, 259 Sep 2026 12:00:00 EST
+Thank you, Chairman McCormick, for holding this hearing on an issue with significant implications for our country.
+Today, we are here to address a field that is increasingly consequential to our national security, economic competitiveness, and scientific leadership.
+Biotechnology is a term that many of us hear frequently, but may not fully grasp just how many industries it touches. Biotechnology uses biological systems to develop products, processes, and solutions. As these technologies advance, the field is reaching into an expanding range of industries, including healthcare, agriculture, chemical manufacturing, fuel development, and even artificial intelligence.
+Developments in biotechnology can provide tremendous benefits to our communities, industries, and economy. But these advances also present significant risks. Laboratory accidents, deliberate misuse, inadequate oversight, or the release of information or biological materials that could be used to harm the public pose serious threats to our national security and public health. Maintaining leadership in this field therefore requires not only sustained support for research and development, but also strong and effective safeguards.
+In May 2025, President Trump signed Executive Order 14292, 
+Improving the Safety and Security of Biological Research
+, which strengthened federal oversight of high-risk biological research, particularly dangerous gain-of-function research. The order seeks to distinguish legitimate and beneficial biological research from activities that could pose unacceptable risks to public health or national security.
+Not every country—or every company operating within it—shares the same concerns about biosafety and biosecurity. That is one reason Congress enacted the BIOSECURE Act last December. The Act establishes restrictions on federal procurement and contracting involving equipment, services, or other capabilities provided by identified biotechnology companies of concern. These actions are critical steps, but more work remains. We must continue developing policies, procedures, and oversight mechanisms that balance American leadership in biotechnology with the responsibility to protect our country from serious risks.
+China is not standing still. The CCP is rapidly expanding its biotechnology capabilities. Its biomanufacturing capacity, research and development efforts, and workforce continue to grow. The United States must strengthen and expand our own capabilities—and move faster to stay ahead.
+Biotechnology is one of the fastest-growing areas of scientific research and manufacturing. The United States must support this growth because it is critical to our economy, national security, and communities. We will only maintain our leadership in the face of strategic competition if we adopt policies that strengthen our domestic capabilities while protecting our research, resources, and people from bad actors.
+I look forward to hearing from our witnesses about what more we can do to advance American biotechnology research, domestic biomanufacturing, supply chain security, and innovation while ensuring the United States remains competitive with China.
+Thank you to our witnesses for being here today and for sharing your knowledge and expertise. And thank you again, Chairman McCormick, for holding this hearing.
+I yield back.
 
 ### Full Committee Hearing - Innovation in Disaster Prevention: Advancing Technology for Prediction and Response
 Link: https://science.house.gov/2026/9/full-committee-hearing-innovation-in-disaster-prevention-advancing-tech-for-prediction-and-response
@@ -225,16 +246,6 @@ Requires pilot studies using red snapper and tuna to test the methodology across
 Directs agencies, to the extent practicable, to develop a methodology capable of testing prepared seafood, including ceviche, sashimi, sushi, and poke. 
 Following House passage, S. 283 now returns to the Senate for consideration of the House amendment.
 
-### Chairman Babin Issues Statement Following Briefing on AI Agent Cyber Incident
-Link: https://science.house.gov/2026/9/chairman-babin-issues-statement-following-briefing-on-ai-agent-cyber-incident
-Published: Tue, 258 Sep 2026 12:00:00 EST
-(Washington, D.C.) – House Science, Space, and Technology Committee 
-Chairman Brian Babin
- issued the following statement after a bipartisan, Committee-wide briefing with representatives from Hugging Face, METR, OpenAI, and Anthropic regarding security incidents initially disclosed by Hugging Face in July, as well as additional incidents reported more recently. The briefing provided Committee members an opportunity to assess these events, their broader implications for AI development and deployment, and potential policy considerations.
-"I thank these company representatives for appearing before Committee members and for today’s productive discussion surrounding this incident," 
-said Chairman Babin
-. "As AI becomes increasingly capable, we can promote the development of trustworthy and reliable systems without sacrificing the innovation that gives America a competitive edge. I look forward to continued engagement with AI and emerging technology companies as we navigate this evolving landscape. Like any new technology, AI presents both risks and opportunities. Our overarching goal remains clear: ensuring that America—not the Chinese Communist Party—leads the global AI race."
-
 ### Opening Statement of Chairman Brian Babin at Innovation in Disaster Prevention: Advancing Technology for Prediction and Response
 Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-natural-disasters-hearing
 Published: Tue, 258 Sep 2026 12:00:00 EST
@@ -259,6 +270,16 @@ And just this summer, we advanced legislation to modernize the National Earthqua
 We must continue that work by breaking down barriers, supporting critical research, and helping ensure American innovation translates into practical tools that protect lives and property. Today’s hearing will help us build on these efforts and identify where emerging technologies can make an even greater difference.
 Again, I appreciate our witnesses being here today, and I look forward to your testimony and our discussion.
 With that, I yield back the balance of my time.
+
+### Chairman Babin Issues Statement Following Briefing on AI Agent Cyber Incident
+Link: https://science.house.gov/2026/9/chairman-babin-issues-statement-following-briefing-on-ai-agent-cyber-incident
+Published: Tue, 258 Sep 2026 12:00:00 EST
+(Washington, D.C.) – House Science, Space, and Technology Committee 
+Chairman Brian Babin
+ issued the following statement after a bipartisan, Committee-wide briefing with representatives from Hugging Face, METR, OpenAI, and Anthropic regarding security incidents initially disclosed by Hugging Face in July, as well as additional incidents reported more recently. The briefing provided Committee members an opportunity to assess these events, their broader implications for AI development and deployment, and potential policy considerations.
+"I thank these company representatives for appearing before Committee members and for today’s productive discussion surrounding this incident," 
+said Chairman Babin
+. "As AI becomes increasingly capable, we can promote the development of trustworthy and reliable systems without sacrificing the innovation that gives America a competitive edge. I look forward to continued engagement with AI and emerging technology companies as we navigate this evolving landscape. Like any new technology, AI presents both risks and opportunities. Our overarching goal remains clear: ensuring that America—not the Chinese Communist Party—leads the global AI race."
 
 ### Babin, McCormick Probe Foreign Influence in U.S. AI and Energy Policy
 Link: https://science.house.gov/2026/9/babin-mccormick-probe-foreign-influence-in-u-s-ai-and-energy-policy
@@ -319,21 +340,3 @@ click here <https://republicans-science.house.gov/_cache/files/8/8/880b5ad5-9f93
 Link: https://science.house.gov/2026/9/energy-subcommittee-hearing-nuclear-renaissance
 Published: Wed, 245 Sep 2026 10:00:00 EST
 
-
-### Opening Statement of Chairman Brian Babin at Powering the Nuclear Renaissance: Accelerating U.S. Leadership in Advanced Nuclear Reactors
-Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-powering-nuclear
-Published: Wed, 245 Sep 2026 12:00:00 EST
-Thank you, Chairman Weber.
-Today’s hearing will examine the future of nuclear energy and how the United States can maintain global leadership in advanced nuclear reactor technologies.
-Nuclear energy is one of America’s most reliable sources of baseload power. The U.S. Navy has relied on nuclear propulsion for decades, while expanded commercial maritime applications have remained limited.
-Nuclear power has also enabled NASA to explore the farthest reaches of our solar system and beyond, fueling missions such as New Horizons, the first probe to perform a flyby of Pluto, and the Voyager missions which are now beyond the solar system.
-Advanced nuclear technologies are unlocking new possibilities, from modernizing maritime propulsion and the global commercial fleet to powering Lunar outposts and future missions to Mars and beyond.
-Commercial nuclear companies are exploring new applications of nuclear energy in space, including space mining, orbital transportation, and fusion propulsion.
-These innovations are also delivering benefits here on Earth, including improved molecular imaging technologies for more targeted medical diagnostics and radionuclide therapies that are helping treat cancer. The U.S. military, through its Janus Program, is exploring advanced reactors to power installations independently of the civilian grid. This would provide U.S. forces overseas with greater energy security while reducing reliance on vulnerable fuel supply lines, with the goal of achieving these capabilities by 2028.
-None of these advances would be possible without strong public-private partnerships. The federal research enterprise plays a key role in supporting early-stage research, reducing barriers to deployment, and establishing the conditions for industry to develop and commercialize advanced nuclear technologies. America’s robust private sector is essential to turning nuclear innovation into reality. Companies like those represented here today are bringing new ideas, technologies, and investments to market, creating a pipeline of innovation that will strengthen America’s energy, economic, and national security.
-We cannot afford to lose this momentum or cede leadership to our international competitors. The People’s Republic of China (PRC) and Russia are aggressively investing in advanced nuclear technologies, fuel supply chains, and manufacturing capabilities, seeking to shape the next generation of global energy and technology markets. Following Russia’s invasion of Ukraine, uncertainty surrounding U.S. access to critical medical isotopes exposed vulnerabilities in our nuclear supply chains. The United States must strengthen our domestic capabilities and ensure that we lead in advanced nuclear technologies. As with so many other technologies we have discussed before this Committee, the nation that leads in nuclear innovation will help set the standards and shape the global nuclear industry for decades to come.
-To maintain this leadership, the United States must work closely with like-minded countries to develop these vital capabilities in a safe and responsible manner. Through workforce development and strategic civil nuclear cooperation, U.S. companies can gain access to emerging energy markets while our international partners can unlock vast amounts of reliable baseload power.
-This Committee has an important role to play in ensuring American innovations lead the way. While it is important to have thoughtful regulatory frameworks in place, we must also foster an economic environment that allows technological breakthroughs to thrive. I am eager to learn from our witnesses how we can help make that happen. 
-In closing, I want to echo Chairman Weber’s comments about the truly historic moment this sector is experiencing, made possible by the bold and aggressive vision of the current Administration and its recognition of the potential advanced nuclear reactors hold for our nation in the coming years.
-I want to thank our witnesses for their testimony today, and I look forward to a productive discussion.
-Thank you, Chairman Weber. I yield back the balance of my time.

@@ -179,6 +179,15 @@ sources:
     tags: [think-tank]
     enabled: true
 
+  # SCSP's AI+ summits live on microsites (e.g. /ai-futureofwork/) linked only from the homepage,
+  # never on /events/ (missed AI+ Future of Work, 2026-12-03).
+  - name: Special Competitive Studies Project (homepage)
+    url: https://www.scsp.ai/
+    type: html
+    js: false
+    tags: [think-tank]
+    enabled: true
+
   - name: Institute for Security and Technology
     url: https://securityandtechnology.org/events/
     type: html

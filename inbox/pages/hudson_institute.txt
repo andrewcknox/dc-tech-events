@@ -1,88 +1,8 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
-02
-December 2026
- In-Person Event | Invite Only
-Fukuyama Was Wrong: He Missed the Challenge of Post-Democracy and Post-Liberalism
-Featured Speakers:
-John Fonte
-Tony Abbott
-Daniel McCarthy
-Tom Klingenstein
-Anna Wellisz
-Jonathan Price
-Gadi Taub
-Todd Huizinga
-John O'Sullivan
-Mark Krikorian
-Stanley Kurtz
-Michael Doran
-02
-December 2026
- In-Person Event | Invite Only
-Fukuyama Was Wrong: He Missed the Challenge of Post-Democracy and Post-Liberalism
-A conference reflecting on John Fonte’s work and the future of liberal democracy
- WEDNESDAY 9:00 a.m. - 2:00 p.m.
-Featured Speakers:
-John Fonte
-Tony Abbott
-Daniel McCarthy
-Tom Klingenstein
-Anna Wellisz
-Jonathan Price
-Gadi Taub
-Todd Huizinga
-John O'Sullivan
-Mark Krikorian
-Stanley Kurtz
-Michael Doran
-Learn More <https://www.hudson.org/events/fukuyama-was-wrong-he-missed-challenge-post-democracy-post-liberalism>
- 02 - 03
-December 2026
- In-Person Event | Invite Only
-Second Annual US-China Rivalry in the Middle East Conference
-Featured Speakers:
-Zineb Riboua
-Michael Baumgartner
-Joel Scanlon
-Can Kasapoğlu
-Michael Doran
-Chaim Martin
-Ryan Fedasiuk
-Michael Lucci
-Elliott Abrams
-Ilan Berman
-John Lee
-Thomas J. Duesterberg
-Moderators:
-Ludovic Hood
-Aaron MacLean
- 02 - 03
-December 2026
- In-Person Event | Invite Only
-Second Annual US-China Rivalry in the Middle East Conference
-Join Hudson to examine how the war with Iran, the rise of emerging technologies, and China's expanding influence are reshaping the Middle East, and what the United States must do to secure its strategic and technological leadership in the region and beyond.
- WEDNESDAY 5:30 p.m. - THURSDAY 2:00 p.m.
-Featured Speakers:
-Zineb Riboua
-Michael Baumgartner
-Joel Scanlon
-Can Kasapoğlu
-Michael Doran
-Chaim Martin
-Ryan Fedasiuk
-Michael Lucci
-Elliott Abrams
-Ilan Berman
-John Lee
-Thomas J. Duesterberg
-Moderators:
-Ludovic Hood
-Aaron MacLean
-Learn More <https://www.hudson.org/events/second-annual-us-china-rivalry-middle-east-conference>
 04
 December 2026
  In-Person Event | Hudson Institute
@@ -91,6 +11,7 @@ Featured Speakers:
 Can Kasapoğlu
 Michael Doran
 Ken Moriyasu
+Damjan Krnjević Mišković
 04
 December 2026
  In-Person Event | Hudson Institute
@@ -101,21 +22,22 @@ Featured Speakers:
 Can Kasapoğlu
 Michael Doran
 Ken Moriyasu
+Damjan Krnjević Mišković
 Learn More <https://www.hudson.org/events/azerbaijan-new-american-strategy-eurasia>
 07
 December 2026
  In-Person Event | Hudson Institute
-Preserving American and Allied Leadership in Semiconductors
+Postponed | Preserving American and Allied Leadership in Semiconductors
 Featured Speakers:
 Jonathan Hoganson
 Mario Palacios
-Paul Threadgold
+Paul Treadgold
 Moderator:
 Jason Hsu
 07
 December 2026
  In-Person Event | Hudson Institute
-Preserving American and Allied Leadership in Semiconductors
+Postponed | Preserving American and Allied Leadership in Semiconductors
 Join Hudson Institute Senior Fellow Jason Hsu and Heberto Limas-Villers for the launch of their new report, 
 Tools of Leverage: Preserving US and Allied Leadership in Semiconductor Equipment
 . The discussion will highlight the vast ecosystem of semiconductor toolmakers and how China is moving to replace and surpass the US.
@@ -123,10 +45,10 @@ Tools of Leverage: Preserving US and Allied Leadership in Semiconductor Equipmen
 Featured Speakers:
 Jonathan Hoganson
 Mario Palacios
-Paul Threadgold
+Paul Treadgold
 Moderator:
 Jason Hsu
-Learn More <https://www.hudson.org/events/preserving-american-allied-leadership-semiconductors>
+Learn More <https://www.hudson.org/events/postponed-preserving-american-allied-leadership-semiconductors>
 08
 December 2026
  In-Person Event | Hudson Institute 
@@ -146,23 +68,6 @@ William Chou
 Ichiro Takahara
 Kenneth R. Weinstein
 Learn More <https://www.hudson.org/events/strengthening-japanese-allied-critical-minerals-supply-chains-conversation-jogmec-chairman>
-08
-December 2026
- In-Person Event | Hudson Institute
-Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
-Featured Speakers:
-Arturo Sarukhan
-Daniel Batlle 
-08
-December 2026
- In-Person Event | Hudson Institute
-Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
-Join Hudson Institute for a conversation with Arturo Sarukhan, Mexico’s ambassador to the United States from 2007 to 2013, on the political and security pressures shaping the US-Mexico relationship.
- TUESDAY 4:00 p.m. - 5:00 p.m.
-Featured Speakers:
-Arturo Sarukhan
-Daniel Batlle 
-Learn More <https://www.hudson.org/events/mexico-crossroads-conversation-ambassador-arturo-sarukhan>
 09
 December 2026
  In-Person Event | Hudson Institute
@@ -238,6 +143,23 @@ Joel Scanlon
 Learn More <https://www.hudson.org/events/connected-vehicles-manufacturing-national-security-conversation-senator-bernie-moreno>
 11
 December 2026
+ In-Person Event | Hudson Institute
+Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
+Featured Speakers:
+Arturo Sarukhan
+Daniel Batlle 
+11
+December 2026
+ In-Person Event | Hudson Institute
+Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
+Join Hudson Institute for a conversation with Arturo Sarukhan, Mexico’s ambassador to the United States from 2007 to 2013, on the political and security pressures shaping the US-Mexico relationship.
+ FRIDAY 9:30 a.m. - 10:30 a.m.
+Featured Speakers:
+Arturo Sarukhan
+Daniel Batlle 
+Learn More <https://www.hudson.org/events/mexico-crossroads-conversation-ambassador-arturo-sarukhan>
+11
+December 2026
  Virtual Event | Virtual Only
 Boko Haram since 2015: Taking Stock of a Deadly Jihadist Insurgency
 Featured Speakers:
@@ -291,3 +213,83 @@ Featured Speakers:
 James P. Danly
 Jeremy Hunt
 Learn More <https://www.hudson.org/events/energy-dominance-american-strength-conversation-deputy-secretary-energy-james-p-danly>
+ 02 - 03
+December 2026
+ Past Event
+Second Annual US-China Rivalry in the Middle East Conference
+Featured Speakers:
+Zineb Riboua
+Michael Baumgartner
+Joel Scanlon
+Can Kasapoğlu
+Michael Doran
+Chaim Martin
+Ryan Fedasiuk
+Michael Lucci
+Elliott Abrams
+Ilan Berman
+John Lee
+Thomas J. Duesterberg
+Moderators:
+Ludovic Hood
+Aaron MacLean
+ 02 - 03
+December 2026
+ Past Event
+Second Annual US-China Rivalry in the Middle East Conference
+Join Hudson to examine how the war with Iran, the rise of emerging technologies, and China's expanding influence are reshaping the Middle East, and what the United States must do to secure its strategic and technological leadership in the region and beyond.
+ WEDNESDAY 5:30 p.m. - THURSDAY 2:00 p.m.
+Featured Speakers:
+Zineb Riboua
+Michael Baumgartner
+Joel Scanlon
+Can Kasapoğlu
+Michael Doran
+Chaim Martin
+Ryan Fedasiuk
+Michael Lucci
+Elliott Abrams
+Ilan Berman
+John Lee
+Thomas J. Duesterberg
+Moderators:
+Ludovic Hood
+Aaron MacLean
+Learn More <https://www.hudson.org/events/second-annual-us-china-rivalry-middle-east-conference>
+02
+December 2026
+ Past Event
+Fukuyama Was Wrong: He Missed the Challenge of Post-Democracy and Post-Liberalism
+Featured Speakers:
+John Fonte
+Tony Abbott
+Daniel McCarthy
+Tom Klingenstein
+Anna Wellisz
+Jonathan Price
+Gadi Taub
+Todd Huizinga
+John O'Sullivan
+Mark Krikorian
+Stanley Kurtz
+Michael Doran
+02
+December 2026
+ Past Event
+Fukuyama Was Wrong: He Missed the Challenge of Post-Democracy and Post-Liberalism
+A conference reflecting on John Fonte’s work and the future of liberal democracy
+ WEDNESDAY 9:00 a.m. - 2:00 p.m.
+Featured Speakers:
+John Fonte
+Tony Abbott
+Daniel McCarthy
+Tom Klingenstein
+Anna Wellisz
+Jonathan Price
+Gadi Taub
+Todd Huizinga
+John O'Sullivan
+Mark Krikorian
+Stanley Kurtz
+Michael Doran
+Learn More <https://www.hudson.org/events/fukuyama-was-wrong-he-missed-challenge-post-democracy-post-liberalism>

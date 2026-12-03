@@ -1,30 +1,21 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
 Events
 CSIS organizes & hosts a variety of international relations & policy events featuring expert speakers. Register for live events, webinars, series & conferences.
  Next Up
-Webcast
-Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/events/director-erica-schwartzs-vision-cdc>
-Presented by
-The CSIS Bipartisan Alliance for Global Health Security <https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global-health-security>
-December 2, 2026 • 4:30 – 5:15 pm EST
+Webinar
+Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
+December 7, 2026 • 10:00 – 11:00 am EST
  Upcoming Events
 Image
-Photo: Kim Jae-Hwan/SOPA Images/LightRocket via Getty Images
-CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
-December 3, 2026 • 9:30 am – 12:30 pm EST
+The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
+December 8, 2026 • 9:00 – 9:45 am EST
 Webcast
  Hosted by 
-Center for the Industrial Base
-Image
-The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
-December 3, 2026 • 11:00 – 11:45 am EST
-Webcast
- Hosted by 
-Korea Chair
+Global Development
 Image
  Photo: ADEK BERRY / AFP via Getty Images
  CSIS Event
@@ -33,13 +24,46 @@ Image
 December 8, 2026 • 9:00 – 10:00 am EST
  Hosted by Chinese Business and Economics <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 Image
-The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
-December 8, 2026 • 9:00 – 9:45 am EST
+ Photo: jurani/Imazins/Getty Images
+ CSIS Event
+ In Person
+ Webcast
+ The Future of the U.S.-Republic of Korea (ROK) Economic Partnership 
+December 8, 2026 • 2:00 – 5:00 pm EST
+ Hosted by Economic Security and Technology <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>
+Image
+Photo: Javier TORRES/AFP/Getty Images
+Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
+December 9, 2026 • 12:00 – 1:00 pm EST
 Webcast
  Hosted by 
-Global Development
+Americas Program
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
+Image
+The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
+December 3, 2026 • 11:00 – 11:45 am EST
+ Hosted by 
+Korea Chair
+Image
+Photo: iLab/CSIS
+The U.S.-Japan Semiconductor Alliance, Featuring David Fogel, Assistant Secretary of Commerce for Global Markets | Betting on America <https://www.csis.org/events/us-japan-semiconductor-alliance-david-fogel>
+December 3, 2026 • 10:00 – 11:00 am EST
+ Hosted by 
+Economic Security and Technology
+Image
+Photo: Kim Jae-Hwan/SOPA Images/LightRocket via Getty Images
+CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
+December 3, 2026 • 9:30 am – 12:30 pm EST
+Webcast
+ Hosted by 
+Center for the Industrial Base
+Image
+Photo: CSIS
+Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/events/director-erica-schwartzs-vision-cdc>
+December 2, 2026 • 4:30 – 5:15 pm EST
+ Hosted by 
+The CSIS Bipartisan Alliance for Global Health Security
 Image
 Photo: VCG/Getty Images
 Kim Goes to Beijing: What Happened? | The Capital Cable #148 <https://www.csis.org/events/kim-goes-beijing-what-happened-capital-cable-148>
@@ -62,30 +86,6 @@ Image
 Photo: Anton Petrus/GETTY IMAGES
 Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine <https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine>
 November 30, 2026 • 9:00 – 10:00 am EST
-Image
-Photo: CSIS
-Energy Shots | Energy Cornucopia: 2026's Biggest Stories <https://www.csis.org/events/energy-shots-energy-cornucopia-2026s-biggest-stories>
-November 25, 2026 • 3:00 – 3:45 pm EST
- Hosted by 
-Energy Security and Climate Change Program
-Image
-Photo: CSIS
-The UN is Due for a Reboot <https://www.csis.org/events/un-due-reboot>
-November 24, 2026 • 9:15 – 10:00 am EST
- Hosted by 
-Global Development
-Image
-Photo: CSIS
-Restoring State Sovereignty in Lebanon: Progress, Challenges, and the Road Ahead <https://www.csis.org/events/restoring-state-sovereignty-lebanon-progress-challenges-and-road-ahead>
-November 23, 2026 • 9:00 – 10:00 am EST
- Hosted by 
-Middle East Program
-Image
-Photo: Narumon Bowonkitwanchai/GETTY IMAGES
-Understanding the Memory Chip Crunch & the Way Ahead <https://www.csis.org/events/understanding-memory-chip-crunch-way-ahead>
-November 20, 2026 • 10:00 – 11:00 am EST
- Hosted by 
-Strategic Technologies Program
 See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
@@ -93,11 +93,13 @@ Filter by
 Conference
  (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
- (9) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+ (12) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+Africa
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
 Americas
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
+ (2) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
 Asia
- (4) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
+ (5) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
 Australia, New Zealand, and Pacific
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A807>
 China
@@ -115,9 +117,11 @@ Venezuela
 Allies and Partners
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3091>
 Artificial Intelligence
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
+ (3) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Asian Economics
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A853>
+Critical Minerals
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3102>
 Defense and Security
  (3) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
 Defense Budget and Acquisition
@@ -129,7 +133,9 @@ Defense Industry, Acquisition, and Innovation
 Defense Strategy and Capabilities
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
 Economic Security
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+ (4) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+Energy and Sustainability
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A819>
 Gender and International Security
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3058>
 Geopolitics and International Security
@@ -137,21 +143,27 @@ Geopolitics and International Security
 Global Governance and Institutions
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3090>
 Global Health
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
-Health and Security
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A840>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
+Global Markets
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3101>
 Human Rights
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
+ (3) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
 International Development
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Maritime Issues and Oceans
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3060>
-Multilateral Health Institutions
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A841>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A3060>
 Nuclear Issues
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
+Quantum
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3122>
+Technology
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A822>
+Technology and Innovation
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A847>
 Trade and International Business
  (3) <https://www.csis.org/events?f%5B0%5D=topics%3A851>
+Water Security
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3073>
 2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
@@ -161,20 +173,24 @@ Economic Security and Technology
 Geopolitics and Foreign Policy
  (3) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
 Global Development
- (2) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
+ (3) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-Director Erica Schwartz’s Vision for the CDC <https://www.csis.org/events/director-erica-schwartzs-vision-cdc>
-Dr. Schwartz will discuss her strategy for dealing with the core challenges before the agency, including measles outbreaks, biosurveillance gaps, global surge capability, and damaged trust.
- Event
-— December 2, 2026
 CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
 Please join the Center for the Industrial Base at CSIS for a livestream broadcast of the 2026 CSIS-DAPA Keynote Session and Public Panel, exploring themes of cooperation and coproduction between the United States and Republic of Korea.
+ Event
+— December 3, 2026
+The U.S.-Japan Semiconductor Alliance, Featuring David Fogel, Assistant Secretary of Commerce for Global Markets | Betting on America <https://www.csis.org/events/us-japan-semiconductor-alliance-david-fogel>
+In this episode of Betting on America, Navin Girishankar sits down with David Fogel, Assistant Secretary of Commerce for Global Markets and Director General of the U.S. and Foreign Commercial Service.
  Event
 — December 3, 2026
 The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
 In this episode of The Impossible State, we discuss whether Washington has stopped paying attention to North Korean human rights.
  Event
 — December 3, 2026
+Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
+The Center for Strategic and International Studies will host a virtual press briefing with a range of experts to preview the G20 Leaders’ Summit.
+ Event
+— December 7, 2026
 More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 Scott Kennedy and Ryan Featherston present their new report, 
 More Red Ink: The Industrial Policy Spending Arms Race by China and Others
@@ -202,7 +218,3 @@ Nuclear Nonproliferation and Verification Challenges: A Conversation with Direct
 Please join the CSIS Project on Nuclear Issues (PONI) for a discussion with IAEA Director General Rafael Mariano Grossi.
  Event
 — December 10, 2026
-The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>
-Dr. Eliot Cohen discusses his latest book, The Strategist: How to Think About War and Politics, with General David Petraeus (Ret.).
- Event
-— January 11, 2027

@@ -1,19 +1,21 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
 Featured Event
 Featured Event
-Pop-Up Conversation with Rep. Raul Ruiz
-Thursday, December 3, 2026
+The Stakes
+Wednesday, December 9, 2026
 •
-12:30 p.m. ET
+8 a.m. ET
 •
-Washinton, D.C.
-Join Punchbowl News for a conversation with Rep. Raul Ruiz (D-Calif.) on Thursday, Dec. 3, at 12:30 p.m. ET. Punchbowl News Senior Health Policy Reporter Peter Sullivan will sit down with Rep. Ruiz to discuss the news of the day and the interconnected challenges facing the healthcare system. Afterward, Craig Thompson, CEO of Golden Valley Memorial Healthcare, will join Punchbowl News Policy Editor Dave Clarke for a fireside chat.
-Sign Up for Premium <https://punchbowl.news/pricing>
+Washington, D.C.
+The votes are counted. Now the real fight for power begins. 
+A new Congress means a new power map: who holds the gavel, who sets the agenda and who has leverage to make deals or break them. 
+Join us Dec. 9 for The Stakes, our post-midterm policy summit on the shifting dynamics that will define Washington in 2027. 
+RSVP <https://events.punchbowl.news/thestakes>
 Browse
 Upcoming Events
 Go to Pop-Up Conversation with Rep. Raul Ruiz <https://events.bizzabo.com/PopUp_RepRuiz_12_3>
@@ -25,6 +27,13 @@ Thursday, December 3, 2026
 •
  Washinton, D.C. 
 Presented by CSAH
+Go to The Stakes <https://events.punchbowl.news/thestakes>
+The Stakes
+Wednesday, December 9, 2026
+•
+8 a.m. ET
+•
+ Washington, D.C. 
 Join our Brown Bag Lunch Community Briefings
 Brown Bag sessions are exclusive events for Premium and Premium+ community members where our leading reporters discuss the latest news and answer questions live.
 PREMIUM MEMBERS ONLY

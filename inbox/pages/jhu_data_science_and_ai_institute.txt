@@ -1,6 +1,6 @@
 # JHU Data Science and AI Institute
 # https://ai.jhu.edu/events/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: jhu, university
 
 Events
@@ -32,3 +32,13 @@ Bloomberg Student Center, BSC 404
 Organization: 
 Data Science and AI Institute <https://ai.jhu.edu/events/?organization[]=data-science-and-ai-institute>
 Read More <https://ai.jhu.edu/event/ai-asked-and-answered-can-we-make-ai-safe/>
+Dec
+15
+ —
+Dec
+17
+Machine Learning for Microscopy Hackathon <https://ai.jhu.edu/event/machine-learning-for-microscopy-hackathon/>
+ All Day
+Location: 
+Hybrid (In Person and Virtual)
+Read More <https://ai.jhu.edu/event/machine-learning-for-microscopy-hackathon/>

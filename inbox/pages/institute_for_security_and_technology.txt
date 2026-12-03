@@ -1,6 +1,6 @@
 # Institute for Security and Technology
 # https://securityandtechnology.org/events/
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: think-tank
 
 Skip to content
@@ -44,6 +44,32 @@ operators <https://securityandtechnology.org/resource_topic/operators/>
 , 
 OT
  November 23, 2026 
+Event <https://securityandtechnology.org/events/>
+December 2, 2026 1:00 pm 
+ Hearing: Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents 
+ More than 105,000 vulnerabilities have been reported to the CVE Program so far in 2026, with a month still to go. What does this "vulnpocalypse" mean for the people defending critical infrastructure, and what can Congress do about it? IST Center for Advancing Cybersecurity President Nick Leiserson testifies a House Oversight joint subcommittee hearing. <https://securityandtechnology.org/event/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/>
+Agentic AI <https://securityandtechnology.org/resource_topic/agentic-ai/>
+, 
+AI agents <https://securityandtechnology.org/resource_topic/ai-agents/>
+, 
+congress <https://securityandtechnology.org/resource_topic/congress/>
+, 
+critical infrastructure <https://securityandtechnology.org/resource_topic/critical-infrastructure/>
+, 
+cyber attack <https://securityandtechnology.org/resource_topic/cyber-attack/>
+, 
+cybersecurity <https://securityandtechnology.org/resource_topic/cybersecurity/>
+, 
+FISMA <https://securityandtechnology.org/resource_topic/fisma/>
+, 
+Office of the National Cyber Director <https://securityandtechnology.org/resource_topic/office-of-the-national-cyber-director/>
+, 
+PHP <https://securityandtechnology.org/resource_topic/php/>
+, 
+threat intelligence <https://securityandtechnology.org/resource_topic/threat-intelligence/>
+, 
+vulnerability <https://securityandtechnology.org/resource_topic/vulnerability/>
+ December 2, 2026 
 Event <https://securityandtechnology.org/events/>
 November 19, 2026 12:00 pm 
  Introducing the Religious Voices and Responsible AI Curriculum: How to Use the Christian Curriculum in Your Community 
@@ -100,21 +126,11 @@ vulnerability disclosure <https://securityandtechnology.org/resource_topic/vulne
 , 
 vulnerability management <https://securityandtechnology.org/resource_topic/vulnerability-management/>
  October 22, 2026 
-Event <https://securityandtechnology.org/events/>
-September 14, 2026 3:00 pm 
- E-Rate: No Connectivity Without Cybersecurity 
- As schools face increasing cyber threats, the Future of Universal Service Fund Reform Task Force has issued recommendations for Congress to consider in the rewriting of the E-Rate Program. IST’s experts hosted this webinar with members of the task force to discuss their recommendations, the FCC’s cybersecurity pilot, and the broader context of E-Rate reform. <https://securityandtechnology.org/event/e-rate-no-connectivity-without-cybersecurity/>
-cybersecurity <https://securityandtechnology.org/resource_topic/cybersecurity/>
-, 
-E-Rate <https://securityandtechnology.org/resource_topic/e-rate/>
-, 
-Universal Service Fund <https://securityandtechnology.org/resource_topic/universal-service-fund/>
- September 14, 2026 
  MENU 
 HOME PAGE <https://securityandtechnology.org/catalinknew/>
 GET IN TOUCH
 Email: 
-[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#0b686a7f6a676265604b786e687e79627f726a656f7f6e6863656467646c722564796c>
+[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#b5d6d4c1d4d9dcdbdef5c6d0d6c0c7dcc1ccd4dbd1c1d0d6dddbdad9dad2cc9bdac7d2>
 Send us a message: 
 Contact <https://securityandtechnology.org/catalinknew/contact/>
 JOIN THE CATALINK MAILING LIST

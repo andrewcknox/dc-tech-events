@@ -1,0 +1,243 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 828,
+   "title": "ESIA Virtual Information Session",
+   "start": "2026-12-03T12:00:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "Join us for a virtual information session for prospective graduate students with a representative from the Office of Graduate Admissions. We will discuss the Elliott School's admissions process, student services, and programs, and you'll have the opportunity to ask us",
+   "url": "https://calendar.gwu.edu/event/esia-virtual-information-session-390",
+   "fit": 1,
+   "topics": [],
+   "why": "Admissions info session."
+  },
+  {
+   "id": 831,
+   "title": "AGU26 (American Geophysical Union), Dec 7-11, 2026, San Francisco",
+   "start": "2026-12-07T07:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public",
+    "bay-area"
+   ],
+   "description": "The 2026 fall meeting of the American Geophysical Union (AGU) will take place from December 7-11, 2026 at the Moscone Center in San Francisco, CA. More information about the meeting is on the AGU website. NASA has a series of",
+   "url": "https://spacepolicyonline.com/events/agu26-american-geophysical-union-dec-7-11-2026-san-francisco/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Geoscience conference in SF, not policy."
+  },
+  {
+   "id": 838,
+   "title": "Tangible User Interfaces: Student Project Exhibition",
+   "start": "2026-12-08T14:00:00-05:00",
+   "location": "202 South Hall",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Try out students’ interactive inventions: whimsical and improbable devices designed to teach, solve problems, provoke thought, or create fun. More info: https://www.ischool.berkeley.edu/events/2026/tangible-user-interfaces-student-project-exhibition",
+   "url": "https://www.ischool.berkeley.edu/events/2026/tangible-user-interfaces-student-project-exhibition",
+   "fit": 1,
+   "topics": [],
+   "why": "Student HCI exhibition."
+  },
+  {
+   "id": 827,
+   "title": "The Uyghur Genocide: Ten Years On",
+   "start": "2026-12-09T14:00:00-05:00",
+   "location": "Elliott School, City View room on the 7th floor of the Elliott School of International Affairs",
+   "virtual": false,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "We warmly invite you for a two-day international conference: \"The Uyghur Genocide: Ten Years On, \" on December 9–10, 2026 in Washington, DC. On behalf of The George Washington University Sigur Center for Asian Studies and the Uyghur Human Rights",
+   "url": "https://calendar.gwu.edu/event/the-uyghur-genocide-ten-years-on",
+   "fit": 2,
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "why": "Human-rights conference on Xinjiang; surveillance-tech angle only indirect."
+  },
+  {
+   "id": 829,
+   "title": "AI Governance Club",
+   "start": "2026-12-10T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-JfB1YcXomm7oUH5",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/pqf421z0 Hosted by Mmachukwu Osisioma, Mariana Hungria & Christen Rao",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Global online BlueDot reading club, not a DC event."
+  },
+  {
+   "id": 837,
+   "title": "Tangible User Interfaces: Student Project Exhibition",
+   "start": "2026-12-10T14:00:00-05:00",
+   "location": "202 South Hall",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Try out students’ interactive inventions: whimsical and improbable devices designed to teach, solve problems, provoke thought, or create fun. More info: https://www.ischool.berkeley.edu/events/2026/tangible-user-interfaces-student-project-exhibition-0",
+   "url": "https://www.ischool.berkeley.edu/events/2026/tangible-user-interfaces-student-project-exhibition-0",
+   "fit": 1,
+   "topics": [],
+   "why": "Student HCI exhibition."
+  },
+  {
+   "id": 832,
+   "title": "WSBR LUNCHEON ON INNOVATIVE FINANCING IN THE SPACE INDUSTRY, Dec 15, 2026, DC, 11:30 am-1:30 pm ET",
+   "start": "2026-12-15T11:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The Washington Space Business Roundtable will hold a luncheon on December 15, 2026 from 11:30 am-1:30 pm ET at Hogan Lovells, 555 13th St, NW, Washington, DC. The topic is “Innovative Financing in the Space Industry.” Speakers are: Phaedra Chrousos,",
+   "url": "https://spacepolicyonline.com/events/wsbr-luncheon-on-innovative-financing-in-the-space-industry-dec-15-2026-dc-1130-am-130-pm-et/",
+   "fit": 3,
+   "topics": [
+    "space",
+    "industrial-policy"
+   ],
+   "why": "Space-industry financing luncheon in DC with government and investor voices."
+  },
+  {
+   "id": 834,
+   "title": "Securing America’s Financial Infrastructure in the Age of AI",
+   "start": "2027-01-19T17:00:00-05:00",
+   "location": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD, United States",
+   "virtual": false,
+   "host": "Greater Baltimore Committee",
+   "source": "Greater Baltimore Committee",
+   "tags": [
+    "industry",
+    "baltimore"
+   ],
+   "description": "AI tools like ARTEX can automate the work of finding and exploiting security weaknesses. Attackers have already used it in a campaign against South Korean banks. Zero-day attacks pose a different challenge: They exploit flaws before a fix is available.",
+   "url": "https://gbc.org/event/securing-americas-financial-infrastructure-in-the-age-of-ai/",
+   "fit": 3,
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "why": "AI-enabled attacks on financial infrastructure, at Carey in Baltimore."
+  },
+  {
+   "id": 833,
+   "title": "Crossing the Density Divide: Party Systems and Urban-Rural Coalitions",
+   "start": "2027-01-28T14:00:00-05:00",
+   "location": "MD",
+   "virtual": false,
+   "host": "SNF Agora Institute (JHU, Baltimore)",
+   "source": "SNF Agora Institute (JHU, Baltimore)",
+   "tags": [
+    "jhu",
+    "university",
+    "baltimore"
+   ],
+   "description": "In-person attendance available at the SNF Agora Institute Building, Room 242. Lunch will be served! This paper clarifies and evaluates the claim that in the presence of multiple salient issue dimensions, coalition governments in multi-party democracies tend to dampen deep",
+   "url": "https://snfagora.jhu.edu/event/faculty-seminar-4/",
+   "fit": 1,
+   "topics": [],
+   "why": "Political science seminar, no tech angle."
+  },
+  {
+   "id": 830,
+   "title": "Practical Security for AI Apps and Agents .: AWS Crystal City, VA :.",
+   "start": "2027-02-17T18:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "AI Innovators Network (Meetup, NoVA)",
+   "source": "AI Innovators Network (Meetup, NoVA)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "AI Innovators Network ~ Northern Virginia .: DC, VA, MD :. AI is changing cybersecurity from both sides. Defenders are using it to spot threats faster, automate incident response, and make sense of huge amounts of network data. Attackers are",
+   "url": "https://www.meetup.com/ai-innovators-network-tysons-meetup-dc-nova-md/events/317690924/",
+   "fit": 2,
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "why": "Practitioner meetup on AI app security in Crystal City."
+  },
+  {
+   "id": 835,
+   "title": "The Narrating and the Narrated: A Symposium on Religious Narratives in Premodern Japan",
+   "start": "2027-03-05T12:30:00-05:00",
+   "location": "Institute of East Asian Studies, Conference Room, 2111 Bancroft Way, 5th Floor, Berkeley, CA 94720",
+   "virtual": false,
+   "host": "Berkeley Institute of East Asian Studies",
+   "source": "Berkeley Institute of East Asian Studies",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "In premodern Japan, stories were never just passive records of the past or quiet diversions pressed between the covers of a book. A tale about a temple's miraculous founding, an account of divine intervention, or a liturgical vow had real",
+   "url": "https://events.berkeley.edu/live/events/338191-the-narrating-and-the-narrated-a-symposium-on",
+   "fit": 1,
+   "topics": [
+    "Japan-Korea"
+   ],
+   "why": "Premodern Japanese religion symposium."
+  },
+  {
+   "id": 836,
+   "title": "School of Information 2027 Commencement",
+   "start": "2027-05-19T22:00:00-04:00",
+   "location": "Zellerbach Auditorium, UC Berkeley",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Honor the class of 2027 with keynote speaker, student speakers, and student awards. More info: https://www.ischool.berkeley.edu/events/2027/commencement",
+   "url": "https://www.ischool.berkeley.edu/events/2027/commencement",
+   "fit": 1,
+   "topics": [],
+   "why": "Commencement."
+  }
+ ]
+}

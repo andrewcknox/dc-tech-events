@@ -1,12 +1,7 @@
 # NIST events
 # https://www.nist.gov/news-events/events/rss.xml
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: government
-
-### NICE Webinar - Breaking into Cyber: Gateway Roles and the Skills that Matter
-Link: https://www.nist.gov/news-events/events/2026/12/nice-webinar-breaking-cyber-gateway-roles-and-skills-matter
-Published: Wed, 02 Dec 2026 14:00:00 -0500
-Speakers: Patrick Edwards Data Analyst Opportunity@Work Kaylah Mackroy Program Manager San Diego Workforce Partnership Danielle Santos NICE Deputy Director and Lead for International Engagement NIST Synopsis: Upward mobility and economic opportunity
 
 ### NIST OWM Volume Metrology Seminar (Class 2065 December 2026)
 Link: https://www.nist.gov/news-events/events/2026/12/nist-owm-volume-metrology-seminar-class-2065-december-2026
@@ -58,8 +53,8 @@ Link: https://www.nist.gov/news-events/events/2027/02/nist-small-business-cybers
 Published: Wed, 10 Feb 2027 14:00:00 -0500
 NIST's Small Business Cybersecurity Community of Interest (COI) has been established to convene the public and private sectors to share business insights, expertise, challenges, and perspectives to guide our work and assist NIST in addressing the
 
-### NIST OWM Conducting an Effective Management Review Webinar (February 2027)
-Link: https://www.nist.gov/news-events/events/2027/02/nist-owm-conducting-effective-management-review-webinar-february-2027
+### NIST OWM Conducting an Effective Management Review Webinar (Class 2106 February 2027)
+Link: https://www.nist.gov/news-events/events/2027/02/nist-owm-conducting-effective-management-review-webinar-class-2106
 Published: Thu, 18 Feb 2027 14:00:00 -0500
 This 2-hour webinar from the NIST Office of Weights and Measures (OWM) introduces the Laboratory Management Review process as an essential tool to align top management with laboratory operations and foster quality calibration practices. Class
 
@@ -68,38 +63,48 @@ Link: https://www.nist.gov/news-events/events/2027/02/6th-nist-quantum-matters-m
 Published: Wed, 24 Feb 2027 00:00:00 -0500
 The 6th Quantum Matters in Materials Science (QMMS) workshop organized by the National Institute of Standards and Technology (NIST) will be held as an in-person only event at the NIST Gaithersburg campus, Maryland on February 24-25, 2027. The
 
-### NIST OWM Calibration Certificate Evaluation Webinar (April 2027)
-Link: https://www.nist.gov/news-events/events/2027/04/nist-owm-calibration-certificate-evaluation-webinar-april-2027
+### NIST OWM Calibration Certificate Evaluation Webinar (Class 2107 April 2027)
+Link: https://www.nist.gov/news-events/events/2027/04/nist-owm-calibration-certificate-evaluation-webinar-class-2107-april-2027
 Published: Thu, 01 Apr 2027 14:00:00 -0400
 This 2-hour webinar from the NIST Office of Weights and Measures (OWM) introduces concepts necessary to successfully implement ISO/IEC 17025:2017 compliant calibration certificates within the laboratory and evaluate service provider certificates
 
-### NIST OWM Fundamentals of Metrology Seminar (April 2027)
-Link: https://www.nist.gov/news-events/events/2027/04/nist-owm-fundamentals-metrology-seminar-april-2027
+### NIST OWM Fundamentals of Metrology Seminar (Class 2108 April 2027)
+Link: https://www.nist.gov/news-events/events/2027/04/nist-owm-fundamentals-metrology-seminar-class-2108-april-2027
 Published: Mon, 05 Apr 2027 00:00:00 -0400
 The NIST Office of Weights and Measures (OWM) Fundamentals of Metrology seminar is an intensive course that introduces participants to measurement systems, units, good laboratory practices, data integrity, measurement uncertainty, and Quality
 
-### NIST OWM Software Verification and Validation Part I &amp; II Webinar (April 2027)
-Link: https://www.nist.gov/news-events/events/2027/04/nist-owm-software-verification-and-validation-part-i-ii-webinar-april
+### NIST OWM Software Verification and Validation Part I &amp; II Webinar (Class 2109 April 2027)
+Link: https://www.nist.gov/news-events/events/2027/04/nist-owm-software-verification-and-validation-part-i-ii-webinar-class
 Published: Thu, 22 Apr 2027 00:00:00 -0400
 Session I (April 22, 2027) and Session II (May 13, 2027) These two 2-hour sessions on Software Verification and Validation, hosted by the NIST Office of Weights and Measures (OWM), focus on using Microsoft Excel in calibration laboratories and
 
-### NIST OWM Mass Metrology Seminar (May 2027)
-Link: https://www.nist.gov/news-events/events/2027/05/nist-owm-mass-metrology-seminar-may-2027
+### Western Regional Assurance Program, WRAP** (Class 2116 May 2027)
+Link: https://www.nist.gov/news-events/events/2027/05/western-regional-assurance-program-wrap-class-2116-may-2027
+Published: Tue, 11 May 2027 00:00:00 -0400
+NIST Handbook 143, Program Handbook (2019) details the criteria used for OWM Laboratory Recognition. NIST Handbook 143, Section 4 and Table 2 notes that annual attendance at the RMAP training session is required for ongoing laboratory Recognition
+
+### NIST OWM Mass Metrology Seminar (Class 2110 May 2027)
+Link: https://www.nist.gov/news-events/events/2027/05/nist-owm-mass-metrology-seminar-class-2110-may-2027
 Published: Mon, 17 May 2027 00:00:00 -0400
 The NIST Office of Weights and Measures (OWM) Mass Metrology seminar is a two-week, "hands-on" course. It incorporates approximately 30 percent lectures and 70 percent demonstrations and laboratory work in which the participant performs measurements
+
+### Northeastern/Southeastern Measurement Assurance Program, NEMAP/SEMAP** (Class 2120 June 2027)
+Link: https://www.nist.gov/news-events/events/2027/06/northeasternsoutheastern-measurement-assurance-program-nemapsemap-class
+Published: Tue, 08 Jun 2027 00:00:00 -0400
+NIST Handbook 143, Program Handbook (2019) details the criteria used for OWM Laboratory Recognition. NIST Handbook 143, Section 4 and Table 2 notes that annual attendance at the RMAP training session is required for ongoing laboratory Recognition
 
 ### NIST Small Business Cybersecurity Community of Interest Call
 Link: https://www.nist.gov/news-events/events/2027/06/nist-small-business-cybersecurity-community-interest-call
 Published: Thu, 10 Jun 2027 14:00:00 -0400
 NIST's Small Business Cybersecurity Community of Interest (COI) has been established to convene the public and private sectors to share business insights, expertise, challenges, and perspectives to guide our work and assist NIST in addressing the
 
-### NIST OWM Internal Auditing Best Practices Webinar (June 2027)
-Link: https://www.nist.gov/news-events/events/2027/06/nist-owm-internal-auditing-best-practices-webinar-june-2027
+### NIST OWM Internal Auditing Best Practices Webinar (Class 2111 June 2027)
+Link: https://www.nist.gov/news-events/events/2027/06/nist-owm-internal-auditing-best-practices-webinar-class-2111-june-2027
 Published: Thu, 17 Jun 2027 14:00:00 -0400
 This NIST Office of Weights and Measures (OWM) 2-hour webinar will consider internal auditing techniques and best practices that are used by a metrology laboratory to comply with ISO/IEC 17025:2017 criteria. Class Information Pre-Event
 
-### NIST OWM State Laboratory Annual Submission Process Webinar (July 2027)
-Link: https://www.nist.gov/news-events/events/2027/07/nist-owm-state-laboratory-annual-submission-process-webinar-july-2027
+### NIST OWM State Laboratory Annual Submission Process Webinar (Class 2112 July 2027)
+Link: https://www.nist.gov/news-events/events/2027/07/nist-owm-state-laboratory-annual-submission-process-webinar-class-2112
 Published: Thu, 08 Jul 2027 14:00:00 -0400
 The NIST Office of Weights and Measures (OWM) State Laboratory Annual Submission Process webinar provides guidance on how to successfully submit all required materials to develop a complete and timely Recognition Application according to NIST
 
@@ -108,18 +113,28 @@ Link: https://www.nist.gov/news-events/events/2027/08/nist-small-business-cybers
 Published: Tue, 10 Aug 2027 14:00:00 -0400
 NIST's Small Business Cybersecurity Community of Interest (COI) has been established to convene the public and private sectors to share business insights, expertise, challenges, and perspectives to guide our work and assist NIST in addressing the
 
-### NIST OWM Fundamentals of Metrology Seminar (September 2027)
-Link: https://www.nist.gov/news-events/events/2027/09/nist-owm-fundamentals-metrology-seminar-september-2027
+### NIST OWM Southwest Assurance Program, SWAP** (Class 2117 August 2027)
+Link: https://www.nist.gov/news-events/events/2027/08/nist-owm-southwest-assurance-program-swap-class-2117-august-2027
+Published: Tue, 17 Aug 2027 00:00:00 -0400
+The NIST Office of Weights and Measures (OWM) Southwest Assurance Program (SWAP) provides regional technical training and assessment alignment based on NIST Handbook 143 criteria for laboratory Recognition. NIST Handbook 143, Section 4 and Table 2
+
+### NIST OWM MidAmerica Measurement Assurance Program, MidMAP** (Class 2118 August 2027)
+Link: https://www.nist.gov/news-events/events/2027/08/nist-owm-midamerica-measurement-assurance-program-midmap-class-2118
+Published: Tue, 31 Aug 2027 00:00:00 -0400
+The NIST Office of Weights and Measures (OWM) MidAmerica Measurement Assurance Program (MidMAP) provides regional technical training and assessment alignment based on NIST Handbook 143 criteria for laboratory Recognition. NIST Handbook 143, Section 4
+
+### NIST OWM Fundamentals of Metrology Seminar (Class 2113 September 2027)
+Link: https://www.nist.gov/news-events/events/2027/09/nist-owm-fundamentals-metrology-seminar-class-2113-september-2027
 Published: Mon, 13 Sep 2027 00:00:00 -0400
 The NIST Office of Weights and Measures (OWM) Fundamentals of Metrology seminar is an intensive course that introduces participants to measurement systems, units, good laboratory practices, data integrity, measurement uncertainty, and Quality
 
-### NIST OWM Volume Metrology Seminar (September 2027)
-Link: https://www.nist.gov/news-events/events/2027/09/nist-owm-volume-metrology-seminar-september-2027
+### NIST OWM Volume Metrology Seminar (Class 2114 September 2027)
+Link: https://www.nist.gov/news-events/events/2027/09/nist-owm-volume-metrology-seminar-class-2114-september-2027
 Published: Mon, 20 Sep 2027 00:00:00 -0400
 This 5-day NIST Office of Weights and Measures (OWM) Volume Metrology seminar enables metrologists to apply fundamental measurement concepts and hands-on laboratory procedures to volume calibrations. A large percentage of time is spent on hands-on
 
-### NIST OWM Mass Metrology Seminar (October 2027)
-Link: https://www.nist.gov/news-events/events/2027/10/nist-owm-mass-metrology-seminar-october-2027
+### NIST OWM Mass Metrology Seminar (Class 2115 October 2027)
+Link: https://www.nist.gov/news-events/events/2027/10/nist-owm-mass-metrology-seminar-class-2115-october-2027
 Published: Mon, 25 Oct 2027 00:00:00 -0400
 The NIST Office of Weights and Measures (OWM) Mass Metrology seminar is a two-week, "hands-on" course. It incorporates approximately 30 percent lectures and 70 percent demonstrations and laboratory work in which the participant performs measurements
 

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T09:44:57-05:00",
- "today": "2026-12-02",
- "window_start": "2026-12-02",
+ "generated_at": "2026-12-03T14:57:52-05:00",
+ "today": "2026-12-03",
+ "window_start": "2026-12-03",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,63 +23,6 @@
   }
  ],
  "events": [
-  {
-   "id": 52,
-   "title": "Internally Deployed AI Models: Implications, Risks, and Gaps",
-   "start": "2026-09-03T11:00:00-04:00",
-   "end": null,
-   "host": "IAPS",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://luma.com/k192z6wy",
-   "topics": [
-    "AI",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "IAPS on the risks of models labs use internally, a live governance gap after the summer's incidents.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "11:00 AM",
-   "where": "Virtual"
-  },
-  {
-   "id": 53,
-   "title": "The AI Open-Weight Debate: Balancing Innovation and Security",
-   "start": "2026-09-03T15:00:00-04:00",
-   "end": null,
-   "host": "CNAS",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://events.cnas.org/aiopenweightdebatevirtual",
-   "topics": [
-    "AI",
-    "tech-geopolitics",
-    "China"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 5,
-   "why": "CNAS on open-weight models and the China race; directly on ETI's agenda.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "3:00 PM",
-   "where": "Virtual"
-  },
   {
    "id": 62,
    "title": "Data Governance for AI and Healthcare: From Washington to Beijing",
@@ -6599,6 +6542,33 @@
    "where": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Room 422"
   },
   {
+   "id": 855,
+   "title": "Embedded Evaluators Briefing",
+   "start": "2026-11-30T13:30:00-05:00",
+   "end": "2026-11-30T14:15:00-05:00",
+   "host": "AIPN / Apollo Research",
+   "source": "Caleb Knapp substack",
+   "location": null,
+   "virtual": true,
+   "url": "https://luma.com/mfmr66hr",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 3,
+   "why": "AI evaluation policy briefing.",
+   "description": "Virtual briefing on embedding AI evaluators in government.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "1:30 PM–2:15 PM",
+   "where": "Virtual"
+  },
+  {
    "id": 414,
    "title": "Richard Socher | The Eureka Machine: Why AI is the Key to Unlocking a New Era of Scientific Discoveries",
    "start": "2026-11-30T12:00:00-08:00",
@@ -6758,7 +6728,8 @@
     "AI"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 4,
    "why": "Congressional AI hearing on the Hill, open to the public and directly relevant to AI policy.",
@@ -6963,6 +6934,33 @@
    "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC (+ virtual)"
   },
   {
+   "id": 607,
+   "title": "Preparing young people for an AI-driven future: Lessons from California",
+   "start": "2026-12-01T13:30:00-05:00",
+   "end": "2026-12-01T14:30:00-05:00",
+   "host": "Brookings",
+   "source": "daily page scan",
+   "location": "Brookings Institution, Washington, DC",
+   "virtual": true,
+   "url": "https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "think-tank",
+    "substack"
+   ],
+   "fit": 2,
+   "why": "AI education policy; light on security or economics.",
+   "description": "Online Brookings discussion of California's approach to preparing students for an AI-driven economy.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "1:30 PM–2:30 PM",
+   "where": "Brookings Institution, Washington, DC (+ virtual)"
+  },
+  {
    "id": 492,
    "title": "Executive Roundtable - U.S.-China Relations: From APEC Summit Outcomes to Strategic Realities",
    "start": "2026-12-01T11:00:00-08:00",
@@ -7040,7 +7038,8 @@
    ],
    "tags": [
     "public",
-    "meetup"
+    "meetup",
+    "substack"
    ],
    "fit": 4,
    "why": "IQT's Yan Zheng on evolving the intelligence community's investment fund.",
@@ -7174,7 +7173,8 @@
     "AI"
    ],
    "tags": [
-    "think-tank"
+    "think-tank",
+    "substack"
    ],
    "fit": 3,
    "why": "AI governance and equity in health, in person near SAIS.",
@@ -7404,7 +7404,8 @@
     "cyber"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 5,
    "why": "Open House hearing squarely on AI-enabled cyber threats and incident disclosure.",
@@ -7512,7 +7513,8 @@
     "data/privacy"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 3,
    "why": "A Senate hearing on consumer-facing AI policy, open to the public on the Hill.",
@@ -7643,6 +7645,64 @@
    "in_dc": true,
    "time": "10:00 AM",
    "where": "106 Dirksen Senate Office Building, Washington, DC"
+  },
+  {
+   "id": 839,
+   "title": "The U.S.-Japan Semiconductor Alliance, Featuring David Fogel, Assistant Secretary of Commerce for Global Markets | Betting on America",
+   "start": "2026-12-03T10:00:00-05:00",
+   "end": "2026-12-03T11:00:00-05:00",
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.csis.org/events/us-japan-semiconductor-alliance-david-fogel",
+   "topics": [
+    "semiconductors",
+    "Japan-Korea",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "Commerce official on US-Japan chip investment and alliance supply chains.",
+   "description": "Betting on America episode: Navin Girishankar with Assistant Secretary of Commerce David Fogel on the US-Japan semiconductor alliance and inbound investment.",
+   "speakers": [
+    "David Fogel",
+    "Navin Girishankar"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "10:00 AM–11:00 AM",
+   "where": "Virtual"
+  },
+  {
+   "id": 856,
+   "title": "ai+ future of work: Realizing AI's Promise for All Americans",
+   "start": "2026-12-03T10:00:00-05:00",
+   "end": "2026-12-03T16:00:00-05:00",
+   "host": "SCSP",
+   "source": "Caleb Knapp substack",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://www.scsp.ai/ai-futureofwork/",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "substack",
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "SCSP AI policy convening.",
+   "description": "SCSP day-long event on AI and the future of work.",
+   "speakers": [],
+   "lat": 38.8959,
+   "lon": -77.0714,
+   "in_dc": true,
+   "time": "10:00 AM–4:00 PM",
+   "where": "Washington, DC"
   },
   {
    "id": 655,
@@ -7821,6 +7881,33 @@
    "in_dc": false,
    "time": "7:00 AM–11:00 PM",
    "where": "location TBD"
+  },
+  {
+   "id": 840,
+   "title": "Georgetown Business and Global Affairs Conference: AI, Technology, and the Common Good",
+   "start": "2026-12-04T08:30:00-05:00",
+   "end": "2026-12-04T17:30:00-05:00",
+   "host": "Georgetown SFS",
+   "source": "daily page scan",
+   "location": "Fisher Colloquium, Rafik B. Hariri Building, Georgetown University, Washington, DC",
+   "virtual": false,
+   "url": "https://events.georgetown.edu/sfs/event/44138-georgetown-business-and-global-affairs-conference-ai-t",
+   "topics": [
+    "AI",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "university"
+   ],
+   "fit": 4,
+   "why": "Full-day AI and global affairs conference across town at Georgetown.",
+   "description": "Day-long Georgetown conference on AI, technology and the common good at the intersection of business and global affairs.",
+   "speakers": [],
+   "lat": 38.9076,
+   "lon": -77.0723,
+   "in_dc": true,
+   "time": "8:30 AM–5:30 PM",
+   "where": "Fisher Colloquium, Rafik B. Hariri Building, Georgetown University, Washington, DC"
   },
   {
    "id": 219,
@@ -8268,6 +8355,37 @@
    "where": "The Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC"
   },
   {
+   "id": 842,
+   "title": "Transformers in the Age of Electricity",
+   "start": "2026-12-08T10:00:00-05:00",
+   "end": "2026-12-08T11:00:00-05:00",
+   "host": "Carnegie Endowment",
+   "source": "daily page scan",
+   "location": "Carnegie Endowment, 1779 Massachusetts Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://carnegieendowment.org/events/2026/11/transformers-in-the-age-of-electricity",
+   "topics": [
+    "energy-tech",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Grid hardware supply chains behind AI-era electricity demand, next door to SAIS.",
+   "description": "Carnegie discussion of the power-transformer shortage, grid supply chains and electrification demand.",
+   "speakers": [
+    "Noah Gordon",
+    "Benjamin Carlson",
+    "Alice Wu"
+   ],
+   "lat": 38.9096,
+   "lon": -77.0415,
+   "in_dc": true,
+   "time": "10:00 AM–11:00 AM",
+   "where": "Carnegie Endowment, 1779 Massachusetts Ave NW, Washington, DC"
+  },
+  {
    "id": 617,
    "title": "Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara",
    "start": "2026-12-08T11:00:00-05:00",
@@ -8355,6 +8473,34 @@
    "in_dc": false,
    "time": "1:30 PM",
    "where": "Korea Economic Institute of America, 1800 K St NW, Washington, DC"
+  },
+  {
+   "id": 841,
+   "title": "Opportunities for US-Taiwan joint tech diplomacy in Latin America",
+   "start": "2026-12-08T13:30:00-05:00",
+   "end": null,
+   "host": "Atlantic Council",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.atlanticcouncil.org/event/opportunities-for-us-taiwan-joint-tech-diplomacy-in-latin-america/",
+   "topics": [
+    "tech-geopolitics",
+    "China",
+    "semiconductors"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "US-Taiwan tech statecraft in a third region, online.",
+   "description": "Online discussion of how the US and Taiwan can cooperate on technology diplomacy and positive economic statecraft in Latin America, countering China.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "1:30 PM",
+   "where": "Virtual"
   },
   {
    "id": 344,
@@ -8720,6 +8866,34 @@
    "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
   },
   {
+   "id": 849,
+   "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
+   "start": "2026-12-09T14:00:00-05:00",
+   "end": null,
+   "host": "House Foreign Affairs Subcommittee on South and Central Asia",
+   "source": "daily page scan",
+   "location": "2200 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119627",
+   "topics": [
+    "AI",
+    "tech-geopolitics",
+    "China"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 4,
+   "why": "Hill hearing squarely on AI/robotics competition, open to the public.",
+   "description": "House Foreign Affairs subcommittee hearing on robotics and embodied AI as the next arena of US-China competition.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "2:00 PM",
+   "where": "2200 Rayburn House Office Building, Washington, DC"
+  },
+  {
    "id": 768,
    "title": "Ethics After AGI: A Conversation with Peter Singer and Rob Reich",
    "start": "2026-12-09T18:00:00-08:00",
@@ -8775,6 +8949,142 @@
    "in_dc": false,
    "time": "9:00 AM–10:00 AM",
    "where": "Asia Society, New York, NY"
+  },
+  {
+   "id": 843,
+   "title": "Unlocking US commercial competitiveness in nuclear energy",
+   "start": "2026-12-10T09:00:00-05:00",
+   "end": null,
+   "host": "Atlantic Council",
+   "source": "daily page scan",
+   "location": "Atlantic Council, 1400 L St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.atlanticcouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-energy/",
+   "topics": [
+    "energy-tech",
+    "industrial-policy",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Civil nuclear competitiveness against China and Russia, a core energy-tech statecraft issue.",
+   "description": "Atlantic Council discussion of how the US can compete commercially in civil nuclear energy exports and deployment.",
+   "speakers": [],
+   "lat": 38.903,
+   "lon": -77.0345,
+   "in_dc": true,
+   "time": "9:00 AM",
+   "where": "Atlantic Council, 1400 L St NW, Washington, DC"
+  },
+  {
+   "id": 851,
+   "title": "Hearing on the nomination of Kirsten Davies to be National Cyber Director",
+   "start": "2026-12-10T09:45:00-05:00",
+   "end": null,
+   "host": "Senate Homeland Security and Governmental Affairs Committee",
+   "source": "daily page scan",
+   "location": "342 Dirksen Senate Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/senate-event/338920",
+   "topics": [
+    "cyber"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 4,
+   "why": "Confirmation of the White House's top cyber official.",
+   "description": "HSGAC confirmation hearing for Kirsten Davies as National Cyber Director.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "9:45 AM",
+   "where": "342 Dirksen Senate Office Building, Washington, DC"
+  },
+  {
+   "id": 852,
+   "title": "The Hidden Chokepoint: China's Dominance in Pharmaceuticals",
+   "start": "2026-12-10T10:00:00-05:00",
+   "end": null,
+   "host": "House Foreign Affairs Subcommittee on East Asia and Pacific",
+   "source": "daily page scan",
+   "location": "2172 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119606",
+   "topics": [
+    "biotech",
+    "China",
+    "industrial-policy"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 3,
+   "why": "Biotech supply-chain dependence on China; rescheduled from Nov 19.",
+   "description": "Rescheduled HFAC East Asia subcommittee hearing on China's control of pharmaceutical supply chains.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "10:00 AM",
+   "where": "2172 Rayburn House Office Building, Washington, DC"
+  },
+  {
+   "id": 853,
+   "title": "Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident",
+   "start": "2026-12-10T10:00:00-05:00",
+   "end": null,
+   "host": "House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection",
+   "source": "daily page scan",
+   "location": "310 Cannon House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119613",
+   "topics": [
+    "AI",
+    "cyber",
+    "quantum"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 5,
+   "why": "Frontier-AI cyber risk and incident response, a core ETI topic.",
+   "description": "House Homeland cyber subcommittee hearing on frontier AI, encryption (incl. quantum) risks and incident readiness.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "10:00 AM",
+   "where": "310 Cannon House Office Building, Washington, DC"
+  },
+  {
+   "id": 854,
+   "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
+   "start": "2026-12-10T10:00:00-05:00",
+   "end": null,
+   "host": "House Judiciary Subcommittee on Courts, IP, AI and the Internet",
+   "source": "daily page scan",
+   "location": "2141 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119635",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 5,
+   "why": "Hill hearing on federal AI policy direction.",
+   "description": "House Judiciary subcommittee hearing on the state of AI policy and AI agents.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "10:00 AM",
+   "where": "2141 Rayburn House Office Building, Washington, DC"
   },
   {
    "id": 620,
@@ -8917,6 +9227,60 @@
    "where": "location TBD"
   },
   {
+   "id": 844,
+   "title": "Who Will Govern AI?",
+   "start": "2026-12-11T15:00:00-05:00",
+   "end": "2026-12-11T16:00:00-05:00",
+   "host": "New America",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.newamerica.org/events/who-will-govern-ai/",
+   "topics": [
+    "AI",
+    "energy-tech"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "Public participation in AI and data-center governance, a live state-policy question.",
+   "description": "How Utah residents held a civic assembly on the public's role in decisions about AI and data centers.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "3:00 PM–4:00 PM",
+   "where": "Virtual"
+  },
+  {
+   "id": 846,
+   "title": "AI Asked and Answered: Can We Make AI Safe?",
+   "start": "2026-12-14T12:00:00-05:00",
+   "end": null,
+   "host": "JHU Data Science and AI Institute",
+   "source": "daily page scan",
+   "location": "Bloomberg Student Center, BSC 404, Homewood Campus, Johns Hopkins University, Baltimore, MD",
+   "virtual": false,
+   "url": "https://ai.jhu.edu/event/ai-asked-and-answered-can-we-make-ai-safe/",
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "university"
+   ],
+   "fit": 3,
+   "why": "Hopkins AI safety discussion, in Baltimore.",
+   "description": "Johns Hopkins DSAI lunchtime Q&A session on whether and how AI systems can be made safe.",
+   "speakers": [],
+   "lat": 39.3299,
+   "lon": -76.6205,
+   "in_dc": true,
+   "time": "12:00 PM",
+   "where": "Bloomberg Student Center, BSC 404, Homewood Campus, Johns Hopkins University, Baltimore, MD"
+  },
+  {
    "id": 798,
    "title": "22nd DOW COMMERCIAL SATCOM WORKSHOP (SIA/US Space Command), Dec 15-17, 2026, Arlington, VA",
    "start": "2026-12-15T07:30:00-05:00",
@@ -9000,6 +9364,35 @@
    "in_dc": false,
    "time": "9:30 AM–11:00 AM",
    "where": "Online (+ virtual)"
+  },
+  {
+   "id": 832,
+   "title": "WSBR LUNCHEON ON INNOVATIVE FINANCING IN THE SPACE INDUSTRY, Dec 15, 2026, DC, 11:30 am-1:30 pm ET",
+   "start": "2026-12-15T11:30:00-05:00",
+   "end": "2026-12-15T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": false,
+   "url": "https://spacepolicyonline.com/events/wsbr-luncheon-on-innovative-financing-in-the-space-industry-dec-15-2026-dc-1130-am-130-pm-et/",
+   "topics": [
+    "space",
+    "industrial-policy"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "Space-industry financing luncheon in DC with government and investor voices.",
+   "description": "The Washington Space Business Roundtable will hold a luncheon on December 15, 2026 from 11:30 am-1:30 pm ET at Hogan Lovells, 555 13th St, NW, Washington, DC. The topic is “Innovative Financing in the Space Industry.” Speakers are: Phaedra Chrousos,",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "11:30 AM–11:00 PM",
+   "where": "location TBD"
   },
   {
    "id": 819,
@@ -9374,6 +9767,34 @@
    "in_dc": false,
    "time": "9:00 AM–4:00 PM PT",
    "where": "Asia Society Northern California, San Francisco, CA"
+  },
+  {
+   "id": 834,
+   "title": "Securing America’s Financial Infrastructure in the Age of AI",
+   "start": "2027-01-19T17:00:00-05:00",
+   "end": "2027-01-19T20:00:00-05:00",
+   "host": "Greater Baltimore Committee",
+   "source": "Greater Baltimore Committee",
+   "location": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD, United States",
+   "virtual": false,
+   "url": "https://gbc.org/event/securing-americas-financial-infrastructure-in-the-age-of-ai/",
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "tags": [
+    "industry",
+    "baltimore"
+   ],
+   "fit": 3,
+   "why": "AI-enabled attacks on financial infrastructure, at Carey in Baltimore.",
+   "description": "AI tools like ARTEX can automate the work of finding and exploiting security weaknesses. Attackers have already used it in a campaign against South Korean banks. Zero-day attacks pose a different challenge: They exploit flaws before a fix is available.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "5:00 PM–8:00 PM",
+   "where": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD, United States"
   },
   {
    "id": 316,

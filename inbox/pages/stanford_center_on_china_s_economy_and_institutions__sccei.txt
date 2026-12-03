@@ -1,6 +1,6 @@
 # Stanford Center on China's Economy and Institutions (SCCEI)
 # https://sccei.fsi.stanford.edu/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-03T14:50:00.217890-05:00
 # tags: bay-area, university
 
 All SCCEI Events
@@ -13,15 +13,6 @@ Sign Up for Event Announcements <https://app.smartsheet.com/b/form/b85dce57e8ae4
 Filter:
 Filter results
 Close
- Seminars
-Ji Yeon (Jean) Hong | Beyond the Bench: Prosecutors, Lawyers, and Repression in Autocratic Courts <https://sccei.fsi.stanford.edu/events/ji-yeon-jean-hong-beyond-bench-prosecutors-lawyers-and-repression-autocratic-courts>
-Wednesday, December 2, 2026
-12:00 PM - 1:20 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019faf054f117a0494b30fb7b9b922e0>
-Goldman Room E409, Encina Hall
- Speaker: 
- Ji Yeon (Jean) Hong, Associate Professor of Political Science, University of Michigan 
  Lectures
 Logan Wright | Broken China: How the Economic Miracle Shattered and What it Means for the World <https://sccei.fsi.stanford.edu/events/logan-wright-broken-china-how-economic-miracle-shattered-and-what-it-means-world>
 Thursday, December 3, 2026

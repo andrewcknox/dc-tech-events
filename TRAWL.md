@@ -104,7 +104,9 @@ DC's AI/defense-tech community runs almost entirely on Luma. In Chrome, check:
   searching Luma for the host name: IAPS, DCMC (AI Governance Happy Hour), Inclusive Abundance,
   VALS AI, IST happy hours, and Alperovitch Institute / SAIS ETI talks (e.g. "The Bitter Struggle"), and **Ready State Labs** (AI-security
   congressional briefings at the Capitol Visitor Center; its Nov 19, 2026 briefing sat on a personal
-  Luma calendar, cal-GKJBBJ0Kl7BgBTN, whose iCal feed is empty to scripts). Also search Luma for
+  Luma calendar, cal-GKJBBJ0Kl7BgBTN, whose iCal feed is empty to scripts). Also **The AI Policy Network (AIPN)**, whose
+  briefings (e.g. the Nov 30, 2026 Apollo Research "Embedded Evaluators" briefing) sit on a personal
+  calendar, cal-uwW2yUWqkVHinsQ, with an empty iCal feed: check https://luma.com/user/usr-kfTk3rfe0s03TU8. Also search Luma for
   "congressional briefing" + AI: Hill briefings by small AI-security firms are posted only there.
 - Hosts that announce events only as Zoom webinars, with no events page: **Americans for Responsible
   Innovation (ARI)**. Checked 2026-11-08: `ari.us/events` is a 404 and `ari.us/feed/` only carries
