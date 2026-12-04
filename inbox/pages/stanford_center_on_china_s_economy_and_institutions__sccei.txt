@@ -1,6 +1,6 @@
 # Stanford Center on China's Economy and Institutions (SCCEI)
 # https://sccei.fsi.stanford.edu/events
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: bay-area, university
 
 All SCCEI Events
@@ -13,17 +13,6 @@ Sign Up for Event Announcements <https://app.smartsheet.com/b/form/b85dce57e8ae4
 Filter:
 Filter results
 Close
- Lectures
-Logan Wright | Broken China: How the Economic Miracle Shattered and What it Means for the World <https://sccei.fsi.stanford.edu/events/logan-wright-broken-china-how-economic-miracle-shattered-and-what-it-means-world>
-Thursday, December 3, 2026
-4:00 PM - 5:30 PM
-(Pacific)
-Register <https://docs.google.com/forms/d/e/1FAIpQLScH3d7PK7Vwl00qmFnaeNVX-kBsfkwV1QRbgNIovh7ir6j6Ew/viewform>
-Shultz Auditorium, 
-George P. Shultz Building <https://www.hoover.org/shultzbuilding>
-, Hoover Institution
- Speaker: 
- Logan Wright, Partner, Rhodium Group 
  Seminars
 Student Seminar | Discipline without Slack: Anti-Corruption in China's Health Sector <https://sccei.fsi.stanford.edu/events/student-seminar-discipline-without-slack-anti-corruption-chinas-health-sector>
 Friday, December 11, 2026

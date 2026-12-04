@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T14:57:52-05:00",
- "today": "2026-12-03",
- "window_start": "2026-12-03",
+ "generated_at": "2026-12-04T11:05:48-05:00",
+ "today": "2026-12-04",
+ "window_start": "2026-12-04",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -8767,7 +8767,10 @@
     "energy-tech"
    ],
    "tags": [
-    "government"
+    "government",
+    "aggregator",
+    "space",
+    "public"
    ],
    "fit": 3,
    "why": "Government-industry agenda for space nuclear power, a space and energy-tech policy niche.",
@@ -8924,6 +8927,33 @@
    "where": "Gray Area, 2665 Mission Street, San Francisco, CA"
   },
   {
+   "id": 861,
+   "title": "Managing Data Center Water Use: Impacts and Best Practices",
+   "start": "2026-12-10T00:00:00-05:00",
+   "end": null,
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.csis.org/events/managing-data-center-water-use-impacts-and-best-practices",
+   "topics": [
+    "AI",
+    "energy-tech"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "AI infrastructure's resource footprint is a live policy question; Wadhwani AI Center co-hosts.",
+   "description": "CSIS Global Food and Water Security Program and Wadhwani AI Center discuss better approaches to managing the water impacts of US data centers.",
+   "speakers": [],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
+  },
+  {
    "id": 406,
    "title": "Emerging Technologies and New Frontiers: Forging Digital Connections in the U.S.-ROK Relationship",
    "start": "2026-12-10T09:00:00-05:00",
@@ -8977,6 +9007,34 @@
    "in_dc": true,
    "time": "9:00 AM",
    "where": "Atlantic Council, 1400 L St NW, Washington, DC"
+  },
+  {
+   "id": 859,
+   "title": "SASC NOMINATION HRG FOR COMMANDERS OF US SPACE COMMAND AND US NORTHERN COMMAND, Dec 10, 2026, DC, 9:30 am ET",
+   "start": "2026-12-10T09:30:00-05:00",
+   "end": "2026-12-10T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": false,
+   "url": "https://spacepolicyonline.com/events/sasc-nomination-hrg-for-commanders-of-us-space-command-and-us-northern-command-dec-10-2026-dc-930-am-et/",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "Senate Armed Services hearing on Space Command nominee; space security on the Hill.",
+   "description": "The Senate Armed Services Committee will hold a hearing on two nominations on December 10, 2026 at 9:30 am ET in SD-G50 Dirksen Senate Office Building: Lt. Gen. Patrick D. Frank to be General and Commander U.S. Northern Command/NORAD, and",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "9:30 AM–11:00 PM",
+   "where": "location TBD"
   },
   {
    "id": 851,

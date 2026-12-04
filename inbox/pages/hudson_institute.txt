@@ -1,29 +1,8 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: think-tank
 
-04
-December 2026
- In-Person Event | Hudson Institute
-Azerbaijan and the New American Strategy for Eurasia
-Featured Speakers:
-Can Kasapoğlu
-Michael Doran
-Ken Moriyasu
-Damjan Krnjević Mišković
-04
-December 2026
- In-Person Event | Hudson Institute
-Azerbaijan and the New American Strategy for Eurasia
-Join Hudson Institute for a conversation that examines Washington’s relationship with Azerbaijan.
- FRIDAY 9:00 a.m. - 10:00 a.m.
-Featured Speakers:
-Can Kasapoğlu
-Michael Doran
-Ken Moriyasu
-Damjan Krnjević Mišković
-Learn More <https://www.hudson.org/events/azerbaijan-new-american-strategy-eurasia>
 07
 December 2026
  In-Person Event | Hudson Institute
@@ -42,6 +21,7 @@ Join Hudson Institute Senior Fellow Jason Hsu and Heberto Limas-Villers for the 
 Tools of Leverage: Preserving US and Allied Leadership in Semiconductor Equipment
 . The discussion will highlight the vast ecosystem of semiconductor toolmakers and how China is moving to replace and surpass the US.
  MONDAY 2:00 p.m. - 3:00 p.m.
+Add to calendar
 Featured Speakers:
 Jonathan Hoganson
 Mario Palacios
@@ -57,16 +37,19 @@ Featured Speakers:
 William Chou
 Ichiro Takahara
 Kenneth R. Weinstein
+Shinsuke Ito
 08
 December 2026
  In-Person Event | Hudson Institute 
 Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
 Join Hudson Institute for remarks from JOGMEC Chairman and CEO Ichiro Takahara on critical mineral resilience and allied cooperation. Japan Chair Kenneth R. Weinstein will introduce Chairman Takahara. After the chairman’s remarks, Senior Fellow William Chou will engage in a fireside discussion with him.
  TUESDAY 11:00 a.m. - 12:00 p.m.
+Add to calendar
 Featured Speakers:
 William Chou
 Ichiro Takahara
 Kenneth R. Weinstein
+Shinsuke Ito
 Learn More <https://www.hudson.org/events/strengthening-japanese-allied-critical-minerals-supply-chains-conversation-jogmec-chairman>
 09
 December 2026
@@ -92,7 +75,7 @@ Learn More <https://www.hudson.org/events/dynamics-implications-us-tariff-policy
 09
 December 2026
  In-Person Event | Hudson Institute 
-24th International Symposium on North Korean Human Rights
+Twenty-Fourth International Symposium on North Korean Human Rights
 Featured Speakers:
 Olivia Enos
 Hak-ja Kim
@@ -108,9 +91,10 @@ Sung Eui Lee
 09
 December 2026
  In-Person Event | Hudson Institute 
-24th International Symposium on North Korean Human Rights
+Twenty-Fourth International Symposium on North Korean Human Rights
 Join Hudson Institute for an important discussion on advancing human rights in North Korea and strengthening international efforts to address these pressing challenges.
  WEDNESDAY 10:00 a.m. - 3:00 p.m.
+Add to calendar
 Featured Speakers:
 Olivia Enos
 Hak-ja Kim
@@ -123,7 +107,7 @@ Taehee Whang
 Seok-hoon Han
 Jung Yeop Woo
 Sung Eui Lee
-Learn More <https://www.hudson.org/events/24th-international-symposium-north-korean-human-rights>
+Learn More <https://www.hudson.org/events/twenty-fourth-international-symposium-north-korean-human-rights>
 10
 December 2026
  In-Person Event | Hudson Institute
@@ -213,6 +197,28 @@ Featured Speakers:
 James P. Danly
 Jeremy Hunt
 Learn More <https://www.hudson.org/events/energy-dominance-american-strength-conversation-deputy-secretary-energy-james-p-danly>
+04
+December 2026
+ Past Event
+Azerbaijan and the New American Strategy for Eurasia
+Featured Speakers:
+Can Kasapoğlu
+Michael Doran
+Ken Moriyasu
+Damjan Krnjević Mišković
+04
+December 2026
+ Past Event
+Azerbaijan and the New American Strategy for Eurasia
+Join Hudson Institute for a conversation that examines Washington’s relationship with Azerbaijan.
+ FRIDAY 9:00 a.m. - 10:00 a.m.
+Add to calendar
+Featured Speakers:
+Can Kasapoğlu
+Michael Doran
+Ken Moriyasu
+Damjan Krnjević Mišković
+Learn More <https://www.hudson.org/events/azerbaijan-new-american-strategy-eurasia>
  02 - 03
 December 2026
  Past Event

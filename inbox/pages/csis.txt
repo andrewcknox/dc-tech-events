@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: think-tank
 
 Events
@@ -10,6 +10,13 @@ Webinar
 Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
 December 7, 2026 • 10:00 – 11:00 am EST
  Upcoming Events
+Image
+Photo: iLab/CSIS
+CommonHealth Live! on Restoring Trust in Public Health <https://www.csis.org/events/commonhealth-live-restoring-trust-public-health>
+December 7, 2026 • 2:00 – 2:45 pm EST
+Webcast
+ Hosted by 
+The CSIS Bipartisan Alliance for Global Health Security
 Image
 The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
 December 8, 2026 • 9:00 – 9:45 am EST
@@ -31,13 +38,6 @@ Image
  The Future of the U.S.-Republic of Korea (ROK) Economic Partnership 
 December 8, 2026 • 2:00 – 5:00 pm EST
  Hosted by Economic Security and Technology <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>
-Image
-Photo: Javier TORRES/AFP/Getty Images
-Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
-December 9, 2026 • 12:00 – 1:00 pm EST
-Webcast
- Hosted by 
-Americas Program
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
 Image
@@ -55,7 +55,6 @@ Image
 Photo: Kim Jae-Hwan/SOPA Images/LightRocket via Getty Images
 CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
 December 3, 2026 • 9:30 am – 12:30 pm EST
-Webcast
  Hosted by 
 Center for the Industrial Base
 Image
@@ -90,26 +89,22 @@ See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
 Filter by
-Conference
- (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
  (12) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
 Americas
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
 Asia
- (5) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
+ (3) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
 Australia, New Zealand, and Pacific
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A807>
 China
  (2) <https://www.csis.org/events?f%5B0%5D=regions%3A801>
-Korea
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
 Middle East
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A785>
 North America
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A800>
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A800>
 South America
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A793>
 Venezuela
@@ -117,25 +112,19 @@ Venezuela
 Allies and Partners
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3091>
 Artificial Intelligence
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Asian Economics
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A853>
-Critical Minerals
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3102>
 Defense and Security
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
-Defense Budget and Acquisition
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A828>
-Defense Industrial Base
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3096>
-Defense Industry, Acquisition, and Innovation
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A825>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
 Defense Strategy and Capabilities
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
 Economic Security
  (4) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
 Energy and Sustainability
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A819>
+Food Security
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A831>
 Gender and International Security
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3058>
 Geopolitics and International Security
@@ -143,52 +132,55 @@ Geopolitics and International Security
 Global Governance and Institutions
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3090>
 Global Health
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
-Global Markets
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3101>
+ (3) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
+Health and Security
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A840>
 Human Rights
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
+Infectious Disease
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A839>
 International Development
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Maritime Issues and Oceans
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A3060>
+Multilateral Health Institutions
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A841>
 Nuclear Issues
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
-Quantum
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3122>
 Technology
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A822>
 Technology and Innovation
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A847>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A847>
 Trade and International Business
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A851>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A851>
 Water Security
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3073>
 2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
- (3) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
+ (2) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
 Economic Security and Technology
  (2) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
 Geopolitics and Foreign Policy
- (3) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
+ (2) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
 Global Development
- (3) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
+ (5) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
-Please join the Center for the Industrial Base at CSIS for a livestream broadcast of the 2026 CSIS-DAPA Keynote Session and Public Panel, exploring themes of cooperation and coproduction between the United States and Republic of Korea.
- Event
-— December 3, 2026
-The U.S.-Japan Semiconductor Alliance, Featuring David Fogel, Assistant Secretary of Commerce for Global Markets | Betting on America <https://www.csis.org/events/us-japan-semiconductor-alliance-david-fogel>
-In this episode of Betting on America, Navin Girishankar sits down with David Fogel, Assistant Secretary of Commerce for Global Markets and Director General of the U.S. and Foreign Commercial Service.
- Event
-— December 3, 2026
-The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
-In this episode of The Impossible State, we discuss whether Washington has stopped paying attention to North Korean human rights.
- Event
-— December 3, 2026
 Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
 The Center for Strategic and International Studies will host a virtual press briefing with a range of experts to preview the G20 Leaders’ Summit.
+ Event
+— December 7, 2026
+CommonHealth Live! on Restoring Trust in Public Health <https://www.csis.org/events/commonhealth-live-restoring-trust-public-health>
+American voters are still angry with how Covid-19 was handled. This anger has translated to rising rates of distrust in public health institutions, actions, and leaders both at home and abroad.
+The 
+CSIS Bipartisan Alliance for Global Health Security <https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global-health-security>
+, in partnership with 
+Echelon Insights <https://echeloninsights.com/>
+, recently conducted focus groups and a national survey to better understand American voters
+’
+ attitudes on public health, vaccines, and foreign aid. The results are outlined in a recently published report, "
+Restoring Trust in Public Health at Home and Abroad <https://www.csis.org/analysis/restoring-trust-public-health-home-and-abroad>
+." Join Echelon Insights Founding Partner Patrick Ruffini, CSIS Senior Vice President and Director J. Stephen Morrison, and CSIS Associate Fellow and report co-author Sophia Hirshfield to discuss not only the scope and scale of distrust seven years after the outbreak of Covid-19, but the promising lessons that public health communicators can apply to rebuild that trust. 
  Event
 — December 7, 2026
 More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
@@ -218,3 +210,11 @@ Nuclear Nonproliferation and Verification Challenges: A Conversation with Direct
 Please join the CSIS Project on Nuclear Issues (PONI) for a discussion with IAEA Director General Rafael Mariano Grossi.
  Event
 — December 10, 2026
+Managing Data Center Water Use: Impacts and Best Practices <https://www.csis.org/events/managing-data-center-water-use-impacts-and-best-practices>
+Please join the CSIS Global Food and Water Security Program and the CSIS Wadhwani AI Center for a public discussion about better approaches to managing the water impacts of data centers in the United States.
+ Event
+— December 14, 2026
+Ocean Security and Human Rights Forum <https://www.csis.org/events/ocean-security-human-rights-forum-2026>
+This event will explore the impacts that Illegal, Unreported, and Unregulated Fishing (IUUF) has on coastal state economies and security in west Africa and the Indian Ocean.
+ Event
+— December 15, 2026

@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -12,54 +12,6 @@ Event Recordings <https://www.youtube.com/FSIStanford>
 Filter:
 Filter results
 Close
- Seminars
-Jana Hunter | The Child of Freedom: Temporal Sovereignty in Habsburg Bohemia <https://fsi.stanford.edu/events/hunter>
-Thursday, December 3, 2026
-12:00 PM - 1:00 PM
-(Pacific)
-register for in person <https://luma.com/pd3ig2ef>
-Join via zoom <https://stanford.zoom.us/webinar/register/WN_mwn-XbggT_KUsVxkMnQ0xg>
- William J. Perry Conference Room
-Encina Hall, Second Floor, Central, C231 
-616 Jane Stanford Way, Stanford, CA 94305
- Speaker: 
- Jana Hunter, Stanford University 
- Moderator: 
-Anna Grzymała-Busse <https://fsi.stanford.edu/people/anna-grzymala-busse>
- Seminars
-Ivetta Sergeeva — The Authoritarian Passport: How States Discipline Emigrants <https://fsi.stanford.edu/events/ivetta-sergeeva-authoritarian-passport-how-states-discipline-emigrants>
-Thursday, December 3, 2026
-12:00 PM - 1:15 PM
-(Pacific)
-join via zoom <https://stanford.zoom.us/j/97375161734?pwd=OLCyIHi1xNeK6CJxEHapsnNX93Dssh.1>
-Virtual to Public. If prompted for a password, use: 123456
-Only those with an active Stanford ID with access to 
-Conference Room E-008 in Encina Hall, East,
- may attend in person.
- Speaker: 
- Ivetta Sergeeva 
- Moderator: 
-Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
- Seminars
-Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson <https://fsi.stanford.edu/events/maritime-disruptions-blockades-and-cascading-humanitarian-impacts-ruth-gibson>
-Thursday, December 3, 2026
-3:30 PM - 5:00 PM
-(Pacific)
-Register to attend in person or online <https://stanforduniversity.qualtrics.com/jfe/form/SV_06bNCPcPq05VVxY>
-William J. Perry Conference Room 
- Speaker: 
-Ruth Gibson <https://fsi.stanford.edu/people/ruth-gibson>
- Lectures
-Logan Wright | Broken China: How the Economic Miracle Shattered and What it Means for the World <https://fsi.stanford.edu/events/logan-wright-broken-china-how-economic-miracle-shattered-and-what-it-means-world>
-Thursday, December 3, 2026
-4:00 PM - 5:30 PM
-(Pacific)
-Register <https://docs.google.com/forms/d/e/1FAIpQLScH3d7PK7Vwl00qmFnaeNVX-kBsfkwV1QRbgNIovh7ir6j6Ew/viewform>
-Shultz Auditorium, 
-George P. Shultz Building <https://www.hoover.org/shultzbuilding>
-, Hoover Institution
- Speaker: 
- Logan Wright, Partner, Rhodium Group 
 Health Policy Seminar with Nathan Lo - Measles Re-emergence Amid Declining Vaccination in the United States <https://fsi.stanford.edu/events/health-policy-seminar-nathan-lo-measles-re-emergence-amid-declining-vaccination-united>
 Friday, December 4, 2026
 12:00 PM - 1:00 PM
@@ -275,3 +227,38 @@ Friday, March 5, 2027
 Register <https://app.smartsheet.com/b/form/019fce8bf31d7dad967415018e817961>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
+ Seminars
+Han Zhang | SCCEI Seminar <https://fsi.stanford.edu/events/han-zhang-sccei-seminar>
+Friday, March 12, 2027
+12:00 PM - 1:20 PM
+(Pacific)
+Register <https://app.smartsheet.com/b/form/01a18498d96f77ddbbd57b4b530d55c2>
+Goldman Room E409, Encina Hall
+ Speaker: 
+ Han Zhang, Assistant Professor of Sociology and International and Public Affairs, Brown University 
+ Seminars
+Daniel Mattingly | SCCEI Seminar <https://fsi.stanford.edu/events/daniel-mattingly-sccei-seminar>
+Friday, April 2, 2027
+12:00 PM - 1:20 PM
+(Pacific)
+Register <https://app.smartsheet.com/b/form/019faf09296b74df9a4ac196c83e701c>
+Goldman Room E409, Encina Hall
+ Speaker: 
+ Daniel Mattingly, Associate Professor of Political Science at Yale University 
+ Seminars
+Student Seminar | April 9, 2027 <https://fsi.stanford.edu/events/student-seminar-april-9-2027>
+Friday, April 9, 2027
+12:00 PM - 1:00 PM
+(Pacific)
+Register <https://app.smartsheet.com/b/form/019fce8bfce37cd288540a7808918cda>
+Goldman Conference Room, Encina Hall, E409
+This event is only open to those with an active Stanford ID
+ Conferences
+Save the Date: Asia’s Health Futures: Celebrating 20 Years of the Asia Health Policy Program <https://fsi.stanford.edu/events/save-date-asias-health-futures-celebrating-20-years-asia-health-policy-program>
+Tuesday, April 20, 2027
+9:00 AM - 5:00 PM
+(Pacific)
+REGISTER TO ATTEND <https://forms.gle/9RnCH5LsweH5oNQ16>
+Bechtel Conference Center
+Encina Hall,1st Floor
+616 Jane Stanford Way, Stanford, CA 94305

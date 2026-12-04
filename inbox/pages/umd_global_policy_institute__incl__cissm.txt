@@ -1,6 +1,6 @@
 # UMD Global Policy Institute (incl. CISSM)
 # https://gpi.umd.edu/events
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: university, maryland
 
 Events
@@ -9,13 +9,6 @@ Home <https://gpi.umd.edu/>
 Events Carousel
 For More from the School of Public Policy:
 Sign Up for SPP News <http://visitor.r20.constantcontact.com/d.jsp?llr=wmttuopab&p=oi&m=1116109131158&sit=7cwayjnib&f=e3360197-eb0d-45bc-b80f-6e96b5646d50>
-Dec
-03
-Thu
-Thursday
-CISSM Global Forum | Sarang Shidore | What Does BRICS Mean for the United States and the Global Order? <https://gpi.umd.edu/events/cissm-global-forum-sarang-shidore-what-does-brics-mean-united-states-and-global-order>
-0102 Thurgood Marshall Hall
-The recent expansion of the informal club of countries known as BRICS (Brazil-Russia-India-China-South Africa), along with its recent internal disagreements, has raised questions about whether the grouping will be a consequential player in the global order of the future.
 Dec
 08
 Tue
@@ -30,3 +23,11 @@ Thursday
 Military Perspectives Speaker Series: Jimmy Anderson, Incoming Secretary of Md. Dept. of Veterans and Military Families <https://gpi.umd.edu/events/military-perspectives-speaker-series-jimmy-anderson-incoming-secretary-md-dept-veterans-and>
 0102 Thurgood Marshall Hall
 Over the past twenty years the United States has been involved in a range of conflicts, placing significant demands on the individuals who are deployed, often multiple times.
+Past Events
+Dec
+03
+Thu
+Thursday
+CISSM Global Forum | Sarang Shidore | What Does BRICS Mean for the United States and the Global Order? <https://gpi.umd.edu/events/cissm-global-forum-sarang-shidore-what-does-brics-mean-united-states-and-global-order>
+0102 Thurgood Marshall Hall
+The recent expansion of the informal club of countries known as BRICS (Brazil-Russia-India-China-South Africa), along with its recent internal disagreements, has raised questions about whether the grouping will be a consequential player in the global order of the future.

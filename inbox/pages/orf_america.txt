@@ -1,6 +1,6 @@
 # ORF America
 # https://orfamerica.org/events
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: think-tank
 
 Events
@@ -44,6 +44,13 @@ Private Roundtable with WACA: India, the Indo-Pacific, and the Global South <htt
 November 19, 2026
 Read more → <https://orfamerica.org/recent-events/india-the-indo-pacific-and-the-global-south>
 November 19, 2026
+Nov
+ 18 <https://orfamerica.org/recent-events/raisina-tokyo-2026>
+November 18, 2026 – November 19, 2026
+Raisina Tokyo 2026 <https://orfamerica.org/recent-events/raisina-tokyo-2026>
+November 18, 2026 – November 19, 2026
+Read more → <https://orfamerica.org/recent-events/raisina-tokyo-2026>
+November 18, 2026 – November 19, 2026
 Nov
  17 <https://orfamerica.org/recent-events/talent-mobility-us-india-relations>
 November 17, 2026
@@ -226,10 +233,3 @@ Global Cyber Policy Dialogue: Southeast Asia <https://orfamerica.org/recent-even
 June 22, 2026 – June 23, 2026
 Read more → <https://orfamerica.org/recent-events/global-cyber-policy-dialogue-southeast-asia-june-2026>
 June 22, 2026 – June 23, 2026
-Jun
- 12 <https://orfamerica.org/recent-events/us-india-tech-corridor-ai-supplychains-roundtable>
-June 12, 2026
-Private Roundtable: Operationalizing the U.S.-India Tech Corridor on AI Infrastructure and Supply Chains <https://orfamerica.org/recent-events/us-india-tech-corridor-ai-supplychains-roundtable>
-June 12, 2026
-Read more → <https://orfamerica.org/recent-events/us-india-tech-corridor-ai-supplychains-roundtable>
-June 12, 2026

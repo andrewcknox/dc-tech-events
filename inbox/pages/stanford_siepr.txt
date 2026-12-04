@@ -1,19 +1,19 @@
 # Stanford SIEPR
 # https://siepr.stanford.edu/events
-# fetched 2026-12-02T09:40:33.921300-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: bay-area, university
 
 Events
 Skip Secondary Navigation
 Main content start
 All upcoming events
-A book talk with author Eric Zwick <https://siepr.stanford.edu/events/book-talk-author-eric-zwick>
-Wednesday, December 2, 2026 | 4:30pm
+Summit <https://siepr.stanford.edu/events/summit>
+2027 SIEPR Economic Summit <https://siepr.stanford.edu/events/summit/2027-siepr-economic-summit>
+Friday, March 12, 2027 | 8:30am
  - 
 5:30pm PST
-Stanford Institute for Economic Policy Research
-John A. and Cynthia Fry Gunn Building
-366 Galvez Street
+Frances C. Arrillaga Alumni Center
+326 Galvez St. 
 Stanford
 , 
 CA

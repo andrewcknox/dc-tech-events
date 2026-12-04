@@ -1,6 +1,6 @@
 # Atlantic Council
 # https://www.atlanticcouncil.org/events/
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: think-tank
 
 Upcoming events
@@ -11,6 +11,13 @@ Online Event
 Digital Policy <https://www.atlanticcouncil.org/issue/digital-policy/>
 Disinformation <https://www.atlanticcouncil.org/issue/disinformation/>
 Technology & Innovation <https://www.atlanticcouncil.org/issue/technology-innovation/>
+Online Event
+ Mon, December 7, 2026 • 9:00 am ET
+ A renewed path for mutual benefit at the Turkey-Africa summit <https://www.atlanticcouncil.org/event/a-renewed-path-for-mutual-benefit-at-the-turkey-africa-summit/>
+Africa <https://www.atlanticcouncil.org/region/africa/>
+Economy & Business <https://www.atlanticcouncil.org/issue/economy-business/>
+Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
+Turkey <https://www.atlanticcouncil.org/region/turkey/>
 Public Event
  Mon, December 7, 2026 • 3:00 pm ET
  Tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base <https://www.atlanticcouncil.org/event/tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base/>
@@ -23,13 +30,6 @@ Public Event
  What’s behind the power shift in North Africa? <https://www.atlanticcouncil.org/event/whats-behind-the-power-shift-in-north-africa/>
 Middle East <https://www.atlanticcouncil.org/region/middle-east/>
 North Africa <https://www.atlanticcouncil.org/region/north-africa/>
-Online Event
- Tue, December 8, 2026 • 1:30 pm ET
- Opportunities for US-Taiwan joint tech diplomacy in Latin America <https://www.atlanticcouncil.org/event/opportunities-for-us-taiwan-joint-tech-diplomacy-in-latin-america/>
-China <https://www.atlanticcouncil.org/region/china/>
-Latin America <https://www.atlanticcouncil.org/region/latin-america/>
-Positive Economic Statecraft <https://www.atlanticcouncil.org/issue/positive-economic-statecraft/>
-Taiwan <https://www.atlanticcouncil.org/region/taiwan/>
 Load More <https://www.atlanticcouncil.org/events/?ac-page=2>
 #ACFrontPage <https://www.atlanticcouncil.org/acfrontpage/>
  harnesses the convening power and expertise of the Council’s sixteen programs and centers to spotlight the world’s most prominent leaders and the most compelling ideas across sectors. The virtual platform engages new audiences eager for nonpartisan and constructive solutions to current global challenges. This widely promoted forty-five-minute program features the Council’s most important guests and content serving as the highlight of our programming each week.

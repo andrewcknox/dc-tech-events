@@ -1,19 +1,9 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: think-tank
 
 Events
-In-Person Event
-December 3, 2026
-The Second Annual Laurence H. Silberman Lecture on Constitutional Governance with Judge Jeffrey S. Sutton <https://www.aei.org/events/the-second-annual-laurence-h-silberman-lecture-on-constitutional-governance-with-judge-jeffrey-s-sutton/>
-with 
-Adam J. White <https://www.aei.org/profile/adam-j-white/>
-In-Person Event  ·  December 3, 2026
-The Second Annual Laurence H. Silberman Lecture on Constitutional Governance with Judge Jeffrey S. Sutton
-Please join us for the second annual Lawrence H. Silberman Lecture on Constitutional Governance, delivered by Judge Jeffrey S. Sutton.
-5:00 PM to 6:15 PM ET
-Learn More <https://www.aei.org/events/the-second-annual-laurence-h-silberman-lecture-on-constitutional-governance-with-judge-jeffrey-s-sutton/>
 In-Person Event
 December 7, 2026
 The New Great Game in the Arctic <https://www.aei.org/events/the-new-great-game-in-the-arctic/>
@@ -56,6 +46,14 @@ Ronald Reagan Institute Director Roger Zakheim joins AEI’s Mackenzie Eaglen fo
 Learn More <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>
 Events Calendar
 Past Events
+December 3, 2026
+The Second Annual Laurence H. Silberman Lecture on Constitutional Governance with Judge Jeffrey S. Sutton <https://www.aei.org/events/the-second-annual-laurence-h-silberman-lecture-on-constitutional-governance-with-judge-jeffrey-s-sutton/>
+with 
+Adam J. White <https://www.aei.org/profile/adam-j-white/>
+December 3, 2026
+The Second Annual Laurence H. Silberman Lecture on Constitutional Governance with Judge Jeffrey S. Sutton
+Please join us for the second annual Lawrence H. Silberman Lecture on Constitutional Governance, delivered by Judge Jeffrey S. Sutton.
+Watch Recording <https://www.aei.org/events/the-second-annual-laurence-h-silberman-lecture-on-constitutional-governance-with-judge-jeffrey-s-sutton/>
 December 2, 2026
 The Myth of Transferable Skills <https://www.aei.org/events/the-myth-of-transferable-skills/>
 with 
@@ -130,13 +128,3 @@ November 5, 2026
 Election Watch 2026: Where Are We, and Where Are We Headed?
 AEI’s Election Watch team convenes to examine the 2026 midterm election results and look ahead to the 2028 general election landscape.
 Watch Recording <https://www.aei.org/events/election-watch-2026-where-are-we-and-where-are-we-headed/>
-November 4, 2026
-What Will the 2026 Midterm Elections Mean for Education? <https://www.aei.org/events/what-will-the-2026-midterm-elections-mean-for-education/>
-with 
-Nat Malkus <https://www.aei.org/profile/nathaniel-n-malkus/>
- | 
-Frederick M. Hess <https://www.aei.org/profile/frederick-m-hess/>
-November 4, 2026
-What Will the 2026 Midterm Elections Mean for Education?
-Please join education policy experts to delve into what the 2026 midterm elections mean for early childhood, K–12, and higher education.
-Watch Recording <https://www.aei.org/events/what-will-the-2026-midterm-elections-mean-for-education/>

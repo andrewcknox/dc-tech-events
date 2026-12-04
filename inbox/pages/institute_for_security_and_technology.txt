@@ -1,6 +1,6 @@
 # Institute for Security and Technology
 # https://securityandtechnology.org/events/
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: think-tank
 
 Skip to content
@@ -43,7 +43,7 @@ life safety <https://securityandtechnology.org/resource_topic/life-safety/>
 operators <https://securityandtechnology.org/resource_topic/operators/>
 , 
 OT
- November 23, 2026 
+ December 2, 2026 
 Event <https://securityandtechnology.org/events/>
 December 2, 2026 1:00 pm 
  Hearing: Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents 
@@ -130,7 +130,7 @@ vulnerability management <https://securityandtechnology.org/resource_topic/vulne
 HOME PAGE <https://securityandtechnology.org/catalinknew/>
 GET IN TOUCH
 Email: 
-[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#b5d6d4c1d4d9dcdbdef5c6d0d6c0c7dcc1ccd4dbd1c1d0d6dddbdad9dad2cc9bdac7d2>
+[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#71121005101d181f1a310214120403180508101f15051412191f1e1d1e16085f1e0316>
 Send us a message: 
 Contact <https://securityandtechnology.org/catalinknew/contact/>
 JOIN THE CATALINK MAILING LIST

@@ -1,19 +1,14 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
 Events
 Explore Stimson events where experts, policymakers, and practitioners come together to tackle global challenges and advance practical solutions.
 Upcoming Event
-So You Want a Nuclear Energy Renaissance? Time to Solve the US Nuclear Waste Management Problem <https://www.stimson.org/event/so-you-want-a-nuclear-energy-renaissance-time-to-solve-the-us-nuclear-waste-management-problem/>
-Unlike other pluralist democracies with mature nuclear power programs, the United States lacks a permanent management strategy for its high-activity nuclear waste. With the largest number of operating nuclear power plants in the…
- December 3, 2026 
- 11:00 AM (US Eastern) 
- Online or In-Person 
-Upcoming Event
 Ukraine and the Future of Transatlantic Defense: A Conversation with LTG Ben Hodges (Ret.) <https://www.stimson.org/event/ukraine-and-the-future-of-transatlantic-defense-a-conversation-with-ltg-ben-hodges-ret/>
+The Stimson Center and The Saratoga Foundation are pleased to host Lieutenant General Ben Hodges (Ret.), former Commanding General of U.S. Army Europe (2014-2017), for a discussion on Russia’s invasion of Ukraine. The…
  December 9, 2026 
  3:00 PM (US Eastern) 
  Online or In-Person 
@@ -28,7 +23,12 @@ stimson.org/questions <https://www.stimson.org/questions>
 —we want to hear from you.
 Be part of the exchange as Stimson experts and global leaders unpack the issues shaping international security, shared prosperity, and the future of global affairs.
 Past Events
-Showing 1–12 of 1,337 results
+Showing 1–12 of 1,338 results
+Past Event
+So You Want a Nuclear Energy Renaissance? Time to Solve the US Nuclear Waste Management Problem <https://www.stimson.org/event/so-you-want-a-nuclear-energy-renaissance-time-to-solve-the-us-nuclear-waste-management-problem/>
+ December 3, 2026 
+ 11:00 AM (US Eastern) 
+ Online or In-Person 
 Past Event
 T20 US Summit: Harnessing Knowledge and Ensuring Continuity for Better Policymaking in Uncertain Times <https://www.stimson.org/event/harnessing-knowledge-and-ensuring-continuity-for-better-policymaking-in-uncertain-times-t20-us-summit/>
  November 18, 2026 
@@ -83,9 +83,4 @@ Past Event
 The US Munitions Shortfall: Realities and Options <https://www.stimson.org/event/the-us-munitions-shortfall-realities-and-options/>
  October 21, 2026 
  9:15 AM (US Eastern) 
- Online Only 
-Past Event
-Democracy and the Future of Transatlantic Relations After Trump <https://www.stimson.org/event/democracy-and-the-future-of-transatlantic-relations-after-trump/>
- October 20, 2026 
- 10:00 AM (US Eastern) 
- Online or In-Person
+ Online Only

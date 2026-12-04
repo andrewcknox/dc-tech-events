@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -10,15 +10,6 @@ Events
 Filter:
 Filter results
 Close
- Seminars
-Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson <https://cisac.fsi.stanford.edu/events/maritime-disruptions-blockades-and-cascading-humanitarian-impacts-ruth-gibson>
-Thursday, December 3, 2026
-3:30 PM - 5:00 PM
-(Pacific)
-Register to attend in person or online <https://stanforduniversity.qualtrics.com/jfe/form/SV_06bNCPcPq05VVxY>
-William J. Perry Conference Room 
- Speaker: 
-Ruth Gibson <https://cisac.fsi.stanford.edu/people/ruth-gibson>
 Convenient Morality: Public Opinion on Wartime Conduct | Nivedita Jhunjhunwala <https://cisac.fsi.stanford.edu/events/convenient-morality-public-opinion-wartime-conduct-nivedita-jhunjhunwala>
 Tuesday, January 5, 2027
 12:00 PM - 1:15 PM

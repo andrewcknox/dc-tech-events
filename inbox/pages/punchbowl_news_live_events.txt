@@ -1,6 +1,6 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-04T11:02:32.255007-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
@@ -18,15 +18,6 @@ Join us Dec. 9 for The Stakes, our post-midterm policy summit on the shifting dy
 RSVP <https://events.punchbowl.news/thestakes>
 Browse
 Upcoming Events
-Go to Pop-Up Conversation with Rep. Raul Ruiz <https://events.bizzabo.com/PopUp_RepRuiz_12_3>
-Presented by CSAH
-Pop-Up Conversation with Rep. Raul Ruiz
-Thursday, December 3, 2026
-•
-12:30 p.m. ET
-•
- Washinton, D.C. 
-Presented by CSAH
 Go to The Stakes <https://events.punchbowl.news/thestakes>
 The Stakes
 Wednesday, December 9, 2026
@@ -64,6 +55,10 @@ Log In <https://punchbowl.news/wp-json/pb-idm/v1/login>
 Confirmed for Thursday, Jan. 28 event at 1:00 PM EST
 Browse
 Past Events
+Go to Pop-Up Conversation with Rep. Raul Ruiz <https://events.bizzabo.com/PopUp_RepRuiz_12_3>
+Presented by CSAH
+Pop-Up Conversation with Rep. Raul Ruiz
+Presented by CSAH
 Go to Crypto Summit: Washington, D.C. <https://events.punchbowl.news/CryptoSummit_12_1_26>
 Presented by Stand with Crypto
 Crypto Summit: Washington, D.C.
@@ -84,10 +79,6 @@ Go to Pop-Up Conversation with Dr. Mehmet Oz <https://events.punchbowl.news/Pop-
 Presented by CTIA
 Pop-Up Conversation with Dr. Mehmet Oz
 Presented by CTIA
-Go to Tech Summit: San Francisco <https://events.punchbowl.news/TechSummit2026>
-Presented by American Edge Project
-Tech Summit: San Francisco
-Presented by American Edge Project
  Presented by One Voice Against Cancer 
 Whether you knew one of the 660,000 people lost or are one of the 2.1 million diagnosed this year, cancer affects us all. But by supporting funding that helps find cancer cures, you can be the difference for the millions impacted by the disease. Congress: 
 Invest in cancer research. <https://www.ovaconline.org/?utm_source=acs_can&utm_medium=punchbowl&utm_campaign=brandcampaign_site_takeover_2026&utm_content=ovac>
