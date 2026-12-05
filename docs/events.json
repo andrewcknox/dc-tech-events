@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T11:05:48-05:00",
- "today": "2026-12-04",
- "window_start": "2026-12-04",
+ "generated_at": "2026-12-05T09:33:30-05:00",
+ "today": "2026-12-05",
+ "window_start": "2026-12-05",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -16,6 +16,10 @@
   {
    "name": "Berkeley Risk & Security Lab",
    "failures": 10
+  },
+  {
+   "name": "Internet Archive",
+   "failures": 3
   },
   {
    "name": "National Academies",
@@ -8157,40 +8161,6 @@
    "where": "location TBD"
   },
   {
-   "id": 818,
-   "title": "Preserving American and Allied Leadership in Semiconductors (launch of 'Tools of Leverage' report)",
-   "start": "2026-12-07T14:00:00-05:00",
-   "end": "2026-12-07T15:00:00-05:00",
-   "host": "Hudson Institute",
-   "source": "daily page scan",
-   "location": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC",
-   "virtual": false,
-   "url": "https://www.hudson.org/events/preserving-american-allied-leadership-semiconductors",
-   "topics": [
-    "semiconductors",
-    "China",
-    "tech-geopolitics",
-    "industrial-policy"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 5,
-   "why": "Chip-equipment export controls and allied supply chains, in person a short walk from SAIS.",
-   "description": "Launch of Jason Hsu and Heberto Limas-Villers' report on US and allied semiconductor equipment makers and how China is moving to replace them.",
-   "speakers": [
-    "Jonathan Hoganson",
-    "Mario Palacios",
-    "Paul Threadgold",
-    "Jason Hsu"
-   ],
-   "lat": 38.896,
-   "lon": -77.0286,
-   "in_dc": true,
-   "time": "2:00 PM–3:00 PM",
-   "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
-  },
-  {
    "id": 632,
    "title": "Tomorrow's fleet: Revitalizing US shipbuilding and the maritime industrial base",
    "start": "2026-12-07T15:00:00-05:00",
@@ -8783,6 +8753,40 @@
    "where": "Washington, DC"
   },
   {
+   "id": 867,
+   "title": "Energy Security in the Indo-Pacific: Chokepoints, Resilience and the AI Era",
+   "start": "2026-12-09T08:30:00-05:00",
+   "end": "2026-12-09T12:30:00-05:00",
+   "host": "NBR and U.S.-ASEAN Center",
+   "source": "daily page scan",
+   "location": "1800 I St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.nbr.org/event/energy-security-in-the-indo-pacific-chokepoints-resilience-and-the-ai-era/",
+   "topics": [
+    "energy-tech",
+    "AI",
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Critical minerals and AI power demand in the Indo-Pacific, in person near SAIS.",
+   "description": "Half-day conference: geopolitics of LNG in Asia, critical-mineral supply chain resilience, and meeting AI-driven data-center energy demand in Southeast Asia. Keynote from State's EAP economic policy office.",
+   "speakers": [
+    "Joey Bristol",
+    "Jane Nakano",
+    "Abby Seadler Wulf",
+    "Michael Wills"
+   ],
+   "lat": 38.9011733,
+   "lon": -77.0419523,
+   "in_dc": true,
+   "time": "8:30 AM–12:30 PM",
+   "where": "1800 I St NW, Washington, DC"
+  },
+  {
    "id": 720,
    "title": "100 Days Later: Fragile Foundations Sprint Releases Recommendations to Confront AI Cyber Disruptions to Life-Safety Critical Functions",
    "start": "2026-12-09T09:00:00-05:00",
@@ -9227,6 +9231,63 @@
    "lon": null,
    "in_dc": false,
    "time": "1:00 PM",
+   "where": "Virtual"
+  },
+  {
+   "id": 869,
+   "title": "Emerging Drone Threats and the Security of America's Critical Infrastructure: Lessons from Ukraine, Iran, and the World Cup",
+   "start": "2026-12-10T14:00:00-05:00",
+   "end": null,
+   "host": "House Homeland Security Subcommittee on Transportation and Maritime Security",
+   "source": "daily page scan",
+   "location": "310 Cannon House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID=12102026",
+   "topics": [
+    "cyber",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 3,
+   "why": "Counter-UAS policy and critical-infrastructure security, open Hill hearing.",
+   "description": "House Homeland Security subcommittee hearing on counter-drone authorities and drone threats to critical infrastructure.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "2:00 PM",
+   "where": "310 Cannon House Office Building, Washington, DC"
+  },
+  {
+   "id": 868,
+   "title": "The Shape of the Cloud: Cloud Computing as AI Infrastructure",
+   "start": "2026-12-10T17:00:00-05:00",
+   "end": "2026-12-10T18:00:00-05:00",
+   "host": "East-West Center",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.eastwestcenter.org/events/shape-cloud-cloud-computing-ai-infrastructure",
+   "topics": [
+    "AI",
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "US-China competition over AI compute infrastructure; easy Zoom attendance.",
+   "description": "China Seminar on how companies and governments in the US and China shape where data centers and cloud infrastructure for AI are built and who controls them.",
+   "speakers": [
+    "Jingyan Elaine Yuan"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "5:00 PM–6:00 PM",
    "where": "Virtual"
   },
   {

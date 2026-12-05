@@ -1,0 +1,241 @@
+{
+ "source": "Caleb Knapp substack",
+ "backup": true,
+ "tags": [
+  "substack"
+ ],
+ "events": [
+  {
+   "title": "Innovation At Work: How Artificial Intelligence is Improving American Lives and Advancing Discovery",
+   "start": "2026-12-01 14:00",
+   "end": null,
+   "location": "2318 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://science.house.gov/2026/12/research-and-technology-subcommittee-hearing-innovation-at-work",
+   "host": "House Science Committee",
+   "description": "House Science Research and Technology Subcommittee hearing on AI in science and the economy.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 4,
+   "why": "Hill hearing on federal AI-for-science policy.",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents",
+   "start": "2026-12-02 13:00",
+   "end": null,
+   "location": "2154 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/",
+   "host": "House Oversight Committee",
+   "description": "Joint Oversight subcommittee hearing on AI-enabled cyber incidents and vulnerability disclosure; IST's Nick Leiserson testifies.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "fit": 5,
+   "why": "AI-enabled cyber incident response hearing.",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Caregivers and AI: Opportunities, Challenges, and Threats",
+   "start": "2026-12-02 16:00",
+   "end": null,
+   "location": "SD-G50 Dirksen Senate Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.aging.senate.gov/hearings/caregivers-and-ai-opportunities-challenges-and-threats",
+   "host": "Senate Aging Committee",
+   "description": "Senate Aging hearing on AI tools for caregivers and their risks, including scams.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "fit": 3,
+   "why": "AI consumer-protection angle in a Senate hearing.",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls",
+   "start": "2026-12-03 10:00",
+   "end": null,
+   "location": "106 Dirksen Senate Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+   "host": "Senate Banking Committee",
+   "description": "Senate Banking oversight hearing on AI chip export controls.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "semiconductors",
+    "China"
+   ],
+   "fit": 5,
+   "why": "Export-control oversight, core ETI issue.",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Embedded Evaluators Briefing",
+   "start": "2026-11-30 13:30",
+   "end": "2026-11-30 14:15",
+   "location": null,
+   "virtual": true,
+   "url": "https://luma.com/mfmr66hr",
+   "host": "AIPN / Apollo Research",
+   "description": "Virtual briefing on embedding AI evaluators in government.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "AI evaluation policy briefing.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Evolving the Intelligence Community's Investment Fund w/ Yan Zheng of IQT",
+   "start": "2026-12-01 18:00",
+   "end": "2026-12-01 20:00",
+   "location": "Teaism Penn Quarter, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/x91ckbmp",
+   "host": "DC Industrial Policy Salon",
+   "description": "Salon with IQT's Yan Zheng on the future of In-Q-Tel.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy",
+    "tech-geopolitics"
+   ],
+   "fit": 3,
+   "why": "Defense-tech investment and the IC.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "AI Health Tech Happy Hour - Sponsored by Vala",
+   "start": "2026-12-02 17:30",
+   "end": "2026-12-02 20:30",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/dc2-0399",
+   "host": "DC Data & AI Events",
+   "description": "Networking happy hour for AI in health tech.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 1,
+   "why": "Industry networking, no policy angle.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "ai+ future of work: Realizing AI's Promise for All Americans",
+   "start": "2026-12-03 10:00",
+   "end": "2026-12-03 16:00",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://www.scsp.ai/ai-futureofwork/",
+   "host": "SCSP",
+   "description": "SCSP day-long event on AI and the future of work.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 4,
+   "why": "SCSP AI policy convening.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Holiday Party - Feed the Soul: An Evening w/ Nancy Sherman (and Aristotle)",
+   "start": "2026-12-03 18:30",
+   "end": "2026-12-03 21:00",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/feedthesoul",
+   "host": "Aspen Philosophy & Society",
+   "description": "Holiday party and philosophy talk.",
+   "speakers": [],
+   "topics": [],
+   "fit": 1,
+   "why": "Not tech policy.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "WISE DC x Trustible: Holiday Happy Hour",
+   "start": "2026-12-03 18:00",
+   "end": "2026-12-03 20:00",
+   "location": "Dacha Beer Garden (Shaw), Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/bghk8gln",
+   "host": "WISE / Trustible",
+   "description": "Holiday happy hour co-hosted by AI governance firm Trustible.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "AI governance networking.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Preparing Young People for an AI-Driven Future: Lessons from California",
+   "start": "2026-12-01 13:30",
+   "end": "2026-12-01 14:30",
+   "location": "Brookings Institution, Washington, DC",
+   "virtual": false,
+   "url": "https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/",
+   "host": "Brookings",
+   "description": "Brookings panel on AI education policy, lessons from California.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "AI and education policy.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Can AI build more shared power and trust in health for Black communities?",
+   "start": "2026-12-02 09:30",
+   "end": "2026-12-02 11:00",
+   "location": "Brookings Institution, Washington, DC",
+   "virtual": false,
+   "url": "https://www.brookings.edu/events/can-ai-build-more-shared-power-and-trust-in-health-for-black-communities/",
+   "host": "Brookings",
+   "description": "Brookings panel on AI in health and community trust.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "fit": 3,
+   "why": "AI equity and health policy.",
+   "tags": [
+    "think-tank"
+   ]
+  }
+ ]
+}

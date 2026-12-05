@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: think-tank
 
 Events
@@ -46,13 +46,11 @@ December 3, 2026 • 11:00 – 11:45 am EST
  Hosted by 
 Korea Chair
 Image
-Photo: iLab/CSIS
 The U.S.-Japan Semiconductor Alliance, Featuring David Fogel, Assistant Secretary of Commerce for Global Markets | Betting on America <https://www.csis.org/events/us-japan-semiconductor-alliance-david-fogel>
 December 3, 2026 • 10:00 – 11:00 am EST
  Hosted by 
 Economic Security and Technology
 Image
-Photo: Kim Jae-Hwan/SOPA Images/LightRocket via Getty Images
 CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
 December 3, 2026 • 9:30 am – 12:30 pm EST
  Hosted by 
@@ -70,25 +68,24 @@ December 1, 2026 • 5:15 – 6:00 pm EST
  Hosted by 
 Korea Chair
 Image
-Photo: LLUIS GENE/AFP/Getty Images
 The Future of Technology and Human Rights <https://www.csis.org/events/future-technology-and-human-rights>
 December 1, 2026 • 1:00 – 2:00 pm EST
  Hosted by 
 Human Rights Initiative
 Image
-Photo: Lance Cpl. Jashua Hernandez Ramos/DVIDS
 All About the Base | The Right to Repair: Rethinking Data Rights in Defense <https://www.csis.org/events/all-about-base-right-repair-rethinking-data-rights-defense>
 November 30, 2026 • 2:00 – 2:30 pm EST
  Hosted by 
 Center for the Industrial Base
 Image
-Photo: Anton Petrus/GETTY IMAGES
 Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine <https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine>
 November 30, 2026 • 9:00 – 10:00 am EST
 See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
 Filter by
+Conference
+ (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
  (12) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
@@ -146,7 +143,7 @@ Maritime Issues and Oceans
 Multilateral Health Institutions
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A841>
 Nuclear Issues
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
 Technology
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A822>
 Technology and Innovation
@@ -158,7 +155,7 @@ Water Security
 2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
- (2) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
+ (3) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
 Economic Security and Technology
  (2) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
 Geopolitics and Foreign Policy
@@ -183,15 +180,15 @@ Restoring Trust in Public Health at Home and Abroad <https://www.csis.org/analys
 ." Join Echelon Insights Founding Partner Patrick Ruffini, CSIS Senior Vice President and Director J. Stephen Morrison, and CSIS Associate Fellow and report co-author Sophia Hirshfield to discuss not only the scope and scale of distrust seven years after the outbreak of Covid-19, but the promising lessons that public health communicators can apply to rebuild that trust. 
  Event
 — December 7, 2026
+The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
+Dr. Alaa Murabit 
+discusses how faith-aligned capital, sovereign wealth funds, and private investment can be better mobilized to finance public priorities. 
+ Event
+— December 8, 2026
 More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 Scott Kennedy and Ryan Featherston present their new report, 
 More Red Ink: The Industrial Policy Spending Arms Race by China and Others
 , arguing that while China is still the world's largest industrial policy spender, other economies have gradually narrowed China's lead, and the world is witnessing an industrial policy spending arms race.
- Event
-— December 8, 2026
-The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
-Dr. Alaa Murabit 
-discusses how faith-aligned capital, sovereign wealth funds, and private investment can be better mobilized to finance public priorities. 
  Event
 — December 8, 2026
 The Future of the U.S.-Republic of Korea (ROK) Economic Partnership <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>

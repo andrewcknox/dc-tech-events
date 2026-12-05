@@ -1,6 +1,6 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: think-tank
 
 07
@@ -21,7 +21,6 @@ Join Hudson Institute Senior Fellow Jason Hsu and Heberto Limas-Villers for the 
 Tools of Leverage: Preserving US and Allied Leadership in Semiconductor Equipment
 . The discussion will highlight the vast ecosystem of semiconductor toolmakers and how China is moving to replace and surpass the US.
  MONDAY 2:00 p.m. - 3:00 p.m.
-Add to calendar
 Featured Speakers:
 Jonathan Hoganson
 Mario Palacios
@@ -44,7 +43,6 @@ December 2026
 Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
 Join Hudson Institute for remarks from JOGMEC Chairman and CEO Ichiro Takahara on critical mineral resilience and allied cooperation. Japan Chair Kenneth R. Weinstein will introduce Chairman Takahara. After the chairman’s remarks, Senior Fellow William Chou will engage in a fireside discussion with him.
  TUESDAY 11:00 a.m. - 12:00 p.m.
-Add to calendar
 Featured Speakers:
 William Chou
 Ichiro Takahara
@@ -94,7 +92,6 @@ December 2026
 Twenty-Fourth International Symposium on North Korean Human Rights
 Join Hudson Institute for an important discussion on advancing human rights in North Korea and strengthening international efforts to address these pressing challenges.
  WEDNESDAY 10:00 a.m. - 3:00 p.m.
-Add to calendar
 Featured Speakers:
 Olivia Enos
 Hak-ja Kim
@@ -121,6 +118,7 @@ December 2026
 Connected Vehicles, Manufacturing, and National Security: A Conversation with Senator Bernie Moreno
 Join Senator Moreno for a fireside discussion with Executive Vice President Joel Scanlon on protecting American industry from predatory competition and the rapid convergence between industrial and national security being driven by the proliferation of advanced technologies. 
  THURSDAY 12:00 p.m. - 12:45 p.m.
+Add to calendar
 Featured Speakers:
 Senator Bernie Moreno
 Joel Scanlon
@@ -212,7 +210,6 @@ December 2026
 Azerbaijan and the New American Strategy for Eurasia
 Join Hudson Institute for a conversation that examines Washington’s relationship with Azerbaijan.
  FRIDAY 9:00 a.m. - 10:00 a.m.
-Add to calendar
 Featured Speakers:
 Can Kasapoğlu
 Michael Doran

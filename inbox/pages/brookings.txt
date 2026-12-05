@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: think-tank
 
 Events
@@ -97,6 +97,24 @@ Health & Aging <https://www.brookings.edu/topics/health-aging/>
  How will Medicaid work requirements impact workers?
  Online only
  Thursday, 11:30 am - 12:30 pm EST
+Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
+ Upcoming Event
+December
+14
+2026
+Political Parties <https://www.brookings.edu/topics/political-parties/>
+ Head cases: America’s politics of intellect and indignation
+ Online only
+ Monday, 10:00 am - 11:00 am EST
+Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
+ Upcoming Event
+December
+17
+2026
+Global Education <https://www.brookings.edu/topics/education-in-developing-nations/>
+ Financing early childhood care and education: Tools and resources for costing, budgeting, and planning
+ Online only
+ Thursday, 9:00 am - 10:00 am EST
 Recent Past Events
 Can AI build more shared power and trust in health for Black communities? <https://www.brookings.edu/events/can-ai-build-more-shared-power-and-trust-in-health-for-black-communities/>
  Past Event

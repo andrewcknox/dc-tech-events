@@ -1,6 +1,6 @@
 # The Alliance for Secure AI
 # https://secureainow.org/events/
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: civil-society
 
 Events
@@ -9,12 +9,6 @@ Home <https://secureainow.org/>
  » 
 Events
 Upcoming Events
-December 4, 2026 
-National Association of State Catholic Conference Directors Winter Meeting
-Washington,
- District of Columbia
- Alliance Ambassador Randan Steinhauser will speak to the NASCCD Winter Meeting 
-More Information <https://secureainow.org/events/national-association-of-state-catholic-conference-directors-winter-meeting/>
 December 9, 2026 
 American Legislative Exchange Council (ALEC) States & Nation Policy Summit
 Washington D.C.,
@@ -27,6 +21,12 @@ Washington,
  The Alliance will participate in the convention hosted by National Religious Broadcasters 
 More Information <https://secureainow.org/events/international-christian-media-convention-2027/>
 Past Events
+December 4, 2026 
+National Association of State Catholic Conference Directors Winter Meeting
+Washington,
+ District of Columbia
+ Alliance Ambassador Randan Steinhauser will speak to the NASCCD Winter Meeting 
+More Information <https://secureainow.org/events/national-association-of-state-catholic-conference-directors-winter-meeting/>
 November 17, 2026 
 Virtual Convening: Faith Leaders for Secure AI
 Online
@@ -74,11 +74,6 @@ Leesburg,
  Virginia
  Join more than 250 faith, policy, and civic leaders for discussions on the societal impacts of emerging technologies and the importance of responsible AI governance. 
 More Information <https://secureainow.org/events/family-research-council-pray-vote-stand-summit/>
-September 17, 2026 
-Virtual Launch Event: Creatives for Secure AI
-Online
- ​In our first virtual convening, Creatives for Secure AI will discuss the goals of the coalition, ways to get involved in the coalition and why preserving the human touch in the creative process is vital. 
-More Information <https://secureainow.org/events/virtual-convening-creatives-for-secure-ai/>
 Load More
 Submit Your Event
 Have an AI safety event you would like to include on our event calendar? Please 

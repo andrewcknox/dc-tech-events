@@ -1,6 +1,6 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
@@ -23,7 +23,7 @@ stimson.org/questions <https://www.stimson.org/questions>
 —we want to hear from you.
 Be part of the exchange as Stimson experts and global leaders unpack the issues shaping international security, shared prosperity, and the future of global affairs.
 Past Events
-Showing 1–12 of 1,338 results
+Showing 1–12 of 1,339 results
 Past Event
 So You Want a Nuclear Energy Renaissance? Time to Solve the US Nuclear Waste Management Problem <https://www.stimson.org/event/so-you-want-a-nuclear-energy-renaissance-time-to-solve-the-us-nuclear-waste-management-problem/>
  December 3, 2026 

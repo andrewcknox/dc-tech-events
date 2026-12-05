@@ -1,6 +1,6 @@
 # Atlantic Council
 # https://www.atlanticcouncil.org/events/
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: think-tank
 
 Upcoming events
@@ -25,7 +25,7 @@ Defense Industry <https://www.atlanticcouncil.org/issue/defense-industry/>
 Maritime Security <https://www.atlanticcouncil.org/issue/maritime-security/>
 Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
 United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
-Public Event
+Online Event
  Tue, December 8, 2026 • 11:00 am ET
  What’s behind the power shift in North Africa? <https://www.atlanticcouncil.org/event/whats-behind-the-power-shift-in-north-africa/>
 Middle East <https://www.atlanticcouncil.org/region/middle-east/>

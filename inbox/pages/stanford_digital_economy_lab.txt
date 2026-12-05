@@ -1,18 +1,18 @@
 # Stanford Digital Economy Lab
 # https://digitaleconomy.stanford.edu/events/
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: bay-area, university
 
 Events
 Upcoming Events
- Wednesday, December 2
-How AI Is Changing the Economy: New Evidence on Work, Growth, and Economic Transformation
  Monday, December 14
 /
  12:00pm to 1:00pm Pacific Time
-Annie Liang: DEL Seminar Series
+Annie Liang: AI and the Production of Ideas
 Past event highlights
 Past Events
+ Wednesday, December 2, 2026
+How AI Is Changing the Economy: New Evidence on Work, Growth, and Economic Transformation
  Monday, November 30, 2026
 /
  12:00pm to 1:00pm Pacific Time
@@ -29,7 +29,3 @@ Special Seminar and Fireside Chat: Understanding Work Using AI
 /
  12:00pm to 1:00pm Pacific Time
 Daniel Rock | The Free Hypothesis: AI and Shifted Bottlenecks in Science
- Monday, October 19, 2026
-/
- 12:00pm to 1:00pm Pacific Time
-Carina Hong: Math, Niche Math, & the Quest of Trusted Code, on Demand, at Scale

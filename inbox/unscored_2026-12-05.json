@@ -1,0 +1,44 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 866,
+   "title": "Lynkable: The Partnership Pipeline - Members +3",
+   "start": "2026-12-29T21:30:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/voice-ai-for-real-life Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Frontier Tower & Lynkable .",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Bay Area startup networking, not tech policy."
+  },
+  {
+   "id": 865,
+   "title": "Washington DC Physical AI Workshop and Meetup",
+   "start": "2027-03-23T17:30:00-04:00",
+   "location": "2112 Pennsylvania Ave NW, Washington, DC 20037, USA",
+   "virtual": false,
+   "host": "DC Data & AI Events (Luma)",
+   "source": "DC Data & AI Events (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/washington-dc-physical-ai-workshop-and-meetup-mar Address: 2112 Pennsylvania Ave NW Prefect, 2nd floor conference room Washington, DC United States Hosted by Nicholas Wagner, Will Angel & Voxel51",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-eCuIBRbS1atJOa6",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Technical physical-AI meetup in DC; little policy content."
+  }
+ ]
+}

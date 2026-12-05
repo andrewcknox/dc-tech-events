@@ -1,12 +1,15 @@
 # Council on Foreign Relations
 # https://www.cfr.org/events
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: think-tank
 
 Archive
-4869
+4870
  result
 s
+Meeting
+The Future of Nuclear Regulation <https://www.cfr.org/event/the-future-of-nuclear-regulation>
+December 4, 2026
 Meeting
 A Conversation With President Nikos Christodoulides of Cyprus <https://www.cfr.org/event/a-conversation-with-president-nikos-christodoulides-of-cyprus>
 December 1, 2026
@@ -75,7 +78,4 @@ Insights on Geopolitics Around the World <https://www.cfr.org/event/insights-on-
 October 26, 2026
 Meeting
 Alan Greenspan’s Legacy As Chair of the Federal Reserve <https://www.cfr.org/event/alan-greenspans-legacy-as-chair-of-the-federal-reserve>
-October 26, 2026
-Meeting
-U.S. Strategy in an Era of Rising Conflict <https://www.cfr.org/event/u-s-strategy-in-an-era-of-rising-conflict>
 October 26, 2026

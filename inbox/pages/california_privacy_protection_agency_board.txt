@@ -1,6 +1,6 @@
 # California Privacy Protection Agency board
 # https://cppa.ca.gov/meetings/
-# fetched 2026-12-04T11:02:32.255007-05:00
+# fetched 2026-12-05T09:26:02.345503-05:00
 # tags: bay-area, public, sacramento
 
 2027 Meetings & Events Schedule
@@ -17,6 +17,13 @@ summary of all motions voted on by the Board at past public meetings <https://cp
  is
  available.
 JAN
+20
+Public Comment Hearing
+Hybrid Meeting
+Notice <https://cppa.ca.gov/regulations/pdf/nopa_oops.pdf>
+ | 
+Meeting Records <https://cppa.ca.gov/regulations/oops.html>
+JAN
 6
 Public Comment Hearing
 Hybrid Meeting
@@ -24,6 +31,13 @@ Notice <https://cppa.ca.gov/regulations/pdf/data_broker_updates_and_drop_audits_
  | 
 Meeting Records <https://cppa.ca.gov/regulations/drop_audits.html>
  2026 Meetings & Events Schedule
+DEC
+17
+Board Meeting
+Hybrid Meeting
+Notice <https://cppa.ca.gov/meetings/agendas/20261217_agenda.pdf>
+ | 
+Meeting Records <https://cppa.ca.gov/meetings/materials/20261217.html>
 NOV
 5-6
 Board Meeting
