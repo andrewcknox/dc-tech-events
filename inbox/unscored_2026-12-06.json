@@ -1,0 +1,25 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 871,
+   "title": "Spanish Speaking: AI Safety MeetUp",
+   "start": "2026-12-16T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-6a0vDrPSAM9IGNt",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/oe5vhw21 Hosted by Osmani Redondo, Mariana Hungria & Mmachukwu Osisioma",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Global BlueDot calendar, online/non-DC Spanish-language meetup."
+  }
+ ]
+}

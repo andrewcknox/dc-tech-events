@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T09:33:30-05:00",
- "today": "2026-12-05",
- "window_start": "2026-12-05",
+ "generated_at": "2026-12-06T10:58:37-05:00",
+ "today": "2026-12-06",
+ "window_start": "2026-12-06",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -18,12 +18,32 @@
    "failures": 10
   },
   {
+   "name": "Hopkins Bloomberg Center",
+   "failures": 3
+  },
+  {
    "name": "Internet Archive",
+   "failures": 4
+  },
+  {
+   "name": "JHU Data Science and AI Institute",
+   "failures": 3
+  },
+  {
+   "name": "JHU Hub Events (SAIS)",
+   "failures": 3
+  },
+  {
+   "name": "JHU Institute for Assured Autonomy (Baltimore)",
    "failures": 3
   },
   {
    "name": "National Academies",
    "failures": 10
+  },
+  {
+   "name": "SNF Agora Institute (JHU, Baltimore)",
+   "failures": 3
   }
  ],
  "events": [
@@ -8135,6 +8155,33 @@
    "where": "Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC"
   },
   {
+   "id": 872,
+   "title": "Helsinki Commission briefing: War spillover into the Baltic States (drones, electronic warfare, sabotage)",
+   "start": "2026-12-07T12:00:00-05:00",
+   "end": null,
+   "host": "Commission on Security and Cooperation in Europe (U.S. Helsinki Commission)",
+   "source": "daily page scan",
+   "location": "2247 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/committee-schedule/daily/2026/12/07",
+   "topics": [
+    "tech-geopolitics",
+    "cyber"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 3,
+   "why": "Hill briefing on drone and electronic-warfare threats to NATO's eastern flank.",
+   "description": "Briefing on Russia's war spilling into the Baltic States, focusing on drones, electronic warfare and sabotage of infrastructure.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "12:00 PM",
+   "where": "2247 Rayburn House Office Building, Washington, DC"
+  },
+  {
    "id": 501,
    "title": "Mission-Ready Insight: Impact of AI",
    "start": "2026-12-07T13:00:00-05:00",
@@ -9317,6 +9364,32 @@
    "in_dc": true,
    "time": "8:00 AM",
    "where": "Atlantic Council, 1400 L St NW, Washington, DC"
+  },
+  {
+   "id": 873,
+   "title": "HSGAC Business Meeting (nominations: Michael Chamberlain to be Director of OGE; Kirsten Davies to be National Cyber Director; and others)",
+   "start": "2026-12-11T09:30:00-05:00",
+   "end": null,
+   "host": "Senate Homeland Security and Governmental Affairs Committee",
+   "source": "daily page scan",
+   "location": "342 Dirksen Senate Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/committee-schedule/daily/2026/12/11",
+   "topics": [
+    "cyber"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 3,
+   "why": "Committee vote advancing the next National Cyber Director.",
+   "description": "Committee vote on nominations including Kirsten Davies as National Cyber Director, the day after her confirmation hearing.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "9:30 AM",
+   "where": "342 Dirksen Senate Office Building, Washington, DC"
   },
   {
    "id": 721,

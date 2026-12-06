@@ -1,0 +1,14 @@
+{"source": "daily page scan", "tags": [], "events": [
+  {"title": "Helsinki Commission briefing: War spillover into the Baltic States (drones, electronic warfare, sabotage)", "start": "2026-12-07 12:00", "end": null,
+   "location": "2247 Rayburn House Office Building, Washington, DC", "virtual": false,
+   "url": "https://www.congress.gov/committee-schedule/daily/2026/12/07", "host": "Commission on Security and Cooperation in Europe (U.S. Helsinki Commission)",
+   "description": "Briefing on Russia's war spilling into the Baltic States, focusing on drones, electronic warfare and sabotage of infrastructure.",
+   "speakers": [], "topics": ["tech-geopolitics", "cyber"], "fit": 3,
+   "why": "Hill briefing on drone and electronic-warfare threats to NATO's eastern flank.", "tags": ["hill"]},
+  {"title": "HSGAC Business Meeting (nominations: Michael Chamberlain to be Director of OGE; Kirsten Davies to be National Cyber Director; and others)", "start": "2026-12-11 09:30", "end": null,
+   "location": "342 Dirksen Senate Office Building, Washington, DC", "virtual": false,
+   "url": "https://www.congress.gov/committee-schedule/daily/2026/12/11", "host": "Senate Homeland Security and Governmental Affairs Committee",
+   "description": "Committee vote on nominations including Kirsten Davies as National Cyber Director, the day after her confirmation hearing.",
+   "speakers": [], "topics": ["cyber"], "fit": 3,
+   "why": "Committee vote advancing the next National Cyber Director.", "tags": ["hill"]}
+]}

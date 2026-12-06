@@ -1,6 +1,6 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-05T09:26:02.345503-05:00
+# fetched 2026-12-06T10:52:45.222880-05:00
 # tags: think-tank
 
 07
@@ -118,7 +118,6 @@ December 2026
 Connected Vehicles, Manufacturing, and National Security: A Conversation with Senator Bernie Moreno
 Join Senator Moreno for a fireside discussion with Executive Vice President Joel Scanlon on protecting American industry from predatory competition and the rapid convergence between industrial and national security being driven by the proliferation of advanced technologies. 
  THURSDAY 12:00 p.m. - 12:45 p.m.
-Add to calendar
 Featured Speakers:
 Senator Bernie Moreno
 Joel Scanlon
