@@ -1,6 +1,6 @@
 # JHU Institute for Assured Autonomy (Baltimore)
 # https://iaa.jhu.edu/events/
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-07T08:16:30.863883-05:00
 # tags: jhu, university, baltimore
 
 Events
@@ -16,29 +16,6 @@ December 2026
 Dec 2026
  Collapse All
  Expand All
-Dec
- 4
- Fri <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-4/>
- IAA & Berman Seminar Series – Imogen Rivers, “Against the Gaps: Moral and Legal Responsibility for Accidents Involving Lethal Autonomous Weapons”
-Tickets
- Dec 4 @ 11:00 am – 12:00 pm
-Seminar Zoom Link <https://bit.ly/imogen-rivers>
-Title: “Against the Gaps: Moral and Legal Responsibility for Accidents Involving Lethal Autonomous Weapons”
-Abstract: 
-The debate surrounding the ascription of legal personhood—viz., the capacity to hold legal rights and/or to bear legal responsibilities—to autonomous AI systems has focused on developing an appropriate legal framework to regulate wrongs caused by those systems. This has generated a growing literature on so-called ‘responsibility gaps’ where an autonomous AI system causes harm for which no agent appears to bear responsibility. This paper focuses on lethal autonomous weapons (LAWs)—viz., weapons systems which can select and engage targets without human intervention. I argue that the legal personification of LAWs would form part of an appropriate legal response to the risk of lethal accidents which the imminent proliferation of LAWs introduces. The ascription of a legal duty to LAWs not to direct attacks against civilians is justified by appeal to the role which LAWs play as quasi-employees of a military enterprise. Additionally, I argue for reforms to strict product liability mechanisms, reflecting the role which LAWs play in the space of legal obligations as both ‘products’ and ‘persons.’
-Bio:
- Imogen graduated in 2021 with a first class degree in Physics and Philosophy from Balliol College, Oxford, including first-class marks in a thesis on causation and responsibility in collective action problems. As an undergraduate, she won the Newman Scholarship twice and the Uehiro Prize in Practical Ethics. An extract from her thesis was published in Practical Ethics in the News.
-Imogen was awarded the Ertegun Graduate Scholarship in 2021 which enabled her to study for the BPhil in Philosophy, graduating with Distinction in 2023. Her paper on symmetries in physical theories was published in Synthese in 2024.
-Imogen was awarded the Institute for Ethics in AI Scholarship at Oxford to study for the DPhil in Philosophy. She won the David Karmel Scholarship at Gray’s Inn to study for the Graduate Diploma in Law, which she completed alongside the DPhil, graduating in 2025 with the Outstanding Academic Achievement Award.
-Imogen has lectured on AI ethics and legal philosophy at LMU Munich, supervised an undergraduate thesis on AI ethics and feminist philosophy and taught tutorials for the Ethics of AI and Digital Technology course at Oxford.
-Imogen submitted her DPhil in January 2026 and passed with no corrections. She then completed the Bar Practice Course in July 2026 as a Bedingfield Scholar at Gray’s Inn. Imogen was called to the bar of England and Wales in October 2026 and is working as a pupil barrister at Three Raymond Buildings in London, a chambers with specialisms in criminal, public and international law.
-Zoom: 
-https://jhuapl.zoomgov.com/j/1654727607?pwd=26aYzGZvuH0tMtbVo1dN3ykMOg787D.1&from=addon <https://jhuapl.zoomgov.com/j/1654727607?pwd=26aYzGZvuH0tMtbVo1dN3ykMOg787D.1&from=addon>
-Meeting ID:
- 165 472 7607
-Passcode:
- 238344
-Read more <https://iaa.jhu.edu/event/iaa-berman-seminar-series-imogen-rivers-against-the-gaps-moral-and-legal-responsibility-for-accidents-involving-lethal-autonomous-weapons/?instance_id=448>
 Dec
  7
  Mon <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-7/>

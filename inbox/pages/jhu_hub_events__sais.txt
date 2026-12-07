@@ -1,6 +1,6 @@
 # JHU Hub Events (SAIS)
 # https://hub.jhu.edu/events/feed/
-# fetched 2026-12-03T14:50:00.217890-05:00
+# fetched 2026-12-07T08:16:30.863883-05:00
 # tags: jhu, university
 
 ### Dreams of Scholarship: 150 Years of Discovery
@@ -24,254 +24,262 @@ the 150th anniversary of Johns Hopkins University <https://150.jhu.edu/>
 , this housewide exhibition explores Homewood's 224-year history, from its 1801 construction for the family of Declaration of Independence signer and enslaver Charles Carroll of Carrollton, through its 1902 acquisition by Johns Hopkins University, to its 1980s restoration and launch as a historic house museum. Using archival photography, textiles, student diaries, historic documents, furniture, oral histories, and more, the exhibition amplifies the voices of those who lived, worked, or learned at Homewood, allowing visitors to understand how individual histories contribute to a larger story of the house, the university, and the U.S.
 The exhibition, available Tuesday–Sunday, 11 a.m.–4 p.m., is on view through Jan. 10, 2027.
 
-### Crafternoon
-Link: https://hub.jhu.edu/events/2026/12/03/crafternoon/
+### Health Disparities Speaker Series: Ganga Bey and Kelly Rand
+Link: https://hub.jhu.edu/events/2026/12/07/health-disparities-speaker-series-ganga-bey-and-kelly-rand/
 Published: 
-When: December 3rd 3:00pm - 6:00pm
-Where: Bunting-Meyerhoff Interfaith Center, Homewood Campus
-All Johns Hopkins affiliates are welcome to attend Crafternoon. Drop by the 
-Interfaith Center <https://studentaffairs.jhu.edu/religious-spiritual-life/about-the-interfaith-center/>
- every Thursday for a fun afternoon of crafting. Painting, crocheting, drawing, jewelry making, and everything in between—all crafts covered. Chat with the chaplains, be creative, and enjoy a soul care break. There will also be an amazing new craft of the month to kick off the semester. Take a break and just create.
-Crafternoon is sponsored by 
-Religious & Spiritual Life <https://studentaffairs.jhu.edu/religious-spiritual-life>
- and 
-Arts & Innovation <https://students.jhu.edu/student-life/get-involved/arts-innovation/>
+When: December 7th 3:30pm - 5:30pm
+Where: East Baltimore Campus
+Ganga Bey, an assistant professor in the Department of Epidemiology at the UNC Gillings School of Global Public Health, will give a talk titled "Exploring Modifiable Internal Resources That May Buffer Depression Risk Among Black Men" for the Health Disparities Speaker Series, followed by alum Kelly Rand, an assistant professor in the Pathways to Primary Care Program at the Rowan-Virtua School of Osteopathic Medicine and a consultant with DHJ Services, who will give a talk titled "Beyond Access: How Ableism, Mistrust, and Social Connection Shape Healthcare Experiences for People with Disabilities."
+The Health Disparities Speaker Series, presented by the 
+Center for Health Disparities Solutions <https://publichealth.jhu.edu/center-for-health-disparities-solutions>
+, showcases real-world perspectives and solutions to address gaps in care that affect our communities.
+
+### Center on Aging and Health Scientific Seminar: Biomarkers That Inform Aging and Relate to Brain Injury Recovery
+Link: https://hub.jhu.edu/events/2026/12/07/center-on-aging-and-health-scientific-seminar-dr-jessica-gill/
+Published: 
+When: December 7th 3:30pm - 5:00pm
+Where: East Baltimore Campus
+Jessica Gill <https://nursing.jhu.edu/faculty-research/faculty/directory/jessica-gill/>
+, a Bloomberg Distinguished Professor at the Johns Hopkins School of Nursing, will give a 
+Center on Aging and Health <https://coah.jhu.edu/>
+ Scientific Seminar titled "Biomarkers That Inform Aging and Relate to Brain Injury Recovery."
+Light refreshments will be served for those attending in person. Attendees may also join via Zoom.
+This event is sponsored by:
+The Matthew Tayback, ScD, Memorial Lecture Fund
+the Center on Aging and Health
+the 
+Division of Geriatric Medicine and Gerontology <https://www.hopkinsmedicine.org/geriatric-medicine-gerontology>
+the 
+Johns Hopkins Claude D. Pepper Older Americans Independence Center <https://peppercenter.jhu.edu/>
+the 
+Epidemiology and Biostatistics of Aging Training Program <https://coah.jhu.edu/graduate-programs-and-postdoctoral-training/epidemiology-and-biostatistics-of-aging/>
+
+### Sip &amp; Solve: AI and Ethics
+Link: https://hub.jhu.edu/events/2026/12/07/sip-solve-ai-and-ethics/
+Published: 
+When: December 7th 4:30pm - 6:30pm
+Where: School of Public Health, East Baltimore Campus
+Join the next Sip & Solve: AI Lightning Talks with a Twist, focused on artificial intelligence and ethics. The event is presented by the 
+Johns Hopkins Data Science and AI Institute <https://ai.jhu.edu/>
+ and the 
+Berman Institute of Bioethics <https://bioethics.jhu.edu/>
 .
+Speakers will explore questions that challenge familiar ethical frameworks. Can your privacy be violated by data you never shared, such as a relative's genetic test or a friend's conversation with a large language model? Does AI's ability to infer sensitive details from public information constitute a privacy violation? And as AI becomes increasingly integrated into research, what safeguards are needed to protect research integrity, and what role should AI play in oversight processes such as review by the institutional review board?
+This event brings together distinguished faculty members from Johns Hopkins University to share insights into their work at the intersection of AI and ethics, followed by informal discussion and refreshments.
+Speakers:
+Joseph Ali <https://bioethics.jhu.edu/people/profile/joseph-ali/>
+, associate director for global programs and associate professor in the Department of International Health
+Anjalie Field <https://engineering.jhu.edu/faculty/anjalie-field/>
+, assistant professor in the Department of Computer Science
+Lydia Zakynthinou <https://engineering.jhu.edu/faculty/lydia-zakynthinou/>
+, assistant professor in the Department of Computer Science
+Debra Mathews <https://bioethics.jhu.edu/people/profile/debra-mathews/>
+ (moderator), associate director for research and programs at the Johns Hopkins Berman Institute of Bioethics and professor in the Department of Genetic Medicine
 
-### Leading Change: Perspectives from Outside of Medicine | A Conversation with Caryn Seidman Becker
-Link: https://hub.jhu.edu/events/2026/12/03/leading-change-perspectives-from-outside-of-medicine-conversation-series-2026-2027-presents-caryn-seidman-becker-on-thu-dec-3rd-at-515pm-via-zoom/
+### Webinar | "Identity Theft Is Not a Joke, Jim": Scams, Insurance &amp; Protecting Your Money
+Link: https://hub.jhu.edu/events/2026/12/07/identity-theft-is-not-a-joke-jim-scams-insurance-protecting-your-money-webinar/
 Published: 
-When: December 3rd 5:15pm - 6:00pm
-Caryn Seidman Becker <https://ir.clearme.com/company-information/management-team>
-, chair and CEO at identity security company Clear, will give a talk titled "Being Indefatigable" for the Leading Change: Perspectives from Outside of Medicine Conversation Series 2026–27, followed by a Q&A session.
-Please attend the event by 
-using the Zoom link <https://jhjhm.zoom.us/j/95884842647?pwd=jhrW6yaCNxbx37bbvMeycbqDQUbBp3.1>
- (Passcode: 539536).
-The goal of the series is to help participants think about ways to improve the patient experience at Johns Hopkins by learning from experts in other fields and disciplines.
+When: December 7th 5:00pm - 6:00pm
+Identity theft? I'm not superstitious, but I am a little stitious.
+Join us for "Identity Theft Is Not a Joke, Jim": Scams, Insurance & Protecting Your Money on Monday, December 7, 2026, at 5:00 p.m. EST on Zoom as part of Student Financial Support's Financial Wellness Webinar Series!! Learn how insurance works, how to spot common scams, and what you can do to protect your money and identity before something goes wrong. The Financial Wellness Webinar Series is hosted by personal finance expert, Shahar Ziv.
+Here's what we'll cover:
+- How identity theft happens and how to protect yourself.
+- Common scams and red flags you should know.
+- What to do if you think your information or money has been compromised.
+- Insurance basics: what it covers, what it doesn't, and why it matters.
+- How to protect your accounts, passwords, and personal information.
+- Practical steps you can take to make your financial life more secure.
+Three students who attend the session will win a copy of Well Endowed: The Secrets to Strategic Spending, Building a Financial Foundation for You and Your Family, and Creating Lasting Generational Wealth and a Free & Clear Laundry Detergent Pod Pack. Students who attend at least six financial wellness webinars during the year will be entered to win an iPad!
 
-### Techstars AI Health Baltimore Demo Day
-Link: https://hub.jhu.edu/events/2026/12/03/techstars-ai-health-baltimore-demo-day/
+### Javier Nero, Jazz trombone
+Link: https://hub.jhu.edu/events/2026/12/07/peabody-fall-2026-javier-nero-jazz-trombone/
 Published: 
-When: December 3rd 5:30pm - 8:00pm
-After 13 weeks in the program, seven founders will take the stage to share how they're using AI to improve patient care and the business of healthcare. ​The evening includes a welcome from the Techstars team and our partners, live pitches from the Class of 2026, and ​refreshments and networking with investors, clinical leaders, and founders.
-​
-The cohort at a glance
-:
-Aneko AI <https://aneko.ai/>
-: Automates medical imaging case assembly for radiologists.
-HealthMosaic <https://healthmosaic.ai/>
-: A vendor-neutral layer between bedside devices and clinical AI.
-Lumenate Medical <https://lumenatemedical.com/>
-: Expanding access to life-saving bladder cancer diagnosis; reducing the time patients spend in the dark.
-Resolve Together <https://resolvetogether.ai/>
-: AI-powered family support that helps high-risk patients and caregivers follow treatment plans at home.
-Sweetling Health <https://sweetlinghealth.com/>
-: The digital safety net for maternity care deserts: clinically intelligent monitoring that keeps every mother connected to her care team and local resources, from pregnancy through her first year postpartum.
-SwiftSound <https://www.swiftsound.ai/>
-: Enhances the accuracy of ultrasound-guided needle procedures for critical access hospitals and interventional radiology by using a multi-array probe and machine learning to visualize a needle's 3D trajectory in real time, reducing the risk of adverse events.
-Zeus Robotics <https://www.zeusrobotics.ai/>
-: Autonomous robots that run logistics for global healthcare systems, with zero IT integration.
-
-### Winter Community Celebration Market
-Link: https://hub.jhu.edu/events/2026/12/03/winter-community-celebration-market/
-Published: 
-When: December 3rd 6:30pm - 8:00pm
-Where: Bloomberg Student Center, Homewood Campus
-All Johns Hopkins affiliates are welcome and encouraged to kick off the holiday season shopping at the Community Celebration Market. Support locally owned businesses by purchasing one-of-a-kind gifts. 
-Multicultural Affairs <https://studentaffairs.jhu.edu/oma/>
-, 
-International Students at Hopkins <https://studentaffairs.jhu.edu/oma/international-students/>
-, and 
-Gender & Sexuality Resources <https://studentaffairs.jhu.edu/lgbtq/>
- are partnering in hosting this exciting opportunity to combine seasonal fun as we celebrate community.
-
-### Peabody Jazz Ensemble
-Link: https://hub.jhu.edu/events/2026/12/03/peabody-fall-2026-peabody-jazz-ensemble/
-Published: 
-When: December 3rd 7:30pm - 9:30pm
-Where: Joe Byrd Hall, Peabody Institute
-The Peabody Jazz Ensemble, led by the Richard and Elizabeth Case Chair of Jazz Studies Sean Jones, performs contemporary and classic standards from jazz's big-band repertoire.
-
-### JHU Theatre Fall Mainstage: 'The Cripple of Inishmaan'
-Link: https://hub.jhu.edu/events/2026/12/03/jhu-theatre-fall-mainstage-the-cripple-of-inishmaan/
-Published: 
-When: December 3rd 8:00pm - 10:00pm
-Where: Merrick Barn, Homewood Campus
-JHU Theatre presents 
-The Cripple of Inishmaan
-, by Martin McDonagh. Directed by Sashe Satta.
-It's 1934 on the Isle of Inishmaan off the coast of Ireland—a place where a widow's cat disappearing is big news. When an American film director arrives looking for locals to take to Hollywood everything is turned upside down. Billy Craven, disabled, unlucky, and unloved, is desperate to get off the island. Lies are told, secrets revealed, hearts (and some heads) broken—but does anything really change? Ask the cows. A dark comedy by the author of the play 
-The Pillowman
- and the film 
-In Bruges
-.
-Showtimes:
-Thursday, Dec. 3, 8 p.m.
-Friday, Dec. 4, 8 p.m.
-Saturday, Dec. 5, 2 p.m.
-Saturday, Dec. 5, 8 p.m.
-Sunday, Dec. 6, 7 p.m.
-
-### First Friday FA1 Faculty Fika
-Link: https://hub.jhu.edu/events/2026/12/04/first-friday-fa1-faculty-fika-hosted-by-the-university-writing-program-uwp/
-Published: 
-When: December 4th 10:30am - 11:45am
-Where: Gilman Hall, Homewood Campus
-Come and get coffee and snacks and relax with the 
-University Writing Program <https://krieger.jhu.edu/writing-program/>
-. This is meant to be a free form space and time where faculty can chat about teaching, discuss writing assignments, or ask questions about 
-Writing & Communication (FA1) <https://krieger.jhu.edu/writing-program/curriculum/#writing-fa>
- resources. Or maybe just grab some coffee and snacks.
-Fika is a Swedish word that roughly means a coffee break (but can be a verb too), where people stop working for a few minutes and get together and chat over hot drinks. In many university departments in Sweden, it is a scheduled time where people mingle together for 15-20 minutes in the late morning.
-
-### First Friday FA1 Faculty Fika
-Link: https://hub.jhu.edu/events/2026/12/04/first-friday-fa1-faculty-fika-0/
-Published: 
-When: December 4th 10:30am - 11:45am
-Where: Homewood Campus
-Come and get coffee and snacks and relax with the University Writing Program. This is meant to be a free form space/time where faculty can chat about teaching, discuss writing assignments, or ask questions about FA1 resources. Or maybe just grab some coffee and snacks. Hosted by the University Writing Program's Writing in the Majors (WiM) Committee.
-
-### Friday Noon:30 Recital Series: Historical Performance
-Link: https://hub.jhu.edu/events/2026/12/04/peabody-fall-2026-friday-noon30-recital-series-historical-performance/
-Published: 
-When: December 4th 12:30pm - 1:30pm
+When: December 7th 7:30pm - 9:30pm
 Where: Leith Symington Griswold Hall, Peabody Institute
+Jazz faculty trombonist Javier Nero is joined by member of his jazz orchestra for an intimate concert as part of the Sylvia Adalman Faculty Recital Series.
 
-### Chamber Music
-Link: https://hub.jhu.edu/events/2026/12/04/peabody-fall-2026-chamber-music/
+### The Best American Science and Nature Writing 2026
+Link: https://hub.jhu.edu/events/2026/12/07/the-best-american-science-and-nature-writing-2026/
 Published: 
-When: December 4th 12:30pm - 1:30pm
+When: December 7th 8:00pm - 9:00pm
+What makes a standout science story, and what does it take to bring one to life? Join Johns Hopkins 
+MA in Science Writing <https://advanced.jhu.edu/academics/graduate/ma-science-writing/>
+ Program Director 
+Joe Fassler <https://advanced.jhu.edu/directory/joe-fassler/>
+ for a conversation with contributors to 
+The Best American Science and Nature Writing 2026
+, an annual anthology celebrating the most artful and distinctive writing about science and the natural world.
+Series editor and MA in Science Writing faculty member 
+Jaime Green <https://advanced.jhu.edu/directory/jaime-green/>
+ will discuss how she curates each year's collection. Featured authors Rivka Galchen, Sabrina Imbler, and Erica Klarreich will share insights into the reporting, research, and creative choices behind their work.
+
+### Johns Hopkins CIM Seminar | Where Art Meets Science: Music and Mind
+Link: https://hub.jhu.edu/events/2026/12/08/johns-hopkins-cim-seminar-where-art-meets-science-music-and-mind/
+Published: 
+When: December 8th 4:00pm - 5:00pm
+Music has the power to move us emotionally, but emerging research reveals its remarkable potential to shape our brains, improve health, and promote healing. Join world-renowned soprano Renée Fleming for a 
+Johns Hopkins Center for Innovative Medicine <https://www.hopkinsmedicine.org/innovative/>
+ (CIM) seminar exploring the intersection of music, neuroscience, and medicine, drawing on insights from her book 
+Music and Mind: Harnessing the Arts for Health and Wellness
+.
+This event is presented by CIM and 
+Hopkins at Home <https://hopkinsathome.jhu.edu/>
+. Please attend the event by 
+using the Hopkins at Home link <https://hopkinsathome.jhu.edu/live>
+.
+
+### Meet Your Match: A Mentoring Speed Networking Experience
+Link: https://hub.jhu.edu/events/2026/12/08/meet-your-match-a-mentoring-speed-networking-experience/
+Published: 
+When: December 8th 4:00pm - 5:30pm
+Your next mentoring connection could be just a conversation away!
+Join the 
+Center for Staff Life Design <https://hr.jhu.edu/center-for-staff-life-design/>
+ for Meet Your Match: A Mentoring Speed Networking Experience.
+Connect with prospective mentors and mentees through fun, guided speed networking, spark conversations, and explore possibilities ahead of the universitywide 
+Mentoring Program for Staff at Johns Hopkins University <https://hub.jhu.edu/at-work/2026/11/18/staff-mentorship-fireside-chat/>
+, launching in spring 2027.
+Grab some hot cocoa, coffee, or tea, bring your curiosity, and get ready to make meaningful connections and explore what's possible.
+
+### Fuel Demo Day Fall 2026
+Link: https://hub.jhu.edu/events/2026/12/08/fuel-demo-day-fall-2026/
+Published: 
+When: December 8th 5:00pm - 8:00pm
+Where: Bloomberg Student Center, Homewood Campus
+You're invited to Fuel Demo Day on Tuesday, December 8, at the Bloomberg Student Center. Hear live pitches from this semester's cohort as they compete for more than $20,000 in prizes, meet fellow entrepreneurs over food, and vote for the winner of the $5,000 Audience Choice Prize.
+This Demo Day also honors Josh Ambrose, who is stepping down this fall after six years leading the Pava Center. Join us to celebrate his impact on hundreds of student founders and to welcome Libby Hart-Wells as she leads the Pava Center into its next chapter.
+Fuel is the Pava Center's late-stage accelerator, preparing ventures to become market- and investor-ready. This fall's cohort includes nine student-led ventures building solutions for Baltimore and beyond.
+Meet the Fall 2026 Cohort
+Elevair
+, Nishtaa Modi (Whiting): a non-invasive device that helps patients manage breathlessness
+Illuvion Bio
+, Michael Anderson (SOM): accelerating Parkinson's disease research and drug discovery
+Nanomed Adaptive Technologies
+, Maame Abena Afrifa (Carey): targeted chemotherapy delivery technology
+KindEd
+, Jay Jeon(Bloomberg): a digital well-being and education platform
+TellUs Health
+, Danielle Wright (Carey): a patient-centered clinical documentation platform
+Corpus
+, Parshwa Shah (Whiting): a digital workspace for scientific research teams
+Novablade
+, Brendan Frederick (Whiting): an AI-guided intubation device
+Kairos Nexus Global
+, Jubelo Oyeniran (Carey): connecting startups with vetted professionals
+Vortex Array
+, Siddharth Surana (Whiting): bladeless wind energy technology
+Come hear the pitches, help choose the winner, and be part of what's next for entrepreneurship in Baltimore.
+
+### Engineering Innovation Pre-College Programs Info Session
+Link: https://hub.jhu.edu/events/2026/12/08/engineering-innovation-pre-college-programs-info-session/
+Published: 
+When: December 8th 6:30pm - 7:30pm
+Join 
+Johns Hopkins Engineering's Engineering Innovation <https://ei.jhu.edu/>
+ team to learn more about their upcoming pre-college programs. Ask questions and get insider details about the admissions process, understand how to earn college credit, and more. Eligible Johns Hopkins staff and faculty can use their tuition remission benefits for these pre-college programs.
+At Engineering Innovation, your future is yours to own, shape, and engineer. Engineering Innovation's pre-college programs give high school students a head start on learning what it means to be an engineer while earning college credit from Johns Hopkins University with college-level engineering classes.
+
+### What's Changing with Workday: Reports
+Link: https://hub.jhu.edu/events/2026/12/09/whats-changing-with-workday-reports/
+Published: 
+When: December 9th 9:00am - 9:45am
+"What's Changing with Workday: Reports" is a 45-minute webinar focused on using Workday reports and dashboards to track, analyze, and visualize data in support of informed decision-making.
+This session is part of the What's Changing with Workday webinar series within the Workday Year of Learning, an initiative designed to familiarize Johns Hopkins employees with Workday's basic features ahead of Workday training in early 2027. No prerequisites are required, and faculty and staff members are encouraged to attend.
+The session will be recorded and automatically captioned. Please email 
+JHWorkdayTraining@jh.edu
+ if you have any accommodation needs.
+
+### Improving Academic Research Productivity with AI Tools
+Link: https://hub.jhu.edu/events/2026/12/09/improving-academic-research-productivity-with-ai-tools/
+Published: 
+When: December 9th 12:00pm - 12:45pm
+Artificial intelligence (AI) is evolving rapidly, and its transformative potential has been widely anticipated. When will we begin to see its impact? This session, featuring Johns Hopkins faculty 
+Ibrahima Bah <https://physics-astronomy.jhu.edu/directory/ibrahima-bah/>
+ and 
+Louis R. Hyman <https://history.jhu.edu/directory/louis-r-hyman/>
+, explores how agentic AI can help faculty increase their research output and accelerate the path to publication. This event is part of the AI in Practice webinar series, designed to foster meaningful conversations about AI's role in higher education and professional practice.
+The free series is hosted by the 
+Johns Hopkins Center for Teaching Excellence and Innovation <https://ctei.jhu.edu/ai-in-practice-a-webinar-speaker-series/>
+ (CTEI) with the University of Baltimore and UMBC.
+Speakers:
+Associate Professor 
+Ibrahima Bah's
+ general research interest is in theoretical high-energy physics and cosmology. In his research in the Department of Physics & Astronomy, Bah explores the relations between quantum field theories, string theory, and gravity via the framework of holography. He is also interested in fundamental aspect of black holes and their role in nature. His research work is part of a larger research program in high-energy physics whose main goal is to understand a quantum theory of gravity. Before joining Johns Hopkins in 2017, Bah completed his doctorate at the University of Michigan in 2012. After that, he went on to a joint postdoctoral position at the University of Southern California and the Institut de Physique Théorique at Saclay in France. In 2015, he joined the University of California San Diego particle theory group as a UC President's postdoctoral fellow.
+Louis Hyman
+ is a historian of work and business at the Agora Institute at Johns Hopkins University where he is a professor of political economy in history. He is also a member of the Data Science and AI Institute. He has published books on the history of personal debt (
+Debtor Nation
+ and 
+Borrow
+), a history of insecure work (
+Temp
+), and additional edited collections and articles. Originally from Baltimore, he received a Bachelor of Arts in history and mathematics from Columbia University. A former Fulbright scholar and McKinsey associate, he earned a doctorate in American history from Harvard University.
+
+### Kindling Cohort Project Pitch Off
+Link: https://hub.jhu.edu/events/2026/12/09/kindling-cohort-project-pitch-off/
+Published: 
+When: December 9th 12:30pm - 1:20pm
+Where: Cohen-Davison Family Theatre, Peabody Institute
+Join the Pava Marie LaPere Center for Entrepreneurship and Peabody LAUNCHPad as student artists and innovators pitch entrepreneurial ideas to a panel and live audience, with ventures aimed at the creative industry.
+Kindling is the Pava Center's pre-ideation program, built for Johns Hopkins students who want to start something but aren't sure where to begin. This fall's Peabody cohort brings that model to musicians and performing artists. Through mentorship and structured guidance, participants learn who their idea serves, what problem it solves, and how creative work can grow into a sustainable venture.
+Come cheer on the cohort, hear fresh ideas from Peabody's entrepreneurial community, and see what the next generation of creative founders is building.
+
+### 2026 Benefits Orientation for New Full-Time Faculty and Staff
+Link: https://hub.jhu.edu/events/2026/12/09/benefits-orientation-for-new-full-time-faculty-staff/
+Published: 
+When: December 9th 1:00pm - 3:00pm
+As part of the onboarding process, the university offers new employees live orientation webinars to help them better understand its benefits plans, program offerings, policies, and practices.
+Benefits orientation for new full-time faculty and staff is held at 1 p.m. on the second Wednesday of each month and is hosted by the Office of Benefits & Worklife. Each 90-minute Zoom meeting includes an overview of the benefits options offered by the university, along with time for Q&A.
+Registration is required for participation.
+If you are unable to attend, 
+a pre-recorded session is available <https://livejohnshopkins.sharepoint.com/:v:/s/JHUBenefitsWorklifeMedia/IQDaw9JRBVSLQYZekzXX8cm6ATj8JoQU_RWx14JvgSGCpsI?e=63z7Kt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
+. Please allow a few moments for the video to load.
+Contact the Office of Benefits & Worklife with questions at 410-516-2000 or 
+benefits@jhu.edu
+.
+
+### DMSE Fall 2026 Seminar Series: Reimagining Materials Science for Bioelectronics
+Link: https://hub.jhu.edu/events/2026/12/09/dmse-fall-2026-seminar-series-reimagining-materials-science-for-bioelectronics/
+Published: 
+When: December 9th 3:00pm - 4:00pm
+Where: Maryland Hall, Homewood Campus
+Bozhi Tian <https://chemistry.uchicago.edu/faculty/bozhi-tian>
+, professor of chemistry at University of Chicago, will give a talk about how to reimage materials science for bioelectronic applications for the 
+Department of Materials Science & Engineering <https://engineering.jhu.edu/materials/>
+.
+Abstract
+Bioelectronics research carries broad implications for medicine, engineering, and translational technologies. Over the past decade, the field has expanded rapidly through interdisciplinary advances in materials, devices, and biological interfaces. Yet, sustained progress requires not only new applications but also a deeper understanding of the materials science that governs how synthetic systems interact with biological environments. As a physical chemist and materials scientist, I view bioelectronics as an opportunity to revisit established concepts in materials science and physical chemistry and apply them in unconventional biological settings. Rather than reinventing the wheel, our strategy is to use classical principles of structure, transport, energetics, interfaces, and phase behavior to design materials with new bioelectronic functions.
+In this seminar, I will highlight several examples from our work illustrating how fundamental materials science can guide the design of bioelectronic interfaces. Topics will include electrochemical and photoelectrochemical materials, catalytic interfaces, battery materials, and phase-transition systems, with an emphasis on how material composition, structure, and interfacial properties determine biological function. I will also discuss emerging opportunities for materials scientists to develop next-generation bioelectronic systems and establish new connections between fundamental materials phenomena and living systems.
+Bio
+Bozhi Tian earned his doctorate in physical chemistry from Harvard University and completed postdoctoral research in regenerative medicine at the Massachusetts Institute of Technology. At the University of Chicago, his research focuses on developing new materials for bioelectronics, employing semiconductor- and electronics-based tools to investigate (sub-)cellular dynamics and soft-hard interface interactions, and the translational applications of diverse bioelectrical systems. Tian's work has been recognized with several honors, including the Tel Aviv University International Prize in the Physical Sciences, the Presidential Early Career Award for Scientists and Engineers, recognition as an MIT Technology Review Innovator Under 35 in 2012, and the 2023 Faculty Award for Excellence in Graduate Teaching and Mentoring from the University of Chicago.
+
+### Center for Health Equity December Jam Session
+Link: https://hub.jhu.edu/events/2026/12/09/center-for-health-equity-december-jam-session/
+Published: 
+When: December 9th 3:00pm - 4:30pm
+Della Wright <https://americanhealth.jhu.edu/news/get-know-della-wright>
+, a director of evaluation at The Deep South Center for Environmental Justice, will give a talk titled "Fight for Environmental Justice Together, Leave No One Behind" at the 
+Johns Hopkins Center for Health Equity <https://publichealth.jhu.edu/center-for-health-equity>
+'s December Health Equity Jam Session.
+
+### An evening with The Study
+Link: https://hub.jhu.edu/events/2026/12/09/an-evening-with-the-study/
+Published: 
+When: December 9th 4:00pm - 6:00pm
+Discover what makes our property a favorite of guests and locals alike.
+Our open house welcomes neighbors, faculty, and friends to tour the property, and enjoy a taste of our hospitality.
+What to expect:
+Guided tours of our meeting rooms and guest rooms, including suites
+Live music from the Baltimore Symphony Youth Orchestra
+Complimentary hors d'oeuvres and beverages in our restaurant, Dear Charles
+
+### Authors &amp; Insights: Arts Edition featuring Laurie Anderson
+Link: https://hub.jhu.edu/events/2026/12/09/authors-and-insights-laurie-anderson/
+Published: 
+When: December 9th 6:30pm - 8:30pm
 Where: Hopkins Bloomberg Center
-
-### KSAS AI for Research Program Participant Showcase (Session #1)
-Link: https://hub.jhu.edu/events/2026/12/04/ksas-ai-for-research-program-participant-showcase/
-Published: 
-When: December 4th 2:30pm - 4:00pm
-Where: Bloomberg Center, Homewood Campus
-This fall, more than 100 Krieger School of Arts & Sciences faculty from the humanities, social sciences, and natural sciences took up artificial intelligence in their own work. They built course tools, analyzed research data, made simulations, and applied agents to questions in their fields, and they learned from one another across disciplines. Many began the program with little to no experience using AI tools.
-In three hybrid December sessions, program participants are sharing the projects they have tackled during the workshops and what they have learned about the benefits and limitations of using AI for their research and other academic work.
-Participants are presenting in person, and attendees who can join the live sessions are encouraged to do so. Please attend the event virtually by 
-using the Zoom link <https://zoom.us/j/99664475512>
-.
-Speakers for Session #1:
-Kristin Cook-Gailloud <https://krieger.jhu.edu/modern-languages-literatures/directory/kristin-anna-cook-gailloud/>
-, associate teaching professor, Modern Languages and Literatures: "From Theoretical Grammatical Knowledge to Spontaneous Language Production: Bridging the Gap through AI"
-Jason Trageser <https://krieger.jhu.edu/neuroscience/directory/jason-trageser/>
-, associate teaching professor, Neuroscience: "Interactive Simulations for Neuro-Economics and Neuroscience Labs"
-Sunita Thyagarajan <https://chemistry.jhu.edu/directory/sunita-thyagarajan/>
-, associate teaching professor, Chemistry: "A Group Theory Learning Module for Chemistry Students"
-Upcoming sessions:
-Session #2: Dec. 11, 2:30-4 p.m.
-Session #3: Dec. 18, 2:30-4 p.m.
-A similar program will run this spring for KSAS faculty—details coming soon. Information and updates about this and other AI-related programs and resources can be found on the 
-KSAS Faculty Affairs website <https://sites.krieger.jhu.edu/faculty-affairs/other-resources/ai-and-faculty/>
-.
-Questions? Please email them to 
-KSASFacultyAffairs@jhu.edu
- (with "AI for Research Program" as the subject).
-
-### Opening Reception | Past, Future, Present: Celebrating the Arts of Johns Hopkins
-Link: https://hub.jhu.edu/events/2026/12/04/past-future-present-celebrating-the-arts-of-johns-hopkins/
-Published: 
-When: December 4th 6:00pm - 9:00pm
-Where: Bloomberg Student Center, Homewood Campus
-To celebrate 150 years of Johns Hopkins University, 
-Program in Visual Arts <https://krieger.jhu.edu/visualarts/>
- faculty members 
-Tae Hwang <https://krieger.jhu.edu/visualarts/directory/tae-hwang/>
- and 
-Sasha Baskin <https://krieger.jhu.edu/visualarts/directory/sasha-baskin/>
- curated the upcoming exhibition, "Past, Future, Present: Celebrating the Arts of Johns Hopkins." As recipients of the Artistic Lens Award through the 
-Johns Hopkins 150 Sesquicentennial Awards Program <https://150.jhu.edu/join-the-celebration/awards-program/>
-, Hwang and Baskin received up to $15,000 to support this exceptional project that reflects the university's legacy of discovery while looking boldly toward the future.
-Co-sponsored by the 
-2026–27 Johns Hopkins Common Question, "What Is Art?," <https://studentaffairs.jhu.edu/common-question/>
- the exhibition will showcase visual art, written works, music, and performance created by past alumni and current Johns Hopkins students. Hosted at Baltimore's 
-Creative Alliance <https://creativealliance.org/home-2/>
-, the exhibition will remain on view Dec. 4, 2026, to Jan. 29, 2026.
-The opening reception will feature live music and award recognition. Shuttle transportation will be available for Johns Hopkins students, faculty, and staff from the Homewood campus to Creative Alliance (3134 Eastern Ave., Baltimore, MD 21224), with return service to campus following the event.
-Schedule
-6 p.m. | 1st Pickup
-Pick up at the Bloomberg Student Center (Homewood campus)
-Transport attendees to Creative Alliance
-7 p.m. | 2nd Pickup
-Return to Bloomberg Student Center to pick up second group of attendees
-Transport attendees to Creative Alliance
-8:45 p.m. | Return Trip
-Pick up remaining attendees at Creative Alliance
-Transport attendees to Bloomberg Student Center
-
-### Hopkins Medical Orchestra Winter Concert: Symphonic Sounds
-Link: https://hub.jhu.edu/events/2026/12/04/hopkins-medical-orchestra-winter-concert-symphonic-sounds/
-Published: 
-When: December 4th 7:00pm - 9:00pm
-Where: Turner Auditorium, East Baltimore Campus
-Hopkins Medical Orchestra <https://jhu.campusgroups.com/hmo/home/>
- (HMO) invites you to its 2026 Winter Concert featuring works by Edvard Grieg, Samuel Coleridge-Taylor, Amy Beach, and Leroy Anderson. The HMO includes medical students, graduate students, faculty, staff, and community members from across the East Baltimore campus and beyond.
-Doors will open at 6:45 p.m., and the concert begins at 7 p.m.
-Come support your fellow classmates, colleagues, friends, and family.
-
-### Piano Duo
-Link: https://hub.jhu.edu/events/2026/12/04/peabody-fall-2026-piano-duo/
-Published: 
-When: December 4th 7:30pm - 9:30pm
-Where: Hilda and Douglas Goodwin Recital Hall, Peabody Institute
-
-### JHU Theatre Fall Mainstage: 'The Cripple of Inishmaan'
-Link: https://hub.jhu.edu/events/2026/12/04/jhu-theatre-fall-mainstage-the-cripple-of-inishmaan/
-Published: 
-When: December 4th 8:00pm - 10:00pm
-Where: Merrick Barn, Homewood Campus
-JHU Theatre presents 
-The Cripple of Inishmaan
-, by Martin McDonagh. Directed by Sashe Satta.
-It's 1934 on the Isle of Inishmaan off the coast of Ireland—a place where a widow's cat disappearing is big news. When an American film director arrives looking for locals to take to Hollywood everything is turned upside down. Billy Craven, disabled, unlucky, and unloved, is desperate to get off the island. Lies are told, secrets revealed, hearts (and some heads) broken—but does anything really change? Ask the cows. A dark comedy by the author of the play 
-The Pillowman
- and the film 
-In Bruges
-.
-Showtimes:
-Thursday, Dec. 3, 8 p.m.
-Friday, Dec. 4, 8 p.m.
-Saturday, Dec. 5, 2 p.m.
-Saturday, Dec. 5, 8 p.m.
-Sunday, Dec. 6, 7 p.m.
-
-### An Enchanted Evergreen
-Link: https://hub.jhu.edu/events/2026/12/05/an-enchanted-evergreen/
-Published: 
-When: December 5th 11:00am - 2:00pm
-Where: Evergreen Museum & Library, Homewood Campus
-The 
-Evergreen Museum & Library <https://museums.jhu.edu/evergreen-museum-library/>
-'s annual holiday program returns for another year!
-Come explore the first floor of the museum in all its festive glory. The Clear Harmonies Carolers will bring a seasonal feel to the afternoon as you wander through the rooms. Children can take part in a scavenger hunt for the Evergreen Elf and pick up their prize before heading over to the North Wing.
-In the North Wing, visitors can check off some holiday shopping, make a craft inspired by the 
-Japanese prints exhibition <https://museums.jhu.edu/exhibitions/current/with-profit-and-pleasure-the-legacy-of-japanese-prints/>
- (while supplies last), and enjoy festive treats.
-
-### JHU Theatre Fall Mainstage: 'The Cripple of Inishmaan'
-Link: https://hub.jhu.edu/events/2026/12/05/jhu-theatre-fall-mainstage-the-cripple-of-inishmaan/
-Published: 
-When: December 5th 2:00pm - 4:00pm
-Where: Merrick Barn, Homewood Campus
-JHU Theatre presents 
-The Cripple of Inishmaan
-, by Martin McDonagh. Directed by Sashe Satta.
-It's 1934 on the Isle of Inishmaan off the coast of Ireland—a place where a widow's cat disappearing is big news. When an American film director arrives looking for locals to take to Hollywood everything is turned upside down. Billy Craven, disabled, unlucky, and unloved, is desperate to get off the island. Lies are told, secrets revealed, hearts (and some heads) broken—but does anything really change? Ask the cows. A dark comedy by the author of the play 
-The Pillowman
- and the film 
-In Bruges
-.
-Showtimes:
-Thursday, Dec. 3, 8 p.m.
-Friday, Dec. 4, 8 p.m.
-Saturday, Dec. 5, 2 p.m.
-Saturday, Dec. 5, 8 p.m.
-Sunday, Dec. 6, 7 p.m.
-
-### Brass Ensemble
-Link: https://hub.jhu.edu/events/2026/12/05/peabody-fall-2026-brass-ensemble/
-Published: 
-When: December 5th 5:00pm - 7:00pm
-Where: Leith Symington Griswold Hall, Peabody Institute
+Presented in collaboration with Johns Hopkins University and the Hirshhorn Museum and Sculpture Garden, the inaugural Authors & Insights: Arts Edition features legendary artist and Grammy Award-winning musician Laurie Anderson, who will be in conversation with Sam Pluta, chair of the Music, Technology, and Media Department at the Peabody Institute of The Johns Hopkins University.
+Their conversation will center on Anderson's new memoir, 
+Laurie Anderson: The Weather and Other Stories
+, a sweeping, image-rich reflection on five decades of her multimedia work, from performance and music to experimental tech.
+Authors & Insights <https://washingtondc.jhu.edu/events/series-forums/authors-insights/>
+ is a series of in-depth conversations with compelling authors and thinkers exploring some of the most important issues of today.

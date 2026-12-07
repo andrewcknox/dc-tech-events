@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T10:58:37-05:00",
- "today": "2026-12-06",
- "window_start": "2026-12-06",
+ "generated_at": "2026-12-07T08:25:42-05:00",
+ "today": "2026-12-07",
+ "window_start": "2026-12-07",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -14,36 +14,20 @@
    "failures": 10
   },
   {
+   "name": "Berkeley Law BCLT",
+   "failures": 3
+  },
+  {
    "name": "Berkeley Risk & Security Lab",
    "failures": 10
   },
   {
-   "name": "Hopkins Bloomberg Center",
-   "failures": 3
-  },
-  {
    "name": "Internet Archive",
-   "failures": 4
-  },
-  {
-   "name": "JHU Data Science and AI Institute",
-   "failures": 3
-  },
-  {
-   "name": "JHU Hub Events (SAIS)",
-   "failures": 3
-  },
-  {
-   "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 3
+   "failures": 5
   },
   {
    "name": "National Academies",
    "failures": 10
-  },
-  {
-   "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 3
   }
  ],
  "events": [
@@ -8234,6 +8218,33 @@
    "where": "Atlantic Council, 1400 L St NW, Washington, DC"
   },
   {
+   "id": 877,
+   "title": "ATIHx DC: Last Responsible Tech Happy Hour of 2026",
+   "start": "2026-12-07T18:00:00-05:00",
+   "end": "2026-12-07T20:00:00-05:00",
+   "host": "All Tech Is Human (ATIHx DC Chapter)",
+   "source": "daily page scan",
+   "location": "Teaism Penn Quarter, 400 8th St NW, Washington, DC 20004",
+   "virtual": false,
+   "url": "https://luma.com/q5upy20z",
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "public"
+   ],
+   "fit": 3,
+   "why": "Low-key networking with DC tech-policy and trust-and-safety people, a short Metro ride from SAIS.",
+   "description": "Informal gathering of DC's responsible-tech community on public interest tech, responsible AI, tech policy, trust & safety, and cyber & democracy.",
+   "speakers": [],
+   "lat": 38.8951,
+   "lon": -77.0232,
+   "in_dc": true,
+   "time": "6:00 PM–8:00 PM",
+   "where": "Teaism Penn Quarter, 400 8th St NW, Washington, DC 20004"
+  },
+  {
    "id": 544,
    "title": "Architects of the New Economy",
    "start": "2026-12-08T00:00:00-05:00",
@@ -8433,6 +8444,34 @@
    "in_dc": true,
    "time": "11:00 AM–12:00 PM",
    "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
+  },
+  {
+   "id": 874,
+   "title": "NASA AND ITALY UPDATE MOON BASE PLANS, Dec 8, 2026, DC",
+   "start": "2026-12-08T11:00:00-05:00",
+   "end": "2026-12-08T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": false,
+   "url": "https://spacepolicyonline.com/events/nasa-and-italy-update-moon-base-plans-dec-8-2026-dc/",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "NASA Administrator and Italy's ambassador on Artemis Moon Base plans at the Embassy of Italy in DC; space diplomacy.",
+   "description": "NASA Administrator Jared Isaacman and Ambassador of Italy to the United States Marco Peronaci and other officials will provide an update on Moon Base plans as part of Italian Space Day on December 8, 2026 at the Embassy of Italy",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "11:00 AM–11:00 PM",
+   "where": "location TBD"
   },
   {
    "id": 767,
@@ -9930,6 +9969,35 @@
    "in_dc": true,
    "time": "9:00 AM–5:00 PM PT",
    "where": "San Francisco, CA"
+  },
+  {
+   "id": 880,
+   "title": "AI Initiative Speaker Series - Lawyers and Machines: Trust at the Frontier with Jon Palmer, Microsoft",
+   "start": "2027-01-14T12:45:00-08:00",
+   "end": "2027-01-14T14:00:00-08:00",
+   "host": "Stanford Law School AI Initiative",
+   "source": "daily page scan",
+   "location": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA",
+   "virtual": false,
+   "url": "https://law.stanford.edu/events/",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 3,
+   "why": "A senior Microsoft lawyer on legal trust and frontier AI, useful for Bay Area AI-governance followers.",
+   "description": "Microsoft's Jon Palmer on trust, law and frontier AI in Stanford Law's AI Initiative speaker series.",
+   "speakers": [
+    "Jon Palmer"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "12:45 PM–2:00 PM PT",
+   "where": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA"
   },
   {
    "id": 491,

@@ -1,0 +1,68 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 874,
+   "title": "NASA AND ITALY UPDATE MOON BASE PLANS, Dec 8, 2026, DC",
+   "start": "2026-12-08T11:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "NASA Administrator Jared Isaacman and Ambassador of Italy to the United States Marco Peronaci and other officials will provide an update on Moon Base plans as part of Italian Space Day on December 8, 2026 at the Embassy of Italy",
+   "url": "https://spacepolicyonline.com/events/nasa-and-italy-update-moon-base-plans-dec-8-2026-dc/",
+   "fit": 3,
+   "topics": [
+    "space"
+   ],
+   "why": "NASA Administrator and Italy's ambassador on Artemis Moon Base plans at the Embassy of Italy in DC; space diplomacy."
+  },
+  {
+   "id": 875,
+   "title": "ESA/JAXA UPDATE ON BEPICOLOMBO AFTER MPO/MIO SEPARATION, Dec 10, 2026, Darmstadt, Germany, 4:00 am EST/10:00 am CET",
+   "start": "2026-12-10T04:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "ESA and JAXA will hold a press conference on December 10, 2026 at 10:00 am Central European Time (CET, which is 4:00 am EST) to discuss the separation of ESA’s MPO and JAXA’s Mio spacecraft that comprise the BepiColombo mission",
+   "url": "https://spacepolicyonline.com/events/esa-update-on-bepicolombo-after-mpo-mio-separation-dec-10-2026-darmstadt-germany-400-am-est-1000-am-cet/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Overseas science press conference with no policy angle."
+  },
+  {
+   "id": 876,
+   "title": "Planetary Technosignatures--Identifying non-Terrestrial Technology in The Solar System - Members +3",
+   "start": "2026-12-11T21:00:00-05:00",
+   "location": "Frontier Tower @ 15th Floor Annex - Other Minds 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/planetary-technosignatures-identifying-n Address: Frontier Tower @ 15th Floor Annex - Other Minds 995 Market Street, San Francisco Hosted by Caleb Strom & Skylar Smith",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Speculative science talk at an SF hacker space, not tech policy."
+  }
+ ]
+}

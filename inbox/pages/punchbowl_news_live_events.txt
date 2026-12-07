@@ -1,6 +1,6 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-06T10:52:45.222880-05:00
+# fetched 2026-12-07T08:16:30.863883-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
@@ -79,6 +79,6 @@ Go to Pop-Up Conversation with Dr. Mehmet Oz <https://events.punchbowl.news/Pop-
 Presented by CTIA
 Pop-Up Conversation with Dr. Mehmet Oz
 Presented by CTIA
- Presented by One Voice Against Cancer 
-Whether you knew one of the 660,000 people lost or are one of the 2.1 million diagnosed this year, cancer affects us all. But by supporting funding that helps find cancer cures, you can be the difference for the millions impacted by the disease. Congress: 
-Invest in cancer research. <https://www.ovaconline.org/?utm_source=acs_can&utm_medium=punchbowl&utm_campaign=brandcampaign_site_takeover_2026&utm_content=ovac>
+ Presented by Crypto Watchdog 
+As the crypto industry tries to embed itself into the American financial system, concerns around protection and security are becoming increasingly important policy issues that will impact everyday Americans. Crypto Watchdog exists to hold the industry accountable. Understand the risks and get the facts at 
+thecryptowatchdog.com. <https://thecryptowatchdog.com/survey-findings/>
