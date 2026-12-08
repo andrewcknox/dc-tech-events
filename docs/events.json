@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T09:07:26-05:00",
- "today": "2026-12-07",
- "window_start": "2026-12-07",
+ "generated_at": "2026-12-08T10:22:30-05:00",
+ "today": "2026-12-08",
+ "window_start": "2026-12-08",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -15,7 +15,7 @@
   },
   {
    "name": "Berkeley Law BCLT",
-   "failures": 3
+   "failures": 4
   },
   {
    "name": "Berkeley Risk & Security Lab",
@@ -23,7 +23,7 @@
   },
   {
    "name": "Internet Archive",
-   "failures": 5
+   "failures": 6
   },
   {
    "name": "National Academies",
@@ -31,65 +31,6 @@
   }
  ],
  "events": [
-  {
-   "id": 62,
-   "title": "Data Governance for AI and Healthcare: From Washington to Beijing",
-   "start": "2026-09-08T09:00:00-04:00",
-   "end": null,
-   "host": "Atlantic Council",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Atlantic Council, 1030 15th St NW",
-   "virtual": true,
-   "url": "https://www.atlanticcouncil.org/event/data-governance-for-ai-and-healthcare-from-washington-to-beijing/",
-   "topics": [
-    "AI",
-    "data/privacy",
-    "China",
-    "biotech"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "Comparative US-China data governance with a health-AI lens.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.903,
-   "lon": -77.0345,
-   "in_dc": true,
-   "time": "9:00 AM",
-   "where": "Atlantic Council, 1030 15th St NW (+ virtual)"
-  },
-  {
-   "id": 55,
-   "title": "The Sovereign Compute & Security Forum",
-   "start": "2026-09-08T16:00:00-04:00",
-   "end": "2026-09-08T18:00:00-04:00",
-   "host": "Deep Tech Week",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Washington, DC (Deep Tech Week venue)",
-   "virtual": false,
-   "url": "https://www.deep-tech-week.com/washington-2026/events/the-sovereign-compute-security-forum",
-   "topics": [
-    "AI",
-    "semiconductors",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 4,
-   "why": "Sovereign compute and security forum during Deep Tech Week DC.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "4:00 PM–6:00 PM",
-   "where": "Washington, DC (Deep Tech Week venue)"
-  },
   {
    "id": 65,
    "title": "The Future of U.S. Foreign Investment in Clean Energy",
@@ -8357,6 +8298,33 @@
    "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
   },
   {
+   "id": 895,
+   "title": "The Next Frontier of AI Risks: AI Agents, Loss of Control, and Recursive Self-Improvement",
+   "start": "2026-12-08T09:00:00-05:00",
+   "end": "2026-12-08T10:30:00-05:00",
+   "host": "IAPS",
+   "source": "Caleb Knapp substack",
+   "location": "CTA Innovation House, 21 D St SE, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/b5rhd7tx",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "description": "",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "9:00 AM–10:30 AM",
+   "where": "CTA Innovation House, 21 D St SE, Washington, DC"
+  },
+  {
    "id": 561,
    "title": "Reimagining global economic governance: Challenges and opportunities in a shifting geopolitical and technological landscape",
    "start": "2026-12-08T10:00:00-05:00",
@@ -8370,7 +8338,8 @@
     "tech-geopolitics"
    ],
    "tags": [
-    "think-tank"
+    "think-tank",
+    "substack"
    ],
    "fit": 3,
    "why": "How technology shifts reshape multilateral economic institutions.",
@@ -8592,7 +8561,7 @@
    "end": "2026-12-08T15:00:00-05:00",
    "host": "Brookings",
    "source": "daily page scan",
-   "location": null,
+   "location": "Online",
    "virtual": true,
    "url": "https://www.brookings.edu/events/how-can-we-protect-consumers-from-ai-enabled-fraud-scams-and-other-abuses/",
    "topics": [
@@ -8600,7 +8569,8 @@
     "trust-and-safety"
    ],
    "tags": [
-    "think-tank"
+    "think-tank",
+    "substack"
    ],
    "fit": 4,
    "why": "AI governance and consumer-protection policy, directly on ETI's AI policy track.",
@@ -8610,7 +8580,7 @@
    "lon": null,
    "in_dc": false,
    "time": "2:00 PM–3:00 PM",
-   "where": "Virtual"
+   "where": "Online (+ virtual)"
   },
   {
    "id": 393,
@@ -8694,6 +8664,34 @@
    "where": "STATION DC, 1323 4th St NE Ste 200, Washington, DC 20002, USA"
   },
   {
+   "id": 894,
+   "title": "Reindustrialization & AI: Who Builds, Pays, and Benefits?",
+   "start": "2026-12-08T17:30:00-05:00",
+   "end": "2026-12-08T20:30:00-05:00",
+   "host": "FORUM",
+   "source": "Caleb Knapp substack",
+   "location": "Conservative Partnership Institute, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/0n1gv6pc",
+   "topics": [
+    "AI",
+    "industrial-policy"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "description": "",
+   "speakers": [],
+   "lat": 38.8874,
+   "lon": -77.0015,
+   "in_dc": true,
+   "time": "5:30 PM–8:30 PM",
+   "where": "Conservative Partnership Institute, Washington, DC"
+  },
+  {
    "id": 453,
    "title": "Resource Race",
    "start": "2026-12-09T00:00:00-05:00",
@@ -8765,7 +8763,8 @@
     "cyber"
    ],
    "tags": [
-    "think-tank"
+    "think-tank",
+    "substack"
    ],
    "fit": 5,
    "why": "The FCC chair on telecom national security, moderated by the author of Chip War, a short walk from SAIS.",
@@ -8974,7 +8973,8 @@
     "China"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 4,
    "why": "Hill hearing squarely on AI/robotics competition, open to the public.",
@@ -8985,6 +8985,87 @@
    "in_dc": true,
    "time": "2:00 PM",
    "where": "2200 Rayburn House Office Building, Washington, DC"
+  },
+  {
+   "id": 898,
+   "title": "Exit Interview: An Evening with Congressman Darrell Issa",
+   "start": "2026-12-09T17:00:00-05:00",
+   "end": "2026-12-09T19:00:00-05:00",
+   "host": "CTA GLA",
+   "source": "Caleb Knapp substack",
+   "location": "CTA Innovation House, 21 D St SE, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/nasetg79",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "description": "",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "5:00 PM–7:00 PM",
+   "where": "CTA Innovation House, 21 D St SE, Washington, DC"
+  },
+  {
+   "id": 896,
+   "title": "AIPN Holiday Reception",
+   "start": "2026-12-09T18:00:00-05:00",
+   "end": "2026-12-09T21:00:00-05:00",
+   "host": "The AI Policy Network",
+   "source": "Caleb Knapp substack",
+   "location": "Waldorf Astoria, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/zv9yom8y",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "description": "",
+   "speakers": [],
+   "lat": 38.8941177,
+   "lon": -77.0275626,
+   "in_dc": true,
+   "time": "6:00 PM–9:00 PM",
+   "where": "Waldorf Astoria, Washington, DC"
+  },
+  {
+   "id": 897,
+   "title": "Fathom x PACT AI Holiday Party",
+   "start": "2026-12-09T18:00:00-05:00",
+   "end": "2026-12-09T21:00:00-05:00",
+   "host": "Fathom",
+   "source": "Caleb Knapp substack",
+   "location": "Dirty Habit, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/q3urrig2",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "description": "",
+   "speakers": [],
+   "lat": 38.8969962,
+   "lon": -77.0224996,
+   "in_dc": true,
+   "time": "6:00 PM–9:00 PM",
+   "where": "Dirty Habit, Washington, DC"
   },
   {
    "id": 768,
@@ -9184,7 +9265,7 @@
    "id": 853,
    "title": "Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident",
    "start": "2026-12-10T10:00:00-05:00",
-   "end": null,
+   "end": "2026-12-10T13:00:00-05:00",
    "host": "House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection",
    "source": "daily page scan",
    "location": "310 Cannon House Office Building, Washington, DC",
@@ -9196,7 +9277,8 @@
     "quantum"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 5,
    "why": "Frontier-AI cyber risk and incident response, a core ETI topic.",
@@ -9205,7 +9287,7 @@
    "lat": 38.8899,
    "lon": -77.0091,
    "in_dc": true,
-   "time": "10:00 AM",
+   "time": "10:00 AM–1:00 PM",
    "where": "310 Cannon House Office Building, Washington, DC"
   },
   {
@@ -9222,7 +9304,8 @@
     "AI"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 5,
    "why": "Hill hearing on federal AI policy direction.",
@@ -9377,6 +9460,33 @@
    "where": "Virtual"
   },
   {
+   "id": 899,
+   "title": "FAS AI Happy Hour",
+   "start": "2026-12-10T18:00:00-05:00",
+   "end": "2026-12-10T21:00:00-05:00",
+   "host": "Federation of American Scientists",
+   "source": "Caleb Knapp substack",
+   "location": "Wild Days Rooftop at the Eaton Hotel, 1201 K St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/nrt2faq0",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "description": "",
+   "speakers": [],
+   "lat": 38.9025,
+   "lon": -77.0285,
+   "in_dc": true,
+   "time": "6:00 PM–9:00 PM",
+   "where": "Wild Days Rooftop at the Eaton Hotel, 1201 K St NW, Washington, DC"
+  },
+  {
    "id": 637,
    "title": "2026 Transatlantic Forum on GeoEconomics",
    "start": "2026-12-11T08:00:00-05:00",
@@ -9429,6 +9539,39 @@
    "in_dc": true,
    "time": "9:30 AM",
    "where": "342 Dirksen Senate Office Building, Washington, DC"
+  },
+  {
+   "id": 891,
+   "title": "Space and Strategic Competition in the Indo-Pacific",
+   "start": "2026-12-11T14:00:00-05:00",
+   "end": "2026-12-11T15:00:00-05:00",
+   "host": "Hudson Institute",
+   "source": "daily page scan",
+   "location": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.hudson.org/events/space-strategic-competition-indo-pacific",
+   "topics": [
+    "space",
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "In-person panel on US-China space competition and allied space industry, a short walk from SAIS.",
+   "description": "Discussion of emerging developments in the Indo-Pacific space industry, opportunities for US partnerships, and what strategic competition means for the future of space.",
+   "speakers": [
+    "Matthew Fulco",
+    "Richard Fisher",
+    "Clayton Swope",
+    "Riley Walters"
+   ],
+   "lat": 38.896,
+   "lon": -77.0286,
+   "in_dc": true,
+   "time": "2:00 PM–3:00 PM",
+   "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
   },
   {
    "id": 721,
@@ -9711,6 +9854,33 @@
    "where": "AAAS, 1200 New York Ave NW, Washington, DC"
   },
   {
+   "id": 892,
+   "title": "House Select Committee on the CCP hearing (title TBA)",
+   "start": "2026-12-16T10:00:00-05:00",
+   "end": "2026-12-16T12:00:00-05:00",
+   "host": "House Select Committee on the Strategic Competition Between the United States and the CCP",
+   "source": "daily page scan",
+   "location": "HVC 210, U.S. Capitol, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119640",
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 4,
+   "why": "China Select Committee hearings usually cover tech competition, export controls or supply chains, and are open to the public on the Hill.",
+   "description": "Full-committee hearing of the House China Select Committee; title and witnesses not yet published (docs.house.gov EventID 119640).",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "10:00 AM–12:00 PM",
+   "where": "HVC 210, U.S. Capitol, Washington, DC"
+  },
+  {
    "id": 750,
    "title": "Read & Discuss: Short Timelines",
    "start": "2026-12-16T18:30:00-08:00",
@@ -9738,6 +9908,35 @@
    "in_dc": true,
    "time": "6:30 PM–8:30 PM PT",
    "where": "Mox, 1680 Mission St, San Francisco, CA 94103, USA"
+  },
+  {
+   "id": 893,
+   "title": "Senate Banking Committee hearing with Commerce Secretary Howard Lutnick (Nvidia chip exports, Megaspeed blacklist)",
+   "start": "2026-12-17T00:00:00-05:00",
+   "end": null,
+   "host": "Senate Banking Committee",
+   "source": "Caleb Knapp substack",
+   "location": "Senate Banking Committee, Washington, DC",
+   "virtual": false,
+   "url": "https://axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
+   "topics": [
+    "semiconductors",
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "hill",
+    "substack"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "description": "Lutnick agreed to testify under oath on Dec. 17 on the Megaspeed blacklist delay and Nvidia chip exports (mentioned under 'Looking Ahead').",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "time TBD",
+   "where": "Senate Banking Committee, Washington, DC"
   },
   {
    "id": 764,

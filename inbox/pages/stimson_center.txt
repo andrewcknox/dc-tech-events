@@ -1,6 +1,6 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-08T10:10:56.351959-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
@@ -12,6 +12,11 @@ The Stimson Center and The Saratoga Foundation are pleased to host Lieutenant Ge
  December 9, 2026 
  3:00 PM (US Eastern) 
  Online or In-Person 
+Upcoming Event
+South Asia and China: The View from Pakistan <https://www.stimson.org/event/south-asia-and-china-the-view-from-pakistan/>
+ December 16, 2026 
+ 9:30 AM (US Eastern) 
+ Online Only 
 Upcoming Event
 Latin America and the “Godzilla” El Niño: Managing Agriculture, Energy, and Migration Risks <https://www.stimson.org/event/latin-america-and-the-godzilla-el-nino-managing-agriculture-energy-and-migration-risks/>
  December 18, 2026 

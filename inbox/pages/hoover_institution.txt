@@ -1,6 +1,6 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-08T10:10:56.351959-05:00
 # tags: think-tank
 
 Events
@@ -93,12 +93,6 @@ Wednesday, June 17, 2026
 Choosing Freedom: Lives That Defied Tyranny 
 Uncover personal stories of courage in the pursuit of freedom in a new exhibition from the Hoover Institution Library & Archives 
 Lou Henry Hoover Gallery, Hoover Tower
-Coffee, Donuts, & Doughboys At Hoover Tower <https://www.hoover.org/events/coffee-donuts-doughboys-hoover-tower>
-Monday, December 7, 2026 
-8:30 AM 
-Coffee, Donuts, & Doughboys At Hoover Tower 
-Celebrate the American Library Association’s 150th anniversary at Hoover Tower, where historic photos of librarians delivering books to WWI soldiers… 
-Hoover Tower, Stanford, California
 Strengthening American Institutions For The Next 250 Years <https://www.hoover.org/events/strengthening-american-institutions-next-250-years>
 Tuesday, December 8, 2026 
 4:30 PM PT

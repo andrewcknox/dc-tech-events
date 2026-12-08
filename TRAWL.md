@@ -30,10 +30,10 @@ on Mondays, covering the next 14 days.
 
 ## Tier 1 — scripted (`uv run dte fetch`)
 
-Everything enabled in `sources.yaml` (106 enabled sources; Atlantic Council is read as pages 1-5 because each page shows only about a day of events: about 75 for DC/Baltimore and 24 for the Bay Area,
+Everything enabled in `sources.yaml` (112 enabled sources; Atlantic Council is read as pages 1-5 because each page shows only about a day of events: about 75 for DC/Baltimore and 24 for the Bay Area,
 which are listed below. The 2026-11-07 additions include SpacePolicyOnline's ICS, Global Taiwan Institute,
 AAAS, JHU APL, UMD GPI/CISSM, Scoop News Group, MeriTalk, Punchbowl, INSA, US Chamber, CTA, and in
-Baltimore SNF Agora, JHU IAA, GBC and Baltimore Tech Meetup. Also included are Luma iCal feeds for Fathom, IFP, Center for Technology & Statecraft, Squadra Ventures and ACE Health/Millennium Project). Covers: JHU/SAIS, the core think tanks (CSIS, CNAS,
+Baltimore SNF Agora, JHU IAA, GBC and Baltimore Tech Meetup. Also included are Luma iCal feeds for Fathom, FORUM, CTA GLA, FAS, IFP, Center for Technology & Statecraft, Squadra Ventures and ACE Health/Millennium Project). Covers: JHU/SAIS, the core think tanks (CSIS, CNAS,
 Brookings, CSET, ITIF, Hudson, Carnegie, Atlantic Council, Wilson, Stimson, R Street, SCSP, IST, CDI, FAS,
 AEI, FAI, New America, CAP, Hoover, Niskanen, GMF, CFR, Aspen Digital, Third Way, BPC, ASP, KEI,
 SPF USA), EPIC, FPF, Alliance for Secure AI, National Academies, House Science, USCC, NIST, JHU DSAI,
@@ -63,6 +63,7 @@ scripts get past their blocking.
 | CEPA | https://cepa.org/events/ | transatlantic tech/cyber; page needs a human check |
 | House committees | https://docs.house.gov/Committee/Calendar/ByWeek.aspx (all House hearings this week) | E&C, Science, Homeland, Foreign Affairs, Armed Services |
 | Senate Commerce markups | https://www.commerce.senate.gov/meetings (executive sessions list every bill on the agenda; congress.gov names only one. Use this page's meeting URL and full agenda as the event's url/title so backups match it) | chips, biosecurity, telecom-security bills |
+| Senate Banking | https://www.banking.senate.gov/hearings (also tier 1 since 2026-12-08; chip-export oversight, e.g. Lutnick on Nvidia exports) | export controls, Commerce Dept. oversight |
 | Senate committees | https://www.congress.gov/committee-schedule (the week view lists committees only; hearing titles are on the daily view, `/committee-schedule/daily/YYYY/MM/DD`, which also covers House hearings; filter Commerce, Judiciary, HSGAC, Banking, Foreign Relations, Armed Services) | hearings on AI, chips, export controls |
 | House China Select Committee | https://chinaselectcommittee.house.gov/committee-activity/hearings/all (old `/hearings` 404 on 2026-11-10; titles appear here and on congress.gov a few days ahead) | China tech hearings |
 | FTC / FCC open meetings | https://www.ftc.gov/news-events/events · https://www.fcc.gov/news-events/events | AI enforcement, spectrum, broadband |
@@ -98,7 +99,8 @@ DC's AI/defense-tech community runs almost entirely on Luma. In Chrome, check:
 - Luma iCal feeds already in tier 1: Fathom (cal-WpSrRMVxhflSAm6), Institute for Progress
   (cal-WzpdUQqj4iM0Yl6), Center for Technology & Statecraft (cal-cvLhoiSidIrXJIi), Squadra Ventures
   (cal-faJsEcJ06uVdslO; co-hosts ETI's Boundary Breakers), ACE Health Foundation & Millennium Project
-  (cal-oFEiXyJHfoilbmL). Feed URL pattern: `https://api.lu.ma/ics/get?entity=calendar&id=<cal-id>`; the
+  (cal-oFEiXyJHfoilbmL), FORUM (cal-Tn6cyJNXCthwmT1), CTA GLA Events (cal-OxRqSca9MWAMMLA) and FAS
+  (cal-Up6yh1DKuIWHRIm), the last three added 2026-12-08. Feed URL pattern: `https://api.lu.ma/ics/get?entity=calendar&id=<cal-id>`; the
   cal id is in the event page HTML (`"calendar":{"api_id":...`).
 - Hosts that post from a *personal* Luma calendar (no org feed to subscribe to), so check them by
   searching Luma for the host name: IAPS, DCMC (AI Governance Happy Hour), Inclusive Abundance,
@@ -106,12 +108,17 @@ DC's AI/defense-tech community runs almost entirely on Luma. In Chrome, check:
   congressional briefings at the Capitol Visitor Center; its Nov 19, 2026 briefing sat on a personal
   Luma calendar, cal-GKJBBJ0Kl7BgBTN, whose iCal feed is empty to scripts). Also **The AI Policy Network (AIPN)**, whose
   briefings (e.g. the Nov 30, 2026 Apollo Research "Embedded Evaluators" briefing) sit on a personal
-  calendar, cal-uwW2yUWqkVHinsQ, with an empty iCal feed: check https://luma.com/user/usr-kfTk3rfe0s03TU8. Also search Luma for
+  calendar, cal-uwW2yUWqkVHinsQ, with an empty iCal feed: check https://luma.com/user/usr-kfTk3rfe0s03TU8 and its org calendar https://luma.com/aipn-events (cal-UYIyXCJHIGJXjiw, iCal also empty). Also search Luma for
   "congressional briefing" + AI: Hill briefings by small AI-security firms are posted only there.
 - Hosts that announce events only as Zoom webinars, with no events page: **Americans for Responsible
   Innovation (ARI)**. Checked 2026-11-08: `ari.us/events` is a 404 and `ari.us/feed/` only carries
   press statements. Each tier-3 run, search the web and Luma for "Americans for Responsible Innovation"
   plus webinar/event, and check ari.us news posts for "register" links (they use zoom.us/webinar).
+- **Unlisted Luma events.** Many DC holiday parties and briefings are posted as *unlisted* Luma events
+  (page JSON `"visibility":"private"`): they never appear in a calendar's iCal feed, on its calendar page or on
+  luma.com/dc, only via links shared in newsletters and social posts. In the week of Dec 7, 2026 this was true
+  of IAPS, AIPN, Fathom x PACT, FORUM, CTA GLA and FAS events that Knapp listed. Resolve such misses as
+  `not-public`, but still subscribe to the host's org calendar so its public events are caught.
 - Tag these events `public`.
 
 ## Bay Area (docs/bay-area.html)

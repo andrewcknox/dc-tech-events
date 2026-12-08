@@ -1,0 +1,52 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "Space and Strategic Competition in the Indo-Pacific",
+   "start": "2026-12-11 14:00",
+   "end": "2026-12-11 15:00",
+   "location": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.hudson.org/events/space-strategic-competition-indo-pacific",
+   "host": "Hudson Institute",
+   "description": "Discussion of emerging developments in the Indo-Pacific space industry, opportunities for US partnerships, and what strategic competition means for the future of space.",
+   "speakers": [
+    "Matthew Fulco",
+    "Richard Fisher",
+    "Clayton Swope",
+    "Riley Walters"
+   ],
+   "topics": [
+    "space",
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 4,
+   "why": "In-person panel on US-China space competition and allied space industry, a short walk from SAIS.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "House Select Committee on the CCP hearing (title TBA)",
+   "start": "2026-12-16 10:00",
+   "end": "2026-12-16 12:00",
+   "location": "HVC 210, U.S. Capitol, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119640",
+   "host": "House Select Committee on the Strategic Competition Between the United States and the CCP",
+   "description": "Full-committee hearing of the House China Select Committee; title and witnesses not yet published (docs.house.gov EventID 119640).",
+   "speakers": [],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 4,
+   "why": "China Select Committee hearings usually cover tech competition, export controls or supply chains, and are open to the public on the Hill.",
+   "tags": [
+    "hill"
+   ]
+  }
+ ]
+}

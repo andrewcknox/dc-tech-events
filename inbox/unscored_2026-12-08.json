@@ -1,0 +1,194 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 889,
+   "title": "Special Seminar: Steven Muskal - AI-Based Drug Development",
+   "start": "2026-12-10T14:00:00-05:00",
+   "location": "120 Latimer Hall",
+   "virtual": false,
+   "host": "Berkeley campus calendar - artificial intelligence search",
+   "source": "Berkeley campus calendar - artificial intelligence search",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Lessons from the Long View: A Forty-Year Conversation with AI by Steven Muskal, Ph.D., CEO of Eidogen-Sertanty Please join us for a special seminar event with Steven Muskal (Berkeley Chemistry Ph.D. '91 with Prof. Sung-Hou Kim), who will discuss the",
+   "url": "https://events.berkeley.edu/chem/event/340533-special-seminar-steven-muskal-ai-based-drug",
+   "fit": 1,
+   "topics": [
+    "biotech",
+    "AI"
+   ],
+   "why": "Technical chemistry seminar on AI drug discovery; no policy angle."
+  },
+  {
+   "id": 883,
+   "title": "Power BI DC Meetup: Data Nerd Festivus - Online",
+   "start": "2026-12-10T17:30:00-05:00",
+   "location": "https://www.meetup.com/power-bi-dc/events/316407314/",
+   "virtual": false,
+   "host": "DC Data & AI Events (Luma)",
+   "source": "DC Data & AI Events (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Find more information on https://luma.com/DC2",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-eCuIBRbS1atJOa6",
+   "fit": 1,
+   "topics": [],
+   "why": "Power BI user meetup; tooling, not policy."
+  },
+  {
+   "id": 890,
+   "title": "Townhall - V2 - MEMBERS ONLY",
+   "start": "2026-12-14T20:00:00-05:00",
+   "location": "Frontier Tower 🧑‍🚀, 995 Market St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/frontier-qlu4 Address: Frontier Tower 🧑‍🚀 San Francisco, CA United States Hosted by Jakob Drzazga",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Members-only building town hall."
+  },
+  {
+   "id": 881,
+   "title": "Where is AI in 2026 and Where is it Going?",
+   "start": "2026-12-21T15:30:00-05:00",
+   "location": "San Francisco Main Public Library, 100 Larkin St, San Francisco, CA 94102, USA",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society",
+    "bay-area"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/1wia0g9l Address: San Francisco Main Public Library Mary Luise Strong Conference Room San Francisco, CA United States Hosted by Pride Jia",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Public talk on the state of AI at SF Main Library; general audience, light on policy."
+  },
+  {
+   "id": 882,
+   "title": "AI Governance Club",
+   "start": "2027-01-14T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-LJZFq4FFfE8EaJr",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/ic5vuko1 Hosted by Mmachukwu Osisioma",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "BlueDot's global online discussion group, not a DC event."
+  },
+  {
+   "id": 888,
+   "title": "Cultural Analytics Series: Tanya Clement",
+   "start": "2027-01-29T15:00:00-05:00",
+   "location": "210 South Hall and online",
+   "virtual": true,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Tanya Clement — The Cultural Analytics Series highlights data-driven analysis of cultural phenomena. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-tanya-clement",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-tanya-clement",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research seminar; not tech policy."
+  },
+  {
+   "id": 887,
+   "title": "Cultural Analytics Series: Juniper Lovato & Laurent Hébert-Dufresne",
+   "start": "2027-02-12T15:00:00-05:00",
+   "location": "210 South Hall and online",
+   "virtual": true,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speakers: Juniper Lovato & Laurent Hébert-Dufresne — The Cultural Analytics Series highlights data-driven analysis of cultural phenomena. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-juniper-lovato-laurent-hebert-dufresne",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-juniper-lovato-laurent-hebert-dufresne",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research seminar; not tech policy."
+  },
+  {
+   "id": 886,
+   "title": "Cultural Analytics Series: Evelyn Kreutzer",
+   "start": "2027-03-12T15:00:00-05:00",
+   "location": "210 South Hall and online",
+   "virtual": true,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Evelyn Kreutzer — The Cultural Analytics Series highlights data-driven analysis of cultural phenomena. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-evelyn-kreutzer",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-evelyn-kreutzer",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research seminar; not tech policy."
+  },
+  {
+   "id": 885,
+   "title": "Cultural Analytics Series: Ben Lee",
+   "start": "2027-04-09T15:00:00-04:00",
+   "location": "210 South Hall and online",
+   "virtual": true,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Ben Lee — The Cultural Analytics Series highlights data-driven analysis of cultural phenomena. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-ben-lee",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-ben-lee",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research seminar; not tech policy."
+  },
+  {
+   "id": 884,
+   "title": "Cultural Analytics Series: Mitali Banerjee",
+   "start": "2027-04-23T15:00:00-04:00",
+   "location": "210 South Hall and online",
+   "virtual": true,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Mitali Banerjee — The Cultural Analytics Series highlights data-driven analysis of cultural phenomena. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-mitali-banerjee",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-mitali-banerjee",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research seminar; not tech policy."
+  }
+ ]
+}

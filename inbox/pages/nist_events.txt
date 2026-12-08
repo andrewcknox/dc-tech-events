@@ -1,12 +1,7 @@
 # NIST events
 # https://www.nist.gov/news-events/events/rss.xml
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-08T10:10:56.351959-05:00
 # tags: government
-
-### NIST OWM Volume Metrology Seminar (Class 2065 December 2026)
-Link: https://www.nist.gov/news-events/events/2026/12/nist-owm-volume-metrology-seminar-class-2065-december-2026
-Published: Mon, 07 Dec 2026 00:00:00 -0500
-This 5-day NIST Office of Weights and Measures (OWM) Volume Metrology seminar enables metrologists to apply fundamental measurement concepts and hands-on laboratory procedures to volume calibrations. A large percentage of time is spent on hands-on
 
 ### Second Semiconductor Traceability and Provenance Workshop
 Link: https://www.nist.gov/news-events/events/2026/12/second-semiconductor-traceability-and-provenance-workshop

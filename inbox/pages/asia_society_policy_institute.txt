@@ -1,22 +1,12 @@
 # Asia Society Policy Institute
 # https://asiasociety.org/policy-institute/events
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-08T10:10:56.351959-05:00
 # tags: think-tank
 
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>
 Events 
 ASPI and other divisions of Asia Society organize public events to engage wider audiences in dialogue about policy matters in Asia and policy solutions developed by staff and experts.  
- Online
-Panel Discussion
-Southeast Asia’s Economic Future: From Resilience to Ascendance <https://asiasociety.org/policy-institute/events/southeast-asias-economic-future-resilience-ascendance>
-Tuesday 8 Dec 2026 
- 8 - 9 a.m.
- New York
- Time
-Calculate your local time » <https://www.thetimezoneconverter.com/>
-Join us for a discussion with JPMorganChase’s Center for Geopolitics on how Southeast Asia can sustain economic growth, navigate shifting global trade dynamics, and respond to intensifying U.S.–China competition.
-Register Now <https://asiasociety.zoom.us/webinar/register/WN_rTKeLP8STAiS1dglwMEy3g>
  Online
 Panel Discussion
 The Art (and the Risk) of the Deal: Prospects for Renewed Diplomacy with North Korea <https://asiasociety.org/policy-institute/events/art-and-risk-deal-prospects-renewed-diplomacy-north-korea>

@@ -1,19 +1,9 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-08T10:10:56.351959-05:00
 # tags: think-tank
 
 Events
-In-Person Event
-December 7, 2026
-The New Great Game in the Arctic <https://www.aei.org/events/the-new-great-game-in-the-arctic/>
-with 
-Heather A. Conley <https://www.aei.org/profile/heather-a-conley/>
-In-Person Event  ·  December 7, 2026
-The New Great Game in the Arctic
-Walk-ins will not be accepted. You must be pre-registered in order to attend. It has been an impactful year for US Arctic policy. The US, Denmark, and Greenland have signed a new defense agreement; new…
-4:00 PM to 5:30 PM ET
-Learn More <https://www.aei.org/events/the-new-great-game-in-the-arctic/>
 In-Person Event
 December 9, 2026
 A Conversation with Chairman Carr: The FCC’s New National Security Mandate <https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/>
@@ -46,6 +36,14 @@ Ronald Reagan Institute Director Roger Zakheim joins AEI’s Mackenzie Eaglen fo
 Learn More <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>
 Events Calendar
 Past Events
+December 7, 2026
+The New Great Game in the Arctic <https://www.aei.org/events/the-new-great-game-in-the-arctic/>
+with 
+Heather A. Conley <https://www.aei.org/profile/heather-a-conley/>
+December 7, 2026
+The New Great Game in the Arctic
+It has been an impactful year for US Arctic policy. The US, Denmark, and Greenland have signed a new defense agreement; new US icebreakers and an American deepwater port are under construction; and NATO has…
+Watch Recording <https://www.aei.org/events/the-new-great-game-in-the-arctic/>
 December 3, 2026
 The Second Annual Laurence H. Silberman Lecture on Constitutional Governance with Judge Jeffrey S. Sutton <https://www.aei.org/events/the-second-annual-laurence-h-silberman-lecture-on-constitutional-governance-with-judge-jeffrey-s-sutton/>
 with 
@@ -116,15 +114,3 @@ November 9, 2026
 Leading Colleges and Universities in a “Back to the States” Era, Part II
 Join AEI’s Gerard Robinson and a panel of experts as they discuss next steps for university leaders amid Department of Education restructuring.
 Watch Recording <https://www.aei.org/events/leading-colleges-and-universities-in-a-back-to-the-states-era-part-ii/>
-November 5, 2026
-Election Watch 2026: Where Are We, and Where Are We Headed? <https://www.aei.org/events/election-watch-2026-where-are-we-and-where-are-we-headed/>
-with 
-John C. Fortier <https://www.aei.org/profile/john-c-fortier/>
- | 
-Chris Stirewalt <https://www.aei.org/profile/chris-stirewalt/>
- | 
-Sean Trende <https://www.aei.org/profile/sean-trende/>
-November 5, 2026
-Election Watch 2026: Where Are We, and Where Are We Headed?
-AEI’s Election Watch team convenes to examine the 2026 midterm election results and look ahead to the 2028 general election landscape.
-Watch Recording <https://www.aei.org/events/election-watch-2026-where-are-we-and-where-are-we-headed/>

@@ -1,6 +1,6 @@
 # Georgetown SFS
 # https://sfs.georgetown.edu/events-news/
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-08T10:10:56.351959-05:00
 # tags: university, georgetown
 
 News & Events
@@ -12,12 +12,37 @@ Browse events <https://events.georgetown.edu/sfs/>
 Latest news
 Discover the latest news stories and updates from the School of Foreign Service.
 View all news <https://sfs.georgetown.edu/news>
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Research <https://sfs.georgetown.edu/category/research/>
+, 
+Students <https://sfs.georgetown.edu/category/students/>
+Annabelle Rogers (SFS’27) takes on astrobiology at NASA
+December 4, 2026
+Annabelle Rogers (SFS’27) studied biosignatures alongside astrobiologists at NASA’s Goddard Space Flight Center through Georgetown’s Space Studies Program.
+Read more <https://sfs.georgetown.edu/news/annabelle-rogers-sfs27-takes-on-astrobiology-at-nasa/>
+Event Highlight <https://sfs.georgetown.edu/category/event-highlight/>
+, 
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Students <https://sfs.georgetown.edu/category/students/>
+Annual Career Trek introduces MSFS students to alumni in New York City
+December 3, 2026
+Last October, a group of Georgetown MSFS students experienced the power of the SFS alumni network on a career trek to New York City.
+Read more <https://sfs.georgetown.edu/news/annual-career-trek-introduces-msfs-students-to-alumni-in-new-york-city/>
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Students <https://sfs.georgetown.edu/category/students/>
+Reflections on COP31: A failure of process. A triumph of courage
+December 3, 2026
+Joshua Stone (MSFS’27) reflects on his experiences during week one of COP31 in Antalya, Türkiye, with a delegation of SFS students led by Sir Andrew Steer.
+Read more <https://sfs.georgetown.edu/news/reflections-on-cop31-a-failure-of-process-a-triumph-of-courage/>
 Alumni <https://sfs.georgetown.edu/category/alumni/>
 , 
 News <https://sfs.georgetown.edu/category/news/>
 Bridging disciplines and shaping security: Helen Toner’s (SSP’21) journey from engineering to AI policy
 November 24, 2026
-What do chemical engineering, Arabic language studies and artificial intelligence all have in common? For Helen Toner (SSP ’21), they are all parts of the journey that led her to…
+Learn about Helen Toner’s (SSP ’21) journey that led her to work at the intersection of national security and emerging technologies.
 Read more <https://sfs.georgetown.edu/news/bridging-disciplines-and-shaping-security-helen-toners-ssp21-journey-from-engineering-to-ai-policy/>
 News <https://sfs.georgetown.edu/category/news/>
 , 
@@ -28,51 +53,32 @@ Grace Liu (SFS’27) and Amrita Sivaram (GHD’28) contribute to research and ad
 November 20, 2026
 Grace Liu and Amrita Sivaram contribute to research on child labor policy and family separation with the Collaborative on Global Children’s Issues.
 Read more <https://sfs.georgetown.edu/news/grace-liu-sfs27-and-amrita-sivaram-ghd28-contribute-to-research-and-advocacy-on-global-childrens-issues/>
-Announcements <https://sfs.georgetown.edu/category/announcements/>
-, 
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Students <https://sfs.georgetown.edu/category/students/>
-Announcing the 2027 Paul F. Pelosi Scholars cohort
-November 18, 2026
-Meet the 2027 cohort of the Paul F. Pelosi Scholars Initiative.
-Read more <https://sfs.georgetown.edu/news/announcing-the-2027-paul-f-pelosi-scholars-cohort/>
-News <https://sfs.georgetown.edu/category/news/>
-DC high school scholars get a taste of college life at SFS through NEON partnership
-November 17, 2026
-Through NEON, SFS brings college-credit global affairs courses to high schoolers nationwide. See how 200 DC scholars experienced a day on the Hilltop.
-Read more <https://sfs.georgetown.edu/news/dc-high-school-scholars-get-a-taste-of-college-life-at-sfs-through-neon-partnership/>
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Students <https://sfs.georgetown.edu/category/students/>
-SFS celebrates student veterans
-November 11, 2026
-SFS honors student veterans Alexander McCaffrey, Jena Price and Dan Heinrich who bring their insights and experience from service into the classroom.
-Read more <https://sfs.georgetown.edu/news/sfs-celebrates-student-veterans/>
 Upcoming events 
 View all upcoming events <https://events.georgetown.edu/sfs>
 Dec
-3
-Between the Belliphonic and the (Musical) Enactment of Humanity in Israel/Palestine
-McGhee Library
-5:00pm
+8
+Meet the Moment: Yemen at a Crossroads
+Virtual
+9:30am
  – 
-6:30pm
-View Event <https://events.georgetown.edu/live/events/44116-between-the-belliphonic-and-the-musical-enactment>
+10:30am
+View Event <https://events.georgetown.edu/live/events/45554-meet-the-moment-yemen-at-a-crossroads>
 Dec
-4
-Georgetown Business and Global Affairs Conference: AI, Technology, and the Common Good
-Fisher Colloquium, Rafik B. Hariri Building
-8:30am
+8
+The New Geopolitics of Religion: Sacred Statecraft and World Orders
+Mortara Center for International Studies
+12:30pm
  – 
-5:30pm
-View Event <https://events.georgetown.edu/sfs/event/44138-georgetown-business-and-global-affairs-conference-ai-t>
+2:00pm
+View Event <https://events.georgetown.edu/live/events/44123-the-new-geopolitics-of-religion-sacred-statecraft>
 Dec
-7
-Prince Harry: A life of service
-Gaston Hall
-12:00pm
-View Event <https://events.georgetown.edu/sfs/event/45502-prince-harry-a-life-of-service>
+8
+Climate Action for the Next Generation: Perspectives from COP31
+Mortara Center for International Studies
+4:30pm
+ – 
+6:00pm
+View Event <https://events.georgetown.edu/live/events/45564-climate-action-for-the-next-generation>
 Dean’s Coffee Chats
 Coffee Chats provide a unique opportunity to engage directly with influential professionals and successful alumni who have made significant impacts in their fields. During these informal gatherings, you can ask questions about their experiences and gain valuable insights.
 Explore previous guests <https://sfs.georgetown.edu/news-events/coffee-chats/>

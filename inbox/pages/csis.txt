@@ -1,35 +1,17 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-08T10:10:56.351959-05:00
 # tags: think-tank
 
 Events
 CSIS organizes & hosts a variety of international relations & policy events featuring expert speakers. Register for live events, webinars, series & conferences.
  Next Up
-Webinar
-Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
-December 7, 2026 • 10:00 – 11:00 am EST
- Upcoming Events
-Image
-Photo: iLab/CSIS
-CommonHealth Live! on Restoring Trust in Public Health <https://www.csis.org/events/commonhealth-live-restoring-trust-public-health>
-December 7, 2026 • 2:00 – 2:45 pm EST
 Webcast
- Hosted by 
-The CSIS Bipartisan Alliance for Global Health Security
-Image
-The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
-December 8, 2026 • 9:00 – 9:45 am EST
-Webcast
- Hosted by 
-Global Development
-Image
- Photo: ADEK BERRY / AFP via Getty Images
- CSIS Event
- Webcast
- More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others
+More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
+Presented by
+Chinese Business and Economics <https://www.csis.org/programs/chinese-business-and-economics>
 December 8, 2026 • 9:00 – 10:00 am EST
- Hosted by Chinese Business and Economics <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
+ Upcoming Events
 Image
  Photo: jurani/Imazins/Getty Images
  CSIS Event
@@ -38,8 +20,46 @@ Image
  The Future of the U.S.-Republic of Korea (ROK) Economic Partnership 
 December 8, 2026 • 2:00 – 5:00 pm EST
  Hosted by Economic Security and Technology <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>
+Image
+Photo: Javier TORRES/AFP/Getty Images
+Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
+December 9, 2026 • 12:00 – 1:00 pm EST
+Webcast
+ Hosted by 
+Americas Program
+Image
+Photo: nick/Adobe Stock
+Taiwan and the Pacific <https://www.csis.org/events/taiwan-and-pacific>
+December 9, 2026 • 5:00 – 6:00 pm EST
+Webcast
+ Hosted by 
+Freeman Chair in China Studies
+Image
+ Photo: Thomas Kronsteiner/Getty Images
+ CSIS Event
+ In Person
+ Webcast
+ Nuclear Nonproliferation and Verification Challenges: A Conversation with Director General Rafael Mariano Grossi 
+December 10, 2026 • 9:00 – 10:00 am EST
+ Hosted by Project on Nuclear Issues <https://www.csis.org/events/nuclear-nonproliferation-and-verification-challenges-conversation-director-general-rafael>
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
+Image
+The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
+December 8, 2026 • 9:00 – 9:45 am EST
+Webcast
+ Hosted by 
+Global Development
+Image
+Photo: iLab/CSIS
+CommonHealth Live! on Restoring Trust in Public Health <https://www.csis.org/events/commonhealth-live-restoring-trust-public-health>
+December 7, 2026 • 2:00 – 2:45 pm EST
+ Hosted by 
+The CSIS Bipartisan Alliance for Global Health Security
+Image
+Photo: David Talukdar/Getty Images
+Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
+December 7, 2026 • 10:00 – 11:00 am EST
 Image
 The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
 December 3, 2026 • 11:00 – 11:45 am EST
@@ -67,19 +87,6 @@ Kim Goes to Beijing: What Happened? | The Capital Cable #148 <https://www.csis.o
 December 1, 2026 • 5:15 – 6:00 pm EST
  Hosted by 
 Korea Chair
-Image
-The Future of Technology and Human Rights <https://www.csis.org/events/future-technology-and-human-rights>
-December 1, 2026 • 1:00 – 2:00 pm EST
- Hosted by 
-Human Rights Initiative
-Image
-All About the Base | The Right to Repair: Rethinking Data Rights in Defense <https://www.csis.org/events/all-about-base-right-repair-rethinking-data-rights-defense>
-November 30, 2026 • 2:00 – 2:30 pm EST
- Hosted by 
-Center for the Industrial Base
-Image
-Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine <https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine>
-November 30, 2026 • 9:00 – 10:00 am EST
 See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
@@ -87,7 +94,7 @@ Filter by
 Conference
  (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
- (12) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+ (10) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
 Americas
@@ -129,19 +136,13 @@ Geopolitics and International Security
 Global Governance and Institutions
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3090>
 Global Health
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
-Health and Security
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A840>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
 Human Rights
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
-Infectious Disease
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A839>
 International Development
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Maritime Issues and Oceans
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A3060>
-Multilateral Health Institutions
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A841>
 Nuclear Issues
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
 Technology
@@ -161,34 +162,17 @@ Economic Security and Technology
 Geopolitics and Foreign Policy
  (2) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
 Global Development
- (5) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
+ (4) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
-The Center for Strategic and International Studies will host a virtual press briefing with a range of experts to preview the G20 Leaders’ Summit.
- Event
-— December 7, 2026
-CommonHealth Live! on Restoring Trust in Public Health <https://www.csis.org/events/commonhealth-live-restoring-trust-public-health>
-American voters are still angry with how Covid-19 was handled. This anger has translated to rising rates of distrust in public health institutions, actions, and leaders both at home and abroad.
-The 
-CSIS Bipartisan Alliance for Global Health Security <https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global-health-security>
-, in partnership with 
-Echelon Insights <https://echeloninsights.com/>
-, recently conducted focus groups and a national survey to better understand American voters
-’
- attitudes on public health, vaccines, and foreign aid. The results are outlined in a recently published report, "
-Restoring Trust in Public Health at Home and Abroad <https://www.csis.org/analysis/restoring-trust-public-health-home-and-abroad>
-." Join Echelon Insights Founding Partner Patrick Ruffini, CSIS Senior Vice President and Director J. Stephen Morrison, and CSIS Associate Fellow and report co-author Sophia Hirshfield to discuss not only the scope and scale of distrust seven years after the outbreak of Covid-19, but the promising lessons that public health communicators can apply to rebuild that trust. 
- Event
-— December 7, 2026
-The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
-Dr. Alaa Murabit 
-discusses how faith-aligned capital, sovereign wealth funds, and private investment can be better mobilized to finance public priorities. 
- Event
-— December 8, 2026
 More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 Scott Kennedy and Ryan Featherston present their new report, 
 More Red Ink: The Industrial Policy Spending Arms Race by China and Others
 , arguing that while China is still the world's largest industrial policy spender, other economies have gradually narrowed China's lead, and the world is witnessing an industrial policy spending arms race.
+ Event
+— December 8, 2026
+The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
+Dr. Alaa Murabit 
+discusses how faith-aligned capital, sovereign wealth funds, and private investment can be better mobilized to finance public priorities. 
  Event
 — December 8, 2026
 The Future of the U.S.-Republic of Korea (ROK) Economic Partnership <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>
@@ -215,3 +199,11 @@ Ocean Security and Human Rights Forum <https://www.csis.org/events/ocean-securit
 This event will explore the impacts that Illegal, Unreported, and Unregulated Fishing (IUUF) has on coastal state economies and security in west Africa and the Indian Ocean.
  Event
 — December 15, 2026
+Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey <https://www.csis.org/events/food-security-united-states-findings-and-implications-2026-csis-gallup-us-food-security>
+Please join the CSIS Global Food and Water Security Program to discuss the results of the CSIS-Gallup survey, what they mean for food insecurity in the United States, and the path forward for food and nutrition measurement nationwide.
+ Event
+— December 16, 2026
+The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>
+Dr. Eliot Cohen discusses his latest book, The Strategist: How to Think About War and Politics, with General David Petraeus (Ret.).
+ Event
+— January 11, 2027

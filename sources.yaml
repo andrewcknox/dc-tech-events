@@ -359,6 +359,15 @@ sources:
     tags: [government, hill]
     enabled: true
 
+  # Added 2026-12-08: Knapp reported Lutnick's Dec 17 Banking testimony (Nvidia chip exports)
+  # before any schedule we read; Banking's own list answers the project UA with HTTP 200.
+  - name: Senate Banking Committee hearings
+    url: https://www.banking.senate.gov/hearings
+    type: html
+    js: false
+    tags: [hill]
+    enabled: true
+
   - name: NIST events
     url: https://www.nist.gov/news-events/events/rss.xml
     type: rss
@@ -387,6 +396,29 @@ sources:
     type: ics
     js: false
     tags: [public, civil-society]
+    enabled: true
+
+  # Added 2026-12-08 from Knapp backup misses (their Dec 8-10 events were unlisted, but these
+  # org calendars carry their public events; checked with the project UA, HTTP 200)
+  - name: FORUM (Luma)
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-Tn6cyJNXCthwmT1
+    type: ics
+    js: false
+    tags: [public, civil-society]
+    enabled: true
+
+  - name: CTA GLA Events (Luma)
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-OxRqSca9MWAMMLA
+    type: ics
+    js: false
+    tags: [public, industry]
+    enabled: true
+
+  - name: Federation of American Scientists (Luma)
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-Up6yh1DKuIWHRIm
+    type: ics
+    js: false
+    tags: [public, think-tank]
     enabled: true
 
   # NVIDIA GTC DC side events (Nov 30-Dec 3, 2026), found on luma.com/dc 2026-11-14
