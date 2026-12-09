@@ -1,0 +1,14 @@
+{"source": "daily page scan", "tags": [], "events": [
+ {"title": "From Beijing to Miami: U.S.-China Relations in Review", "start": "2026-12-17 16:00", "end": "2026-12-17 17:00", "location": null, "virtual": true,
+  "url": "https://asiasociety.org/policy-institute/events/beijing-miami-us-china-relations-review", "host": "Asia Society Policy Institute",
+  "description": "ASPI and Center for China Analysis leaders assess the fourth Trump-Xi meeting of the year, take stock of US-China relations and look ahead to 2027.",
+  "speakers": [], "topics": ["China", "tech-geopolitics"], "fit": 3, "why": "Online year-end review of US-China relations, useful context for tech-competition work.", "tags": ["think-tank"]},
+ {"title": "China's Command Revolution: Reforms, Adaptations, and Emerging Innovations | Elsa Kania", "start": "2027-01-12T12:00:00-08:00", "end": "2027-01-12T13:15:00-08:00", "location": "William J. Perry Conference Room, Encina Hall, Stanford, CA", "virtual": false,
+  "url": "https://cisac.fsi.stanford.edu/events/chinas-command-revolution-reforms-adaptations-and-emerging-innovations-elsa-kania", "host": "Stanford CISAC",
+  "description": "CISAC seminar with Elsa Kania on PLA command reforms and emerging military innovation, including AI and new technologies.",
+  "speakers": ["Elsa Kania"], "topics": ["China", "AI", "tech-geopolitics"], "fit": 4, "why": "Leading analyst of PLA military-technology innovation speaking at Stanford.", "tags": ["bay-area", "university"]},
+ {"title": "The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie", "start": "2027-02-02T12:00:00-08:00", "end": "2027-02-02T13:15:00-08:00", "location": "William J. Perry Conference Room, Encina Hall, Stanford, CA", "virtual": false,
+  "url": "https://cisac.fsi.stanford.edu/events/economics-safeguards-design-molten-salt-reactors-jacob-fritchie", "host": "Stanford CISAC",
+  "description": "CISAC seminar on the economics of building nonproliferation safeguards into molten salt reactor designs.",
+  "speakers": ["Jacob Fritchie"], "topics": ["energy-tech"], "fit": 3, "why": "Advanced nuclear reactor technology meets nonproliferation policy.", "tags": ["bay-area", "university"]}
+]}

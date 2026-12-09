@@ -1,12 +1,13 @@
 # Simons Institute (public lectures)
 # https://simons.berkeley.edu/events
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: bay-area, university
 
 Public Lectures
  All Public Lectures
 Upcoming
 Past
+There are no upcoming Public Lectures at this time.
 Existence of Thin Trees | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/existence-thin-trees-richard-m-karp-distinguished-lecture>
 Tuesday, Dec. 8, 2026
  | 
@@ -16,6 +17,7 @@ Calvin Lab auditorium
 Speakers: 
 Shayan Oveis Gharan (University of Washington) <https://homes.cs.washington.edu/~shayan/>
 ofExistence of Thin Trees | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/existence-thin-trees-richard-m-karp-distinguished-lecture>
+Video <https://youtube.com/live/cWHPxfutngw?feature=share>
 Local and Global: PCPs Meet High-Dimensional Expanders | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/local-global-pcps-meet-high-dimensional-expanders-richard-m-karp-distinguished-lecture>
 Tuesday, Dec. 1, 2026
  | 
@@ -99,16 +101,6 @@ Calvin Lab auditorium
 Speakers: 
 Umesh Vazirani (Simons Institute, UC Berkeley) <https://simons.berkeley.edu/people/umesh-vazirani>
 ofCANCELLED: Theoretically Speaking | Umesh Vazirani <https://simons.berkeley.edu/events/cancelled-theoretically-speaking-umesh-vazirani>
-Responsibly Improving AI with Privacy-Sensitive Data: Principles, Theory, and Practice | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/responsibly-improving-ai-privacy-sensitive-data-principles-theory-practice-richard-m-karp>
-Tuesday, Feb. 24, 2026
- | 
-3:30 – 4:30 p.m.
-Responsibly Improving AI with Privacy-Sensitive Data: Principles, Theory, and Practice | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/responsibly-improving-ai-privacy-sensitive-data-principles-theory-practice-richard-m-karp>
-Calvin Lab auditorium and livestream
-Speakers: 
-Brendan McMahan (Google) <https://research.google/people/author35837/?&type=google>
-ofResponsibly Improving AI with Privacy-Sensitive Data: Principles, Theory, and Practice | Richard M. Karp Distinguished Lecture <https://simons.berkeley.edu/events/responsibly-improving-ai-privacy-sensitive-data-principles-theory-practice-richard-m-karp>
-Video <https://youtube.com/live/goUGCS2PCd0?feature=share>
 Series
 Richard M. Karp Distinguished Lectures <https://simons.berkeley.edu/programs-events/public-lectures/richard-m-karp-distinguished-lectures>
 Theoretically Speaking <https://simons.berkeley.edu/programs-events/public-lectures/theoretically-speaking>

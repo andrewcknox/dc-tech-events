@@ -1,19 +1,15 @@
 # Scoop News Group (FedScoop/CyberScoop) events
 # https://cyberscoop.com/attend/
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: media, industry
 
 Advertisement
 Get our latest cybersecurity news first on Google.
 Click here! <https://google.com/preferences/source?q=cyberscoop.com>
-Safeguarding Federal Grants <https://digitalsciencesafeguardingfedgrants.upgather.com>
-Dec 8, 2026 <https://digitalsciencesafeguardingfedgrants.upgather.com>
-Virtual Event <https://digitalsciencesafeguardingfedgrants.upgather.com>
-Register <https://digitalsciencesafeguardingfedgrants.upgather.com>
 Emerge: Health Transformation <https://gdithealthtransformation.upgather.com/>
-Dec 9, 2026
-Waldorf Astoria, Washington, D.C.
-Register
+Dec 9, 2026 <https://gdithealthtransformation.upgather.com/>
+Waldorf Astoria, Washington, D.C. <https://gdithealthtransformation.upgather.com/>
+Register <https://gdithealthtransformation.upgather.com/>
 CyberWeek <https://www.cyberweek.us/>
 Feb 15 - 19, 2027
 Washington, D.C.
@@ -34,6 +30,10 @@ DefenseTalks <https://defensetalks.upgather.com>
 Sept 2027 | Ritz-Carlton, Pentagon City
 Register
 On Demand Events
+Safeguarding Federal Grants <https://digitalsciencesafeguardingfedgrants.upgather.com>
+Dec 7, 2026
+Virtual Event
+Watch Again
 Beyond Cyber Vulnerability Scores <https://afsfedcyber.upgather.com>
 Dec 2, 2026
 VIRTUAL EVENT
@@ -69,9 +69,5 @@ Watch Again
 CyberTalks <https://cybertalks.upgather.com>
 Feb 19, 2026
 International Spy Museum, Washington, D.C.
-Watch Again
-EMERGE: Modern Government <https://gditmoderngov.upgather.com/>
-Feb 12, 2026
-Waldorf Astoria, Washington, D.C.
 Watch Again
 No events found.

@@ -1,6 +1,6 @@
 # The Alliance for Secure AI
 # https://secureainow.org/events/
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: civil-society
 
 Events
@@ -25,12 +25,12 @@ December 4, 2026
 National Association of State Catholic Conference Directors Winter Meeting
 Washington,
  District of Columbia
- Alliance Ambassador Randan Steinhauser will speak to the NASCCD Winter Meeting 
+ Alliance Ambassador Randan Steinhauser spoke to the NASCCD Winter Meeting. 
 More Information <https://secureainow.org/events/national-association-of-state-catholic-conference-directors-winter-meeting/>
 November 17, 2026 
 Virtual Convening: Faith Leaders for Secure AI
 Online
- Join us for a virtual convening of Faith Leaders for Secure AI, a coalition bringing together faith leaders across traditions who believe people of faith should help guide how artificial intelligence develops. 
+ The Alliance hosted a virtual convening of Faith Leaders for Secure AI, a coalition bringing together faith leaders across traditions who believe people of faith should help guide how artificial intelligence develops. 
 More Information <https://secureainow.org/events/virtual-convening-faith-leaders-for-secure-ai-3/>
 November 17, 2026 
 Women in Government Leadership & Innovation Summit
@@ -42,12 +42,12 @@ November 14, 2026
 Pro-Family Legislative Conference
 Fort Worth,
  Texas
- Alliance CEO Brendan Steinhauser will keynote the Pro-Family Legislative Conference in Fort Worth 
+ Alliance CEO Brendan Steinhauser delivered the keynote at the Pro-Family Legislative Conference in Fort Worth. 
 More Information <https://secureainow.org/events/pro-family-legislative-conference/>
 October 26, 2026 
 Presentation to the Texas Catholic Conference of Bishops
 Online
- Alliance CEO, Brendan Steinhauser, will speak to the Texas Catholic Conference of Bishops with Brian J. A. Boyd of the Future of Life Institute 
+ Alliance CEO Brendan Steinhauser spoke to the Texas Catholic Conference of Bishops with Brian J. A. Boyd of the Future of Life Institute 
 More Information <https://secureainow.org/events/presentation-to-the-texas-catholic-conference-of-bishops/>
 October 20, 2026 
 Alliance for Secure AI Happy Hour
@@ -55,12 +55,12 @@ Washington D.C.,
 More Information <https://secureainow.org/events/alliance-for-secure-ai-happy-hour-4/>
 October 18, 2026 
 AI Psychological Research Conference
- The Alliance will participate in a conference held by the AIPRC, a leading research organization 
+ The Alliance participated in a conference held by the AIPRC, a leading research organization 
 More Information <https://secureainow.org/events/ai-psychological-research-conference/>
 October 15, 2026 
 Presentation to the Pro-Human AI Coalition
 Online
- The Alliance for Secure AI will make a presentation to an invite-only group of Pro-Human AI Coalition members 
+ The Alliance for Secure AI made a presentation to an invite-only group of Pro-Human AI Coalition members 
 More Information <https://secureainow.org/events/presentation-to-the-pro-human-ai-coalition/>
 October 13, 2026 
 TechCrunch Disrupt 2026
@@ -72,7 +72,7 @@ September 24, 2026
 Family Research Council Pray Vote Stand Summit
 Leesburg,
  Virginia
- Join more than 250 faith, policy, and civic leaders for discussions on the societal impacts of emerging technologies and the importance of responsible AI governance. 
+ More than 250 faith, policy, and civic leaders joined discussions on the societal impacts of emerging technologies and the importance of responsible AI governance. 
 More Information <https://secureainow.org/events/family-research-council-pray-vote-stand-summit/>
 Load More
 Submit Your Event

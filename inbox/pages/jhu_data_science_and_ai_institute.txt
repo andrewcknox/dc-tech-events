@@ -1,20 +1,10 @@
 # JHU Data Science and AI Institute
 # https://ai.jhu.edu/events/
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: jhu, university
 
 Events
 Refine Your Results:
-Dec
-07
-Sip & Solve: AI and Ethics <https://ai.jhu.edu/event/sip-solve-ai-and-ethics/>
-4:30 PM
-Location: 
-Feinstein Hall, E2030 615 N. Wolfe St. Baltimore, MD
-Organization: 
-Data Science and AI Institute <https://ai.jhu.edu/events/?organization[]=data-science-and-ai-institute>
-AI Ethics <https://ai.jhu.edu/events/?topic[]=ai-ethics>
-Read More <https://ai.jhu.edu/event/sip-solve-ai-and-ethics/>
 Dec
 14
 Johns Hopkins Research Symposium on Engineering in Healthcare: Embodied AI in Healthcare <https://ai.jhu.edu/event/2026-johns-hopkins-research-symposium-on-engineering-in-healthcare-embodied-ai-in-healthcare/>

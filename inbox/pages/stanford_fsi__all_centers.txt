@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -12,15 +12,6 @@ Event Recordings <https://www.youtube.com/FSIStanford>
 Filter:
 Filter results
 Close
- Seminars
-Beyond Land and Debt: Rebuilding the Fiscal Foundation to Revitalize Local Government Finance in China <https://fsi.stanford.edu/events/beyond-land-and-debt-rebuilding-fiscal-foundation-revitalize-local-government-finance-china>
-Tuesday, December 8, 2026
-12:00 PM - 1:30 PM
-(Pacific)
-REGISTER TO ATTEND IN PERSON <https://forms.gle/D7152n8HQQBA14tU8>
-Philippines Conference Room (C330)
-Encina Hall, 3rd Floor
-616 Jane Stanford Way, Stanford, CA 94305
  Seminars
 Student Seminar | Discipline without Slack: Anti-Corruption in China's Health Sector <https://fsi.stanford.edu/events/student-seminar-discipline-without-slack-anti-corruption-chinas-health-sector>
 Friday, December 11, 2026
@@ -52,6 +43,15 @@ Conference Room, 2nd Floor, Encina Hall Central,
 Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
  Moderator: 
 Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
+ Seminars
+China’s Command Revolution: Reforms, Adaptations, and Emerging Innovations | Elsa Kania <https://fsi.stanford.edu/events/chinas-command-revolution-reforms-adaptations-and-emerging-innovations-elsa-kania>
+Tuesday, January 12, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_eheqroVe7icUYWG>
+William J. Perry Conference Room
+ Speaker: 
+ Elsa Kania 
  Seminars
 Rachel George — The "Bureaucratic Smokescreen" of Aid System Reform: Global Lessons <https://fsi.stanford.edu/events/rachel-george-bureaucratic-smokescreen-aid-system-reform-global-lessons>
 Thursday, January 14, 2027
@@ -165,6 +165,14 @@ Register <https://app.smartsheet.com/b/form/019fce8c05f677beb865fb5b9271bcb0>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
  Seminars
+The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie <https://fsi.stanford.edu/events/economics-safeguards-design-molten-salt-reactors-jacob-fritchie>
+Tuesday, February 2, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_9nstZygQ3wBkeRE>
+Register to attend online <https://stanford.zoom.us/webinar/register/WN_VM1R4p4gRIa7M7TgXenmFQ>
+William J. Perry Conference Room
+ Seminars
 Asymmetric Deterrence in Contemporary Middle East Conflicts: From October 7 to Epic Fury and Beyond | Daniel Sobelman <https://fsi.stanford.edu/events/asymmetric-deterrence-contemporary-middle-east-conflicts-october-7-epic-fury-and-beyond>
 Tuesday, February 9, 2027
 12:00 PM - 1:15 PM
@@ -207,6 +215,14 @@ Goldman Room E409, Encina Hall
  Speaker: 
  Nan Jia, Professor of Strategic Management, USC Marshall School of Business 
  Seminars
+More Equal than Others: Race and Religion Alter Support to Countries in Conflict | Rikio Inouye <https://fsi.stanford.edu/events/more-equal-others-race-and-religion-alter-support-countries-conflict-rikio-inouye>
+Tuesday, February 23, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_2528cBKYzNtdrSu>
+Register to attend online <https://stanford.zoom.us/webinar/register/WN_C6jluNNsTIKwNUVjg0uNWw>
+William J. Perry Conference Room
+ Seminars
 Student Seminar | March 5, 2027 <https://fsi.stanford.edu/events/student-seminar-march-5-2027>
 Friday, March 5, 2027
 12:00 PM - 1:00 PM
@@ -238,22 +254,5 @@ Friday, April 9, 2027
 12:00 PM - 1:00 PM
 (Pacific)
 Register <https://app.smartsheet.com/b/form/019fce8bfce37cd288540a7808918cda>
-Goldman Conference Room, Encina Hall, E409
-This event is only open to those with an active Stanford ID
- Conferences
-Save the Date: Asia’s Health Futures: Celebrating 20 Years of the Asia Health Policy Program <https://fsi.stanford.edu/events/save-date-asias-health-futures-celebrating-20-years-asia-health-policy-program>
-Tuesday, April 20, 2027
-9:00 AM - 5:00 PM
-(Pacific)
-REGISTER TO ATTEND <https://forms.gle/9RnCH5LsweH5oNQ16>
-Bechtel Conference Center
-Encina Hall,1st Floor
-616 Jane Stanford Way, Stanford, CA 94305
- Seminars
-Student Seminar | April 30, 2027 <https://fsi.stanford.edu/events/student-seminar-april-30-2027>
-Friday, April 30, 2027
-12:00 PM - 1:00 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019fce8a0a417455931ca2f6e9dd542a>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID

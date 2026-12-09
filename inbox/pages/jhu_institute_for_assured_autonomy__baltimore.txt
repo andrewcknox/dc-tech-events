@@ -1,6 +1,6 @@
 # JHU Institute for Assured Autonomy (Baltimore)
 # https://iaa.jhu.edu/events/
-# fetched 2026-12-07T08:16:30.863883-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: jhu, university, baltimore
 
 Events
@@ -17,16 +17,6 @@ Dec 2026
  Collapse All
  Expand All
 Dec
- 7
- Mon <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-7/>
- WOW 3.0: The Third Washington Operations Workshop — Agentic and Autonomous AI in Operations
-@ Johns Hopkins University Bloomberg Center, Washington, DC
-Tickets
- Dec 7 @ 8:30 am – 5:15 pm
-Event details and registration info: 
-https://www.eventbrite.com/e/third-washington-operations-workshop-wow-3-agentic-and-autonomous-ai-tickets-2004000276774?aff=oddtdtcreator <https://www.eventbrite.com/e/third-washington-operations-workshop-wow-3-agentic-and-autonomous-ai-tickets-2004000276774?aff=oddtdtcreator>
-Read more <https://iaa.jhu.edu/event/wow-3-0-the-third-washington-operations-workshop-agentic-and-autonomous-ai-in-operations/?instance_id=442>
-Dec
  18
  Fri <https://iaa.jhu.edu/events/action~oneday/exact_date~2026-12-18/>
  AI & Society Symposium: Responsibility, Trust, and Autonomy in Human-AI-Dependent Contexts
@@ -37,16 +27,47 @@ As AI systems become more capable and more involved in everyday life, they incre
 Registration: 
 https://www.eventbrite.com/e/ai-society-symposium-tickets-2004253210305?aff=oddtdtcreator <https://www.eventbrite.com/e/ai-society-symposium-tickets-2004253210305?aff=oddtdtcreator>
 JHU faculty, students, and staff are invited to attend.
-Confirmed speakers and panelists include:
-Anjalie Field, Johns Hopkins University
+Event schedule (subject to change):
+10:00–10:15 a.m. 
+Welcome + Framing Remarks
+Tony Dahbura and Debra Mathews
+10:15–10:45 a.m. 
+Three Touchstones: Informed by Value Sensitive Design
 Batya Friedman, University of Washington
-Shiyan Jiang, University of Pennsylvania
-Hernisa Kacorri, University of Maryland
+10:45–11:15 a.m. 
+AI in Elder Care
+Samantha Reig, University of Massachusetts Lowell
+11:15 a.m.–12:15 p.m. 
+Panel Discussion: Ethics and governance 
+considerations 
+in the face of diminishing agency
 Niharika Mathur, Johns Hopkins University
 Kirubel Mussie, Johns Hopkins University
-Samantha Reig, University of Massachusetts, Lowell
+Samantha Reig, University of Massachusetts Lowell
+Moderator: Joe Ali, Johns Hopkins University
+12:15-1:00 p.m. 
+Lunch
+1:00-1:30 p.m. 
+AI in disability
+Hernisa Kacorri, University of Maryland
+1:30-2:00 p.m. 
+Socially Assistive Robots for Young Children
+Brian Scassellati, Yale University
+2:00-2:30 p.m. 
+AI in K-5 education
+Shiyan Jiang, University of Pennsylvania
+2:30-3:30 p.m. 
+Panel Discussion: Ethics and governance considerations in
+support of emerging or variable agency
+Anjalie Field, Johns Hopkins University
+Shiyan Jiang, University of Pennsylvania
+Hernisa Kacorri, University of Maryland
+Brian Scassellati, Yale University
 Nathan Stenberg, Johns Hopkins University
-Additional speakers will be announced.
+Moderator: Jim Diamond, Johns Hopkins University
+3:30-4:00 p.m. 
+Wrap-up and Closing
+Debra Mathews
 This event is co-sponsored by IAA and the Bloomberg Distinguished Professorships Program.
 Read more <https://iaa.jhu.edu/event/ai-society-symposium-responsibility-trust-and-autonomy-in-human-ai-dependent-contexts/?instance_id=451>
 December 2026

@@ -1,30 +1,8 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: think-tank
 
-08
-December 2026
- In-Person Event | Hudson Institute 
-Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
-Featured Speakers:
-William Chou
-Ichiro Takahara
-Kenneth R. Weinstein
-Shinsuke Ito
-08
-December 2026
- In-Person Event | Hudson Institute 
-Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
-Join Hudson Institute for remarks from JOGMEC Chairman and CEO Ichiro Takahara on critical mineral resilience and allied cooperation. Japan Chair Kenneth R. Weinstein will introduce Chairman Takahara. After the chairman’s remarks, Senior Fellow William Chou will engage in a fireside discussion with him.
- TUESDAY 11:00 a.m. - 12:00 p.m.
-Add to calendar
-Featured Speakers:
-William Chou
-Ichiro Takahara
-Kenneth R. Weinstein
-Shinsuke Ito
-Learn More <https://www.hudson.org/events/strengthening-japanese-allied-critical-minerals-supply-chains-conversation-jogmec-chairman>
 09
 December 2026
  In-Person Event | Hudson Institute
@@ -62,6 +40,7 @@ Taehee Whang
 Seok-hoon Han
 Jung Yeop Woo
 Sung Eui Lee
+Riley M. Barnes
 09
 December 2026
  In-Person Event | Hudson Institute 
@@ -80,6 +59,7 @@ Taehee Whang
 Seok-hoon Han
 Jung Yeop Woo
 Sung Eui Lee
+Riley M. Barnes
 Learn More <https://www.hudson.org/events/twenty-fourth-international-symposium-north-korean-human-rights>
 10
 December 2026
@@ -111,7 +91,6 @@ December 2026
 Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
 Join Hudson Institute for a conversation with Arturo Sarukhan, Mexico’s ambassador to the United States from 2007 to 2013, on the political and security pressures shaping the US-Mexico relationship.
  FRIDAY 9:30 a.m. - 10:30 a.m.
-Add to calendar
 Featured Speakers:
 Arturo Sarukhan
 Daniel Batlle 
@@ -131,6 +110,7 @@ December 2026
 Boko Haram since 2015: Taking Stock of a Deadly Jihadist Insurgency
 Join Hudson Institute for a conversation on the Boko Haram insurgency with three authors of Rethinking Boko Haram: The Evolution of a Jihadist Group Since 2015, a new book that examines the insurgency’s transformation over the past decade. The virtual discussion will be moderated by Senior Fellow Joshua Meservey and feature insights from James Barnett, Michael Nwankpa, and Oliver Coates.
  FRIDAY 12:00 p.m. - 1:00 p.m.
+Add to calendar
 Featured Speakers:
 James Barnett
 Joshua Meservey
@@ -165,7 +145,7 @@ December 2026
  In-Person Event | Hudson Institute
 America’s Opportunity in the Middle East: A Conversation with Senator Tim Sheehy
 Featured Speakers:
-Tim Sheehy
+Senator Tim Sheehy
 Joel Rayburn
 15
 December 2026
@@ -174,7 +154,7 @@ America’s Opportunity in the Middle East: A Conversation with Senator Tim Shee
 Join Senator Tim Sheehy (R-MT) and Senior Fellow Joel Rayburn for a conversation on how Congress should approach the current dynamics in the Middle East.
  TUESDAY 10:30 a.m. - 11:30 a.m.
 Featured Speakers:
-Tim Sheehy
+Senator Tim Sheehy
 Joel Rayburn
 Learn More <https://www.hudson.org/events/americas-opportunity-middle-east-conversation-senator-tim-sheehy>
 15
@@ -211,6 +191,27 @@ Featured Speakers:
 Matthew Whitaker
 Peter Rough
 Learn More <https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew>
+08
+December 2026
+ Past Event
+Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
+Featured Speakers:
+William Chou
+Ichiro Takahara
+Kenneth R. Weinstein
+Shinsuke Ito
+08
+December 2026
+ Past Event
+Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
+Join Hudson Institute for remarks from JOGMEC Chairman and CEO Ichiro Takahara on critical mineral resilience and allied cooperation. Japan Chair Kenneth R. Weinstein will introduce Chairman Takahara. After the chairman’s remarks, Senior Fellow William Chou will engage in a fireside discussion with him.
+ TUESDAY 11:00 a.m. - 12:00 p.m.
+Featured Speakers:
+William Chou
+Ichiro Takahara
+Kenneth R. Weinstein
+Shinsuke Ito
+Learn More <https://www.hudson.org/events/strengthening-japanese-allied-critical-minerals-supply-chains-conversation-jogmec-chairman>
 07
 December 2026
  Past Event

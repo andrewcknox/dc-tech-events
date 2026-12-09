@@ -1,41 +1,9 @@
 # Carnegie Endowment
 # https://carnegieendowment.org/events
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: think-tank
 
 Global - Events
-DECEMBER
-8
-2026
-Event
-Transformers in the Age of Electricity <https://carnegieendowment.org/events/2026/11/transformers-in-the-age-of-electricity>
-December 8, 2026
-10:00 AM - 11:00 AM EST
-+
-1
-Noah Gordon
-, 
-Benjamin Carlson
-, 
-Alice Wu
-, 
-…
-DECEMBER
-9
-2026
-Conference
-Postponed | Global Shifts, Regional Stakes: Looking Ahead to 2027 <https://carnegieendowment.org/middle-east/events/2026/10/global-shifts-regional-stakes-looking-ahead-to-2027>
-December 9, 2026
-9:00 AM - 2:00 PM GMT+2
-+
-24
-Avril Haines
-, 
-Nabil Fahmy
-, 
-Mustafa Al‑Kadhimi
-, 
-…
 DECEMBER
 9
 2026
@@ -72,6 +40,24 @@ December 10, 2026
 Dan Baer
 , 
 Senator Michael Bennet
+, 
+George Packer
+DECEMBER
+15
+2026
+Event
+Two Years After Bashar al-Assad's Downfall: Rethinking Border Security in Syria, Lebanon, and Jordan <https://carnegieendowment.org/middle-east/events/2026/12/two-years-after-bashar-al-assads-downfall-rethinking-border-security-in-syria-lebanon-and-jordan>
+December 15, 2026
+4:00 PM - 5:00 PM GMT+2
++
+1
+Mohanad Hage Ali
+, 
+Armenak Tokmajyan
+, 
+Nada Homsi
+, 
+…
 DECEMBER
 16
 2026

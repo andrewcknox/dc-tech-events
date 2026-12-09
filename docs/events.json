@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T10:22:57-05:00",
- "today": "2026-12-08",
- "window_start": "2026-12-08",
+ "generated_at": "2026-12-09T07:20:40-05:00",
+ "today": "2026-12-09",
+ "window_start": "2026-12-09",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -15,15 +15,11 @@
   },
   {
    "name": "Berkeley Law BCLT",
-   "failures": 4
+   "failures": 5
   },
   {
    "name": "Berkeley Risk & Security Lab",
    "failures": 10
-  },
-  {
-   "name": "Internet Archive",
-   "failures": 6
   },
   {
    "name": "National Academies",
@@ -31,180 +27,6 @@
   }
  ],
  "events": [
-  {
-   "id": 65,
-   "title": "The Future of U.S. Foreign Investment in Clean Energy",
-   "start": "2026-09-09T11:00:00-04:00",
-   "end": "2026-09-09T12:00:00-04:00",
-   "host": "Carnegie Endowment",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://carnegieendowment.org/events/2026/09/the-future-of-us-foreign-investment-in-clean-energy",
-   "topics": [
-    "energy-tech",
-    "industrial-policy"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "Clean-energy investment and industrial policy at Carnegie.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "11:00 AM–12:00 PM",
-   "where": "Virtual"
-  },
-  {
-   "id": 86,
-   "title": "AI & the Future of Warfare",
-   "start": "2026-09-09T12:45:00-04:00",
-   "end": "2026-09-09T14:15:00-04:00",
-   "host": "SAIS SSS focus area and D&I Club",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Room 422, Hopkins Bloomberg Center",
-   "virtual": false,
-   "url": null,
-   "topics": [
-    "AI",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "campusgroups",
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 5,
-   "why": "Panel with RAND, the Joint Staff Chief AI Officer and CDAO, moderated by Mara Karlin; lunch provided.",
-   "description": "",
-   "speakers": [
-    "Buzz Phillips",
-    "Bianca Herlory",
-    "Aaron Schumacher",
-    "Mara Karlin"
-   ],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "12:45 PM–2:15 PM",
-   "where": "Room 422, Hopkins Bloomberg Center"
-  },
-  {
-   "id": 63,
-   "title": "A Giant Leap: How Viable are Orbital Data Centers?",
-   "start": "2026-09-09T14:30:00-04:00",
-   "end": null,
-   "host": "CNAS",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://events.cnas.org/orbitaldatacenters",
-   "topics": [
-    "space",
-    "AI",
-    "energy-tech"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "CNAS on space-based compute, where space and AI policy meet.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "2:30 PM",
-   "where": "Virtual"
-  },
-  {
-   "id": 57,
-   "title": "Powering the Next Century",
-   "start": "2026-09-09T17:00:00-04:00",
-   "end": "2026-09-09T20:00:00-04:00",
-   "host": "Deep Tech Week",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Washington, DC (Deep Tech Week venue)",
-   "virtual": false,
-   "url": "https://www.deep-tech-week.com/washington-2026/events/powering-the-next-century",
-   "topics": [
-    "energy-tech"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Energy for compute, Deep Tech Week session.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "5:00 PM–8:00 PM",
-   "where": "Washington, DC (Deep Tech Week venue)"
-  },
-  {
-   "id": 58,
-   "title": "Autonomy, AI & EW Happy Hour",
-   "start": "2026-09-09T17:00:00-04:00",
-   "end": "2026-09-09T19:00:00-04:00",
-   "host": "Deep Tech Week",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Marshall's Bar & Grille",
-   "virtual": false,
-   "url": "https://www.deep-tech-week.com/washington-2026/events/autonomy-ai-ew-happy-hour-marshall-s-bar-grille",
-   "topics": [
-    "AI",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Defense-tech networking around autonomy and electronic warfare.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "5:00 PM–7:00 PM",
-   "where": "Marshall's Bar & Grille"
-  },
-  {
-   "id": 56,
-   "title": "Cyber Guardrails for the AI Era",
-   "start": "2026-09-09T18:00:00-04:00",
-   "end": "2026-09-09T20:30:00-04:00",
-   "host": "Squadra Ventures",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Washington, DC",
-   "virtual": false,
-   "url": "https://www.linkedin.com/in/caleb-knapp-05839115a/",
-   "topics": [
-    "AI",
-    "cyber"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Investor-hosted panel on AI and cyber guardrails.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "6:00 PM–8:30 PM",
-   "where": "Washington, DC"
-  },
   {
    "id": 66,
    "title": "Current U.S. Trade Policy Dynamics and the Implications for Taiwan and Allies in the Indo-Pacific Region",
@@ -9098,33 +8920,6 @@
    "where": "Gray Area, 2665 Mission Street, San Francisco, CA"
   },
   {
-   "id": 861,
-   "title": "Managing Data Center Water Use: Impacts and Best Practices",
-   "start": "2026-12-10T00:00:00-05:00",
-   "end": null,
-   "host": "CSIS",
-   "source": "daily page scan",
-   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
-   "virtual": false,
-   "url": "https://www.csis.org/events/managing-data-center-water-use-impacts-and-best-practices",
-   "topics": [
-    "AI",
-    "energy-tech"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "AI infrastructure's resource footprint is a live policy question; Wadhwani AI Center co-hosts.",
-   "description": "CSIS Global Food and Water Security Program and Wadhwani AI Center discuss better approaches to managing the water impacts of US data centers.",
-   "speakers": [],
-   "lat": 38.9061,
-   "lon": -77.0378,
-   "in_dc": true,
-   "time": "time TBD",
-   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
-  },
-  {
    "id": 406,
    "title": "Emerging Technologies and New Frontiers: Forging Digital Connections in the U.S.-ROK Relationship",
    "start": "2026-12-10T09:00:00-05:00",
@@ -9628,6 +9423,33 @@
    "where": "Virtual"
   },
   {
+   "id": 861,
+   "title": "Managing Data Center Water Use: Impacts and Best Practices",
+   "start": "2026-12-14T11:00:00-05:00",
+   "end": "2026-12-14T12:30:00-05:00",
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.csis.org/events/managing-data-center-water-use-impacts-and-best-practices",
+   "topics": [
+    "AI",
+    "energy-tech"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "AI infrastructure's resource footprint is a live policy question; Wadhwani AI Center co-hosts.",
+   "description": "CSIS Global Food and Water Security Program and Wadhwani AI Center discuss better approaches to managing the water impacts of US data centers.",
+   "speakers": [],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "11:00 AM–12:30 PM",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
+  },
+  {
    "id": 846,
    "title": "AI Asked and Answered: Can We Make AI Safe?",
    "start": "2026-12-14T12:00:00-05:00",
@@ -10024,6 +9846,33 @@
    "where": "Virtual"
   },
   {
+   "id": 908,
+   "title": "From Beijing to Miami: U.S.-China Relations in Review",
+   "start": "2026-12-17T16:00:00-05:00",
+   "end": "2026-12-17T17:00:00-05:00",
+   "host": "Asia Society Policy Institute",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://asiasociety.org/policy-institute/events/beijing-miami-us-china-relations-review",
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Online year-end review of US-China relations, useful context for tech-competition work.",
+   "description": "ASPI and Center for China Analysis leaders assess the fourth Trump-Xi meeting of the year, take stock of US-China relations and look ahead to 2027.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "4:00 PM–5:00 PM",
+   "where": "Virtual"
+  },
+  {
    "id": 583,
    "title": "Communications Security, Reliability, and Interoperability Council (CSRIC) X Meeting",
    "start": "2026-12-18T00:00:00-05:00",
@@ -10140,6 +9989,37 @@
    "in_dc": true,
    "time": "4:00 PM–5:00 PM",
    "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
+  },
+  {
+   "id": 909,
+   "title": "China's Command Revolution: Reforms, Adaptations, and Emerging Innovations | Elsa Kania",
+   "start": "2027-01-12T12:00:00-08:00",
+   "end": "2027-01-12T13:15:00-08:00",
+   "host": "Stanford CISAC",
+   "source": "daily page scan",
+   "location": "William J. Perry Conference Room, Encina Hall, Stanford, CA",
+   "virtual": false,
+   "url": "https://cisac.fsi.stanford.edu/events/chinas-command-revolution-reforms-adaptations-and-emerging-innovations-elsa-kania",
+   "topics": [
+    "China",
+    "AI",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 4,
+   "why": "Leading analyst of PLA military-technology innovation speaking at Stanford.",
+   "description": "CISAC seminar with Elsa Kania on PLA command reforms and emerging military innovation, including AI and new technologies.",
+   "speakers": [
+    "Elsa Kania"
+   ],
+   "lat": 37.4273,
+   "lon": -122.1646,
+   "in_dc": true,
+   "time": "12:00 PM–1:15 PM PT",
+   "where": "William J. Perry Conference Room, Encina Hall, Stanford, CA"
   },
   {
    "id": 409,
@@ -10394,6 +10274,35 @@
    "in_dc": false,
    "time": "5:30 PM–8:00 PM",
    "where": "https://luma.com/event/evt-HU0QGbY9Dl46gcX"
+  },
+  {
+   "id": 910,
+   "title": "The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie",
+   "start": "2027-02-02T12:00:00-08:00",
+   "end": "2027-02-02T13:15:00-08:00",
+   "host": "Stanford CISAC",
+   "source": "daily page scan",
+   "location": "William J. Perry Conference Room, Encina Hall, Stanford, CA",
+   "virtual": false,
+   "url": "https://cisac.fsi.stanford.edu/events/economics-safeguards-design-molten-salt-reactors-jacob-fritchie",
+   "topics": [
+    "energy-tech"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 3,
+   "why": "Advanced nuclear reactor technology meets nonproliferation policy.",
+   "description": "CISAC seminar on the economics of building nonproliferation safeguards into molten salt reactor designs.",
+   "speakers": [
+    "Jacob Fritchie"
+   ],
+   "lat": 37.4273,
+   "lon": -122.1646,
+   "in_dc": true,
+   "time": "12:00 PM–1:15 PM PT",
+   "where": "William J. Perry Conference Room, Encina Hall, Stanford, CA"
   },
   {
    "id": 115,

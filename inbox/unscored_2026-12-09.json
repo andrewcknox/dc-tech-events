@@ -1,0 +1,153 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 900,
+   "title": "STC Prom Fall",
+   "start": "2026-12-13T20:00:00-05:00",
+   "location": "Elliott City View Room , University Student Center, 800 21st Street NW, Washington, DC 20052, United States",
+   "virtual": false,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "Student Theatre Council's end of semester prom! --- Event Details: https://revconnect.gwu.edu/rsvp?id=380333",
+   "url": "https://calendar.gwu.edu/event/stc-prom-fall",
+   "fit": 1,
+   "topics": [],
+   "why": "Student theatre party, not tech policy."
+  },
+  {
+   "id": 901,
+   "title": "The State of AI Policy Roundtable - (STATION DC MEMBERS ONLY)",
+   "start": "2027-01-26T10:00:00-05:00",
+   "location": "STATION DC, 1323 4th St NE Ste 200, Washington, DC 20002, USA",
+   "virtual": false,
+   "host": "STATION DC (Luma)",
+   "source": "STATION DC (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/gjri2l7n Address: STATION DC Washington, DC United States Hosted by STATION DC",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-AAO2oyuqOv3LHFu",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "AI policy roundtable, but limited to STATION DC members."
+  },
+  {
+   "id": 906,
+   "title": "2027 Public Domain Film Contest Screening & Party",
+   "start": "2027-01-27T21:00:00-05:00",
+   "location": "Internet Archive, 300 Funston Avenue, San Francisco, CA, 94118, United States",
+   "virtual": false,
+   "host": "Internet Archive",
+   "source": "Internet Archive",
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "description": "Join us for a red-carpet screening of winning films & honorable mentions from the Internet Archive’s 2027 Public Domain Film Contest. REGISTER for the in-person party at the Internet Archive. REGISTER for the FREE livestream.",
+   "url": "https://blog.archive.org/event/2027-public-domain-film-contest-screening-party/",
+   "fit": 1,
+   "topics": [],
+   "why": "Film screening party."
+  },
+  {
+   "id": 907,
+   "title": "The Joy of the Public Domain: Virtual Public Domain Day 2027",
+   "start": "2027-01-28T13:00:00-05:00",
+   "location": "VIRTUAL",
+   "virtual": true,
+   "host": "Internet Archive",
+   "source": "Internet Archive",
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "description": "On January 28, join the Internet Archive for The Joy of the Public Domain, a virtual celebration of the creativity and cultural possibilities that open up when copyright restrictions expire and works become part of our shared cultural commons. In",
+   "url": "https://blog.archive.org/event/the-joy-of-the-public-domain-virtual-public-domain-day-2027/",
+   "fit": 2,
+   "topics": [
+    "data/privacy"
+   ],
+   "why": "Public-domain/copyright celebration, light on policy."
+  },
+  {
+   "id": 905,
+   "title": "Discussion with Tanya Clement",
+   "start": "2027-01-29T17:30:00-05:00",
+   "location": "AI Futures Lab, Downtown Berkeley",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Tanya Clement — An in-person, collaborative deep dive with Cultural Analytics speaker Tanya Clement. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-tanya-clement",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-tanya-clement",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research discussion."
+  },
+  {
+   "id": 904,
+   "title": "Discussion with Evelyn Kreutzer",
+   "start": "2027-03-12T17:30:00-05:00",
+   "location": "AI Futures Lab, Downtown Berkeley",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Evelyn Kreutzer — An in-person, collaborative deep dive with Cultural Analytics speaker Evelyn Kreutzer. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-evelyn-kreutzer",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-evelyn-kreutzer",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research discussion."
+  },
+  {
+   "id": 903,
+   "title": "Discussion with Ben Lee",
+   "start": "2027-04-09T17:30:00-04:00",
+   "location": "AI Futures Lab, Downtown Berkeley",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Ben Lee — An in-person, collaborative deep dive with Cultural Analytics speaker Ben Lee. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-ben-lee",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-ben-lee",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research discussion."
+  },
+  {
+   "id": 902,
+   "title": "Discussion with Mitali Banerjee",
+   "start": "2027-04-23T17:30:00-04:00",
+   "location": "AI Futures Lab, Downtown Berkeley",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Mitali Banerjee — An in-person, collaborative deep dive with Cultural Analytics speaker Mitali Banerjee. More info: https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-mitali-banerjee",
+   "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-mitali-banerjee",
+   "fit": 1,
+   "topics": [],
+   "why": "Cultural analytics research discussion."
+  }
+ ]
+}

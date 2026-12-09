@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -16,6 +16,15 @@ Tuesday, January 5, 2027
 (Pacific)
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_07nmBdJS2u13LOm>
 William J. Perry Conference Room
+ Seminars
+China’s Command Revolution: Reforms, Adaptations, and Emerging Innovations | Elsa Kania <https://cisac.fsi.stanford.edu/events/chinas-command-revolution-reforms-adaptations-and-emerging-innovations-elsa-kania>
+Tuesday, January 12, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_eheqroVe7icUYWG>
+William J. Perry Conference Room
+ Speaker: 
+ Elsa Kania 
 Partners, Not Promises: Subsidized Capacity Building and the Future of Military Alignment | Oriana Skylar Mastro <https://cisac.fsi.stanford.edu/events/partners-not-promises-subsidized-capacity-building-and-future-military-alignment-oriana>
 Tuesday, January 19, 2027
 12:00 PM - 1:15 PM
@@ -31,6 +40,14 @@ Tuesday, January 26, 2027
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
 William J. Perry Conference Room
  Seminars
+The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie <https://cisac.fsi.stanford.edu/events/economics-safeguards-design-molten-salt-reactors-jacob-fritchie>
+Tuesday, February 2, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_9nstZygQ3wBkeRE>
+Register to attend online <https://stanford.zoom.us/webinar/register/WN_VM1R4p4gRIa7M7TgXenmFQ>
+William J. Perry Conference Room
+ Seminars
 Asymmetric Deterrence in Contemporary Middle East Conflicts: From October 7 to Epic Fury and Beyond | Daniel Sobelman <https://cisac.fsi.stanford.edu/events/asymmetric-deterrence-contemporary-middle-east-conflicts-october-7-epic-fury-and-beyond>
 Tuesday, February 9, 2027
 12:00 PM - 1:15 PM
@@ -39,4 +56,12 @@ Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/
 Register to attend online <https://stanford.zoom.us/webinar/register/WN_eiAwi-xITDe8GXiyY9LclA>
 William J. Perry Conference Room
  Speaker: 
- Daniel Sobelman
+ Daniel Sobelman 
+ Seminars
+More Equal than Others: Race and Religion Alter Support to Countries in Conflict | Rikio Inouye <https://cisac.fsi.stanford.edu/events/more-equal-others-race-and-religion-alter-support-countries-conflict-rikio-inouye>
+Tuesday, February 23, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_2528cBKYzNtdrSu>
+Register to attend online <https://stanford.zoom.us/webinar/register/WN_C6jluNNsTIKwNUVjg0uNWw>
+William J. Perry Conference Room

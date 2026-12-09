@@ -1,14 +1,8 @@
 # Bipartisan Policy Center
 # https://bipartisanpolicy.org/events/
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: think-tank
 
-Event
- 2026 Elections Summit 
- Check out the Summit Resource Hub for the full program, speaker bios, and additional details....
- Governance
- Dec 7, 2026
- 9:00 a.m. to 4:00 p.m. EST <https://bipartisanpolicy.org/event/2026-elections-summit/>
 Event
  Strengthening the Low-Income Housing Tax Credit: Challenges and Solutions
  For the last 40 years, the Low-Income Housing Tax Credit (LIHTC) has been the nation’s most...

@@ -1,22 +1,12 @@
 # Asia Society Policy Institute
 # https://asiasociety.org/policy-institute/events
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: think-tank
 
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>
 Events 
 ASPI and other divisions of Asia Society organize public events to engage wider audiences in dialogue about policy matters in Asia and policy solutions developed by staff and experts.  
- Online
-Panel Discussion
-The Art (and the Risk) of the Deal: Prospects for Renewed Diplomacy with North Korea <https://asiasociety.org/policy-institute/events/art-and-risk-deal-prospects-renewed-diplomacy-north-korea>
-Tuesday 8 Dec 2026 
- 2 - 3 p.m.
- Washington, DC
- Time
-Calculate your local time » <https://www.thetimezoneconverter.com/>
-Join the Asia Society Policy Institute for a virtual discussion on the prospects for renewed diplomacy between Donald Trump and Kim Jong Un, featuring Stephen Biegun and Emma Chanlett-Avery in conversation with David Shullman.
-Register Now <https://asiasociety.zoom.us/webinar/register/WN_sGUzWy3eSEOw2nrrxxESgg>
  Online
 Panel Discussion
 China's WTO Accession at 25: Achievements, Challenges, and the Road Ahead <https://asiasociety.org/policy-institute/events/chinas-wto-accession-25-achievements-challenges-and-road-ahead>
@@ -53,5 +43,15 @@ Tuesday 15 Dec 2026
 Calculate your local time » <https://www.thetimezoneconverter.com/>
 Join us for a discussion on how countries can harness Chinese clean tech investment while strengthening domestic industries and advancing the clean energy transition.
 Register Now <https://asiasociety.zoom.us/webinar/register/WN_mGRApxcZQPOxztFKg8Bl9g>
+ Online
+Discussion
+From Beijing to Miami: U.S.–China Relations in Review <https://asiasociety.org/policy-institute/events/beijing-miami-us-china-relations-review>
+Thursday 17 Dec 2026 
+ 4 - 5 p.m.
+ New York
+ Time
+Calculate your local time » <https://www.thetimezoneconverter.com/>
+Join ASPI and CCA leadership and experts as they assess the outcomes of the fourth Trump-Xi meeting this year, take stock of U.S.-China relations over the past year, and discuss what to expect next year.
+Register Now <https://asiasociety.zoom.us/webinar/register/WN_TsVgfWEGRI2-qUjbS3oOrg>
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>

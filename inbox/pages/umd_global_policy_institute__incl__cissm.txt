@@ -1,6 +1,6 @@
 # UMD Global Policy Institute (incl. CISSM)
 # https://gpi.umd.edu/events
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: university, maryland
 
 Events
@@ -9,13 +9,6 @@ Home <https://gpi.umd.edu/>
 Events Carousel
 For More from the School of Public Policy:
 Sign Up for SPP News <http://visitor.r20.constantcontact.com/d.jsp?llr=wmttuopab&p=oi&m=1116109131158&sit=7cwayjnib&f=e3360197-eb0d-45bc-b80f-6e96b5646d50>
-Dec
-08
-Tue
-Tuesday
-The United States and the Global HIV/AIDS Epidemic <https://gpi.umd.edu/events/united-states-and-global-hivaids-epidemic>
-2202 Thurgood Marshall Hall
-Join the History and Public Policy Program (HAPP) and the history department for a lunch talk featuring speaker Mario Del Pero. Lunch is provided with RSVP.
 Dec
 10
 Thu
@@ -31,3 +24,10 @@ Thursday
 CISSM Global Forum | Sarang Shidore | What Does BRICS Mean for the United States and the Global Order? <https://gpi.umd.edu/events/cissm-global-forum-sarang-shidore-what-does-brics-mean-united-states-and-global-order>
 0102 Thurgood Marshall Hall
 The recent expansion of the informal club of countries known as BRICS (Brazil-Russia-India-China-South Africa), along with its recent internal disagreements, has raised questions about whether the grouping will be a consequential player in the global order of the future.
+Dec
+08
+Tue
+Tuesday
+The United States and the Global HIV/AIDS Epidemic <https://gpi.umd.edu/events/united-states-and-global-hivaids-epidemic>
+2202 Thurgood Marshall Hall
+Join the History and Public Policy Program (HAPP) and the history department for a lunch talk featuring speaker Mario Del Pero. Lunch is provided with RSVP.

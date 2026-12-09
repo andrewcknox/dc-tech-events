@@ -1,6 +1,6 @@
 # Special Competitive Studies Project (homepage)
 # https://www.scsp.ai/
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: think-tank
 
 SCSP | Technology. Policy. National Security.

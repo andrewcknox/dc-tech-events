@@ -1,6 +1,6 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-09T07:14:39.683305-05:00
 # tags: think-tank
 
 Events
@@ -11,7 +11,7 @@ with 
 Chris Miller <https://www.aei.org/profile/chris-miller/>
 In-Person Event  ·  December 9, 2026
 A Conversation with Chairman Carr: The FCC’s New National Security Mandate
-Walk-ins will not be accepted. You must be pre-registered in order to attend. Once primarily focused on spectrum and broadcast regulation, the Federal Communications Commission (FCC) is now on the front lines of American national…
+  Once primarily focused on spectrum and broadcast regulation, the Federal Communications Commission (FCC) is now on the front lines of American national security. From untrusted equipment in telecommunications networks to threats against critical infrastructure…
 11:00 AM to 12:00 PM ET
 Learn More <https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/>
 Online Event
@@ -24,6 +24,16 @@ Cuba the Day After: From Water System Collapse to Recovery
 Havana’s once-celebrated water system collapsed after decades of neglect, with consequences reaching America. Join experts examining what failed, private enterprise’s role in recovery, and how Americans can support Cuban reform.
 2:00 PM to 3:00 PM ET
 Learn More <https://www.aei.org/events/cuba-the-day-after-from-water-system-collapse-to-recovery/>
+In-Person Event
+December 16, 2026
+Rescuing the American Dream: A Conversation with Senator Rick Scott <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
+with 
+Michael R. Strain <https://www.aei.org/profile/michael-r-strain/>
+In-Person Event  ·  December 16, 2026
+Rescuing the American Dream: A Conversation with Senator Rick Scott
+US Senator Rick Scott will examine how decades of irresponsible fiscal policies have contributed to rising costs, growing national debt, and challenges facing American families and businesses.
+8:30 AM to 9:15 AM ET
+Learn More <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
 In-Person Event
 January 7, 2027
 How Reagan’s Military Buildup Won the Cold War: A Conversation with Roger Zakheim <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>
