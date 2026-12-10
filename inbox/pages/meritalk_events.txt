@@ -1,12 +1,12 @@
 # MeriTalk events
 # https://www.meritalk.com/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: media, industry
 
 Events <https://www.meritalk.com/events>
 Upcoming Events
 Mar 9, 2027 8:00 am - 10:00 am
-Cybersecurity at Machine Speed <https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary?RefId=MTEvents#new_tab>
+The MeriTalk Mission Room – Cybersecurity at Machine Speed <https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary?RefId=MTEvents#new_tab>
 Join federal and industry leaders to examine how agencies are securing mission AI, governing agent access, and using AI-enabled defense to strengthen enterprise resilience.
 […] <https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary?RefId=MTEvents#new_tab>
 Jun 9, 2027 8:00 am - 10:00 am

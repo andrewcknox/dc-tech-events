@@ -1,6 +1,6 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
@@ -18,13 +18,7 @@ Join us Dec. 9 for The Stakes, our post-midterm policy summit on the shifting dy
 RSVP <https://events.punchbowl.news/thestakes>
 Browse
 Upcoming Events
-Go to The Stakes <https://events.punchbowl.news/thestakes>
-The Stakes
-Wednesday, December 9, 2026
-•
-8 a.m. ET
-•
- Washington, D.C. 
+No Upcoming Events Found
 Join our Brown Bag Lunch Community Briefings
 Brown Bag sessions are exclusive events for Premium and Premium+ community members where our leading reporters discuss the latest news and answer questions live.
 PREMIUM MEMBERS ONLY
@@ -55,6 +49,8 @@ Log In <https://punchbowl.news/wp-json/pb-idm/v1/login>
 Confirmed for Thursday, Jan. 28 event at 1:00 PM EST
 Browse
 Past Events
+Go to The Stakes <https://events.punchbowl.news/thestakes>
+The Stakes
 Go to Pop-Up Conversation with Rep. Raul Ruiz <https://events.bizzabo.com/PopUp_RepRuiz_12_3>
 Presented by CSAH
 Pop-Up Conversation with Rep. Raul Ruiz
@@ -75,10 +71,6 @@ Go to Pop-Up Conversation with California Assemblymember Buffy Wicks <https://ev
 Presented by Google and YouTube
 Pop-Up Conversation with California Assemblymember Buffy Wicks
 Presented by Google and YouTube
-Go to Pop-Up Conversation with Dr. Mehmet Oz <https://events.punchbowl.news/Pop-Up_Oz>
-Presented by CTIA
-Pop-Up Conversation with Dr. Mehmet Oz
-Presented by CTIA
  Presented by Crypto Watchdog 
 As the crypto industry tries to embed itself into the American financial system, concerns around protection and security are becoming increasingly important policy issues that will impact everyday Americans. Crypto Watchdog exists to hold the industry accountable. Understand the risks and get the facts at 
 thecryptowatchdog.com. <https://thecryptowatchdog.com/survey-findings/>

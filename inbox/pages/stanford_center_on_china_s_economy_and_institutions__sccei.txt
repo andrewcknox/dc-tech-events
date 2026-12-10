@@ -1,6 +1,6 @@
 # Stanford Center on China's Economy and Institutions (SCCEI)
 # https://sccei.fsi.stanford.edu/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: bay-area, university
 
 All SCCEI Events
@@ -42,13 +42,15 @@ Goldman Room E409, Encina Hall
  Speaker: 
  Xiaobo Lü, Associate Professor of Political Science, University of California, Berkeley 
  Seminars
-Student Seminar | January 29, 2027 <https://sccei.fsi.stanford.edu/events/student-seminar-january-29-2027>
+Student Seminar | Emergency Mobilization and the Reallocation of State Capacity: Evidence from China’s COVID-19 Lockdowns <https://sccei.fsi.stanford.edu/events/student-seminar-emergency-mobilization-and-reallocation-state-capacity-evidence-chinas-covid>
 Friday, January 29, 2027
 12:00 PM - 1:00 PM
 (Pacific)
 Register <https://app.smartsheet.com/b/form/019fce8c05f677beb865fb5b9271bcb0>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
+ Speaker: 
+ Liaoyuan Zhang, Visiting PhD Student, University of Colorado Boulder 
  Seminars
 Student Seminar | February 12, 2027 <https://sccei.fsi.stanford.edu/events/student-seminar-february-12-2027>
 Friday, February 12, 2027
@@ -57,6 +59,8 @@ Friday, February 12, 2027
 Register <https://app.smartsheet.com/b/form/019fce8bf1c27656b94b29e699f3f936>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
+ Speaker: 
+ Yue Ma, PhD Student, Stanford University 
  Seminars
 Nan Jia | Shielding or Stifling? How Restrictions on Foreign Acquisitions Shape Entrepreneurial Innovation in the U.S. <https://sccei.fsi.stanford.edu/events/nan-jia-shielding-or-stifling-how-restrictions-foreign-acquisitions-shape-entrepreneurial>
 Friday, February 19, 2027
@@ -118,10 +122,12 @@ Encina Hall
 616 Jane Stanford Way, Stanford University
 This event is by invitation only.
  Seminars
-Student Seminar | May 14, 2027 <https://sccei.fsi.stanford.edu/events/student-seminar-may-14-2027>
+Student Seminar | Reshoring Speech: Market Power and Global Capture of Information Production <https://sccei.fsi.stanford.edu/events/student-seminar-reshoring-speech-market-power-and-global-capture-information-production>
 Friday, May 14, 2027
 12:00 PM - 1:00 PM
 (Pacific)
 Register <https://app.smartsheet.com/b/form/019fce8bf7b97569b8a283013fe59c7e>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
+ Speaker: 
+ Matt DeButts, PhD Student, Stanford University

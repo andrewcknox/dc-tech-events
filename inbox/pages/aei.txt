@@ -1,19 +1,9 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Events
-In-Person Event
-December 9, 2026
-A Conversation with Chairman Carr: The FCC’s New National Security Mandate <https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/>
-with 
-Chris Miller <https://www.aei.org/profile/chris-miller/>
-In-Person Event  ·  December 9, 2026
-A Conversation with Chairman Carr: The FCC’s New National Security Mandate
-  Once primarily focused on spectrum and broadcast regulation, the Federal Communications Commission (FCC) is now on the front lines of American national security. From untrusted equipment in telecommunications networks to threats against critical infrastructure…
-11:00 AM to 12:00 PM ET
-Learn More <https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/>
 Online Event
 December 10, 2026
 Cuba the Day After: From Water System Collapse to Recovery <https://www.aei.org/events/cuba-the-day-after-from-water-system-collapse-to-recovery/>
@@ -46,6 +36,14 @@ Ronald Reagan Institute Director Roger Zakheim joins AEI’s Mackenzie Eaglen fo
 Learn More <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>
 Events Calendar
 Past Events
+December 9, 2026
+A Conversation with Chairman Carr: The FCC’s New National Security Mandate <https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/>
+with 
+Chris Miller <https://www.aei.org/profile/chris-miller/>
+December 9, 2026
+A Conversation with Chairman Carr: The FCC’s New National Security Mandate
+  Once primarily focused on spectrum and broadcast regulation, the Federal Communications Commission (FCC) is now on the front lines of American national security. From untrusted equipment in telecommunications networks to threats against critical infrastructure…
+Watch Recording <https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/>
 December 7, 2026
 The New Great Game in the Arctic <https://www.aei.org/events/the-new-great-game-in-the-arctic/>
 with 
@@ -116,11 +114,3 @@ November 10, 2026
 China, America, and the Fragmentation of the Global Economy: A Conversation with Aaron Friedberg
 AEI’s Aaron Friedberg will explain why the dynamics of “derisking” and decoupling across strategic industries will define the future US-China economic relationship.
 Watch Recording <https://www.aei.org/events/china-america-and-the-fragmentation-of-the-global-economy-a-conversation-with-aaron-friedberg/>
-November 9, 2026
-Leading Colleges and Universities in a “Back to the States” Era, Part II <https://www.aei.org/events/leading-colleges-and-universities-in-a-back-to-the-states-era-part-ii/>
-with 
-Gerard Robinson <https://www.aei.org/profile/gerard-robinson/>
-November 9, 2026
-Leading Colleges and Universities in a “Back to the States” Era, Part II
-Join AEI’s Gerard Robinson and a panel of experts as they discuss next steps for university leaders amid Department of Education restructuring.
-Watch Recording <https://www.aei.org/events/leading-colleges-and-universities-in-a-back-to-the-states-era-part-ii/>

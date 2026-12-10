@@ -1,17 +1,17 @@
 # German Marshall Fund
 # https://www.gmfus.org/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Events
  GMF organizes events and strategic convenings that bring together current policymakers, leaders across GMF networks, and GMF experts for frank and forward-looking exchanges. By convening with purpose, GMF helps move policy conversations forward and strengthen the transatlantic relationship to meet the challenges of the 21st century.
 Next Event
-Washington, DC
- Technology Supply Chain Security for Space and Defense
- GMF and Swedish aerospace company ECAPS are partnering to host a closed-door roundtable...
- 11
- March
- 10:00am EST 1:00pm EST <https://www.gmfus.org/event/technology-supply-chain-security-space-and-defense>
+Virtual Event
+ 2027: A Geopolitical Outlook and Implications for Transatlantic Relations 
+ The year 2027 promises to be consequential&nbsp;for geopolitics and transatlantic relat...
+ 17
+ December
+ 9:00am EST 10:00am EST <https://www.gmfus.org/event/2027-geopolitical-outlook-and-implications-transatlantic-relations>
 Share This
 Featured
 Ukraine Recovery Conference: Unbreakable Ukraine Forum
@@ -29,6 +29,13 @@ Brussels <https://www.gmfus.org/events?location[13]=13>
 Berlin <https://www.gmfus.org/events?location[12]=12>
 Online <https://www.gmfus.org/events?location[16]=16>
 Upcoming Events
+Virtual Event
+ 2027: A Geopolitical Outlook and Implications for Transatlantic Relations 
+ The year 2027 promises to be consequential&nbsp;for geopolitics and transatlantic relat...
+ 17
+ December
+ 9:00am EST 10:00am EST <https://www.gmfus.org/event/2027-geopolitical-outlook-and-implications-transatlantic-relations>
+Share This
 Washington, DC
  Technology Supply Chain Security for Space and Defense
  GMF and Swedish aerospace company ECAPS are partnering to host a closed-door roundtable...
@@ -38,7 +45,15 @@ Washington, DC
 Share This
 All Events
  Filter By:
- 1 Results for: 
+ 2 Results for: 
+Transatlantic Relations <https://www.gmfus.org/taxonomy/term/181>
+2027: A Geopolitical Outlook and Implications for Transatlantic Relations <https://www.gmfus.org/event/2027-geopolitical-outlook-and-implications-transatlantic-relations>
+Online <https://www.gmfus.org/taxonomy/term/16>
+17
+December
+ 9:00am EST 
+ 10:00am EST
+Share This
 Technology Supply Chain Security for Space and Defense <https://www.gmfus.org/event/technology-supply-chain-security-space-and-defense>
 Washington, DC <https://www.gmfus.org/taxonomy/term/8>
 11
@@ -46,4 +61,4 @@ March
  10:00am EST 
  1:00pm EST
 Share This
- Showing 1 of 1 Results
+ Showing 2 of 2 Results

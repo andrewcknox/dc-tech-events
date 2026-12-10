@@ -1,19 +1,14 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
 Events
 Explore Stimson events where experts, policymakers, and practitioners come together to tackle global challenges and advance practical solutions.
 Upcoming Event
-Ukraine and the Future of Transatlantic Defense: A Conversation with LTG Ben Hodges (Ret.) <https://www.stimson.org/event/ukraine-and-the-future-of-transatlantic-defense-a-conversation-with-ltg-ben-hodges-ret/>
-The Stimson Center and The Saratoga Foundation are pleased to host Lieutenant General Ben Hodges (Ret.), former Commanding General of U.S. Army Europe (2014-2017), for a discussion on Russia’s invasion of Ukraine. The…
- December 9, 2026 
- 3:00 PM (US Eastern) 
- Online or In-Person 
-Upcoming Event
 South Asia and China: The View from Pakistan <https://www.stimson.org/event/south-asia-and-china-the-view-from-pakistan/>
+The geopolitics of South Asia and China have been intertwined for decades, but ties have only become more important and complicated in recent years. Pakistan’s relationship with China is vital and includes defense…
  December 16, 2026 
  9:30 AM (US Eastern) 
  Online Only 
@@ -28,7 +23,12 @@ stimson.org/questions <https://www.stimson.org/questions>
 —we want to hear from you.
 Be part of the exchange as Stimson experts and global leaders unpack the issues shaping international security, shared prosperity, and the future of global affairs.
 Past Events
-Showing 1–12 of 1,339 results
+Showing 1–12 of 1,340 results
+Past Event
+Ukraine and the Future of Transatlantic Defense: A Conversation with LTG Ben Hodges (Ret.) <https://www.stimson.org/event/ukraine-and-the-future-of-transatlantic-defense-a-conversation-with-ltg-ben-hodges-ret/>
+ December 9, 2026 
+ 3:00 PM (US Eastern) 
+ Online or In-Person 
 Past Event
 So You Want a Nuclear Energy Renaissance? Time to Solve the US Nuclear Waste Management Problem <https://www.stimson.org/event/so-you-want-a-nuclear-energy-renaissance-time-to-solve-the-us-nuclear-waste-management-problem/>
  December 3, 2026 
@@ -83,9 +83,4 @@ Past Event
 Recovery, Resettlement, and Risk in the Aftermath of Nepal’s Bhotekoshi-Trishuli Disaster <https://www.stimson.org/event/recovery-resettlement-and-risk-in-the-aftermath-of-nepals-bhotekoshi-trishuli-disaster/>
  October 26, 2026 
  9:45 AM (US Eastern) 
- Online Only 
-Past Event
-The US Munitions Shortfall: Realities and Options <https://www.stimson.org/event/the-us-munitions-shortfall-realities-and-options/>
- October 21, 2026 
- 9:15 AM (US Eastern) 
  Online Only

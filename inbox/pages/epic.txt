@@ -1,7 +1,13 @@
 # EPIC
 # https://epic.org/events/feed/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: civil-society
+
+### Consumer Federation of America: 39th Annual Financial Services Conference
+Link: https://epic.org/events/consumer-federation-of-america-39th-annual-financial-services-conference/
+Published: Mon, 07 Dec 2026 21:50:32 +0000
+EPIC’s Senior Counsel and Director of the Platform Governance & Accountability Program Megan Iorio joins a panel discussion on December 9, part of the Consumer Federation of America’s 39th Annual Financial Services Conference. Read more about the panel below. The Problem with Platforms: Addressing Social Media Scams A substantial share of scams start when a … 
+Continued <https://epic.org/events/consumer-federation-of-america-39th-annual-financial-services-conference/>
 
 ### Broadband and AI in the Next Congress
 Link: https://epic.org/events/broadband-and-ai-in-the-next-congress/
@@ -54,9 +60,3 @@ Continued <https://epic.org/events/epic-champions-of-freedom-sept22/>
 Link: https://epic.org/events/ai-speech-and-the-first-amendment-where-are-the-constitutional-lines/
 Published: Fri, 28 Aug 2026 16:13:05 +0000
 Megan Iorio, EPIC Senior Counsel and Director of the Platform Governance &#38; Accountability Program, will speak at a congressional briefing at noon on September 22 about the First Amendment and AI regulation. The event is open to all and will take place in person in Rayburn 2045 as well as via livestream. Register here: https://luma.com/yd3hter2.
-
-### RightsCon Continues Summit: Resisting Surveillance Union Busting: Global Strategies for Collective Worker Power
-Link: https://epic.org/events/rightscon-continues-summit-resisting-surveillance-union-busting-global-strategies-for-collective-worker-power/
-Published: Mon, 31 Aug 2026 20:46:52 +0000
-EPIC Counsel Abigail Kunkler and Mayu Tobin-Miyaji will host a virtual roundtable titled Resisting Surveillance Union Busting: Global Strategies for Collective Worker Power during the RightsCon Continues Summit on September 22, 2026. The time of the roundtable isn’t yet finalized. Register here to attend the online event and participate in 24 hours of discussions, debates, … 
-Continued <https://epic.org/events/rightscon-continues-summit-resisting-surveillance-union-busting-global-strategies-for-collective-worker-power/>

@@ -1,14 +1,14 @@
 # Mitchell Institute for Aerospace Studies
 # https://www.mitchellaerospacepower.org/events/feed/
-# fetched 2026-12-08T10:10:56.351959-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank, space
 
-### Lt. Gen. Luke Cropsey
-Link: https://www.mitchellaerospacepower.org/events/lt-gen-luke-cropsey/
-Published: Thu, 19 Nov 2026 15:15:09 +0000
-From Program Executive Officer to Military Deputy, Lt. Gen. Cropsey shares about his new objectives and responsibilities.
-
-### Mitchell Institute Airpower Forum 2027
+### Airpower Forum 2027
 Link: https://www.mitchellaerospacepower.org/events/mi-airpower-forum-2027/
 Published: Wed, 18 Nov 2026 19:10:31 +0000
+SAVE THE DATE!
+
+### Spacepower Security Forum 2027
+Link: https://www.mitchellaerospacepower.org/events/mitchell-institute-spacepower-security-forum-2027/
+Published: Wed, 09 Dec 2026 16:53:16 +0000
 SAVE THE DATE!

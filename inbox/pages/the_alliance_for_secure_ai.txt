@@ -1,6 +1,6 @@
 # The Alliance for Secure AI
 # https://secureainow.org/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: civil-society
 
 Events
@@ -9,11 +9,6 @@ Home <https://secureainow.org/>
  » 
 Events
 Upcoming Events
-December 9, 2026 
-American Legislative Exchange Council (ALEC) States & Nation Policy Summit
-Washington D.C.,
- District of Columbia
-More Information <https://secureainow.org/events/american-legislative-exchange-council-alec-states-nation-policy-summit/>
 February 23, 2027 
 International Christian Media Convention 2027
 Washington,
@@ -21,6 +16,11 @@ Washington,
  The Alliance will participate in the convention hosted by National Religious Broadcasters 
 More Information <https://secureainow.org/events/international-christian-media-convention-2027/>
 Past Events
+December 9, 2026 
+American Legislative Exchange Council (ALEC) States & Nation Policy Summit
+Washington D.C.,
+ District of Columbia
+More Information <https://secureainow.org/events/american-legislative-exchange-council-alec-states-nation-policy-summit/>
 December 4, 2026 
 National Association of State Catholic Conference Directors Winter Meeting
 Washington,
@@ -68,12 +68,6 @@ San Francisco,
  California
  TechCrunch Disrupt is a major technology and startup conference bringing together founders, investors, business leaders and technology professionals. 
 More Information <https://secureainow.org/events/techcrunch-disrupt-2026/>
-September 24, 2026 
-Family Research Council Pray Vote Stand Summit
-Leesburg,
- Virginia
- More than 250 faith, policy, and civic leaders joined discussions on the societal impacts of emerging technologies and the importance of responsible AI governance. 
-More Information <https://secureainow.org/events/family-research-council-pray-vote-stand-summit/>
 Load More
 Submit Your Event
 Have an AI safety event you would like to include on our event calendar? Please 

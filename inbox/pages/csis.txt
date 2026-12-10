@@ -1,32 +1,18 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Events
 CSIS organizes & hosts a variety of international relations & policy events featuring expert speakers. Register for live events, webinars, series & conferences.
  Next Up
+In Person
 Webcast
-Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
+Nuclear Nonproliferation and Verification Challenges: A Conversation with Director General Rafael Mariano Grossi <https://www.csis.org/events/nuclear-nonproliferation-and-verification-challenges-conversation-director-general-rafael>
 Presented by
-Americas Program <https://www.csis.org/programs/americas-program>
-December 9, 2026 • 12:00 – 1:00 pm EST
- Upcoming Events
-Image
-Photo: nick/Adobe Stock
-Taiwan and the Pacific <https://www.csis.org/events/taiwan-and-pacific>
-December 9, 2026 • 5:00 – 6:00 pm EST
-Webcast
- Hosted by 
-Freeman Chair in China Studies
-Image
- Photo: Thomas Kronsteiner/Getty Images
- CSIS Event
- In Person
- Webcast
- Nuclear Nonproliferation and Verification Challenges: A Conversation with Director General Rafael Mariano Grossi 
+Project on Nuclear Issues <https://www.csis.org/programs/project-nuclear-issues>
 December 10, 2026 • 9:00 – 10:00 am EST
- Hosted by Project on Nuclear Issues <https://www.csis.org/events/nuclear-nonproliferation-and-verification-challenges-conversation-director-general-rafael>
+ Upcoming Events
 Image
 Photo: Brandon Bell/Getty Images
 Managing Data Center Water Use: Impacts and Best Practices <https://www.csis.org/events/managing-data-center-water-use-impacts-and-best-practices>
@@ -36,6 +22,13 @@ Webcast
  Hosted by 
 Global Food and Water Security Program
 Image
+Photo: U.S. Navy photo by Lt. j.g. Paula Hackbart, Commander, Naval Surface Group Middle Pacific
+Once “Inconceivable!”: Reflections on Space Warfare with Gen. Stephen N. Whiting, Commander of U.S. Space Command <https://www.csis.org/events/once-inconceivable-reflections-space-warfare-gen-stephen-n-whiting-commander-us-space>
+December 14, 2026 • 4:30 – 5:30 pm EST
+Webcast
+ Hosted by 
+Aerospace Security Project
+Image
 Photo: PATRICK MEINHARDT / AFP via Getty Images
 Ocean Security and Human Rights Forum <https://www.csis.org/events/ocean-security-human-rights-forum-2026>
 December 15, 2026 • 9:30 am – 12:00 pm EST
@@ -43,8 +36,34 @@ In Person
 Webcast
  Hosted by 
 Human Rights Initiative
+Image
+Photo: Allison Joyce/Getty Images
+Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey <https://www.csis.org/events/food-security-united-states-findings-and-implications-2026-csis-gallup-us-food-security>
+December 16, 2026 • 10:30 – 11:30 am EST
+In Person
+Webcast
+ Hosted by 
+Global Food and Water Security Program
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
+Image
+Photo: nick/Adobe Stock
+Taiwan and the Pacific <https://www.csis.org/events/taiwan-and-pacific>
+December 9, 2026 • 5:00 – 6:00 pm EST
+ Hosted by 
+Freeman Chair in China Studies
+Image
+Photo: CSIS
+Energy Shots: Can Trump Forge a New Energy Consensus at the G20? <https://www.csis.org/events/energy-shots-can-trump-forge-new-energy-consensus-g20>
+December 9, 2026 • 3:00 – 3:45 pm EST
+ Hosted by 
+Energy Security and Climate Change Program
+Image
+Photo: Javier TORRES/AFP/Getty Images
+Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
+December 9, 2026 • 12:00 – 1:00 pm EST
+ Hosted by 
+Americas Program
 Image
  Photo: jurani/Imazins/Getty Images
  CSIS Event
@@ -72,21 +91,6 @@ Image
 Photo: David Talukdar/Getty Images
 Press Briefing: Previewing the G20 Leaders' Summit <https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit>
 December 7, 2026 • 10:00 – 11:00 am EST
-Image
-The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress <https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress>
-December 3, 2026 • 11:00 – 11:45 am EST
- Hosted by 
-Korea Chair
-Image
-The U.S.-Japan Semiconductor Alliance, Featuring David Fogel, Assistant Secretary of Commerce for Global Markets | Betting on America <https://www.csis.org/events/us-japan-semiconductor-alliance-david-fogel>
-December 3, 2026 • 10:00 – 11:00 am EST
- Hosted by 
-Economic Security and Technology
-Image
-CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future <https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future>
-December 3, 2026 • 9:30 am – 12:30 pm EST
- Hosted by 
-Center for the Industrial Base
 See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
@@ -97,22 +101,18 @@ Event
  (8) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
-Americas
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
 Asia
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
-Australia, New Zealand, and Pacific
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A807>
 China
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A801>
 Egypt and the Levant
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A1323>
+Korea
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
 Middle East
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A785>
-South America
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A793>
-Venezuela
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A3123>
+Russia
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A815>
 Artificial Intelligence
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Conflict and Humanitarian Crises
@@ -120,27 +120,25 @@ Conflict and Humanitarian Crises
 Defense and Security
  (3) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
 Defense Strategy and Capabilities
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
 Economic Security
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
 Energy and Sustainability
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A819>
 Food Security
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A831>
 Geopolitics and International Security
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
-Global Governance and Institutions
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3090>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
 Global Health
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
 Human Rights
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
-International Development
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
 Maritime Issues and Oceans
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3060>
 Nuclear Issues
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
+Space and Aerospace
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A845>
 Technology
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A822>
 Technology and Innovation
@@ -150,26 +148,22 @@ Water Security
 2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
- (3) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
+ (4) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
 Geopolitics and Foreign Policy
- (3) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
+ (2) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
 Global Development
  (3) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
-Join Americas Program Nonresident Senior Adviser Mark Feierstein for a presentation of recent public opinion polling results from Venezuela, followed by a discussion with a panel of experts examining what the findings reveal about Venezuelans' views, priorities, and expectations for the country's future.
- Event
-— December 9, 2026
-Taiwan and the Pacific <https://www.csis.org/events/taiwan-and-pacific>
-Join the CSIS Freeman Chair for a wide-ranging conversation on U.S.-Taiwan-Australia trilateral partnership, cross-Strait deterrence, and opportunities for Taiwan to play a more active role in regional affairs.
- Event
-— December 9, 2026
 Nuclear Nonproliferation and Verification Challenges: A Conversation with Director General Rafael Mariano Grossi <https://www.csis.org/events/nuclear-nonproliferation-and-verification-challenges-conversation-director-general-rafael>
 Please join the CSIS Project on Nuclear Issues (PONI) for a discussion with IAEA Director General Rafael Mariano Grossi.
  Event
 — December 10, 2026
 Managing Data Center Water Use: Impacts and Best Practices <https://www.csis.org/events/managing-data-center-water-use-impacts-and-best-practices>
 Please join the CSIS Global Food and Water Security Program and the CSIS Wadhwani AI Center for a public discussion about better approaches to managing the water impacts of data centers in the United States.
+ Event
+— December 14, 2026
+Once “Inconceivable!”: Reflections on Space Warfare with Gen. Stephen N. Whiting, Commander of U.S. Space Command <https://www.csis.org/events/once-inconceivable-reflections-space-warfare-gen-stephen-n-whiting-commander-us-space>
+Please join the CSIS Aerospace Security Project for a fireside chat with General Stephen N. Whiting, commander of U.S. Space Command. The event will be held in person at U.S. Space Command, Peterson Space Force Base, Colorado, and livestreamed on the CSIS event page.
  Event
 — December 14, 2026
 Ocean Security and Human Rights Forum <https://www.csis.org/events/ocean-security-human-rights-forum-2026>
@@ -182,6 +176,10 @@ Please join the CSIS Global Food and Water Security Program to discuss the resul
 — December 16, 2026
 Confrontation in Beirut: What's Next for Lebanon's Sovereignty Agenda? <https://www.csis.org/events/confrontation-beirut-whats-next-lebanons-sovereignty-agenda>
 Please join the CSIS Middle East Program for an expert panel on the escalating confrontation between Hezbollah and the Lebanese state.
+ Event
+— December 17, 2026
+Mapping North Korean Forced Labor in Global Supply Chains <https://www.csis.org/events/mapping-north-korean-forced-labor-global-supply-chains>
+North Korea’s special economic zones occupy a unique position at the intersection of domestic state-controlled labor and foreign business activities. This event will discuss findings of how these zones facilitate the export of goods produced with forced labor into global supply chains. 
  Event
 — December 17, 2026
 The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>

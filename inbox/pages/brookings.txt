@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Events
@@ -10,27 +10,9 @@ Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads
 .
  Featured Events
 December
-09
-2026
-Is the United States prepared to meet the long-term care needs of the baby boom generation? <https://www.brookings.edu/events/is-the-united-states-prepared-to-meet-the-long-term-care-needs-of-the-baby-boom-generation/>
- The Brookings Institution, Washington D.C.
- Wednesday, 9:00 am - 11:00 am EST
-The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities <https://www.brookings.edu/events/the-allied-democratic-forces-iscap-in-the-drc-us-policy-opportunities/>
- Upcoming Event
-December
-09
-2026
-Terrorism & Extremism <https://www.brookings.edu/topics/terrorism-extremism/>
- The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities
- Online only
- Wednesday, 10:00 am - 11:15 am EST
-How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
- Upcoming Event
-December
 10
 2026
-Health & Aging <https://www.brookings.edu/topics/health-aging/>
- How will Medicaid work requirements impact workers?
+How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
  Online only
  Thursday, 11:30 am - 12:30 pm EST
 Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
@@ -42,25 +24,25 @@ Political Parties <https://www.brookings.edu/topics/political-parties/>
  Head cases: America’s politics of intellect and indignation
  Online only
  Monday, 10:00 am - 11:00 am EST
+Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
+ Upcoming Event
+December
+15
+2026
+Higher Education <https://www.brookings.edu/topics/higher-education-2/>
+ Undergraduate borrowing in a new federal loan landscape
+ Online only
+ Tuesday, 2:00 pm - 3:00 pm EST
+Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
+ Upcoming Event
+December
+17
+2026
+Global Education <https://www.brookings.edu/topics/education-in-developing-nations/>
+ Financing early childhood care and education: Tools and resources for costing, budgeting, and planning
+ Online only
+ Thursday, 9:00 am - 10:00 am EST
 Upcoming
-Is the United States prepared to meet the long-term care needs of the baby boom generation? <https://www.brookings.edu/events/is-the-united-states-prepared-to-meet-the-long-term-care-needs-of-the-baby-boom-generation/>
- Upcoming Event
-December
-09
-2026
-Health Care Policy <https://www.brookings.edu/topics/health-care-policy/>
- Is the United States prepared to meet the long-term care needs of the baby boom generation?
- The Brookings Institution, Washington D.C.
- Wednesday, 9:00 am - 11:00 am EST
-The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities <https://www.brookings.edu/events/the-allied-democratic-forces-iscap-in-the-drc-us-policy-opportunities/>
- Upcoming Event
-December
-09
-2026
-Terrorism & Extremism <https://www.brookings.edu/topics/terrorism-extremism/>
- The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities
- Online only
- Wednesday, 10:00 am - 11:15 am EST
 How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
  Upcoming Event
 December
@@ -79,6 +61,15 @@ Political Parties <https://www.brookings.edu/topics/political-parties/>
  Head cases: America’s politics of intellect and indignation
  Online only
  Monday, 10:00 am - 11:00 am EST
+Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
+ Upcoming Event
+December
+15
+2026
+Higher Education <https://www.brookings.edu/topics/higher-education-2/>
+ Undergraduate borrowing in a new federal loan landscape
+ Online only
+ Tuesday, 2:00 pm - 3:00 pm EST
 Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
  Upcoming Event
 December
@@ -98,6 +89,24 @@ Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
  The Brookings Institution, Washington D.C.
  Thursday, 9:30 am - 12:00 pm EST
 Recent Past Events
+The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities <https://www.brookings.edu/events/the-allied-democratic-forces-iscap-in-the-drc-us-policy-opportunities/>
+ Past Event
+December
+09
+2026
+Terrorism & Extremism <https://www.brookings.edu/topics/terrorism-extremism/>
+ The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities
+ Online Only
+ Wednesday, 10:00 am - 11:15 am EST
+Is the United States prepared to meet the long-term care needs of the baby boom generation? <https://www.brookings.edu/events/is-the-united-states-prepared-to-meet-the-long-term-care-needs-of-the-baby-boom-generation/>
+ Past Event
+December
+09
+2026
+Health Care Policy <https://www.brookings.edu/topics/health-care-policy/>
+ Is the United States prepared to meet the long-term care needs of the baby boom generation?
+ The Brookings Institution, Washington D.C.
+ Wednesday, 9:00 am - 11:00 am EST
 How can we protect consumers from AI-enabled fraud, scams, and other abuses? <https://www.brookings.edu/events/how-can-we-protect-consumers-from-ai-enabled-fraud-scams-and-other-abuses/>
  Past Event
 December
@@ -116,22 +125,4 @@ Diplomacy & Multilateralism <https://www.brookings.edu/topics/diplomacy-multilat
  Reimagining global economic governance: Challenges and opportunities in a shifting geopolitical and technological landscape
  The Brookings Institution, Washington DC
  Tuesday, 10:00 am - 11:45 am EST
-How do Americans view China? <https://www.brookings.edu/events/how-do-americans-view-china/>
- Past Event
-December
-07
-2026
-U.S. Foreign Policy <https://www.brookings.edu/topics/u-s-foreign-policy/>
- How do Americans view China?
- The Brookings Institution, Washington D.C.
- Monday, 10:00 am - 11:00 am EST
-Can AI build more shared power and trust in health for Black communities? <https://www.brookings.edu/events/can-ai-build-more-shared-power-and-trust-in-health-for-black-communities/>
- Past Event
-December
-02
-2026
-Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligence/>
- Can AI build more shared power and trust in health for Black communities?
- The Brookings Institution, Washington D.C.
- Wednesday, 9:30 am - 11:00 am EST
 See all past events <https://www.brookings.edu/past-events/>

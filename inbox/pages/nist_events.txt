@@ -1,12 +1,7 @@
 # NIST events
 # https://www.nist.gov/news-events/events/rss.xml
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: government
-
-### The Future of Space Nuclear Power Symposium
-Link: https://www.nist.gov/news-events/events/2026/12/future-space-nuclear-power-symposium
-Published: Wed, 09 Dec 2026 08:30:00 -0500
-Co-hosted by the American Nuclear Society, the Department of Commerce National Institute of Standards and Technology (NIST), and the Office of Space Commerce, the inaugural “Future of Space Nuclear Power Symposium” will take place in Washington, D.C
 
 ### NIST Postmortem Toxicology Testing and Death Reporting (Certificates) Workshop #2
 Link: https://www.nist.gov/news-events/events/2026/12/nist-postmortem-toxicology-testing-and-death-reporting-certificates
@@ -17,6 +12,11 @@ The National Institute of Standards and Technology ( NIST), in support of the 20
 Link: https://www.nist.gov/news-events/events/2026/12/nist-csf-20-semiconductor-manufacturing-profile-kick-webinar
 Published: Thu, 10 Dec 2026 12:00:00 -0500
 Join the NIST National Cybersecurity Center of Excellence (NCCoE) on December 10, 2026, for a webinar update on the Cybersecurity Framework (CSF) 2.0 Semiconductor Manufacturing Community Profile. In the coming weeks, the NCCoE will release a revised
+
+### NIST Informational Webinar on Draft Updates to the SI Risk Management Framework (SI RMF 2.0) and Public Comment Period
+Link: https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si
+Published: Tue, 15 Dec 2026 11:30:00 -0500
+The NIST ITL SI Program will host an informational webinar on Tuesday, December 15, on the newly released draft Super Intelligence Risk Management Framework 2.0 (SI RMF 2.0, or Framework). The webinar will cover the draft changes and areas where NIST
 
 ### NIST OWM Fundamentals of Metrology Seminar (Class 2105 January 2027)
 Link: https://www.nist.gov/news-events/events/2027/01/nist-owm-fundamentals-metrology-seminar-class-2105-january-2027

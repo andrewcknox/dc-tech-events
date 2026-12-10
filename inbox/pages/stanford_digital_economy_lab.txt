@@ -1,6 +1,6 @@
 # Stanford Digital Economy Lab
 # https://digitaleconomy.stanford.edu/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: bay-area, university
 
 Events
@@ -9,6 +9,9 @@ Upcoming Events
 /
  12:00pm to 1:00pm Pacific Time
 Annie Liang: AI and the Production of Ideas
+Feb 22
+ Monday, February 22
+Laura Veldkamp: Valuing AI and the Data Behind It
 Past event highlights
 Past Events
  Wednesday, December 2, 2026

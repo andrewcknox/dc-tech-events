@@ -1,19 +1,9 @@
 # Carnegie Endowment
 # https://carnegieendowment.org/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Global - Events
-DECEMBER
-9
-2026
-Event
-America at 250: A Conversation with Ken Burns <https://carnegieendowment.org/events/2026/12/america-at-250-a-conversation-with-ken-burns>
-December 9, 2026
-2:00 PM - 2:45 PM EST
-Aaron David Miller
-, 
-Ken Burns
 DECEMBER
 10
 2026
@@ -58,6 +48,16 @@ Armenak Tokmajyan
 Nada Homsi
 , 
 …
+DECEMBER
+15
+2026
+Event
+After Netanyahu: A Conversation with Anshel Pfeffer <https://carnegieendowment.org/events/2026/12/after-netanyahu-a-conversation-with-anshel-pfeffer>
+December 15, 2026
+10:00 AM - 10:45 AM EST
+Aaron David Miller
+, 
+Anshel Pfeffer
 DECEMBER
 16
 2026

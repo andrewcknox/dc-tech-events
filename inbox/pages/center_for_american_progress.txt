@@ -1,11 +1,11 @@
 # Center for American Progress
 # https://www.americanprogress.org/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 12th National Gun Violence Prevention Summit <https://www.americanprogress.org/events/12th-national-gun-violence-prevention-summit/>
-Upcoming Event
-December 2, 2026
+Past Event
+December 9, 2026
 Dec 9
 12th National Gun Violence Prevention Summit
 Join CAP for a summit featuring speeches and discussions by leading advocates of the gun violence prevention movement.

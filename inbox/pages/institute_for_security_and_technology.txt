@@ -1,6 +1,6 @@
 # Institute for Security and Technology
 # https://securityandtechnology.org/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Skip to content
@@ -31,7 +31,7 @@ gala <https://securityandtechnology.org/resource_topic/gala/>
 Event <https://securityandtechnology.org/events/>
 December 9, 2026 9:00 am 
  100 Days Later: Fragile Foundations Sprint Releases Recommendations to Confront AI Cyber Disruptions to Life-Safety Critical Functions 
- In September, IST's Center for Advancing Cybersecurity launched the Fragile Foundations Sprint, a 100-day, multi-stakeholder effort grounded in the real-world experience of owners and operators on the frontlines. Now, with the Sprint coming to a close, join the team on December 9 as they share their findings and recommendations for policymakers. <https://securityandtechnology.org/event/100-days-later-the-fragile-foundations-sprint/>
+ In September, IST's Center for Advancing Cybersecurity launched the Fragile Foundations Sprint, a 100-day, multi-stakeholder effort grounded in the real-world experience of owners and operators on the frontlines. Now, with the Sprint coming to a close, the team sat down on December 9 to share their findings and recommendations for policymakers. <https://securityandtechnology.org/event/100-days-later-the-fragile-foundations-sprint/>
 critical infrastructure <https://securityandtechnology.org/resource_topic/critical-infrastructure/>
 , 
 cybersecurity <https://securityandtechnology.org/resource_topic/cybersecurity/>
@@ -43,7 +43,7 @@ life safety <https://securityandtechnology.org/resource_topic/life-safety/>
 operators <https://securityandtechnology.org/resource_topic/operators/>
 , 
 OT
- December 2, 2026 
+ December 9, 2026 
 Event <https://securityandtechnology.org/events/>
 December 2, 2026 1:00 pm 
  Hearing: Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents 
@@ -130,7 +130,7 @@ vulnerability management <https://securityandtechnology.org/resource_topic/vulne
 HOME PAGE <https://securityandtechnology.org/catalinknew/>
 GET IN TOUCH
 Email: 
-[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#57343623363b3e393c1724323422253e232e3639332332343f39383b38302e79382530>
+[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#4c2f2d382d202522270c3f292f393e2538352d222838292f24222320232b3562233e2b>
 Send us a message: 
 Contact <https://securityandtechnology.org/catalinknew/contact/>
 JOIN THE CATALINK MAILING LIST

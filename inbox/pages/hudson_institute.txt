@@ -1,66 +1,8 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
-09
-December 2026
- In-Person Event | Hudson Institute
-The Dynamics and Implications of US Tariff Policy
-Featured Speakers:
-Wendy Cutler
-Mary Lovely
-Emily Kilcrease
-Riley Walters
-09
-December 2026
- In-Person Event | Hudson Institute
-The Dynamics and Implications of US Tariff Policy
-Join Hudson Institute for a discussion about the evolving dynamics of US trade and investment policies.
- WEDNESDAY 9:30 a.m. - 10:30 a.m.
-Featured Speakers:
-Wendy Cutler
-Mary Lovely
-Emily Kilcrease
-Riley Walters
-Learn More <https://www.hudson.org/events/dynamics-implications-us-tariff-policy>
-09
-December 2026
- In-Person Event | Hudson Institute 
-Twenty-Fourth International Symposium on North Korean Human Rights
-Featured Speakers:
-Olivia Enos
-Hak-ja Kim
-Jin-young Choi
-Myung-hwa Son
-Chahee Stanfield
-Andrew Yeo
-Christen Broecker
-Taehee Whang
-Seok-hoon Han
-Jung Yeop Woo
-Sung Eui Lee
-Riley M. Barnes
-09
-December 2026
- In-Person Event | Hudson Institute 
-Twenty-Fourth International Symposium on North Korean Human Rights
-Join Hudson Institute for an important discussion on advancing human rights in North Korea and strengthening international efforts to address these pressing challenges.
- WEDNESDAY 10:00 a.m. - 3:00 p.m.
-Featured Speakers:
-Olivia Enos
-Hak-ja Kim
-Jin-young Choi
-Myung-hwa Son
-Chahee Stanfield
-Andrew Yeo
-Christen Broecker
-Taehee Whang
-Seok-hoon Han
-Jung Yeop Woo
-Sung Eui Lee
-Riley M. Barnes
-Learn More <https://www.hudson.org/events/twenty-fourth-international-symposium-north-korean-human-rights>
 10
 December 2026
  In-Person Event | Hudson Institute
@@ -110,7 +52,6 @@ December 2026
 Boko Haram since 2015: Taking Stock of a Deadly Jihadist Insurgency
 Join Hudson Institute for a conversation on the Boko Haram insurgency with three authors of Rethinking Boko Haram: The Evolution of a Jihadist Group Since 2015, a new book that examines the insurgency’s transformation over the past decade. The virtual discussion will be moderated by Senior Fellow Joshua Meservey and feature insights from James Barnett, Michael Nwankpa, and Oliver Coates.
  FRIDAY 12:00 p.m. - 1:00 p.m.
-Add to calendar
 Featured Speakers:
 James Barnett
 Joshua Meservey
@@ -174,6 +115,25 @@ Featured Speakers:
 James P. Danly
 Jeremy Hunt
 Learn More <https://www.hudson.org/events/energy-dominance-american-strength-conversation-deputy-secretary-energy-james-p-danly>
+21
+December 2026
+ In-Person Event | Hudson Institute
+The Miami G20 and the Geopolitics of Eurasia: Kazakhstan’s Central Role
+Featured Speakers:
+Ken Moriyasu
+Ambassador Erzhan Kazykhan
+Magzhan Ilyassov
+21
+December 2026
+ In-Person Event | Hudson Institute
+The Miami G20 and the Geopolitics of Eurasia: Kazakhstan’s Central Role
+Join Hudson Institute for a conversation between Senior Fellow Ken Moriyasu and Ambassador Erzhan Kazykhan, President Kassym-Jomart Tokayev’s special representative for negotiations with the US, and Magzhan Ilyassov, Kazakhstan’s ambassador to the US. They will assess the outcomes of the Miami summit and explore the implications for American strategy across Eurasia.
+ MONDAY 10:00 a.m. - 11:00 a.m.
+Featured Speakers:
+Ken Moriyasu
+Ambassador Erzhan Kazykhan
+Magzhan Ilyassov
+Learn More <https://www.hudson.org/events/miami-g20-geopolitics-eurasia-kazakhstans-central-role>
 07
 January 2027
  In-Person Event | Hudson Institute
@@ -191,6 +151,64 @@ Featured Speakers:
 Matthew Whitaker
 Peter Rough
 Learn More <https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew>
+09
+December 2026
+ Past Event
+Twenty-Fourth International Symposium on North Korean Human Rights
+Featured Speakers:
+Olivia Enos
+Riley M. Barnes
+Hak-ja Kim
+Jin-young Choi
+Myung-hwa Son
+Chahee Stanfield
+Andrew Yeo
+Christen Broecker
+Taehee Whang
+Seok-hoon Han
+Jung Yeop Woo
+Sung Eui Lee
+09
+December 2026
+ Past Event
+Twenty-Fourth International Symposium on North Korean Human Rights
+Join Hudson Institute for an important discussion on advancing human rights in North Korea and strengthening international efforts to address these pressing challenges.
+ WEDNESDAY 10:00 a.m. - 3:00 p.m.
+Featured Speakers:
+Olivia Enos
+Riley M. Barnes
+Hak-ja Kim
+Jin-young Choi
+Myung-hwa Son
+Chahee Stanfield
+Andrew Yeo
+Christen Broecker
+Taehee Whang
+Seok-hoon Han
+Jung Yeop Woo
+Sung Eui Lee
+Learn More <https://www.hudson.org/events/twenty-fourth-international-symposium-north-korean-human-rights>
+09
+December 2026
+ Past Event
+The Dynamics and Implications of US Tariff Policy
+Featured Speakers:
+Wendy Cutler
+Mary Lovely
+Emily Kilcrease
+Riley Walters
+09
+December 2026
+ Past Event
+The Dynamics and Implications of US Tariff Policy
+Join Hudson Institute for a discussion about the evolving dynamics of US trade and investment policies.
+ WEDNESDAY 9:30 a.m. - 10:30 a.m.
+Featured Speakers:
+Wendy Cutler
+Mary Lovely
+Emily Kilcrease
+Riley Walters
+Learn More <https://www.hudson.org/events/dynamics-implications-us-tariff-policy>
 08
 December 2026
  Past Event
@@ -237,24 +255,3 @@ Paul Treadgold
 Moderator:
 Jason Hsu
 Learn More <https://www.hudson.org/events/postponed-preserving-american-allied-leadership-semiconductors>
-04
-December 2026
- Past Event
-Azerbaijan and the New American Strategy for Eurasia
-Featured Speakers:
-Can Kasapoğlu
-Michael Doran
-Ken Moriyasu
-Damjan Krnjević Mišković
-04
-December 2026
- Past Event
-Azerbaijan and the New American Strategy for Eurasia
-Join Hudson Institute for a conversation that examines Washington’s relationship with Azerbaijan.
- FRIDAY 9:00 a.m. - 10:00 a.m.
-Featured Speakers:
-Can Kasapoğlu
-Michael Doran
-Ken Moriyasu
-Damjan Krnjević Mišković
-Learn More <https://www.hudson.org/events/azerbaijan-new-american-strategy-eurasia>

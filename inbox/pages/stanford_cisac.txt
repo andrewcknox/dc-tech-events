@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -65,3 +65,18 @@ Tuesday, February 23, 2027
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_2528cBKYzNtdrSu>
 Register to attend online <https://stanford.zoom.us/webinar/register/WN_C6jluNNsTIKwNUVjg0uNWw>
 William J. Perry Conference Room
+ Panel Discussions
+Global Trends and Geopolitics in 2027: A Look Ahead <https://cisac.fsi.stanford.edu/events/global-trends-and-geopolitics-2027-look-ahead>
+Tuesday, February 23, 2027
+4:30 PM - 6:45 PM
+(Pacific)
+Register (Stanford only) <https://docs.google.com/forms/d/e/1FAIpQLSd8FDKs4opzjTVG_fJUes6F8iiDvyMUFDQIGeKeWULv18G8aw/viewform>
+ Bechtel Conference Center
+Encina Hall, First floor, Central, S150 
+616 Jane Stanford Way, Stanford, CA 94305
+ Speakers: 
+Oriana Skylar Mastro <https://cisac.fsi.stanford.edu/people/oriana-skylar-mastro>
+,
+H.R. McMaster <https://cisac.fsi.stanford.edu/people/bernard-and-susan-liautaud-visiting-fellow>
+ Moderator: 
+Colin Kahl <https://cisac.fsi.stanford.edu/people/colin-h-kahl>

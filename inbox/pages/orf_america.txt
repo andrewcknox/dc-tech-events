@@ -1,28 +1,21 @@
 # ORF America
 # https://orfamerica.org/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Events
 ORF America is a convener of policy discussions in Washington DC, around the United States, and around the world, as well as virtual discussions online. These are either open to the public or by invitation only. Events from previous years can be found 
 here <https://www.orfamerica.org/archives-home>
 .
+Summary Block
+ This block has no content yet. Items you add to the page connected to this block will display here.
 Dec
  9 <https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa>
 December 9, 2026
-9:30 AM – 11:30 AM
-09:30 – 11:30
-9:30 AM – 11:30 AM
 The Post-COP31 Agenda: Takeaways from Antalya and the Road to Addis Ababa <https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa>
 December 9, 2026
-9:30 AM – 11:30 AM
-09:30 – 11:30
-9:30 AM – 11:30 AM
 Read more → <https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa>
 December 9, 2026
-9:30 AM – 11:30 AM
-09:30 – 11:30
-9:30 AM – 11:30 AM
 Nov
  24 <https://orfamerica.org/recent-events/powering-the-global-south-manufacturing-trade-and-energy-partnerships>
 November 24, 2026
@@ -226,10 +219,3 @@ Private Lunch Roundtable: Steering India's Economy through Global Turbulence <ht
 June 24, 2026
 Read more → <https://orfamerica.org/recent-events/steering-indias-economy-through-global-turbulence>
 June 24, 2026
-Jun
- 22 <https://orfamerica.org/recent-events/global-cyber-policy-dialogue-southeast-asia-june-2026>
-June 22, 2026 – June 23, 2026
-Global Cyber Policy Dialogue: Southeast Asia <https://orfamerica.org/recent-events/global-cyber-policy-dialogue-southeast-asia-june-2026>
-June 22, 2026 – June 23, 2026
-Read more → <https://orfamerica.org/recent-events/global-cyber-policy-dialogue-southeast-asia-june-2026>
-June 22, 2026 – June 23, 2026

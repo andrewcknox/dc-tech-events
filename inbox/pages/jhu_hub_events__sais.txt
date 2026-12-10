@@ -1,6 +1,6 @@
 # JHU Hub Events (SAIS)
 # https://hub.jhu.edu/events/feed/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: jhu, university
 
 ### Dreams of Scholarship: 150 Years of Discovery
@@ -23,165 +23,6 @@ In conjunction with the 250th anniversary of the U.S. and
 the 150th anniversary of Johns Hopkins University <https://150.jhu.edu/>
 , this housewide exhibition explores Homewood's 224-year history, from its 1801 construction for the family of Declaration of Independence signer and enslaver Charles Carroll of Carrollton, through its 1902 acquisition by Johns Hopkins University, to its 1980s restoration and launch as a historic house museum. Using archival photography, textiles, student diaries, historic documents, furniture, oral histories, and more, the exhibition amplifies the voices of those who lived, worked, or learned at Homewood, allowing visitors to understand how individual histories contribute to a larger story of the house, the university, and the U.S.
 The exhibition, available Tuesday–Sunday, 11 a.m.–4 p.m., is on view through Jan. 10, 2027.
-
-### What's Changing with Workday: Reports
-Link: https://hub.jhu.edu/events/2026/12/09/whats-changing-with-workday-reports/
-Published: 
-When: December 9th 9:00am - 9:45am
-"What's Changing with Workday: Reports" is a 45-minute webinar focused on using Workday reports and dashboards to track, analyze, and visualize data in support of informed decision-making.
-This session is part of the What's Changing with Workday webinar series within the Workday Year of Learning, an initiative designed to familiarize Johns Hopkins employees with Workday's basic features ahead of Workday training in early 2027. No prerequisites are required, and faculty and staff members are encouraged to attend.
-The session will be recorded and automatically captioned. Please email 
-JHWorkdayTraining@jh.edu
- if you have any accommodation needs.
-
-### Improving Academic Research Productivity with AI Tools
-Link: https://hub.jhu.edu/events/2026/12/09/improving-academic-research-productivity-with-ai-tools/
-Published: 
-When: December 9th 12:00pm - 12:45pm
-Artificial intelligence (AI) is evolving rapidly, and its transformative potential has been widely anticipated. When will we begin to see its impact? This session, featuring Johns Hopkins faculty 
-Ibrahima Bah <https://physics-astronomy.jhu.edu/directory/ibrahima-bah/>
- and 
-Louis R. Hyman <https://history.jhu.edu/directory/louis-r-hyman/>
-, explores how agentic AI can help faculty increase their research output and accelerate the path to publication. This event is part of the AI in Practice webinar series, designed to foster meaningful conversations about AI's role in higher education and professional practice.
-The free series is hosted by the 
-Johns Hopkins Center for Teaching Excellence and Innovation <https://ctei.jhu.edu/ai-in-practice-a-webinar-speaker-series/>
- (CTEI) with the University of Baltimore and UMBC.
-Speakers:
-Associate Professor 
-Ibrahima Bah's
- general research interest is in theoretical high-energy physics and cosmology. In his research in the Department of Physics & Astronomy, Bah explores the relations between quantum field theories, string theory, and gravity via the framework of holography. He is also interested in fundamental aspect of black holes and their role in nature. His research work is part of a larger research program in high-energy physics whose main goal is to understand a quantum theory of gravity. Before joining Johns Hopkins in 2017, Bah completed his doctorate at the University of Michigan in 2012. After that, he went on to a joint postdoctoral position at the University of Southern California and the Institut de Physique Théorique at Saclay in France. In 2015, he joined the University of California San Diego particle theory group as a UC President's postdoctoral fellow.
-Louis Hyman
- is a historian of work and business at the Agora Institute at Johns Hopkins University where he is a professor of political economy in history. He is also a member of the Data Science and AI Institute. He has published books on the history of personal debt (
-Debtor Nation
- and 
-Borrow
-), a history of insecure work (
-Temp
-), and additional edited collections and articles. Originally from Baltimore, he received a Bachelor of Arts in history and mathematics from Columbia University. A former Fulbright scholar and McKinsey associate, he earned a doctorate in American history from Harvard University.
-
-### December RASP Spotlight Series: Subrecipient Monitoring
-Link: https://hub.jhu.edu/events/2026/12/09/rasp-spotlight-series-subrecipient-monitoring/
-Published: 
-When: December 9th 12:00pm - 1:00pm
-Research Administration and Sponsored Programs <https://rasp.jhu.edu/>
- (RASP) invites members of the Johns Hopkins research community to attend this RASP Spotlight Series presentation, which will provide an overview of JHU's approach to subrecipient monitoring, including institutional responsibilities, operational processes, and the offices that support these efforts.
-As the prime recipient of sponsored funds, Johns Hopkins University is responsible for monitoring its subrecipients to ensure compliance with federal regulations, award terms and conditions, and institutional policies.
-Presenters are Angela Euculano-Leigh, financial research compliance, Controller's Office, and Mora C. Harris, director, Outgoing Subawards, Research Administration and Sponsored Programs. They will highlight key tools and resources, including the New Subrecipient Questionnaire, Subrecipient Dashboard, and Subrecipient Monitoring website. The session will also address considerations related to subrecipient indirect cost (IDC) rates.
-Registration is required <https://jh.zoom.us/webinar/register/WN_dOaG6L7mR5qA9eAQZ4TNvw>
- to receive information about Zoom access.
-Note:
- The webinar recording and accompanying resources, including presentation slides, will be made available in MyLearning following the session.
-
-### Kindling Cohort Project Pitch Off
-Link: https://hub.jhu.edu/events/2026/12/09/kindling-cohort-project-pitch-off/
-Published: 
-When: December 9th 12:30pm - 1:20pm
-Where: Cohen-Davison Family Theatre, Peabody Institute
-Join the Pava Marie LaPere Center for Entrepreneurship and Peabody LAUNCHPad as student artists and innovators pitch entrepreneurial ideas to a panel and live audience, with ventures aimed at the creative industry.
-Kindling is the Pava Center's pre-ideation program, built for Johns Hopkins students who want to start something but aren't sure where to begin. This fall's Peabody cohort brings that model to musicians and performing artists. Through mentorship and structured guidance, participants learn who their idea serves, what problem it solves, and how creative work can grow into a sustainable venture.
-Come cheer on the cohort, hear fresh ideas from Peabody's entrepreneurial community, and see what the next generation of creative founders is building.
-
-### 2026 Benefits Orientation for New Full-Time Faculty and Staff
-Link: https://hub.jhu.edu/events/2026/12/09/benefits-orientation-for-new-full-time-faculty-staff/
-Published: 
-When: December 9th 1:00pm - 3:00pm
-As part of the onboarding process, the university offers new employees live orientation webinars to help them better understand its benefits plans, program offerings, policies, and practices.
-Benefits orientation for new full-time faculty and staff is held at 1 p.m. on the second Wednesday of each month and is hosted by the Office of Benefits & Worklife. Each 90-minute Zoom meeting includes an overview of the benefits options offered by the university, along with time for Q&A.
-Registration is required for participation.
-If you are unable to attend, 
-a pre-recorded session is available <https://livejohnshopkins.sharepoint.com/:v:/s/JHUBenefitsWorklifeMedia/IQDaw9JRBVSLQYZekzXX8cm6ATj8JoQU_RWx14JvgSGCpsI?e=63z7Kt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
-. Please allow a few moments for the video to load.
-Contact the Office of Benefits & Worklife with questions at 410-516-2000 or 
-benefits@jhu.edu
-.
-
-### DMSE Fall 2026 Seminar Series: Reimagining Materials Science for Bioelectronics
-Link: https://hub.jhu.edu/events/2026/12/09/dmse-fall-2026-seminar-series-reimagining-materials-science-for-bioelectronics/
-Published: 
-When: December 9th 3:00pm - 4:00pm
-Where: Maryland Hall, Homewood Campus
-Bozhi Tian <https://chemistry.uchicago.edu/faculty/bozhi-tian>
-, professor of chemistry at University of Chicago, will give a talk about how to reimage materials science for bioelectronic applications for the 
-Department of Materials Science & Engineering <https://engineering.jhu.edu/materials/>
-.
-Abstract
-Bioelectronics research carries broad implications for medicine, engineering, and translational technologies. Over the past decade, the field has expanded rapidly through interdisciplinary advances in materials, devices, and biological interfaces. Yet, sustained progress requires not only new applications but also a deeper understanding of the materials science that governs how synthetic systems interact with biological environments. As a physical chemist and materials scientist, I view bioelectronics as an opportunity to revisit established concepts in materials science and physical chemistry and apply them in unconventional biological settings. Rather than reinventing the wheel, our strategy is to use classical principles of structure, transport, energetics, interfaces, and phase behavior to design materials with new bioelectronic functions.
-In this seminar, I will highlight several examples from our work illustrating how fundamental materials science can guide the design of bioelectronic interfaces. Topics will include electrochemical and photoelectrochemical materials, catalytic interfaces, battery materials, and phase-transition systems, with an emphasis on how material composition, structure, and interfacial properties determine biological function. I will also discuss emerging opportunities for materials scientists to develop next-generation bioelectronic systems and establish new connections between fundamental materials phenomena and living systems.
-Bio
-Bozhi Tian earned his doctorate in physical chemistry from Harvard University and completed postdoctoral research in regenerative medicine at the Massachusetts Institute of Technology. At the University of Chicago, his research focuses on developing new materials for bioelectronics, employing semiconductor- and electronics-based tools to investigate (sub-)cellular dynamics and soft-hard interface interactions, and the translational applications of diverse bioelectrical systems. Tian's work has been recognized with several honors, including the Tel Aviv University International Prize in the Physical Sciences, the Presidential Early Career Award for Scientists and Engineers, recognition as an MIT Technology Review Innovator Under 35 in 2012, and the 2023 Faculty Award for Excellence in Graduate Teaching and Mentoring from the University of Chicago.
-
-### Center for Health Equity December Jam Session
-Link: https://hub.jhu.edu/events/2026/12/09/center-for-health-equity-december-jam-session/
-Published: 
-When: December 9th 3:00pm - 4:30pm
-Della Wright <https://americanhealth.jhu.edu/news/get-know-della-wright>
-, a director of evaluation at The Deep South Center for Environmental Justice, will give a talk titled "Fight for Environmental Justice Together, Leave No One Behind" at the 
-Johns Hopkins Center for Health Equity <https://publichealth.jhu.edu/center-for-health-equity>
-'s December Health Equity Jam Session.
-
-### An evening with The Study
-Link: https://hub.jhu.edu/events/2026/12/09/an-evening-with-the-study/
-Published: 
-When: December 9th 4:00pm - 6:00pm
-Discover what makes our property a favorite of guests and locals alike.
-Our open house welcomes neighbors, faculty, and friends to tour the property, and enjoy a taste of our hospitality.
-What to expect:
-Guided tours of our meeting rooms and guest rooms, including suites
-Live music from the Baltimore Symphony Youth Orchestra
-Complimentary hors d'oeuvres and beverages in our restaurant, Dear Charles
-
-### Lighting of the Quads
-Link: https://hub.jhu.edu/events/2026/12/09/lighting-of-the-quads-2026/
-Published: 
-When: December 9th 6:00pm - 8:15pm
-Where: Wyman Quad, Homewood Campus
-Gather on Wyman Quad for the 22nd annual Lighting of the Quads. Celebrate the end of the semester and the beginning of the holiday season as the campus transforms into a winter wonderland. The gathering will also feature giveaways, craft and game stations, sweet treats, fire dancers, musical performances, a fireworks show, and remarks from President Ron Daniels.
-
-### Authors &amp; Insights: Arts Edition featuring Laurie Anderson
-Link: https://hub.jhu.edu/events/2026/12/09/authors-and-insights-laurie-anderson/
-Published: 
-When: December 9th 6:30pm - 8:30pm
-Where: Hopkins Bloomberg Center
-Presented in collaboration with Johns Hopkins University and the Hirshhorn Museum and Sculpture Garden, the inaugural Authors & Insights: Arts Edition features legendary artist and Grammy Award-winning musician Laurie Anderson, who will be in conversation with Sam Pluta, chair of the Music, Technology, and Media Department at the Peabody Institute of The Johns Hopkins University.
-Their conversation will center on Anderson's new memoir, 
-Laurie Anderson: The Weather and Other Stories
-, a sweeping, image-rich reflection on five decades of her multimedia work, from performance and music to experimental tech.
-Authors & Insights <https://washingtondc.jhu.edu/events/series-forums/authors-insights/>
- is a series of in-depth conversations with compelling authors and thinkers exploring some of the most important issues of today.
-
-### Discover CTY: Summer 2027 Day Sites
-Link: https://hub.jhu.edu/events/2026/12/09/discover-cty-summer-2027-day-sites/
-Published: 
-When: December 9th 7:00pm - 8:00pm
-The 
-Center for Talented Youth <https://cty.jhu.edu/>
- (CTY) is a learning community like no other.
-Join an information session about CTY's rigorous, fresh, and fun day courses for advanced learners, now enrolling for summer 2027. This webinar is designed for families with advanced learners in grades 2–8. Get an overview of CTY summer day programming and discuss day courses and programming at CTY sites including:
-CTY at Boston University Academy in Boston, MA (grades 2–6)
-CTY at Gilman School in Baltimore, MD (grades 2–8)
-CTY at Saint Andrew's School in Boca Raton, FL (grades 2–8)
-CTY at Speyer School in New York, NY (grades 2–6)
-CTY at The Woods Academy in Bethesda, MD (grades 2–6)
-Families will be able to ask questions about CTY day sites and get answers to frequently asked questions like:
-What makes CTY unique?
-How do we access CTY programming for advanced learners?
-Why are test scores needed to enroll in most CTY courses?
-What can my child expect from enrolling in a CTY course?
-How will my child benefit from the CTY experience?
-
-### Pan American Jazz Ensemble featuring guest artist Arturo O'Farrill, piano
-Link: https://hub.jhu.edu/events/2026/12/09/peabody-fall-2026-pan-american-jazz-ensemble-featuring-guest-artist-arturo-ofarrill-piano/
-Published: 
-When: December 9th 7:30pm - 9:30pm
-Where: Joe Byrd Hall, Peabody Institute
-The Pan-American Jazz Ensemble, led by faculty artist Fran Vielma, is joined by pianist-composer Arturo O'Farrill to explore jazz repertoire shaped by the music of the Americas.
-
-### Peabody Renaissance Ensemble: Ars Subtilior: Tricks and Puzzles of the Late Middle Ages
-Link: https://hub.jhu.edu/events/2026/12/09/peabody-fall-2026-peabody-renaissance-ensemble-ars-subtilior-tricks-and-puzzles-of-the-late-middle-ages/
-Published: 
-When: December 9th 7:30pm - 9:30pm
-Where: Leith Symington Griswold Hall, Peabody Institute
-The Peabody Renaissance Ensemble's Ars Subtilior program spotlights music from circa 1400, featuring everything from monumental masses and motets to cute little canons and quirky dance tunes, to celebrate the spirit of play that late-medieval music expresses so vibrantly.
 
 ### Staff Mentoring Program Information Session
 Link: https://hub.jhu.edu/events/2026/12/10/staff-mentoring-program-information-session/
@@ -261,3 +102,189 @@ The American Revolution and the Fate of the World
 , was published by Penguin in November 2025. He maintains a list of upcoming events at 
 Richard-Bell.com <https://www.richard-bell.com/calendar>
 .
+
+### Jazz Combos
+Link: https://hub.jhu.edu/events/2026/12/10/peabody-fall-2026-jazz-combos/
+Published: 
+When: December 10th 7:30pm - 9:30pm
+Where: Joe Byrd Hall, Peabody Institute
+
+### Peabody Concert Orchestra: Sibelius, Symphony No. 7
+Link: https://hub.jhu.edu/events/2026/12/10/peabody-fall-2026-peabody-concert-orchestra-sibelius-symphony-no-7/
+Published: 
+When: December 10th 7:30pm - 9:30pm
+Where: Miriam A. Friedberg Concert Hall, Peabody Institute
+Conductor Michael Chrsitie, Peabody's Ruth Blaustein Rosenberg Artistic Director of Ensembles, leads the Peabody Concert Orchestra through Sergei Prokofiev's 
+Lieutenant Kijé
+, Op. 60 and Jean Sibelius' Symphony No. 7.
+
+### Discover CTY: Summer 2027 Residential Sites
+Link: https://hub.jhu.edu/events/2026/12/10/discover-cty-summer-2027-residential-sites/
+Published: 
+When: December 10th 8:30pm - 9:30pm
+The 
+Center for Talented Youth <https://cty.jhu.edu/>
+ (CTY) is a learning community like no other.
+Join an information session about CTY's rigorous, fresh, and fun residential courses for advanced learners, now enrolling for summer 2027. This webinar is designed for families with advanced learners in grades 5–12. Get an overview of CTY summer residential programming and discuss residential courses and programming at CTY sites including:
+CTY at Dickinson College in Carlisle, PA (grades 7–12)
+CTY at Johns Hopkins University in Baltimore, MD (grades 7–12)
+CTY at Loyola Marymount University in Los Angeles, CA (grades 5–12)
+CTY at Roger Williams University in Bristol, RI (grades 5–12)
+CTY at University of California, Santa Cruz, CA (grades 5–12)
+CTY at Ursinus College in Collegeville, PA (grades 5–12)
+Families will be able to ask questions about CTY residential sites and get answers to frequently asked questions like:
+What makes CTY unique?
+How do we access CTY programming for advanced learners?
+Why are test scores needed to enroll in most CTY courses?
+What can my child expect from enrolling in a CTY course?
+How will my child benefit from the CTY experience?
+
+### Spark Showcase Fall 2026
+Link: https://hub.jhu.edu/events/2026/12/11/spark-showcase-fall-2026/
+Published: 
+When: December 11th 10:00am - 4:00pm
+Where: Bloomberg Student Center, Homewood Campus
+Join the 
+Pava Marie LaPere Center for Entrepreneurship <https://pavacenter.jhu.edu/>
+ for the Fall 2026 Spark Showcase, where more than 50 early-stage teams pitch their ventures to a panel of judges. They are competing for prizes of up to $2,500 that could fund their next step. Come cheer them on and see Johns Hopkins innovation in action.
+This year, the Pava Center has teamed up with Props to make the day more interactive. Test your entrepreneurship knowledge, play trivia, take on live challenges, and win prizes of your own.
+Registering on Props takes a few steps:
+ To register, click "Join Eventure," enter your name and email address, and create a password. Props will send you reminders as the event gets closer. If you have any questions, email the Pava Center team at 
+pavacenter@jhu.edu
+.
+
+### Retirement Readiness Networking Group
+Link: https://hub.jhu.edu/events/2026/12/11/retirement-readiness-networking-group-2026/
+Published: 
+When: December 11th 12:00pm - 1:00pm
+Are you feeling anxiety, dread, or excitement as you approach your retirement? This is your safe space to connect with other pre-retirees to talk about preparing for your post-work life. This group meets via Zoom the second Friday of each month, from noon to 1 p.m. EST.
+This group is one of several recurring 
+Virtual Networking Groups <https://hr.jhu.edu/benefits-worklife/support-programs/networking-groups-2/>
+ hosted by the 
+Office of Benefits & Worklife <https://hr.jhu.edu/benefits-worklife/>
+. These networking groups are opportunities for employees to connect with Hopkins peers who may be going through similar life experiences.
+Registration is required and intended only for Johns Hopkins employees. To protect everyone's privacy, please keep discussions confidential and refrain from recording or taking photos.
+
+### Lunch with the Libraries &amp; Museums | Halls of Wonder: The Earliest Illustrated Books of Libraries and Museums from the Rare Book Collections of the Sheridan Libraries
+Link: https://hub.jhu.edu/events/2026/12/11/lunch-with-the-libraries-museums-halls-of-wonder-the-earliest-illustrated-books-of-libraries-and-museums-from-the-rare-book-collections-of-the-sheridan-libraries/
+Published: 
+When: December 11th 12:00pm - 1:00pm
+Over the past two decades, the Johns Hopkins Sheridan Libraries has gathered together one of the most comprehensive collections of "wunderkammer" books, the earliest illustrated books about libraries and museums from the Renaissance to the Enlightenment.
+Join experts from the 
+Virginia Fox Stern Center for the History of the Book <https://sterncenter.library.jhu.edu/early-book-collections/history-of-the-book/>
+ as they share highlights from these earliest and most extraordinary books dedicated to the wonders of nature and human invention, offering a glimpse into the history of collecting, display, and the organization of knowledge in the early modern world.
+Please attend the event by 
+using the Hopkins at Home link <https://hopkinsathome.jhu.edu/watch-now>
+.
+The speakers in this online program will include:
+Earle Havens <https://krieger.jhu.edu/modern-languages-literatures/directory/earle-havens/>
+, curator of rare books and manuscripts and director of the Stern Center
+Leib Celnik, Stern Center graduate student fellow, history of science and technology
+Jullianne Mehra, Stern Center graduate student fellow, modern languages and literatures, French division
+Yuefeng Wu, Stern Center graduate student fellow, history of art
+Presented in partnership with 
+Lifelong Learning <https://hopkinsathome.jhu.edu/lifelong-learning>
+ and 
+Hopkins at Home <https://hopkinsathome.jhu.edu/>
+, Lunch with the Libraries & Museums is a series of free, online, public lectures through which staff from the 
+Sheridan Libraries <https://www.library.jhu.edu/>
+ & 
+University Museums <https://museums.jhu.edu/>
+ discuss ongoing research, teaching, and curatorial work.
+
+### Excellence in Online Teaching Symposium 2026
+Link: https://hub.jhu.edu/events/2026/12/11/excellence-in-online-teaching-symposium-2026/
+Published: 
+When: December 11th 12:00pm - 4:00pm
+The Excellence in Online Teaching Symposium brings faculty and instructional staff together on Zoom to share best practices in designing and facilitating online courses and programs. The afternoon features a keynote speaker and three rounds of breakout sessions led by colleagues from Johns Hopkins and beyond.
+Session proposals are open through Sunday, Nov. 1, at 8 p.m. EST <https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fforms.cloud.microsoft%2FPages%2FResponsePage.aspx%3Fid%3DOPSkn-axO0eAP4b4rt8N7M39eE72nDZOkltNnP6KwMhUN0xBOVpSTEZSU1BTWjRERlRKWkQzUk5RRy4u&data=05%7C02%7Ccdulane3%40jh.edu%7Cec306b425c4747ae2fd108df1fee7267%7C9fa4f438b1e6473b803f86f8aedf0dec%7C0%7C0%7C639264781104112705%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=5Ypp7R1LjP%2Bd5RuXuoGeGQSQBe0edya2Wr19jGpUCCM%3D&reserved=0Excellence%20in%20Online%20Teaching%20Symposium:%20Session%20Proposal%202026%20%E2%80%93%20Fill%20out%20form>
+; details are on the symposium website. The full schedule will be posted in mid-November.
+This symposium is hosted by the Whiting School of Engineering's 
+Center for Teaching and Learning Design <https://engineering.jhu.edu/cldt/>
+, and in partnership with the Johns Hopkins 
+Center for Teaching Excellence and Innovation <https://ctei.jhu.edu/>
+ and Johns Hopkins 
+Teaching Academy <https://teachingacademy.jhu.edu/>
+, with technical support from the Whiting School of Engineering's 
+Center for Media & Technology Services <https://engineering.jhu.edu/cmts/>
+.
+
+### Build Your Program Evaluation Skills with the Urban Health Institute
+Link: https://hub.jhu.edu/events/2026/12/11/build-your-program-evaluation-skills-with-the-urban-health-institute/
+Published: 
+When: December 11th 12:00pm - 3:00pm
+Where: East Baltimore Campus
+The 
+Johns Hopkins Urban Health Institute <https://urbanhealth.jhu.edu/>
+ invites individuals working in or with community-based organizations and early-career community-based participatory researchers to attend "Nuts and Bolts of Program Evaluation." Led by Donnie Young and Denis Antoine II, this interactive workshop will explore how evaluation can support program planning and help participants communicate the difference their work makes. Space is limited to one participant per organization; submitting a request does not guarantee participation.
+
+### Lunch with the Libraries &amp; Museums | Halls of Wonder: The Earliest Illustrated Books of Libraries and Museums from the Rare Book Collections of the Sheridan Libraries
+Link: https://hub.jhu.edu/events/2026/12/11/lunch-with-the-libraries-museums-halls-of-wonder-the-earliest-illustrated-books-of-libraries-and-museums-from-the-rare-book-collections-of-the-sheridan-libraries-1/
+Published: 
+When: December 11th 12:00pm - 1:00pm
+Over the past two decades, the Johns Hopkins Sheridan Libraries has gathered together one of the most comprehensive collections of "wunderkammer" books, the earliest illustrated books about libraries and museums from the Renaissance to the Enlightenment.
+Join experts from the 
+Virginia Fox Stern Center for the History of the Book <https://sterncenter.library.jhu.edu/early-book-collections/history-of-the-book/>
+ as they share highlights from these earliest and most extraordinary books dedicated to the wonders of nature and human invention, offering a glimpse into the history of collecting, display, and the organization of knowledge in the early modern world.
+The speakers in this online program will include:
+Earle Havens <https://krieger.jhu.edu/modern-languages-literatures/directory/earle-havens/>
+—curator of rare books and manuscripts, director of the Virginia Fox Stern Center for the History of the Book at Johns Hopkins University
+Leib Celnik <https://krieger.jhu.edu/msh/profiles/leib-celnik/>
+—Stern Center graduate student fellow, History of Science & Technology
+Julianne Mehra <https://krieger.jhu.edu/modern-languages-literatures/french/graduate-students/#:~:text=literature%20and%20theatre.-,Julianne%20Mehra,-jmehra2%40jhu.edu>
+—Stern Center graduate student fellow, Modern Languages & Literatures, French Division
+Yuefeng Wu <https://arthist.jhu.edu/directory/yuefeng-wu/>
+—Stern Center graduate student fellow, History of Art
+Please attend the event by 
+using the Hopkins at Home link <https://hopkinsathome.jhu.edu/live>
+.
+Presented in partnership with 
+Lifelong Learning <https://advanced.jhu.edu/academics/lifelong-learning/osher-lifelong-learning-institute/>
+ and 
+Hopkins at Home <https://hopkinsathome.jhu.edu/>
+, Lunch with the Libraries & Museums is a series of free, online, public lectures through which staff from the Sheridan Libraries & University Museums discuss ongoing research, teaching, and curatorial work.
+
+### Friday Noon:30 Recital Series: Chamber Music
+Link: https://hub.jhu.edu/events/2026/12/11/peabody-fall-2026-friday-noon30-recital-series-chamber-music/
+Published: 
+When: December 11th 12:30pm - 1:30pm
+Where: Leith Symington Griswold Hall, Peabody Institute
+
+### Ceramics Club Tabling
+Link: https://hub.jhu.edu/events/2026/12/11/ceramics-club-tabling/
+Published: 
+When: December 11th 1:00pm - 5:00pm
+Where: Bloomberg Student Center, Homewood Campus
+The Ceramics Club hosts a tabling event where they will be returning student artwork from this semester's workshops to the students who made it and answering your questions about the new RSO.
+There will be a sign-up QR code if you are interested in joining the club or any of the club's workshops next semester.
+
+### KSAS AI for Research Program Participant Showcase (Session #2)
+Link: https://hub.jhu.edu/events/2026/12/11/ksas-ai-for-research-program-participant-showcase/
+Published: 
+When: December 11th 2:30pm - 4:00pm
+Where: Bloomberg Center, Homewood Campus
+This fall, more than 100 Krieger School of Arts & Sciences faculty from the humanities, social sciences, and natural sciences took up artificial intelligence in their own work. They built course tools, analyzed research data, made simulations, and applied agents to questions in their fields, and they learned from one another across disciplines. Many began the program with little to no experience using AI tools.
+In three hybrid December sessions, program participants are sharing the projects they have tackled during the workshops and what they have learned about the benefits and limitations of using AI for their research and other academic work.
+Participants are presenting in person, and attendees who can join the live sessions are encouraged to do so. Please attend the event virtually by 
+using the Zoom link <https://zoom.us/j/99664475512>
+.
+Speakers for Session #2:
+Thomas Haine <https://eps.jhu.edu/directory/thomas-haine/>
+, professor, Earth and Planetary Science: "Claude, Copilot, and GitHub Catalyze Ocean Dynamics Research"
+Codi-Renee Blackmon <https://krieger.jhu.edu/writing-program/directory/codi-renee-blackmon/>
+, lecturer, University Writing Program: "This Is an Emergency: (Archive)... with Claude"
+Reid Mumford, instructional resource adviser, Physics & Astronomy: "Working with Claude in the Instructional Physics Laboratory"
+The last session will be Dec. 18, 2:30-4 p.m.
+A similar program will run this spring for KSAS faculty—details coming soon. Information and updates about this and other AI-related programs and resources can be found on the 
+KSAS Faculty Affairs website <https://sites.krieger.jhu.edu/faculty-affairs/other-resources/ai-and-faculty/>
+.
+Questions? Please email them to 
+KSASFacultyAffairs@jhu.edu
+ (with "AI for Research Program" as the subject).
+
+### Peabody Chamber Orchestra: Vivaldi, Le Quattro Stagioni
+Link: https://hub.jhu.edu/events/2026/12/11/peabody-fall-2026-peabody-chamber-orchestra-vivaldi-le-quattro-stagioni/
+Published: 
+When: December 11th 7:30pm - 9:30pm
+Where: Miriam A. Friedberg Concert Hall, Peabody Institute
+The Peabody Chamber Orchestra, under the direction of Ruth Blaustein Rosenberg Artistic Director of Ensembles Michael Christie, performs Antonio Vivaldi's The Four Seasons in a collaboration with Peabody Dance faculty artists danah bella, Diedre Dawkins, Kelly Hirina, and Christopher Pennix. Peabody Conservatory student violin soloists Summer Littles, Charmaine Lee, Kai En Lin, and Anagha Kapsi join chamber orchestra and dance student colleagues in an immersive world-premiere choreographed version of Vivaldi's masterpiece.

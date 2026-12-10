@@ -1,6 +1,6 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Events
@@ -93,11 +93,6 @@ Wednesday, June 17, 2026
 Choosing Freedom: Lives That Defied Tyranny 
 Uncover personal stories of courage in the pursuit of freedom in a new exhibition from the Hoover Institution Library & Archives 
 Lou Henry Hoover Gallery, Hoover Tower
-The World Trading System: A View From The WTO <https://www.hoover.org/events/world-trading-system-view-wto>
-Wednesday, December 9, 2026 
-The World Trading System: A View From The WTO 
-The Hoover Institution invites you to attend The World Trading System: A View from the WTO with Robert Staiger on Wednesday, December 9, 2026 from 1:… 
-Shultz Auditorium, George P. Shultz Building
 D.C. Film Screening: The Barbie Tapes <https://www.hoover.org/events/dc-film-screening-barbie-tapes>
 Tuesday, December 15, 2026 
 5:00 PM Eastern Time

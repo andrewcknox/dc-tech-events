@@ -1,6 +1,6 @@
 # Consumer Technology Association
 # https://www.cta.tech/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: industry
 
 CES 2027
@@ -11,13 +11,6 @@ Sign up
 Join our community of innovators and shape the future of technology.
 Become a member <https://www.cta.tech/Membership/Join>
 Why Join CTA <https://www.cta.tech/Membership>
-Event Type: 
-Member only
-Seeing Behind the Meter with CalPlug: Project SIGNAL and the Future of Grid Forecasting
-Wed December 9, 2026
-12-1 PM ET
-Join industry experts for a discussion on Project SIGNAL, a California Energy Commission-funded initiative exploring how advanced forecasting, data and technology can help grid operators better anticipate changing electricity demand and respond to increasingly variable conditions.
-Register
 Event Type: 
 Member only
 Virtual Roundtable
@@ -48,6 +41,13 @@ Why Join CTA <https://www.cta.tech/Membership>
 CTA Member Benefits at CES <https://www.ces.tech/attend/cta-member-benefits-at-ces/>
 Benefits and Pricing <https://www.cta.tech/Membership/Membership-Pricing>
 Member Hub <https://www.cta.tech/Membership/Benefits/Member-Hub>
+Event Type: 
+Member only
+Seeing Behind the Meter with CalPlug: Project SIGNAL and the Future of Grid Forecasting
+Wed December 9, 2026
+12-1 PM ET
+Join industry experts for a discussion on Project SIGNAL, a California Energy Commission-funded initiative exploring how advanced forecasting, data and technology can help grid operators better anticipate changing electricity demand and respond to increasingly variable conditions.
+Learn More
 Event Type: 
 Member only
 Virtual Roundtable
@@ -157,13 +157,7 @@ Wed July 1, 2026
 2-3 PM ET
 Join CTA for a member-only discussion on the near- and medium-term outlook for U.S.-China economic relations and what it means for the consumer technology industry.
 Learn More
-Event Type: 
-Member only
-2026 U.S. Ownership & Market Potential
-Thu June 25, 2026
-Join CTA's Market Research team for an exclusive member roundtable on the 2026 U.S. Consumer Technology Ownership & Market Potential Study, CTA's annual analysis of ownership and purchase intent across more than 70 consumer technology products.
-Learn More
- 1 - 16 of 41 items
+ 1 - 16 of 42 items
 1
 2
 3

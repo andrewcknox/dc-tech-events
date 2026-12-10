@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T07:20:40-05:00",
- "today": "2026-12-09",
- "window_start": "2026-12-09",
+ "generated_at": "2026-12-10T09:46:16-05:00",
+ "today": "2026-12-10",
+ "window_start": "2026-12-10",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -15,7 +15,7 @@
   },
   {
    "name": "Berkeley Law BCLT",
-   "failures": 5
+   "failures": 6
   },
   {
    "name": "Berkeley Risk & Security Lab",
@@ -27,93 +27,6 @@
   }
  ],
  "events": [
-  {
-   "id": 66,
-   "title": "Current U.S. Trade Policy Dynamics and the Implications for Taiwan and Allies in the Indo-Pacific Region",
-   "start": "2026-09-10T08:00:00-04:00",
-   "end": "2026-09-10T09:00:00-04:00",
-   "host": "CSIS",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://www.csis.org/events/current-us-trade-policy-dynamics-and-implications-taiwan-and-allies-indo-pacific-region",
-   "topics": [
-    "tech-geopolitics",
-    "China",
-    "semiconductors"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "Trade policy and Taiwan, which means chips.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "8:00 AM–9:00 AM",
-   "where": "Virtual"
-  },
-  {
-   "id": 67,
-   "title": "Strengthening the US-Japan Alliance Through Semiconductor and AI Partnerships",
-   "start": "2026-09-10T09:00:00-04:00",
-   "end": "2026-09-10T11:45:00-04:00",
-   "host": "Hudson Institute",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Hudson Institute, 1201 Pennsylvania Ave NW",
-   "virtual": true,
-   "url": "https://www.hudson.org/events/strengthening-us-japan-alliance-through-semiconductor-ai-partnerships",
-   "topics": [
-    "semiconductors",
-    "AI",
-    "Japan-Korea",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 5,
-   "why": "Hudson on US-Japan chip and AI cooperation; hits three ETI topics at once.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.896,
-   "lon": -77.0286,
-   "in_dc": true,
-   "time": "9:00 AM–11:45 AM",
-   "where": "Hudson Institute, 1201 Pennsylvania Ave NW (+ virtual)"
-  },
-  {
-   "id": 59,
-   "title": "Terms of Service: Community Stewardship in the Data Center Era",
-   "start": "2026-09-10T14:00:00-04:00",
-   "end": null,
-   "host": "Americans for Responsible Innovation",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://zoom.us/webinar/register/WN_Z_WndmDIR5OkFycZC_x7Lg",
-   "topics": [
-    "AI",
-    "energy-tech"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "ARI on data centers and communities.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "2:00 PM",
-   "where": "Virtual"
-  },
   {
    "id": 60,
    "title": "Getting Tech Right: U.S. China Policy for a New Era",
@@ -9477,6 +9390,34 @@
    "where": "Bloomberg Student Center, BSC 404, Homewood Campus, Johns Hopkins University, Baltimore, MD"
   },
   {
+   "id": 916,
+   "title": "Once \"Inconceivable!\": Reflections on Space Warfare with Gen. Stephen N. Whiting, Commander of U.S. Space Command",
+   "start": "2026-12-14T16:30:00-05:00",
+   "end": "2026-12-14T17:30:00-05:00",
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "U.S. Space Command, Peterson Space Force Base, CO (webcast)",
+   "virtual": true,
+   "url": "https://www.csis.org/events/once-inconceivable-reflections-space-warfare-gen-stephen-n-whiting-commander-us-space",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Senior space-security official on space warfare, watchable online.",
+   "description": "CSIS Aerospace Security Project fireside chat with the commander of U.S. Space Command; livestreamed.",
+   "speakers": [
+    "Stephen N. Whiting"
+   ],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "4:30 PM–5:30 PM",
+   "where": "U.S. Space Command, Peterson Space Force Base, CO (webcast) (+ virtual)"
+  },
+  {
    "id": 798,
    "title": "22nd DOW COMMERCIAL SATCOM WORKSHOP (SIA/US Space Command), Dec 15-17, 2026, Arlington, VA",
    "start": "2026-12-15T07:30:00-05:00",
@@ -9589,6 +9530,32 @@
    "in_dc": false,
    "time": "11:30 AM–11:00 PM",
    "where": "location TBD"
+  },
+  {
+   "id": 915,
+   "title": "NIST Informational Webinar on Draft Super Intelligence Risk Management Framework 2.0 (SI RMF 2.0)",
+   "start": "2026-12-15T11:30:00-05:00",
+   "end": null,
+   "host": "NIST",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "government"
+   ],
+   "fit": 4,
+   "why": "Federal AI risk framework draft open for comment; useful for AI governance students.",
+   "description": "NIST ITL webinar on the newly released draft SI RMF 2.0 and its public comment period.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "11:30 AM",
+   "where": "Virtual"
   },
   {
    "id": 819,
@@ -9759,6 +9726,37 @@
    "in_dc": false,
    "time": "time TBD",
    "where": "Senate Banking Committee, Washington, DC"
+  },
+  {
+   "id": 914,
+   "title": "Oversight of U.S. Export Controls (Commerce Secretary Howard Lutnick)",
+   "start": "2026-12-17T09:00:00-05:00",
+   "end": null,
+   "host": "Senate Banking Committee",
+   "source": "daily page scan",
+   "location": "Hart Senate Office Building 216, Washington, DC",
+   "virtual": false,
+   "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+   "topics": [
+    "semiconductors",
+    "AI",
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 5,
+   "why": "Direct oversight of chip export controls, core ETI subject, on the Hill.",
+   "description": "Full committee hearing with Commerce Secretary Howard Lutnick on U.S. export controls, including AI chip exports.",
+   "speakers": [
+    "Howard Lutnick"
+   ],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "9:00 AM",
+   "where": "Hart Senate Office Building 216, Washington, DC"
   },
   {
    "id": 764,
@@ -10077,6 +10075,36 @@
    "in_dc": false,
    "time": "12:45 PM–2:00 PM PT",
    "where": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA"
+  },
+  {
+   "id": 921,
+   "title": "A Fireside Chat with Prof. Yodchanan Wongsawat: Protecting the Mekong Through Responsible Mining and Mineral Traceability",
+   "start": "2027-01-14T16:00:00-08:00",
+   "end": "2027-01-14T17:30:00-08:00",
+   "host": "Stanford Shorenstein APARC",
+   "source": "daily page scan",
+   "location": "Philippines Conference Room (C330), Encina Hall, Stanford, CA",
+   "virtual": false,
+   "url": "https://aparc.fsi.stanford.edu/events/fireside-chat-his-excellency-prof-yodchanan-wongsawat-protecting-mekong-through-responsible",
+   "topics": [
+    "industrial-policy",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 3,
+   "why": "Critical-mineral supply chain traceability in Southeast Asia.",
+   "description": "Thai official on responsible mining and critical-mineral traceability in the Mekong region.",
+   "speakers": [
+    "Yodchanan Wongsawat"
+   ],
+   "lat": 37.4273,
+   "lon": -122.1646,
+   "in_dc": true,
+   "time": "4:00 PM–5:30 PM PT",
+   "where": "Philippines Conference Room (C330), Encina Hall, Stanford, CA"
   },
   {
    "id": 491,
@@ -10442,6 +10470,68 @@
    "in_dc": true,
    "time": "12:00 PM–1:20 PM PT",
    "where": "Stanford Center on China's Economy and Institutions, Stanford, CA"
+  },
+  {
+   "id": 922,
+   "title": "Laura Veldkamp: Valuing AI and the Data Behind It",
+   "start": "2027-02-22T00:00:00-08:00",
+   "end": null,
+   "host": "Stanford Digital Economy Lab",
+   "source": "daily page scan",
+   "location": "Stanford Digital Economy Lab, Stanford, CA",
+   "virtual": false,
+   "url": "https://digitaleconomy.stanford.edu/events/",
+   "topics": [
+    "AI",
+    "data/privacy"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 3,
+   "why": "Economics of AI and data, relevant to AI policy.",
+   "description": "Seminar by economist Laura Veldkamp on how to value AI and the data behind it.",
+   "speakers": [
+    "Laura Veldkamp"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "time TBD",
+   "where": "Stanford Digital Economy Lab, Stanford, CA"
+  },
+  {
+   "id": 920,
+   "title": "Global Trends and Geopolitics in 2027: A Look Ahead",
+   "start": "2027-02-23T16:30:00-08:00",
+   "end": "2027-02-23T18:45:00-08:00",
+   "host": "Stanford CISAC",
+   "source": "daily page scan",
+   "location": "Bechtel Conference Center, Encina Hall, Stanford, CA",
+   "virtual": false,
+   "url": "https://cisac.fsi.stanford.edu/events/global-trends-and-geopolitics-2027-look-ahead",
+   "topics": [
+    "tech-geopolitics",
+    "China"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 3,
+   "why": "Senior security voices on 2027 geopolitics incl. US-China.",
+   "description": "Panel with Oriana Skylar Mastro and H.R. McMaster, moderated by Colin Kahl. Stanford-only registration.",
+   "speakers": [
+    "Oriana Skylar Mastro",
+    "H.R. McMaster",
+    "Colin Kahl"
+   ],
+   "lat": 37.4273,
+   "lon": -122.1646,
+   "in_dc": true,
+   "time": "4:30 PM–6:45 PM PT",
+   "where": "Bechtel Conference Center, Encina Hall, Stanford, CA"
   }
  ]
 }

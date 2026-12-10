@@ -1,6 +1,6 @@
 # Stanford Shorenstein APARC
 # https://aparc.fsi.stanford.edu/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: bay-area, university
 
 Shorenstein Asia-Pacific Research Center Events
@@ -13,6 +13,15 @@ Explore: Events Series <https://aparc.fsi.stanford.edu/content/aparc-events-seri
 Filter:
 Filter results
 Close
+ Seminars
+A Fireside Chat with His Excellency Prof. Yodchanan Wongsawat: Protecting the Mekong Through Responsible Mining and Mineral Traceability <https://aparc.fsi.stanford.edu/events/fireside-chat-his-excellency-prof-yodchanan-wongsawat-protecting-mekong-through-responsible>
+Thursday, January 14, 2027
+4:00 PM - 5:30 PM
+(Pacific)
+Register <https://forms.gle/d4y4UnwFhSFeCQtS7>
+    Philippines Conference Room (C330)
+    Encina Hall, 3rd Floor
+    616 Jane Stanford Way, Stanford, CA 94305
  Seminars
 Tobacco Policy in Asia: Progress and Challenges <https://aparc.fsi.stanford.edu/events/tobacco-policy-asia-progress-and-challenges>
 Wednesday, January 20, 2027

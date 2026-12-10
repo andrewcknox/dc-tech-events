@@ -1,28 +1,12 @@
 # Asia Society Policy Institute
 # https://asiasociety.org/policy-institute/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>
 Events 
 ASPI and other divisions of Asia Society organize public events to engage wider audiences in dialogue about policy matters in Asia and policy solutions developed by staff and experts.  
- Online
-Panel Discussion
-China's WTO Accession at 25: Achievements, Challenges, and the Road Ahead <https://asiasociety.org/policy-institute/events/chinas-wto-accession-25-achievements-challenges-and-road-ahead>
-Wednesday 9 Dec 2026 
- 8 - 9 a.m.
-Join the Asia Society Policy Institute for a virtual panel discussion to examine the expectations and achievements of China's WTO accession and its impact on the global trading system over the past 25 years.
-Register Now <https://asiasociety.zoom.us/webinar/register/WN_XiVhuMV4R_KzvJynVGcjDg>
- In-person
-Discussion
-  / 
-New York <https://asiasociety.org/new-york>
-What Is Still Worth Striving For? An Evening with Jimmy Chin <https://asiasociety.org/new-york/events/what-still-worth-striving-evening-jimmy-chin>
-Wednesday 9 Dec 2026 
- 5 - 7 p.m.
-Join us for a thought-provoking conversation with Academy Award-winning filmmaker Jimmy Chin and Jing Qian on what it means to live well, take risks, and pursue excellence in an age of AI and geopolitical uncertainty.
-Buy Tickets <https://join.asiasociety.org/orders/513/tickets?cdEventIds=6afccb2b84175451a3129253&date=2026-12-09T17:00:00-05:00&eventId=6afccb2b84175451a3129253>
  In-person
 Panel Discussion
 Emerging Technologies and New Frontiers: Forging Digital Connections in the U.S.-ROK Relationship <https://asiasociety.org/policy-institute/events/emerging-technologies-and-new-frontiers-forging-digital-connections-us-rok-relationship>
@@ -53,5 +37,11 @@ Thursday 17 Dec 2026
 Calculate your local time » <https://www.thetimezoneconverter.com/>
 Join ASPI and CCA leadership and experts as they assess the outcomes of the fourth Trump-Xi meeting this year, take stock of U.S.-China relations over the past year, and discuss what to expect next year.
 Register Now <https://asiasociety.zoom.us/webinar/register/WN_TsVgfWEGRI2-qUjbS3oOrg>
+ In-person and Online
+Conference
+2027 Chatham House Climate and Energy Summit <https://asiasociety.org/policy-institute/events/2027-chatham-house-climate-and-energy-summit>
+Wednesday 10 Mar 2027
+Join Chatham House for its annual Climate and Energy Summit. 
+Buy Tickets <https://www.chathamhouse.org/events/all/conference/climate-and-energy-summit-2027>
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>

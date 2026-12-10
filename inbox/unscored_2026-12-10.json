@@ -1,0 +1,63 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 912,
+   "title": "DMV Startup & AI Community - EOY Gathering (yes, indoors)",
+   "start": "2026-12-14T18:00:00-05:00",
+   "location": "https://luma.com/event/evt-5WrLrimUer0zfdP",
+   "virtual": false,
+   "host": "DC Data & AI Events (Luma)",
+   "source": "DC Data & AI Events (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/8u7dagaj Address: Check event page for more details. Hosted by Amir Feizpour",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-eCuIBRbS1atJOa6",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "DC startup/AI community social; networking, little policy."
+  },
+  {
+   "id": 913,
+   "title": "Legislative Priorities Briefing",
+   "start": "2026-12-15T09:00:00-05:00",
+   "location": "Greater Baltimore Committee, 111 South Calvert Street, Baltimore, MD, 21202, United States",
+   "virtual": false,
+   "host": "Greater Baltimore Committee",
+   "source": "Greater Baltimore Committee",
+   "tags": [
+    "industry",
+    "baltimore"
+   ],
+   "description": "With the 2027 Maryland General Assembly session fast approaching, we invite you to convene with regional policy leaders for a timely update. Join GBC staff on Tuesday, December 15 for a focused discussion on the status of GBC’s legislative priorities",
+   "url": "https://gbc.org/event/legislative-priorities-briefing/",
+   "fit": 1,
+   "topics": [],
+   "why": "Baltimore business legislative briefing, not tech policy."
+  },
+  {
+   "id": 911,
+   "title": "Women4AISafety – Holiday Special",
+   "start": "2026-12-21T13:00:00-05:00",
+   "location": "https://luma.com/event/evt-A1X0EE8GNlngmC9",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/qfa53j0h Hosted by Osmani Redondo, Mariana Hungria & Mmachukwu Osisioma",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "BlueDot global online social, not DC."
+  }
+ ]
+}

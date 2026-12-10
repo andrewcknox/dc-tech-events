@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -66,6 +66,15 @@ Goldman Room, 4th Floor, Encina Hall, East,
  Rachel George 
  Moderator: 
 Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
+ Seminars
+A Fireside Chat with His Excellency Prof. Yodchanan Wongsawat: Protecting the Mekong Through Responsible Mining and Mineral Traceability <https://fsi.stanford.edu/events/fireside-chat-his-excellency-prof-yodchanan-wongsawat-protecting-mekong-through-responsible>
+Thursday, January 14, 2027
+4:00 PM - 5:30 PM
+(Pacific)
+Register <https://forms.gle/d4y4UnwFhSFeCQtS7>
+    Philippines Conference Room (C330)
+    Encina Hall, 3rd Floor
+    616 Jane Stanford Way, Stanford, CA 94305
  Seminars
 Emma Xiaolu Zang | Demographic Constraint: Why Aging Societies Struggle to Invest in the Future <https://fsi.stanford.edu/events/emma-xiaolu-zang-demographic-constraint-why-aging-societies-struggle-invest-future>
 Friday, January 15, 2027
@@ -142,28 +151,30 @@ Tuesday, January 26, 2027
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
 William J. Perry Conference Room
  Seminars
-Bethany Lacena — Migration Politics in a Local's World <https://fsi.stanford.edu/events/bethany-lacena-migration-politics-locals-world>
+Bethany Lacina — Migration Politics in a Local's World <https://fsi.stanford.edu/events/bethany-lacina-migration-politics-locals-world>
 Thursday, January 28, 2027
 12:00 PM - 1:15 PM
 (Pacific)
 join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
 Virtual to Public. If prompted for a password, use: 123456
 Only those with an active Stanford ID with access to 
-Philippines
-Conference Room, 3rd Floor, Encina Hall Central,
+E-008
+Conference Room, Garden Leven, Encina Hall East,
  may attend in person.
  Speaker: 
- Bethany Lacena 
+Bethany Lacina <https://fsi.stanford.edu/people/Bethany_Lacina>
  Moderator: 
 Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
  Seminars
-Student Seminar | January 29, 2027 <https://fsi.stanford.edu/events/student-seminar-january-29-2027>
+Student Seminar | Emergency Mobilization and the Reallocation of State Capacity: Evidence from China’s COVID-19 Lockdowns <https://fsi.stanford.edu/events/student-seminar-emergency-mobilization-and-reallocation-state-capacity-evidence-chinas-covid>
 Friday, January 29, 2027
 12:00 PM - 1:00 PM
 (Pacific)
 Register <https://app.smartsheet.com/b/form/019fce8c05f677beb865fb5b9271bcb0>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
+ Speaker: 
+ Liaoyuan Zhang, Visiting PhD Student, University of Colorado Boulder 
  Seminars
 The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie <https://fsi.stanford.edu/events/economics-safeguards-design-molten-salt-reactors-jacob-fritchie>
 Tuesday, February 2, 2027
@@ -172,6 +183,23 @@ Tuesday, February 2, 2027
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_9nstZygQ3wBkeRE>
 Register to attend online <https://stanford.zoom.us/webinar/register/WN_VM1R4p4gRIa7M7TgXenmFQ>
 William J. Perry Conference Room
+ Seminars
+Ambassador Tomáš Pojar | REDS Seminar: Europe and Israel in a Contested World <https://fsi.stanford.edu/events/pojar>
+Thursday, February 4, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://forms.gle/p34jLxii7zWWSEH58>
+join via zoom <https://stanford.zoom.us/j/94095707153?pwd=rClbZQyqiyjqXXx8r4iDbubTaJsWlr.1>
+William J. Perry Conference Room
+For Zoom, if prompted for a password, use: 123456
+ Speaker: 
+ Ambassador Tomáš Pojar, Former Czech National Security Advisor and former Ambassador to Israel 
+ Moderators: 
+Anna Grzymała-Busse <https://fsi.stanford.edu/people/anna-grzymala-busse>
+,
+Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
+,
+Amichai Magen <https://fsi.stanford.edu/people/Amichai_Magen>
  Seminars
 Asymmetric Deterrence in Contemporary Middle East Conflicts: From October 7 to Epic Fury and Beyond | Daniel Sobelman <https://fsi.stanford.edu/events/asymmetric-deterrence-contemporary-middle-east-conflicts-october-7-epic-fury-and-beyond>
 Tuesday, February 9, 2027
@@ -205,6 +233,38 @@ Friday, February 12, 2027
 Register <https://app.smartsheet.com/b/form/019fce8bf1c27656b94b29e699f3f936>
 Goldman Conference Room, Encina Hall, E409
 This event is only open to those with an active Stanford ID
+ Speaker: 
+ Yue Ma, PhD Student, Stanford University 
+ Seminars
+The Hon. Bob Rae — The State of Global Democracy and the Evolving World Order <https://fsi.stanford.edu/events/hon-bob-rae-state-global-democracy-and-evolving-world-order>
+Tuesday, February 16, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register Now <https://app.smartsheet.com/b/form/01a2574c76c877ec93bd1dcf7d1d7edd>
+Join via Zoom - pw: 123456 <https://stanford.zoom.us/j/93011563151?pwd=9S1fMpgCS26R7e4k3wAC7cKx3W7p83.1>
+Only those with an active Stanford ID and access to the 
+Goldman Conference Room in Encina Hall  East, E-409
+, may attend in person. Others may attend virtually, via Zoom.
+Registration required.
+ Speaker: 
+ Hon. Bob Rae 
+ Moderator: 
+Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
+ Seminars
+Winter Research Seminar — Cihan Tuğal <https://fsi.stanford.edu/events/winter-research-seminar-cihan-tugal>
+Thursday, February 18, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
+Virtual to Public. If prompted for a password, use: 123456
+Only those with an active Stanford ID with access to 
+Encina Hall East, Conference Room E-008,
+Garden Level,
+ may attend in person.
+ Speaker: 
+ Cihan Tuğal 
+ Moderator: 
+Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
  Seminars
 Nan Jia | Shielding or Stifling? How Restrictions on Foreign Acquisitions Shape Entrepreneurial Innovation in the U.S. <https://fsi.stanford.edu/events/nan-jia-shielding-or-stifling-how-restrictions-foreign-acquisitions-shape-entrepreneurial>
 Friday, February 19, 2027
@@ -222,37 +282,3 @@ Tuesday, February 23, 2027
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_2528cBKYzNtdrSu>
 Register to attend online <https://stanford.zoom.us/webinar/register/WN_C6jluNNsTIKwNUVjg0uNWw>
 William J. Perry Conference Room
- Seminars
-Student Seminar | March 5, 2027 <https://fsi.stanford.edu/events/student-seminar-march-5-2027>
-Friday, March 5, 2027
-12:00 PM - 1:00 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019fce8bf31d7dad967415018e817961>
-Goldman Conference Room, Encina Hall, E409
-This event is only open to those with an active Stanford ID
- Seminars
-Han Zhang | SCCEI Seminar <https://fsi.stanford.edu/events/han-zhang-sccei-seminar>
-Friday, March 12, 2027
-12:00 PM - 1:20 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/01a18498d96f77ddbbd57b4b530d55c2>
-Goldman Room E409, Encina Hall
- Speaker: 
- Han Zhang, Assistant Professor of Sociology and International and Public Affairs, Brown University 
- Seminars
-Daniel Mattingly | SCCEI Seminar <https://fsi.stanford.edu/events/daniel-mattingly-sccei-seminar>
-Friday, April 2, 2027
-12:00 PM - 1:20 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019faf09296b74df9a4ac196c83e701c>
-Goldman Room E409, Encina Hall
- Speaker: 
- Daniel Mattingly, Associate Professor of Political Science at Yale University 
- Seminars
-Student Seminar | April 9, 2027 <https://fsi.stanford.edu/events/student-seminar-april-9-2027>
-Friday, April 9, 2027
-12:00 PM - 1:00 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019fce8bfce37cd288540a7808918cda>
-Goldman Conference Room, Encina Hall, E409
-This event is only open to those with an active Stanford ID

@@ -1,12 +1,7 @@
 # Silicon Valley Leadership Group
 # https://svlg.org/events/feed/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: bay-area, industry
-
-### Civic Impact COE Q4 Meeting + ERG Consortium Holiday Convening
-Link: https://svlg.org/events/civic-impact-coe-q4-meeting-erg-consortium-holiday-convening/
-Published: Wed, 09 Dec 2026 16:00:00 -0800
-Meeting of members to address policy and programmatic work of SVLG’s civic impact advocacy efforts. Please contact David Palter at dpalter@svlg.org for more information.
 
 ### Coffee & Conversation: Russell Hancock
 Link: https://www.eventbrite.com/e/coffee-conversation-russell-hancock-tickets-2003679243555?aff=oddtdtcreator

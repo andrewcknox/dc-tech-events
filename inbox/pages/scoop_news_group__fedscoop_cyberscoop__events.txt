@@ -1,22 +1,18 @@
 # Scoop News Group (FedScoop/CyberScoop) events
 # https://cyberscoop.com/attend/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: media, industry
 
 Advertisement
 Get our latest cybersecurity news first on Google.
 Click here! <https://google.com/preferences/source?q=cyberscoop.com>
-Emerge: Health Transformation <https://gdithealthtransformation.upgather.com/>
-Dec 9, 2026 <https://gdithealthtransformation.upgather.com/>
-Waldorf Astoria, Washington, D.C. <https://gdithealthtransformation.upgather.com/>
-Register <https://gdithealthtransformation.upgather.com/>
+CyberTalks <https://cybertalks.upgather.com/>
+Feb 18, 2027 <https://cybertalks.upgather.com/>
+INTERNATIONAL SPY MUSEUM <https://cybertalks.upgather.com/>
+Register <https://cybertalks.upgather.com/>
 CyberWeek <https://www.cyberweek.us/>
 Feb 15 - 19, 2027
 Washington, D.C.
-Register
-CyberTalks <https://cybertalks.upgather.com/>
-Feb 18, 2027
-INTERNATIONAL SPY MUSEUM
 Register
 AI Week <https://aiweek.com>
 Apr 26 - 30, 2027

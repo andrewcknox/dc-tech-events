@@ -1,6 +1,6 @@
 # JHU Institute for Assured Autonomy (Baltimore)
 # https://iaa.jhu.edu/events/
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: jhu, university, baltimore
 
 Events
@@ -64,7 +64,7 @@ Shiyan Jiang, University of Pennsylvania
 Hernisa Kacorri, University of Maryland
 Brian Scassellati, Yale University
 Nathan Stenberg, Johns Hopkins University
-Moderator: Jim Diamond, Johns Hopkins University
+Moderator: James Diamond, Johns Hopkins University
 3:30-4:00 p.m. 
 Wrap-up and Closing
 Debra Mathews

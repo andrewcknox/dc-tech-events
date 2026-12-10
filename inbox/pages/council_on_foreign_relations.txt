@@ -1,12 +1,18 @@
 # Council on Foreign Relations
 # https://www.cfr.org/events
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: think-tank
 
 Archive
-4872
+4874
  result
 s
+Meeting
+A Conversation With Governor Wes Moore of Maryland <https://www.cfr.org/event/a-conversation-with-governor-wes-moore-of-maryland>
+December 10, 2026
+Meeting
+A Conversation With Senator Elizabeth Warren <https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren>
+December 9, 2026
 Meeting
 A Conversation With Kalshi Cofounder and CEO Tarek Mansour <https://www.cfr.org/event/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour>
 December 7, 2026
@@ -14,28 +20,28 @@ Meeting
 The Future of Nuclear Regulation <https://www.cfr.org/event/the-future-of-nuclear-regulation>
 December 4, 2026
 Meeting
-Immigration and the American Workforce <https://www.cfr.org/event/local-journalists-webinar-immigration-and-the-american-workforce>
+Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
 December 2, 2026
 Meeting
-A Conversation With President Nikos Christodoulides of Cyprus <https://www.cfr.org/event/a-conversation-with-president-nikos-christodoulides-of-cyprus>
+Rearming Europe: AI, Deterrence, and the Next Era of Transatlantic Security <https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security>
 December 1, 2026
 Meeting
-Media Briefing: Trump, Xi, Putin, and What to Expect <https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect>
+Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
 November 19, 2026
 Meeting
-Global Rules and Risks Shaping AI Policy <https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy>
+Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
 November 18, 2026
 Meeting
 Rearming Europe: AI, Deterrence, and the Next Era of Transatlantic Security <https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security>
 November 18, 2026
 Meeting
-Media Briefing: Trump, Xi, Putin, and What to Expect <https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect>
+Global Rules and Risks Shaping AI Policy <https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy>
 November 18, 2026
 Meeting
 Global Rules and Risks Shaping AI Policy <https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy>
 November 17, 2026
 Meeting
-A Veteran’s View of the Global War on Terror: A Conversation With Jack Carr <https://www.cfr.org/event/a-veterans-view-of-the-global-war-on-terror-a-conversation-with-jack-carr>
+CFR Fellows’ Book Launch Series: The Realist <https://www.cfr.org/event/cfr-fellows-book-launch-series-the-realist>
 November 16, 2026
 Meeting
 A Veteran’s View of the Global War on Terror: A Conversation With Jack Carr <https://www.cfr.org/event/a-veterans-view-of-the-global-war-on-terror-a-conversation-with-jack-carr>
@@ -73,9 +79,3 @@ October 29, 2026
 Conference
 Thirty-First Term Member Conference <https://www.cfr.org/event/thirty-first-term-member-conference>
 October 29, 2026
-Meeting
-2026 UN Secretary-General Candidate Series: A Conversation With Rebeca Grynspan <https://www.cfr.org/event/2026-un-secretary-general-candidate-series-a-conversation-with-rebeca-grynspan>
-October 28, 2026
-Meeting
-Managing Risk in Clean Energy Supply Chains <https://www.cfr.org/event/hybrid-dc-roundtable-chinese-investment-into-america>
-October 28, 2026

@@ -1,7 +1,18 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-09T07:14:39.683305-05:00
+# fetched 2026-12-10T09:38:42.176358-05:00
 # tags: hill
+
+### Chairman Babin Selected to Serve as Republican Leader of the House Science, Space, and Technology Committee for the 120th Congress
+Link: https://science.house.gov/2026/12/chairman-babin-selected-to-serve-as-republican-leader-of-the-house-science-space-and-technology-committee-for-the-120th-congress
+Published: Wed, 343 Dec 2026 12:00:00 EST
+(Washington, D.C.) — House Science, Space, and Technology Committee 
+Chairman Brian Babin
+ issued the following statement after being selected by the House Republican Steering Committee to serve as Republican leader of the Committee in the 120th Congress.
+"Chairing the Science, Space, and Technology Committee over the past two years has been the honor of a lifetime, and I am grateful to have been entrusted by my colleagues to continue serving as its Republican leader in the next Congress,” 
+said Chairman Babin
+. "This is truly the Committee of the future, and while we have made tremendous progress in advancing legislation to strengthen America’s scientific and technological enterprise, our work is far from finished.
+"I will continue to champion policies that unleash American innovation, empower the private sector, and safeguard our nation’s research enterprise from foreign interference. We must ensure the United States remains at the forefront of space exploration, maintains a thriving commercial space industry, and leads the world in the development of emerging technologies. I look forward to building upon our accomplishments and working to advance a conservative vision for American science and technology that will benefit generations to come."
 
 ### Congressional Leaders Announce Bipartisan, Bicameral Agreement on NASA Authorization
 Link: https://science.house.gov/2026/12/congressional-leaders-announce-bipartisan-bicameral-agreement-on-nasa-authorization
@@ -347,28 +358,4 @@ here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001BHQFhf
 .
 To read the full letter to Oil Change International, please click 
 here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001BHQFhfo4ZmooAphA_NFLA1zjJEdFizR-ouIZapQhA6s0Epwxt_y7w80MAjGSLDbHt4Vg1L4wkduYbGxj75Z3JHoC5lgps-NM5qdcLsJsglOA-mijIHg2QOQuTY-m7voaOndNt-KxOTqqJDAkEVraL__2gYvkasakBSTE8Rb7t-Exjbk99wWcWfgsKeXez4NZTfjHvHzdRroAY4QWqO1NVOYX2Wt3l-TTpT9Y34kGCBD2FWNtwo93jk6Fi4SHNN2XiVLDXvd1oTdZCe09_L5_-ma_20cQ9-EL0SGCW9K0wNum47nrJkNmn-ZEVeVsNXiOpaxT4816KPdCfqzx5NxX-zX8hz4puBgMW6zaKiL6bXp7Qb2UxKgeqREqnUf3JtMPsPiZAh6SaYr30Y1K1QwlZkejaR-slmAvdytZX97HlnLcAudeUqCgrg==&c=7LYUwATxnnefnrAx2LDwMio0sBTxg_NSMpmp-R-4ZaiM7i7DCZYLuQ==&ch=XoixP8wqEyy5sXdMCcgDdwnEHJbuSfJ5uA_tWz5EegbRqym9dSLdjw==__;!!BSgrhSFG!DpaCrSK62nZ1iw_n-6COK0j7_zYgEiLJS8pRp_3-77ygpRA0mb9rf8EEFKA_XGsBzvrdwuupk1ii-2puNS1AoaF1dpAwYbJisN4TtJJfUdknKA$>
-.
-
-### Babin, McCormick Seek Information on Federal Biotechnology Research and Security
-Link: https://science.house.gov/2026/9/babin-mccormick-seek-information-on-federal-biotechnology-research-and-security
-Published: Wed, 252 Sep 2026 12:00:00 EST
-(Washington, D.C.) – Today, House Science, Space, and Technology Committee 
-Chairman Brian Babin
- and 
-Investigations and Oversight Subcommittee Chairman Rich McCormick
- sent letters to U.S. Department of Energy (DOE) Secretary Chris Wright, National Institutes of Health (NIH) Director Jay Bhattacharya, and National Science Foundation (NSF) Acting Director Brian Stone requesting information on how their agencies are advancing U.S. leadership in biotechnology research while protecting against biosecurity and research security risks.
-In the letters, the Chairmen highlight the growing importance of biotechnology to U.S. economic competitiveness, scientific leadership, national security, healthcare, agriculture, energy, and manufacturing. They also emphasize that rapid advances in biotechnology—including synthetic biology, gene editing, DNA synthesis, automated laboratory technologies, and the convergence of biotechnology and artificial intelligence—present significant opportunities as well as emerging security risks.
-“The United States must lead in this area of research to support economic growth and societal benefit while strengthening safeguards against harm caused by negligent or malicious actors,” the Chairmen wrote.
-The letters also highlight the National Security Commission on Emerging Biotechnology’s April 2025 report, which concluded that “biotechnology will be a defining strategic technology of the twenty-first century” and warned that the United States risks falling behind global competitors without a coordinated national strategy. The report identified biotechnology as critical to economic competitiveness, national defense, public health, agriculture, energy, and industrial production.
-The Chairmen commend the Administration's leadership in this area, including President Trump’s May 5, 2025, Executive Order on Improving the Safety and Security of Biological Research.
-As part of their oversight, the Chairmen ask the agencies to identify any significant gaps, vulnerabilities, or emerging threats related to biotechnology; explain whether they have implemented recommendations from the National Security Commission on Emerging Biotechnology; and identify any additional authorities, resources, statutory changes, or policy tools needed to strengthen U.S. biotechnology leadership while protecting national security and biosecurity.
-The letters underscore the Committee's interest in ensuring that the United States remains a leader in biotechnology research and innovation while maintaining appropriate safeguards against the misuse of emerging biological capabilities.
-To read the full letter to DOE, please 
-click here <https://republicans-science.house.gov/_cache/files/c/5/c5dfd85d-94fc-4faf-8d40-7eb357d98b40/3A62BE0B5ECC05D28F891105074FF171ECDA811B378E0AEF40ED52B27FC1A3F8.09.09.26-iosst-to-doe-biotechnology-.pdf>
-.
-To read the full letter to NIH, please 
-click here <https://republicans-science.house.gov/_cache/files/0/d/0dc997c7-171f-4b5a-aefc-02295929671f/D32525C34B9121F829F560FE3BA229DC8EC83E7C5075BDCF771E0E042CA9AE37.09.09.26-iosst-to-nih-biotechnology-.pdf>
-.
-To read the full letter to NSF, please 
-click here <https://republicans-science.house.gov/_cache/files/8/8/880b5ad5-9f93-4c9c-b6a8-fd6cfb2c7b24/1E1EB8F504F62D3B42E80514BDE5F1A7D066E1AE3D71C81338C1BF6E3884A9AA.09.09.26-iosst-to-nsf-biotechnology-.pdf>
 .
