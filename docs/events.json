@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T09:46:16-05:00",
- "today": "2026-12-10",
- "window_start": "2026-12-10",
+ "generated_at": "2026-12-11T07:18:58-05:00",
+ "today": "2026-12-11",
+ "window_start": "2026-12-11",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -15,7 +15,7 @@
   },
   {
    "name": "Berkeley Law BCLT",
-   "failures": 6
+   "failures": 7
   },
   {
    "name": "Berkeley Risk & Security Lab",
@@ -27,92 +27,6 @@
   }
  ],
  "events": [
-  {
-   "id": 60,
-   "title": "Getting Tech Right: U.S. China Policy for a New Era",
-   "start": "2026-09-11T08:30:00-04:00",
-   "end": "2026-09-11T17:00:00-04:00",
-   "host": "Johns Hopkins SAIS",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Johns Hopkins SAIS, 555 Pennsylvania Ave NW",
-   "virtual": false,
-   "url": "https://www.eventbrite.com/e/getting-tech-right-us-china-policy-for-a-new-era-tickets-1995920699541",
-   "topics": [
-    "China",
-    "tech-geopolitics",
-    "AI",
-    "semiconductors"
-   ],
-   "tags": [
-    "public",
-    "sais",
-    "substack",
-    "sais-internal"
-   ],
-   "fit": 5,
-   "why": "Full-day SAIS conference on US-China tech policy, held in ETI's own building.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "8:30 AM–5:00 PM",
-   "where": "Johns Hopkins SAIS, 555 Pennsylvania Ave NW"
-  },
-  {
-   "id": 87,
-   "title": "Information Session: SAIS Emerging Technologies Fellowship",
-   "start": "2026-09-11T12:30:00-04:00",
-   "end": "2026-09-11T13:30:00-04:00",
-   "host": "SAIS Emerging Technologies Initiative",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Room 622, Hopkins Bloomberg Center",
-   "virtual": false,
-   "url": null,
-   "topics": [],
-   "tags": [
-    "campusgroups",
-    "eti",
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 5,
-   "why": "Q&A with ETI Director Olga Belogolova on the fellowship; applications due September 14 via SMILE.",
-   "description": "",
-   "speakers": [
-    "Olga Belogolova"
-   ],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "12:30 PM–1:30 PM",
-   "where": "Room 622, Hopkins Bloomberg Center"
-  },
-  {
-   "id": 61,
-   "title": "Deep Tech Week DC Closing Reception",
-   "start": "2026-09-11T17:00:00-04:00",
-   "end": "2026-09-11T21:00:00-04:00",
-   "host": "Deep Tech Week",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Washington, DC (Deep Tech Week venue)",
-   "virtual": false,
-   "url": "https://www.deep-tech-week.com/washington-2026/events/deep-tech-week-dc-closing-reception",
-   "topics": [],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Closing reception; the networking payoff of the week.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "5:00 PM–9:00 PM",
-   "where": "Washington, DC (Deep Tech Week venue)"
-  },
   {
    "id": 88,
    "title": "The Many Faces of AI Governance: How Cities and States are Shaping Policy Across the US",
@@ -9264,7 +9178,10 @@
     "tech-geopolitics"
    ],
    "tags": [
-    "think-tank"
+    "think-tank",
+    "aggregator",
+    "space",
+    "public"
    ],
    "fit": 4,
    "why": "In-person panel on US-China space competition and allied space industry, a short walk from SAIS.",
@@ -9667,6 +9584,87 @@
    "lon": null,
    "in_dc": false,
    "time": "10:00 AM–12:00 PM",
+   "where": "HVC 210, U.S. Capitol, Washington, DC"
+  },
+  {
+   "id": 925,
+   "title": "HOUSE SS&T HRG ON NEXT GENERATION OF WEATHER SATELLITES, Dec 16, 2026, DC, 10:00 am ET",
+   "start": "2026-12-16T10:00:00-05:00",
+   "end": "2026-12-16T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": false,
+   "url": "https://spacepolicyonline.com/events/house-sst-hrg-on-next-generation-of-weather-satellites-dec-16-2026-dc-1000-am-et/",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "House Science hearing on next-generation weather satellites and orbital architecture.",
+   "description": "The House Science, Space, and Technology Committee will hold a hearing in 2318 Rayburn House Office building at 10:00 am ET on December 16, 2026. The hearing will be livestreamed on the committee’s website. The topic is “Next Generation of",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "10:00 AM–11:00 PM",
+   "where": "location TBD"
+  },
+  {
+   "id": 932,
+   "title": "Full Committee Hearing - The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+   "start": "2026-12-16T10:00:00-05:00",
+   "end": null,
+   "host": "House Science, Space, and Technology Committee",
+   "source": "daily page scan",
+   "location": "Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://science.house.gov/2026/12/full-committee-hearing-the-next-generation-of-weather-satellites-optimizing-america-s-orbital-architecture",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 3,
+   "why": "Space-architecture oversight hearing; relevant to space policy and satellite procurement.",
+   "description": "House Science full committee hearing on next-generation weather satellites and the architecture of US orbital systems.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "10:00 AM",
+   "where": "Rayburn House Office Building, Washington, DC"
+  },
+  {
+   "id": 933,
+   "title": "American Strength and Our Enduring Competition with the CCP",
+   "start": "2026-12-16T10:00:00-05:00",
+   "end": null,
+   "host": "House Select Committee on the CCP",
+   "source": "daily page scan",
+   "location": "HVC 210, U.S. Capitol, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119640",
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 4,
+   "why": "China Select Committee hearing on US-China competition, core to ETI's tech-geopolitics focus.",
+   "description": "House China Select Committee hearing on US strength and long-term strategic competition with the Chinese Communist Party.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "10:00 AM",
    "where": "HVC 210, U.S. Capitol, Washington, DC"
   },
   {
@@ -10357,6 +10355,34 @@
    "in_dc": true,
    "time": "6:00 PM",
    "where": "Washington, DC"
+  },
+  {
+   "id": 926,
+   "title": "Corey Doctorow Book Talk in Conversation with Wendy Liu",
+   "start": "2027-02-05T18:30:00-08:00",
+   "end": "2027-02-05T21:30:00-08:00",
+   "host": "Internet Archive",
+   "source": "Internet Archive",
+   "location": "Internet Archive, 300 Funston Avenue, San Francisco, CA, 94118, United States",
+   "virtual": false,
+   "url": "https://blog.archive.org/event/corey-doctorow-book-talk-in-conversation-with-wendy-liu/",
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "fit": 3,
+   "why": "Doctorow on platform decay and AI; tech-critique talk for Bay Area tech-policy followers.",
+   "description": "A riveting conversation with two authors on the cutting edge of tech critique. Join us for an in-person book talk with Corey Doctorow, author most recently of Enshittification and The Reverse Centaur’s Guide to Life After AI. He will be",
+   "speakers": [],
+   "lat": 37.7822888,
+   "lon": -122.4715708,
+   "in_dc": true,
+   "time": "6:30 PM–9:30 PM PT",
+   "where": "Internet Archive, 300 Funston Avenue, San Francisco, CA, 94118, United States"
   },
   {
    "id": 397,

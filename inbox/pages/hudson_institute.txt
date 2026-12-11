@@ -1,25 +1,8 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: think-tank
 
-10
-December 2026
- In-Person Event | Hudson Institute
-Connected Vehicles, Manufacturing, and National Security: A Conversation with Senator Bernie Moreno
-Featured Speakers:
-Senator Bernie Moreno
-Joel Scanlon
-10
-December 2026
- In-Person Event | Hudson Institute
-Connected Vehicles, Manufacturing, and National Security: A Conversation with Senator Bernie Moreno
-Join Senator Moreno for a fireside discussion with Executive Vice President Joel Scanlon on protecting American industry from predatory competition and the rapid convergence between industrial and national security being driven by the proliferation of advanced technologies. 
- THURSDAY 12:00 p.m. - 12:45 p.m.
-Featured Speakers:
-Senator Bernie Moreno
-Joel Scanlon
-Learn More <https://www.hudson.org/events/connected-vehicles-manufacturing-national-security-conversation-senator-bernie-moreno>
 11
 December 2026
  In-Person Event | Hudson Institute
@@ -33,6 +16,7 @@ December 2026
 Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
 Join Hudson Institute for a conversation with Arturo Sarukhan, Mexico’s ambassador to the United States from 2007 to 2013, on the political and security pressures shaping the US-Mexico relationship.
  FRIDAY 9:30 a.m. - 10:30 a.m.
+Add to calendar
 Featured Speakers:
 Arturo Sarukhan
 Daniel Batlle 
@@ -52,6 +36,7 @@ December 2026
 Boko Haram since 2015: Taking Stock of a Deadly Jihadist Insurgency
 Join Hudson Institute for a conversation on the Boko Haram insurgency with three authors of Rethinking Boko Haram: The Evolution of a Jihadist Group Since 2015, a new book that examines the insurgency’s transformation over the past decade. The virtual discussion will be moderated by Senior Fellow Joshua Meservey and feature insights from James Barnett, Michael Nwankpa, and Oliver Coates.
  FRIDAY 12:00 p.m. - 1:00 p.m.
+Add to calendar
 Featured Speakers:
 James Barnett
 Joshua Meservey
@@ -74,6 +59,7 @@ December 2026
 Space and Strategic Competition in the Indo-Pacific
 Join Hudson Institute for a discussion to examine emerging developments in the Indo-Pacific space industry, opportunities for US partnerships, and the implications of strategic competition for the future of space.
  FRIDAY 2:00 p.m. - 3:00 p.m.
+Add to calendar
 Featured Speakers:
 Matthew Fulco
 Richard Fisher
@@ -94,6 +80,7 @@ December 2026
 America’s Opportunity in the Middle East: A Conversation with Senator Tim Sheehy
 Join Senator Tim Sheehy (R-MT) and Senior Fellow Joel Rayburn for a conversation on how Congress should approach the current dynamics in the Middle East.
  TUESDAY 10:30 a.m. - 11:30 a.m.
+Add to calendar
 Featured Speakers:
 Senator Tim Sheehy
 Joel Rayburn
@@ -111,6 +98,7 @@ December 2026
 Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly 
 Join Hudson Institute for a keynote address by Deputy Secretary of Energy James P. Danly on the Trump administration’s energy dominance agenda, followed by a fireside chat with Fellow Jeremy Hunt. The discussion will cover delivering affordable, reliable, and secure power; meeting surging electricity demand from artificial intelligence, data centers, and manufacturing; modernizing the grid; and expanding American energy exports to our allies.
  TUESDAY 1:30 p.m. - 2:30 p.m.
+Add to calendar
 Featured Speakers:
 James P. Danly
 Jeremy Hunt
@@ -122,7 +110,7 @@ The Miami G20 and the Geopolitics of Eurasia: Kazakhstan’s Central Role
 Featured Speakers:
 Ken Moriyasu
 Ambassador Erzhan Kazykhan
-Magzhan Ilyassov
+Ambassador Magzhan Ilyassov
 21
 December 2026
  In-Person Event | Hudson Institute
@@ -132,7 +120,7 @@ Join Hudson Institute for a conversation between Senior Fellow Ken Moriyasu and 
 Featured Speakers:
 Ken Moriyasu
 Ambassador Erzhan Kazykhan
-Magzhan Ilyassov
+Ambassador Magzhan Ilyassov
 Learn More <https://www.hudson.org/events/miami-g20-geopolitics-eurasia-kazakhstans-central-role>
 07
 January 2027
@@ -151,6 +139,23 @@ Featured Speakers:
 Matthew Whitaker
 Peter Rough
 Learn More <https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew>
+10
+December 2026
+ Past Event
+Connected Vehicles, Manufacturing, and National Security: A Conversation with Senator Bernie Moreno
+Featured Speakers:
+Senator Bernie Moreno
+Joel Scanlon
+10
+December 2026
+ Past Event
+Connected Vehicles, Manufacturing, and National Security: A Conversation with Senator Bernie Moreno
+Join Senator Moreno for a fireside discussion with Executive Vice President Joel Scanlon on protecting American industry from predatory competition and the rapid convergence between industrial and national security being driven by the proliferation of advanced technologies. 
+ THURSDAY 12:00 p.m. - 12:45 p.m.
+Featured Speakers:
+Senator Bernie Moreno
+Joel Scanlon
+Learn More <https://www.hudson.org/events/connected-vehicles-manufacturing-national-security-conversation-senator-bernie-moreno>
 09
 December 2026
  Past Event

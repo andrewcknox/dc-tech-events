@@ -1,10 +1,10 @@
 # Council on Foreign Relations
 # https://www.cfr.org/events
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: think-tank
 
 Archive
-4874
+4875
  result
 s
 Meeting
@@ -14,7 +14,10 @@ Meeting
 A Conversation With Senator Elizabeth Warren <https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren>
 December 9, 2026
 Meeting
-A Conversation With Kalshi Cofounder and CEO Tarek Mansour <https://www.cfr.org/event/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour>
+Venezuela in Transition: Political Change and Economic Opportunity <https://www.cfr.org/event/venezuela-in-transition-political-change-and-economic-opportunity>
+December 8, 2026
+Meeting
+Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
 December 7, 2026
 Meeting
 The Future of Nuclear Regulation <https://www.cfr.org/event/the-future-of-nuclear-regulation>
@@ -23,7 +26,7 @@ Meeting
 Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
 December 2, 2026
 Meeting
-Rearming Europe: AI, Deterrence, and the Next Era of Transatlantic Security <https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security>
+A Conversation With President Nikos Christodoulides of Cyprus <https://www.cfr.org/event/a-conversation-with-president-nikos-christodoulides-of-cyprus>
 December 1, 2026
 Meeting
 Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
@@ -32,10 +35,10 @@ Meeting
 Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
 November 18, 2026
 Meeting
-Rearming Europe: AI, Deterrence, and the Next Era of Transatlantic Security <https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security>
+Media Briefing: Trump, Xi, Putin, and What to Expect <https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect>
 November 18, 2026
 Meeting
-Global Rules and Risks Shaping AI Policy <https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy>
+Media Briefing: Trump, Xi, Putin, and What to Expect <https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect>
 November 18, 2026
 Meeting
 Global Rules and Risks Shaping AI Policy <https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy>
@@ -75,7 +78,4 @@ Virtual Roundtable: A Conversation With Eli Kowaz on Israeli Elections <https://
 November 2, 2026
 Meeting
 Religion, Policy, and the 2026 Midterm Elections <https://www.cfr.org/event/religion-policy-and-the-2026-midterm-elections>
-October 29, 2026
-Conference
-Thirty-First Term Member Conference <https://www.cfr.org/event/thirty-first-term-member-conference>
 October 29, 2026

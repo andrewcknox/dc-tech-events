@@ -1,0 +1,160 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 927,
+   "title": "Weekly Accountabili-tea Circle: Reflection & Planning #45 - Members +3",
+   "start": "2026-12-14T16:00:00-05:00",
+   "location": "Frontier Tower @ 16th Floor Teahouse",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/weekly-accountabili-tea-circle-reflectio-8388 Address: Frontier Tower @ 16th Floor Teahouse Hosted by Laurence Ion & Xenofon",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Off-topic community meetup."
+  },
+  {
+   "id": 925,
+   "title": "HOUSE SS&T HRG ON NEXT GENERATION OF WEATHER SATELLITES, Dec 16, 2026, DC, 10:00 am ET",
+   "start": "2026-12-16T10:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The House Science, Space, and Technology Committee will hold a hearing in 2318 Rayburn House Office building at 10:00 am ET on December 16, 2026. The hearing will be livestreamed on the committee’s website. The topic is “Next Generation of",
+   "url": "https://spacepolicyonline.com/events/house-sst-hrg-on-next-generation-of-weather-satellites-dec-16-2026-dc-1000-am-et/",
+   "fit": 3,
+   "topics": [
+    "space"
+   ],
+   "why": "House Science hearing on next-generation weather satellites and orbital architecture."
+  },
+  {
+   "id": 928,
+   "title": "Weekly Accountabili-tea Circle: Reflection & Planning #46 - Members +3",
+   "start": "2026-12-21T16:00:00-05:00",
+   "location": "Frontier Tower @ 16th Floor Teahouse, 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/weekly-accountabili-tea-circle-reflectio-f1d9 Address: Frontier Tower @ 16th Floor Teahouse, 995 Market Street, San Francisco Hosted by Laurence Ion & Xenofon",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Off-topic community meetup."
+  },
+  {
+   "id": 929,
+   "title": "Weekly Accountabili-tea Circle #47: 2026 Year Reflection - Members +3",
+   "start": "2026-12-28T16:00:00-05:00",
+   "location": "Frontier Tower @ 16th Floor Teahouse, 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/weekly-accountabili-tea-circle-47-2026-y Address: Frontier Tower @ 16th Floor Teahouse, 995 Market Street, San Francisco Hosted by Laurence Ion & Xenofon",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Off-topic community meetup."
+  },
+  {
+   "id": 930,
+   "title": "Weekly Accountabili-tea Circle: Reflection & Planning #48 - Members +3",
+   "start": "2027-01-04T16:00:00-05:00",
+   "location": "Frontier Tower @ 16th Floor Teahouse, 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/weekly-accountabili-tea-circle-reflectio-d111 Address: Frontier Tower @ 16th Floor Teahouse, 995 Market Street, San Francisco Hosted by Laurence Ion & Xenofon",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Off-topic community meetup."
+  },
+  {
+   "id": 931,
+   "title": "Judgement Day: Founders demo, executives and investors Judge - Citizens Free · Guests Pay",
+   "start": "2027-01-28T20:00:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/judgement-day-founders-demo-executives-a-308e Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Darius",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Off-topic community meetup."
+  },
+  {
+   "id": 926,
+   "title": "Corey Doctorow Book Talk in Conversation with Wendy Liu",
+   "start": "2027-02-05T21:30:00-05:00",
+   "location": "Internet Archive, 300 Funston Avenue, San Francisco, CA, 94118, United States",
+   "virtual": false,
+   "host": "Internet Archive",
+   "source": "Internet Archive",
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "description": "A riveting conversation with two authors on the cutting edge of tech critique. Join us for an in-person book talk with Corey Doctorow, author most recently of Enshittification and The Reverse Centaur’s Guide to Life After AI. He will be",
+   "url": "https://blog.archive.org/event/corey-doctorow-book-talk-in-conversation-with-wendy-liu/",
+   "fit": 3,
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "why": "Doctorow on platform decay and AI; tech-critique talk for Bay Area tech-policy followers."
+  },
+  {
+   "id": 924,
+   "title": "There Is No Map: Leading When the Plan Breaks",
+   "start": "2027-02-10T10:00:00-05:00",
+   "location": "STATION DC, 1323 4th St NE Ste 200, Washington, DC 20002, USA",
+   "virtual": false,
+   "host": "STATION DC (Luma)",
+   "source": "STATION DC (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/1la40ipv Address: STATION DC Washington, DC United States Hosted by STATION DC",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-AAO2oyuqOv3LHFu",
+   "fit": 1,
+   "topics": [],
+   "why": "Leadership workshop, not tech policy."
+  }
+ ]
+}

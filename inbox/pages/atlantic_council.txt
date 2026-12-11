@@ -1,24 +1,10 @@
 # Atlantic Council
 # https://www.atlanticcouncil.org/events/
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
- Happening Now
-Public Event
- Thu, December 10, 2026 • 9:00 am ET
- Unlocking US commercial competitiveness in nuclear energy <https://www.atlanticcouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-energy/>
-Energy & Environment <https://www.atlanticcouncil.org/issue/energy-environment/>
-Nuclear Energy <https://www.atlanticcouncil.org/issue/nuclear-energy/>
-United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
-Public Event
- Thu, December 10, 2026 • 2:00 pm ET
- War without footprints: Building resilience against proxy warfare <https://www.atlanticcouncil.org/event/war-without-footprints-building-resilience-against-proxy-warfare/>
-Conflict <https://www.atlanticcouncil.org/issue/conflict/>
-Europe & Eurasia <https://www.atlanticcouncil.org/region/europe-eurasia/>
-Indo-Pacific <https://www.atlanticcouncil.org/region/indo-pacific/>
-Iran <https://www.atlanticcouncil.org/region/iran/>
 Flagship Event
  Fri, December 11, 2026 • 8:00 am ET
  2026 Transatlantic Forum on GeoEconomics
@@ -32,7 +18,18 @@ Public Event
  General Adrian Spain on air superiority in a contested era <https://www.atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era/>
 Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
 United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
-Load More <https://www.atlanticcouncil.org/events/?ac-page=2>
+Online Event
+ Thu, January 7, 2027 • 9:30 am ET
+ Bots, bonds, and the global economy in 2027 <https://www.atlanticcouncil.org/event/bots-bonds-and-the-global-economy-in-2027/>
+Economy & Business <https://www.atlanticcouncil.org/issue/economy-business/>
+United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
+Online Event
+ Mon, January 11, 2027 • 10:00 am ET
+ The stories that will shape Latin America and the Caribbean in 2027 <https://www.atlanticcouncil.org/event/the-stories-that-will-shape-latin-america-and-the-caribbean-in-2027/>
+Americas <https://www.atlanticcouncil.org/region/americas/>
+Critical Minerals <https://www.atlanticcouncil.org/issue/critical-minerals/>
+Democracy <https://www.atlanticcouncil.org/issue/democracy/>
+Democratic Transitions <https://www.atlanticcouncil.org/issue/democratic-transitions/>
 #ACFrontPage <https://www.atlanticcouncil.org/acfrontpage/>
  harnesses the convening power and expertise of the Council’s sixteen programs and centers to spotlight the world’s most prominent leaders and the most compelling ideas across sectors. The virtual platform engages new audiences eager for nonpartisan and constructive solutions to current global challenges. This widely promoted forty-five-minute program features the Council’s most important guests and content serving as the highlight of our programming each week.
 Past event

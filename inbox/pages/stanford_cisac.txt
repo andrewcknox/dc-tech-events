@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -39,6 +39,13 @@ Tuesday, January 26, 2027
 (Pacific)
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
 William J. Perry Conference Room
+Information Session: CISAC Undergraduate Honors Program in International Security Studies <https://cisac.fsi.stanford.edu/events/information-session-cisac-undergraduate-honors-program-international-security-studies>
+Wednesday, January 27, 2027
+12:00 PM - 1:00 PM
+(Pacific)
+Register to attend in person <https://airtable.com/app8lop69hfoNtysI/pagFfK7YIomrL5dIr/form>
+Register to attend on Zoom <https://stanford.zoom.us/meeting/register/A7g-EtRnRYKW6lt3F_Za_Q>
+Reuben Hills Conference Room
  Seminars
 The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie <https://cisac.fsi.stanford.edu/events/economics-safeguards-design-molten-salt-reactors-jacob-fritchie>
 Tuesday, February 2, 2027

@@ -1,6 +1,6 @@
 # Asia Society Northern California
 # https://asiasociety.org/northern-california/events
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: bay-area, think-tank
 
 Upcoming Events <https://asiasociety.org/northern-california/events>
@@ -11,15 +11,6 @@ Game Changers West Gala <https://asiasociety.org/northern-california/asia-game-c
 Signature Arts Programming <https://asiasociety.org/northern-california/signature-arts-programming>
 Tech Series <https://asiasociety.org/northern-california/tech-series>
 Upcoming Events
- In-person
-Special Event
-Asia Society Holiday Classic - Golf, Mahjong & Dinner <https://asiasociety.org/northern-california/events/asia-society-holiday-classic-golf-mahjong-dinner>
-Thursday 10 Dec 2026 
- 1 - 6:30 p.m.
- San Francisco
- Time
-Calculate your local time » <https://www.thetimezoneconverter.com/>
-SPECIAL EVENT | Join us for a festive day of social activities celebrating the holiday season with Asia Society Northern California!
  In-person and Online
 Conference
 2027 Future of U.S. & China Conference <https://asiasociety.org/northern-california/events/2027-future-us-china-conference>

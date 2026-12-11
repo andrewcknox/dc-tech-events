@@ -1,53 +1,9 @@
 # Carnegie Endowment
 # https://carnegieendowment.org/events
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: think-tank
 
 Global - Events
-DECEMBER
-10
-2026
-Event
-Israeli Society After the 2026 Election: Beyond the Four Tribes <https://carnegieendowment.org/events/2026/12/israeli-society-after-the-2026-election-beyond-the-four-tribes>
-December 10, 2026
-9:30 AM - 10:45 AM EST
-+
-2
-Thalia Assan
-, 
-Rivka Neriya-Ben Shahar
-, 
-Anwar Mhajne
-, 
-…
-DECEMBER
-10
-2026
-Event
-Beyond Cynicism and Nostalgia: A Foreign Policy Worthy of America With Senator Michael Bennet <https://carnegieendowment.org/events/2026/12/beyond-nostalgia-and-cynicism-a-foreign-policy-worthy-of-america-with-senator-michael-bennet>
-December 10, 2026
-4:00 PM - 5:00 PM EST
-Dan Baer
-, 
-Senator Michael Bennet
-, 
-George Packer
-DECEMBER
-15
-2026
-Event
-Two Years After Bashar al-Assad's Downfall: Rethinking Border Security in Syria, Lebanon, and Jordan <https://carnegieendowment.org/middle-east/events/2026/12/two-years-after-bashar-al-assads-downfall-rethinking-border-security-in-syria-lebanon-and-jordan>
-December 15, 2026
-4:00 PM - 5:00 PM GMT+2
-+
-1
-Mohanad Hage Ali
-, 
-Armenak Tokmajyan
-, 
-Nada Homsi
-, 
-…
 DECEMBER
 15
 2026
@@ -58,6 +14,22 @@ December 15, 2026
 Aaron David Miller
 , 
 Anshel Pfeffer
+DECEMBER
+16
+2026
+Event
+Two Years After Bashar al-Assad's Downfall: Rethinking Border Security in Syria, Lebanon, and Jordan <https://carnegieendowment.org/middle-east/events/2026/12/two-years-after-bashar-al-assads-downfall-rethinking-border-security-in-syria-lebanon-and-jordan>
+December 16, 2026
+4:00 PM - 5:00 PM GMT+2
++
+1
+Mohanad Hage Ali
+, 
+Armenak Tokmajyan
+, 
+Nada Homsi
+, 
+…
 DECEMBER
 16
 2026

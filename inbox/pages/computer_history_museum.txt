@@ -1,16 +1,12 @@
 # Computer History Museum
 # https://computerhistory.org/events/
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: bay-area, public
 
 Skip to main content
 Home <https://computerhistory.org/>
 Events
 CHM Live is our premier event series. It offers original productions exploring historical and current issues in technology, entrepreneurship and innovation, as well as the ongoing transformation of computing and its impact on society.
-CHM Live
- 20/20 Vision: Is This the Moment for Smart Glasses?
- Wednesday, December 9, 2026
- 7:00 PM <https://computerhistory.org/events/20-20-vision-is-this-the-moment-for-smart-glasses/>
 View past events here <https://computerhistory.org/past-events>
 CHM Live
 CHM Live is our premier event series. It offers original productions exploring historical and current issues in technology, entrepreneurship and innovation, as well as the ongoing transformation of computing and its impact on society.

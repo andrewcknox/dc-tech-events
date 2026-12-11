@@ -1,7 +1,12 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: hill
+
+### Full Committee Hearing - The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture
+Link: https://science.house.gov/2026/12/full-committee-hearing-the-next-generation-of-weather-satellites-optimizing-america-s-orbital-architecture
+Published: Wed, 350 Dec 2026 10:00:00 EST
+
 
 ### Chairman Babin Selected to Serve as Republican Leader of the House Science, Space, and Technology Committee for the 120th Congress
 Link: https://science.house.gov/2026/12/chairman-babin-selected-to-serve-as-republican-leader-of-the-house-science-space-and-technology-committee-for-the-120th-congress
@@ -210,6 +215,23 @@ Link: https://science.house.gov/2026/9/investigations-and-oversight-subcommittee
 Published: Wed, 259 Sep 2026 10:00:00 EST
 
 
+### Opening Statement of Chairman Brian Babin at Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global
+Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-balancing-biotechnology-innovation-and-biosecurity
+Published: Wed, 259 Sep 2026 12:00:00 EST
+Thank you, Chairman McCormick, for holding this hearing on an issue with significant implications for our country.
+Today, we are here to address a field that is increasingly consequential to our national security, economic competitiveness, and scientific leadership.
+Biotechnology is a term that many of us hear frequently, but may not fully grasp just how many industries it touches. Biotechnology uses biological systems to develop products, processes, and solutions. As these technologies advance, the field is reaching into an expanding range of industries, including healthcare, agriculture, chemical manufacturing, fuel development, and even artificial intelligence.
+Developments in biotechnology can provide tremendous benefits to our communities, industries, and economy. But these advances also present significant risks. Laboratory accidents, deliberate misuse, inadequate oversight, or the release of information or biological materials that could be used to harm the public pose serious threats to our national security and public health. Maintaining leadership in this field therefore requires not only sustained support for research and development, but also strong and effective safeguards.
+In May 2025, President Trump signed Executive Order 14292, 
+Improving the Safety and Security of Biological Research
+, which strengthened federal oversight of high-risk biological research, particularly dangerous gain-of-function research. The order seeks to distinguish legitimate and beneficial biological research from activities that could pose unacceptable risks to public health or national security.
+Not every country—or every company operating within it—shares the same concerns about biosafety and biosecurity. That is one reason Congress enacted the BIOSECURE Act last December. The Act establishes restrictions on federal procurement and contracting involving equipment, services, or other capabilities provided by identified biotechnology companies of concern. These actions are critical steps, but more work remains. We must continue developing policies, procedures, and oversight mechanisms that balance American leadership in biotechnology with the responsibility to protect our country from serious risks.
+China is not standing still. The CCP is rapidly expanding its biotechnology capabilities. Its biomanufacturing capacity, research and development efforts, and workforce continue to grow. The United States must strengthen and expand our own capabilities—and move faster to stay ahead.
+Biotechnology is one of the fastest-growing areas of scientific research and manufacturing. The United States must support this growth because it is critical to our economy, national security, and communities. We will only maintain our leadership in the face of strategic competition if we adopt policies that strengthen our domestic capabilities while protecting our research, resources, and people from bad actors.
+I look forward to hearing from our witnesses about what more we can do to advance American biotechnology research, domestic biomanufacturing, supply chain security, and innovation while ensuring the United States remains competitive with China.
+Thank you to our witnesses for being here today and for sharing your knowledge and expertise. And thank you again, Chairman McCormick, for holding this hearing.
+I yield back.
+
 ### Opening Statement of Chairman Rich McCormick at Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global Race
 Link: https://science.house.gov/2026/9/opening-statement-of-chairman-rich-mccormick-at-balancing biotechnology-innovation-and-biosecurity
 Published: Wed, 259 Sep 2026 12:00:00 EST
@@ -240,23 +262,6 @@ I also introduced the Biotechnology Diplomacy Leadership Act to ensure the Unite
 I welcome our witnesses today, who will help us examine whether federal biosecurity policy and oversight have kept pace with the challenges, how the convergence of AI and biotechnology is reshaping both opportunities and risks, and what additional steps Congress must take to keep
 America's biotechnology enterprise secure, competitive, and worthy of the American people's trust.
 With that, I yield back the balance of my time
-
-### Opening Statement of Chairman Brian Babin at Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global
-Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-balancing-biotechnology-innovation-and-biosecurity
-Published: Wed, 259 Sep 2026 12:00:00 EST
-Thank you, Chairman McCormick, for holding this hearing on an issue with significant implications for our country.
-Today, we are here to address a field that is increasingly consequential to our national security, economic competitiveness, and scientific leadership.
-Biotechnology is a term that many of us hear frequently, but may not fully grasp just how many industries it touches. Biotechnology uses biological systems to develop products, processes, and solutions. As these technologies advance, the field is reaching into an expanding range of industries, including healthcare, agriculture, chemical manufacturing, fuel development, and even artificial intelligence.
-Developments in biotechnology can provide tremendous benefits to our communities, industries, and economy. But these advances also present significant risks. Laboratory accidents, deliberate misuse, inadequate oversight, or the release of information or biological materials that could be used to harm the public pose serious threats to our national security and public health. Maintaining leadership in this field therefore requires not only sustained support for research and development, but also strong and effective safeguards.
-In May 2025, President Trump signed Executive Order 14292, 
-Improving the Safety and Security of Biological Research
-, which strengthened federal oversight of high-risk biological research, particularly dangerous gain-of-function research. The order seeks to distinguish legitimate and beneficial biological research from activities that could pose unacceptable risks to public health or national security.
-Not every country—or every company operating within it—shares the same concerns about biosafety and biosecurity. That is one reason Congress enacted the BIOSECURE Act last December. The Act establishes restrictions on federal procurement and contracting involving equipment, services, or other capabilities provided by identified biotechnology companies of concern. These actions are critical steps, but more work remains. We must continue developing policies, procedures, and oversight mechanisms that balance American leadership in biotechnology with the responsibility to protect our country from serious risks.
-China is not standing still. The CCP is rapidly expanding its biotechnology capabilities. Its biomanufacturing capacity, research and development efforts, and workforce continue to grow. The United States must strengthen and expand our own capabilities—and move faster to stay ahead.
-Biotechnology is one of the fastest-growing areas of scientific research and manufacturing. The United States must support this growth because it is critical to our economy, national security, and communities. We will only maintain our leadership in the face of strategic competition if we adopt policies that strengthen our domestic capabilities while protecting our research, resources, and people from bad actors.
-I look forward to hearing from our witnesses about what more we can do to advance American biotechnology research, domestic biomanufacturing, supply chain security, and innovation while ensuring the United States remains competitive with China.
-Thank you to our witnesses for being here today and for sharing your knowledge and expertise. And thank you again, Chairman McCormick, for holding this hearing.
-I yield back.
 
 ### Full Committee Hearing - Innovation in Disaster Prevention: Advancing Technology for Prediction and Response
 Link: https://science.house.gov/2026/9/full-committee-hearing-innovation-in-disaster-prevention-advancing-tech-for-prediction-and-response
@@ -294,6 +299,16 @@ Requires pilot studies using red snapper and tuna to test the methodology across
 Directs agencies, to the extent practicable, to develop a methodology capable of testing prepared seafood, including ceviche, sashimi, sushi, and poke. 
 Following House passage, S. 283 now returns to the Senate for consideration of the House amendment.
 
+### Chairman Babin Issues Statement Following Briefing on AI Agent Cyber Incident
+Link: https://science.house.gov/2026/9/chairman-babin-issues-statement-following-briefing-on-ai-agent-cyber-incident
+Published: Tue, 258 Sep 2026 12:00:00 EST
+(Washington, D.C.) – House Science, Space, and Technology Committee 
+Chairman Brian Babin
+ issued the following statement after a bipartisan, Committee-wide briefing with representatives from Hugging Face, METR, OpenAI, and Anthropic regarding security incidents initially disclosed by Hugging Face in July, as well as additional incidents reported more recently. The briefing provided Committee members an opportunity to assess these events, their broader implications for AI development and deployment, and potential policy considerations.
+"I thank these company representatives for appearing before Committee members and for today’s productive discussion surrounding this incident," 
+said Chairman Babin
+. "As AI becomes increasingly capable, we can promote the development of trustworthy and reliable systems without sacrificing the innovation that gives America a competitive edge. I look forward to continued engagement with AI and emerging technology companies as we navigate this evolving landscape. Like any new technology, AI presents both risks and opportunities. Our overarching goal remains clear: ensuring that America—not the Chinese Communist Party—leads the global AI race."
+
 ### Opening Statement of Chairman Brian Babin at Innovation in Disaster Prevention: Advancing Technology for Prediction and Response
 Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-natural-disasters-hearing
 Published: Tue, 258 Sep 2026 12:00:00 EST
@@ -318,44 +333,3 @@ And just this summer, we advanced legislation to modernize the National Earthqua
 We must continue that work by breaking down barriers, supporting critical research, and helping ensure American innovation translates into practical tools that protect lives and property. Today’s hearing will help us build on these efforts and identify where emerging technologies can make an even greater difference.
 Again, I appreciate our witnesses being here today, and I look forward to your testimony and our discussion.
 With that, I yield back the balance of my time.
-
-### Chairman Babin Issues Statement Following Briefing on AI Agent Cyber Incident
-Link: https://science.house.gov/2026/9/chairman-babin-issues-statement-following-briefing-on-ai-agent-cyber-incident
-Published: Tue, 258 Sep 2026 12:00:00 EST
-(Washington, D.C.) – House Science, Space, and Technology Committee 
-Chairman Brian Babin
- issued the following statement after a bipartisan, Committee-wide briefing with representatives from Hugging Face, METR, OpenAI, and Anthropic regarding security incidents initially disclosed by Hugging Face in July, as well as additional incidents reported more recently. The briefing provided Committee members an opportunity to assess these events, their broader implications for AI development and deployment, and potential policy considerations.
-"I thank these company representatives for appearing before Committee members and for today’s productive discussion surrounding this incident," 
-said Chairman Babin
-. "As AI becomes increasingly capable, we can promote the development of trustworthy and reliable systems without sacrificing the innovation that gives America a competitive edge. I look forward to continued engagement with AI and emerging technology companies as we navigate this evolving landscape. Like any new technology, AI presents both risks and opportunities. Our overarching goal remains clear: ensuring that America—not the Chinese Communist Party—leads the global AI race."
-
-### Babin, McCormick Probe Foreign Influence in U.S. AI and Energy Policy
-Link: https://science.house.gov/2026/9/babin-mccormick-probe-foreign-influence-in-u-s-ai-and-energy-policy
-Published: Thu, 253 Sep 2026 12:00:00 EST
-(Washington, D.C.) – Today, House Science, Space, and Technology Committee 
-Chairman Brian Babin
- and
- Investigations and Oversight Subcommittee Chairman Rich McCormick 
-sent letters to the National Science Foundation (NSF), Indivisible Project, Sierra Club, 350.org, and Oil Change International requesting information and documents concerning foreign funding, affiliations, and potential influence in U.S. artificial intelligence and energy infrastructure policy.
-The letters raise concerns about reports that foreign-funded organizations and networks may be seeking to shape U.S. AI and energy policy, including organized opposition to the development of AI infrastructure such as data centers. The Committee is seeking to better understand the extent of foreign funding and coordination involving organizations engaged in these policy debates.
-"Advancing AI capabilities and ensuring energy resilience are essential to U.S. national security and economic competitiveness," the Chairmen wrote.
-Recent reporting cited in the letters identifies foreign funding received by U.S.-based organizations involved in energy and AI policy. An April 2026 report from the American Energy Institute found that 12 organizations actively opposing U.S. data center development had collectively received more than $39 million from foreign donors. A separate 2025 report from Americans for Public Trust identified nearly $2 billion in funding from five foreign charities to a network of organizations involved in U.S. energy and climate advocacy.
-The letters also cite recent disclosures regarding foreign influence operations targeting the U.S. debate over AI infrastructure. On August 28, 2026, X Corp.’s Global Government Affairs team reported identifying approximately 200,000 suspected Chinese inauthentic accounts, including a subset that disseminated what X described as misleading claims about AI data centers and household electricity prices. The letters also reference a June 2026 report from OpenAI identifying PRC-linked influence operations targeting U.S. debates over AI and data center development.
-To NSF Acting Director Brian Stone, the Chairmen request a briefing on NSF’s efforts to identify, disclose, and mitigate the influence of foreign-affiliated NGOs on federally funded AI and energy research. The letter asks NSF to explain how it evaluates foreign affiliations and funding sources and whether existing authorities under the CHIPS and Science Act are sufficient to identify and address potential foreign influence.
-The letters to Indivisible Project, Sierra Club, 350?.org, and Oil Change International request documents concerning foreign principals, foreign donors, funding relationships, communications, and activities related to opposition to AI and data center development. The requests also seek information concerning any legal analysis, registration statements, or internal determinations regarding the organizations’ obligations, if any, under the Foreign Agents Registration Act.
-The Committee is seeking this information as part of its ongoing oversight of U.S. artificial intelligence and energy policy to determine whether foreign funding or coordination may be influencing research, advocacy, or policy discussions surrounding AI and energy infrastructure.
-To read the full letter to NSF, please click 
-here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001BHQFhfo4ZmooAphA_NFLA1zjJEdFizR-ouIZapQhA6s0Epwxt_y7w80MAjGSLDbHEys92ReSM19ws6SJ7m_a2A5244KyIBjtTotPODeO1pIyFTHaKqLAZQO2n44LNC4nvxFjWjtg00YvmmYRUeuWYFjNIVSZ1gOFHlVwUJhErl2P43840xgKaEVFOZXx7zCxCaMuqzpK4uvUgzy6cQ7rx7-NzlIH8FLphyGi7i-2T5kehJbQsie2X7SES9tCE7SVVWUjW3j1cazsYwfT6IQzjsFsl1jAm3epAW9G8tVDiriIIHgWv8KjnHVweBtMYyMfYHYJB13B7xfFgMh7y9d74nYIYWjzQlvmTlYWuwBmGYNZPeyqrtJpoGWFmeDxJORzeZq1QAbSIV_YdAHLHTOFVw==&c=7LYUwATxnnefnrAx2LDwMio0sBTxg_NSMpmp-R-4ZaiM7i7DCZYLuQ==&ch=XoixP8wqEyy5sXdMCcgDdwnEHJbuSfJ5uA_tWz5EegbRqym9dSLdjw==__;!!BSgrhSFG!DpaCrSK62nZ1iw_n-6COK0j7_zYgEiLJS8pRp_3-77ygpRA0mb9rf8EEFKA_XGsBzvrdwuupk1ii-2puNS1AoaF1dpAwYbJisN4TtJJASy8DxQ$>
-.
-To read the full letter to Indivisible Project, please click 
-here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001BHQFhfo4ZmooAphA_NFLA1zjJEdFizR-ouIZapQhA6s0Epwxt_y7w80MAjGSLDbHjxkyCDV4ir__z8dmNNJvJFonOfoJz-koYBt-TwncUJwNA3GsYvlzN-LXnogcr1yrtsWyQiwToudwbiH1nR4Ljr4d_HUn-4ghHOZC1uIQOvJZsk03rMa1wGNGbT5T5XoOnQBTXo_xaoO12EavAUKBrShfdnlnPHLaKTZnHISURubdJRYUU4RDiOfIMHCzJQbDSG5aBXlnG0hIwkBQxfpNjAF0EoQhDelX3MX3aqMHjk_T_5Rl3TBCj5okGjlcUly2_d-iztxSxW4E1piAahmQWv_7cyct8vvBPlxzk-6I7bPEw9pG_RtrUNqwgAkOCgK2dsHDyUvBqgnfLFmyUSPRtTFaNDv2dWYqWZ9HGO6Qb3I=&c=7LYUwATxnnefnrAx2LDwMio0sBTxg_NSMpmp-R-4ZaiM7i7DCZYLuQ==&ch=XoixP8wqEyy5sXdMCcgDdwnEHJbuSfJ5uA_tWz5EegbRqym9dSLdjw==__;!!BSgrhSFG!DpaCrSK62nZ1iw_n-6COK0j7_zYgEiLJS8pRp_3-77ygpRA0mb9rf8EEFKA_XGsBzvrdwuupk1ii-2puNS1AoaF1dpAwYbJisN4TtJLb97Y_2Q$>
-.
-To read the full letter to Sierra Club, please click 
-here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001BHQFhfo4ZmooAphA_NFLA1zjJEdFizR-ouIZapQhA6s0Epwxt_y7w80MAjGSLDbHfLc3GidbS4L9gbSv-ChNX79qWn0oTFRBFIgSirULwHYuJYMVQrToTIy5ngTJTYHkmLksVU1rh94YPjYYFgdIKxazWibErpdVnUG2zvmLcmdJ3snKb9Ay08sPYRUqbGbfR2UMRXam_2N0VtH0ikU-w2QZPGZ9310yWpa1P_tfC2dea7QOKwbV-B1odS8UsyGxrRM1KVoas1VuoYhQkNNPNzSF_xDWbv_v5TOphOV6oRxEFmjagEVFExDn7WD8nGejzChwg5C5vXTYNfbNOirtjKV2ab1iQLsPG0kKsTjn67RBP64bZHTOMiobaei-0eW6Fsg5MRWOWQqScNxKf4oAzdF0I_7kaqUk&c=7LYUwATxnnefnrAx2LDwMio0sBTxg_NSMpmp-R-4ZaiM7i7DCZYLuQ==&ch=XoixP8wqEyy5sXdMCcgDdwnEHJbuSfJ5uA_tWz5EegbRqym9dSLdjw==__;!!BSgrhSFG!DpaCrSK62nZ1iw_n-6COK0j7_zYgEiLJS8pRp_3-77ygpRA0mb9rf8EEFKA_XGsBzvrdwuupk1ii-2puNS1AoaF1dpAwYbJisN4TtJKXEjh7rg$>
-.
-To read the full letter to 350.org, please click 
-here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001BHQFhfo4ZmooAphA_NFLA1zjJEdFizR-ouIZapQhA6s0Epwxt_y7w80MAjGSLDbH38YTwBA4C2evXtOyIujUy9DQdEmH9cpDtblU6UYMihxh8QHmiyn-A6NJayn_Ti12DsQnj7dcw3gIdnRJ3Xf4I-NEz0buNeHex-L3tLvcvPhlF4lAoglPicoC9TapCSD6JyCg1ZkDqKMpcnjFP4BgTimuS9mjHuDifUf-mglwXwMBiMcw6mNusQFhSSwZqT6VFEXF6AgjjEUVLvy_q9K9yve68e4tpXTCIPSYvjcyBBpfRWbdQTbTTEiNqBNwIDQvKzi0JoMcr2U5rT_fjyWAKaXbIz7tRcL4LzCkmcobkCf7jUDaBbelHMhvbXFaQ1p9U1qAD59Z8IO2DSJWGkiCMss2xvtq20gz&c=7LYUwATxnnefnrAx2LDwMio0sBTxg_NSMpmp-R-4ZaiM7i7DCZYLuQ==&ch=XoixP8wqEyy5sXdMCcgDdwnEHJbuSfJ5uA_tWz5EegbRqym9dSLdjw==__;!!BSgrhSFG!DpaCrSK62nZ1iw_n-6COK0j7_zYgEiLJS8pRp_3-77ygpRA0mb9rf8EEFKA_XGsBzvrdwuupk1ii-2puNS1AoaF1dpAwYbJisN4TtJJ1q3gyaQ$>
-.
-To read the full letter to Oil Change International, please click 
-here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001BHQFhfo4ZmooAphA_NFLA1zjJEdFizR-ouIZapQhA6s0Epwxt_y7w80MAjGSLDbHt4Vg1L4wkduYbGxj75Z3JHoC5lgps-NM5qdcLsJsglOA-mijIHg2QOQuTY-m7voaOndNt-KxOTqqJDAkEVraL__2gYvkasakBSTE8Rb7t-Exjbk99wWcWfgsKeXez4NZTfjHvHzdRroAY4QWqO1NVOYX2Wt3l-TTpT9Y34kGCBD2FWNtwo93jk6Fi4SHNN2XiVLDXvd1oTdZCe09_L5_-ma_20cQ9-EL0SGCW9K0wNum47nrJkNmn-ZEVeVsNXiOpaxT4816KPdCfqzx5NxX-zX8hz4puBgMW6zaKiL6bXp7Qb2UxKgeqREqnUf3JtMPsPiZAh6SaYr30Y1K1QwlZkejaR-slmAvdytZX97HlnLcAudeUqCgrg==&c=7LYUwATxnnefnrAx2LDwMio0sBTxg_NSMpmp-R-4ZaiM7i7DCZYLuQ==&ch=XoixP8wqEyy5sXdMCcgDdwnEHJbuSfJ5uA_tWz5EegbRqym9dSLdjw==__;!!BSgrhSFG!DpaCrSK62nZ1iw_n-6COK0j7_zYgEiLJS8pRp_3-77ygpRA0mb9rf8EEFKA_XGsBzvrdwuupk1ii-2puNS1AoaF1dpAwYbJisN4TtJJfUdknKA$>
-.

@@ -1,19 +1,9 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: think-tank
 
 Events
-Online Event
-December 10, 2026
-Cuba the Day After: From Water System Collapse to Recovery <https://www.aei.org/events/cuba-the-day-after-from-water-system-collapse-to-recovery/>
-with 
-Mark Jamison <https://www.aei.org/profile/mark-jamison-2/>
-Online Event  ·  December 10, 2026
-Cuba the Day After: From Water System Collapse to Recovery
-Havana’s once-celebrated water system collapsed after decades of neglect, with consequences reaching America. Join experts examining what failed, private enterprise’s role in recovery, and how Americans can support Cuban reform.
-2:00 PM to 3:00 PM ET
-Learn More <https://www.aei.org/events/cuba-the-day-after-from-water-system-collapse-to-recovery/>
 In-Person Event
 December 16, 2026
 Rescuing the American Dream: A Conversation with Senator Rick Scott <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
@@ -36,6 +26,14 @@ Ronald Reagan Institute Director Roger Zakheim joins AEI’s Mackenzie Eaglen fo
 Learn More <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>
 Events Calendar
 Past Events
+December 10, 2026
+Cuba the Day After: From Water System Collapse to Recovery <https://www.aei.org/events/cuba-the-day-after-from-water-system-collapse-to-recovery/>
+with 
+Mark Jamison <https://www.aei.org/profile/mark-jamison-2/>
+December 10, 2026
+Cuba the Day After: From Water System Collapse to Recovery
+Havana’s once-celebrated water system collapsed after decades of neglect, with consequences reaching America. Join experts examining what failed, private enterprise’s role in recovery, and how Americans can support Cuban reform.
+Watch Recording <https://www.aei.org/events/cuba-the-day-after-from-water-system-collapse-to-recovery/>
 December 9, 2026
 A Conversation with Chairman Carr: The FCC’s New National Security Mandate <https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/>
 with 
@@ -104,13 +102,3 @@ November 17, 2026
 “The Path to Zero”: A Documentary Screening and Panel Discussion on the Withdrawal from Afghanistan
 We are pleased to host Palladium Pictures for a private screening of their documentary about the 2021 American withdrawal from Afghanistan.
 Watch Recording <https://www.aei.org/events/the-path-to-zero-an-afghanistan-documentary-screening/>
-November 10, 2026
-China, America, and the Fragmentation of the Global Economy: A Conversation with Aaron Friedberg <https://www.aei.org/events/china-america-and-the-fragmentation-of-the-global-economy-a-conversation-with-aaron-friedberg/>
-with 
-Aaron Friedberg <https://www.aei.org/profile/aaron-l-friedberg/>
- | 
-Kori Schake <https://www.aei.org/profile/kori-schake/>
-November 10, 2026
-China, America, and the Fragmentation of the Global Economy: A Conversation with Aaron Friedberg
-AEI’s Aaron Friedberg will explain why the dynamics of “derisking” and decoupling across strategic industries will define the future US-China economic relationship.
-Watch Recording <https://www.aei.org/events/china-america-and-the-fragmentation-of-the-global-economy-a-conversation-with-aaron-friedberg/>

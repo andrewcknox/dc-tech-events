@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: think-tank
 
 Events
@@ -10,18 +10,9 @@ Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads
 .
  Featured Events
 December
-10
-2026
-How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
- Online only
- Thursday, 11:30 am - 12:30 pm EST
-Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
- Upcoming Event
-December
 14
 2026
-Political Parties <https://www.brookings.edu/topics/political-parties/>
- Head cases: America’s politics of intellect and indignation
+Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
  Online only
  Monday, 10:00 am - 11:00 am EST
 Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
@@ -42,16 +33,16 @@ Global Education <https://www.brookings.edu/topics/education-in-developing-natio
  Financing early childhood care and education: Tools and resources for costing, budgeting, and planning
  Online only
  Thursday, 9:00 am - 10:00 am EST
-Upcoming
-How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
+Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
  Upcoming Event
 December
-10
+17
 2026
-Health & Aging <https://www.brookings.edu/topics/health-aging/>
- How will Medicaid work requirements impact workers?
- Online only
- Thursday, 11:30 am - 12:30 pm EST
+Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
+ Stablecoins: What purpose are they serving and what happens if they go awry?
+ The Brookings Institution, Washington D.C.
+ Thursday, 9:30 am - 12:00 pm EST
+Upcoming
 Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
  Upcoming Event
 December
@@ -89,6 +80,15 @@ Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
  The Brookings Institution, Washington D.C.
  Thursday, 9:30 am - 12:00 pm EST
 Recent Past Events
+How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
+ Past Event
+December
+10
+2026
+Health & Aging <https://www.brookings.edu/topics/health-aging/>
+ How will Medicaid work requirements impact workers?
+ Online only
+ Thursday, 11:30 am - 12:30 pm EST
 The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities <https://www.brookings.edu/events/the-allied-democratic-forces-iscap-in-the-drc-us-policy-opportunities/>
  Past Event
 December
@@ -116,13 +116,4 @@ Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligenc
  How can we protect consumers from AI-enabled fraud, scams, and other abuses?
  Online only
  Tuesday, 2:00 pm - 3:00 pm EST
-Reimagining global economic governance: Challenges and opportunities in a shifting geopolitical and technological landscape <https://www.brookings.edu/events/reimagining-global-economic-governance-challenges-and-opportunities-in-a-shifting-geopolitical-and-technological-landscape/>
- Past Event
-December
-08
-2026
-Diplomacy & Multilateralism <https://www.brookings.edu/topics/diplomacy-multilateralism/>
- Reimagining global economic governance: Challenges and opportunities in a shifting geopolitical and technological landscape
- The Brookings Institution, Washington DC
- Tuesday, 10:00 am - 11:45 am EST
 See all past events <https://www.brookings.edu/past-events/>

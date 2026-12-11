@@ -1,12 +1,20 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: think-tank
 
 Events
 Hoover hosts academic conferences and gatherings featuring talks by our fellows. Policy leaders also visit and interact with the fellows in the Leadership Forum.
 0
 Featured Events
+Read More <https://www.hoover.org/events/ideas-uncorked-historys-dead-hand-grip-book-launch>
+ <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-12/Ideas-Uncorked_rectangle-templateJan.jpg?h=69c8baf2&amp;itok=6muZDbfd" width="680" height="740" alt="Ideas Uncorked: History&#039;s Dead-Hand Grip Book Launch" />
+Events
+Ideas Uncorked: History's Dead-Hand Grip Book Launch
+The Hoover Institution in DC hosts Ideas Uncorked: History's Dead-Hand Grip Book Launch on Wednesday, January 14 from 5…
+January 14, 2026
+Hoover Institution in DC
+[Edit] <https://www.hoover.org/node/396437/edit>
 Read More <https://www.hoover.org/events/securing-freedom-innovation-industry-and-future-deterrence>
  <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-11/250_Graphic-Dec3.png?h=5055962e&amp;itok=PXyujyyT" width="680" height="740" alt="Securing Freedom: Innovation, Industry, and the Future of Deterrence" />
 Events
@@ -79,14 +87,6 @@ The Hoover History Lab and Hoover Institution Library & Archives co-hosted a hyb
 August 26, 2026
 Shultz Auditorium, George P. Shultz Building
 [Edit] <https://www.hoover.org/node/391075/edit>
-Read More <https://www.hoover.org/events/ideas-uncorked-national-treasure-book-launch>
- <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-05/Ideas-Uncorked_rectangle-templateJune18.jpg?h=fb9b4fb1&amp;itok=Q-64IRGo" width="680" height="740" alt="Ideas-Uncorked_rectangle-templateJune18.jpg" />
-Events
-Ideas Uncorked: National Treasure Book Launch
-The Hoover Institution in DC hosts Ideas Uncorked: National Treasure Book Launch on Thursday, June 18 from 5:00-6:30 pm…
-June 18, 2026
-Hoover Institution in DC
-[Edit] <https://www.hoover.org/node/387293/edit>
 Upcoming Events
 Choosing Freedom: Lives That Defied Tyranny <https://www.hoover.org/events/choosing-freedom-lives-defied-tyranny>
 Wednesday, June 17, 2026 
@@ -104,12 +104,12 @@ Thursday, December 17, 2026
 Unsettled Foundations: Greek And Roman Classics In Civic Life 
 The Alliance for Civics in the Academy held "Unsettled Foundations: Greek and Roman Classics in Civic Life" with Naomi Campa, Avshalom Schwartz,… 
 Hoover Institution, Stanford University
-Who Owns History? The Li Rui Collection and the Fight for Open Inquiry <https://www.hoover.org/events/who-owns-history-li-rui-collection-and-fight-open-inquiry>
+Who Owns History? The Li Rui Collection And The Fight For Open Inquiry <https://www.hoover.org/events/who-owns-history-li-rui-collection-and-fight-open-inquiry>
 Monday, January 11, 2027 
-Who Owns History? The Li Rui Collection and the Fight for Open Inquiry 
+Who Owns History? The Li Rui Collection And The Fight For Open Inquiry 
 The Hoover Institution’s Program on the US, China, and the World, in partnership with Hoover’s Library & Archives, brings together experts in… 
 Shultz Auditorium, George P. Shultz Building
-Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
+Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/index%2Ephp/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
 Thursday, February 18, 2027 
 Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology 
 The Hoover Institution's Bio-Strategies and Leadership Congressional Leadership Accelerator for Biotechnology (C-LAB) is an intensive two-day program… 

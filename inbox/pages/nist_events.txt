@@ -1,17 +1,7 @@
 # NIST events
 # https://www.nist.gov/news-events/events/rss.xml
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: government
-
-### NIST Postmortem Toxicology Testing and Death Reporting (Certificates) Workshop #2
-Link: https://www.nist.gov/news-events/events/2026/12/nist-postmortem-toxicology-testing-and-death-reporting-certificates
-Published: Thu, 10 Dec 2026 00:00:00 -0500
-The National Institute of Standards and Technology ( NIST), in support of the 2026 National Drug Control Strategy published by Office of National Drug Control Policy on May 4, 2026, is hosting a second in-person workshop to address the challenges of
-
-### NIST CSF 2.0 Semiconductor Manufacturing Profile Kick-Off Webinar
-Link: https://www.nist.gov/news-events/events/2026/12/nist-csf-20-semiconductor-manufacturing-profile-kick-webinar
-Published: Thu, 10 Dec 2026 12:00:00 -0500
-Join the NIST National Cybersecurity Center of Excellence (NCCoE) on December 10, 2026, for a webinar update on the Cybersecurity Framework (CSF) 2.0 Semiconductor Manufacturing Community Profile. In the coming weeks, the NCCoE will release a revised
 
 ### NIST Informational Webinar on Draft Updates to the SI Risk Management Framework (SI RMF 2.0) and Public Comment Period
 Link: https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si

@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-10T09:38:42.176358-05:00
+# fetched 2026-12-11T07:14:12.126269-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -150,6 +150,13 @@ Tuesday, January 26, 2027
 (Pacific)
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
 William J. Perry Conference Room
+Information Session: CISAC Undergraduate Honors Program in International Security Studies <https://fsi.stanford.edu/events/information-session-cisac-undergraduate-honors-program-international-security-studies>
+Wednesday, January 27, 2027
+12:00 PM - 1:00 PM
+(Pacific)
+Register to attend in person <https://airtable.com/app8lop69hfoNtysI/pagFfK7YIomrL5dIr/form>
+Register to attend on Zoom <https://stanford.zoom.us/meeting/register/A7g-EtRnRYKW6lt3F_Za_Q>
+Reuben Hills Conference Room
  Seminars
 Bethany Lacina — Migration Politics in a Local's World <https://fsi.stanford.edu/events/bethany-lacina-migration-politics-locals-world>
 Thursday, January 28, 2027
@@ -188,10 +195,13 @@ Ambassador Tomáš Pojar | REDS Seminar: Europe and Israel in a Contested World 
 Thursday, February 4, 2027
 12:00 PM - 1:15 PM
 (Pacific)
-Register to attend in person <https://forms.gle/p34jLxii7zWWSEH58>
+Register for in person (Stanford only) <https://forms.gle/p34jLxii7zWWSEH58>
 join via zoom <https://stanford.zoom.us/j/94095707153?pwd=rClbZQyqiyjqXXx8r4iDbubTaJsWlr.1>
-William J. Perry Conference Room
-For Zoom, if prompted for a password, use: 123456
+Virtual to Public. If prompted for a password, use: 123456
+Only those with an active Stanford ID with access to 
+William J. Perry
+Conference Room, 2nd Floor, Encina Hall Central,
+ may attend in person.
  Speaker: 
  Ambassador Tomáš Pojar, Former Czech National Security Advisor and former Ambassador to Israel 
  Moderators: 
@@ -200,6 +210,17 @@ Anna Grzymała-Busse <https://fsi.stanford.edu/people/anna-grzymala-busse>
 Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
 ,
 Amichai Magen <https://fsi.stanford.edu/people/Amichai_Magen>
+ Book Talks
+Book Talk: Capitalism in South Korea, 1945-2025 <https://fsi.stanford.edu/events/book-talk-capitalism-south-korea-1945-2025>
+Tuesday, February 9, 2027
+12:00 AM - 1:15 PM
+(Pacific)
+Register to Attend in Person <https://forms.gle/m7D77B3E67Mnz6i26>
+Philippines Conference Room (C330)
+Encina Hall, 3rd Floor
+616 Jane Stanford Way, Stanford, CA 94305
+ Speaker: 
+ Keun Lee, Distinguished Professor of Economics, Chung-Ang University; and Distinguished Emeritus Professor of Economics, Seoul National University 
  Seminars
 Asymmetric Deterrence in Contemporary Middle East Conflicts: From October 7 to Epic Fury and Beyond | Daniel Sobelman <https://fsi.stanford.edu/events/asymmetric-deterrence-contemporary-middle-east-conflicts-october-7-epic-fury-and-beyond>
 Tuesday, February 9, 2027
@@ -226,7 +247,7 @@ Garden Level,
  Moderator: 
 Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
  Seminars
-Student Seminar | February 12, 2027 <https://fsi.stanford.edu/events/student-seminar-february-12-2027>
+Student Seminar | Serve and Return: Evidence from a Strengths-Based Responsive Parenting Project Evaluation <https://fsi.stanford.edu/events/student-seminar-serve-and-return-evidence-strengths-based-responsive-parenting-project>
 Friday, February 12, 2027
 12:00 PM - 1:00 PM
 (Pacific)
@@ -251,7 +272,7 @@ Registration required.
  Moderator: 
 Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
  Seminars
-Winter Research Seminar — Cihan Tuğal <https://fsi.stanford.edu/events/winter-research-seminar-cihan-tugal>
+Cihan Tuğal — Organizational & Economic Foundations of Authoritarian Resilience <https://fsi.stanford.edu/events/cihan-tugal-organizational-economic-foundations-authoritarian-resilience>
 Thursday, February 18, 2027
 12:00 PM - 1:15 PM
 (Pacific)
@@ -265,20 +286,3 @@ Garden Level,
  Cihan Tuğal 
  Moderator: 
 Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
- Seminars
-Nan Jia | Shielding or Stifling? How Restrictions on Foreign Acquisitions Shape Entrepreneurial Innovation in the U.S. <https://fsi.stanford.edu/events/nan-jia-shielding-or-stifling-how-restrictions-foreign-acquisitions-shape-entrepreneurial>
-Friday, February 19, 2027
-12:00 PM - 1:20 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019faf07fb9372faac9a73b8d3fac04c>
-Goldman Room E409, Encina Hall
- Speaker: 
- Nan Jia, Professor of Strategic Management, USC Marshall School of Business 
- Seminars
-More Equal than Others: Race and Religion Alter Support to Countries in Conflict | Rikio Inouye <https://fsi.stanford.edu/events/more-equal-others-race-and-religion-alter-support-countries-conflict-rikio-inouye>
-Tuesday, February 23, 2027
-12:00 PM - 1:15 PM
-(Pacific)
-Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_2528cBKYzNtdrSu>
-Register to attend online <https://stanford.zoom.us/webinar/register/WN_C6jluNNsTIKwNUVjg0uNWw>
-William J. Perry Conference Room
