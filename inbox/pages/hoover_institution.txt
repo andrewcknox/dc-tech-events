@@ -1,6 +1,6 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 Events
@@ -93,23 +93,24 @@ Wednesday, June 17, 2026
 Choosing Freedom: Lives That Defied Tyranny 
 Uncover personal stories of courage in the pursuit of freedom in a new exhibition from the Hoover Institution Library & Archives 
 Lou Henry Hoover Gallery, Hoover Tower
-D.C. Film Screening: The Barbie Tapes <https://www.hoover.org/events/dc-film-screening-barbie-tapes>
+D.C. Film Screening: The Barbie Tapes <https://www.hoover.org/index%2ephp/events/dc-film-screening-barbie-tapes>
 Tuesday, December 15, 2026 
 5:00 PM Eastern Time
 D.C. Film Screening: The Barbie Tapes 
 The Hoover Institution Library & Archives invites you to an in-person film screening and discussion featuring the Gerd Heidemann collection:The… 
 1399 New York Ave NW • Suite 500 • Washington, DC 20005
-Unsettled Foundations: Greek And Roman Classics In Civic Life <https://www.hoover.org/events/unsettled-foundations-greek-and-roman-classics-civic-life>
+Unsettled Foundations: Greek And Roman Classics In Civic Life <https://www.hoover.org/index%2ephp/events/unsettled-foundations-greek-and-roman-classics-civic-life>
 Thursday, December 17, 2026 
 Unsettled Foundations: Greek And Roman Classics In Civic Life 
 The Alliance for Civics in the Academy held "Unsettled Foundations: Greek and Roman Classics in Civic Life" with Naomi Campa, Avshalom Schwartz,… 
 Hoover Institution, Stanford University
-Who Owns History? The Li Rui Collection And The Fight For Open Inquiry <https://www.hoover.org/events/who-owns-history-li-rui-collection-and-fight-open-inquiry>
+Who Owns History? The Li Rui Papers and the Fight for Open Inquiry <https://www.hoover.org/events/who-owns-history-li-rui-papers-and-fight-open-inquiry>
 Monday, January 11, 2027 
-Who Owns History? The Li Rui Collection And The Fight For Open Inquiry 
-The Hoover Institution’s Program on the US, China, and the World, in partnership with Hoover’s Library & Archives, brings together experts in… 
+4:00 PM Pacific Time
+Who Owns History? The Li Rui Papers and the Fight for Open Inquiry 
+The Hoover Institution Library & Archives, in partnership with Hoover’s Program on the US, China, and the World, invites you to a panel… 
 Shultz Auditorium, George P. Shultz Building
-Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/index%2Ephp/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
+Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/index%2ephp/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
 Thursday, February 18, 2027 
 Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology 
 The Hoover Institution's Bio-Strategies and Leadership Congressional Leadership Accelerator for Biotechnology (C-LAB) is an intensive two-day program… 

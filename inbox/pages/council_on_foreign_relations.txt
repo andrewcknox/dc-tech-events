@@ -1,12 +1,15 @@
 # Council on Foreign Relations
 # https://www.cfr.org/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 Archive
-4875
+4876
  result
 s
+Meeting
+Media Briefing: Previewing the G20 Summit <https://www.cfr.org/event/media-briefing-previewing-the-g20-summit>
+December 11, 2026
 Meeting
 A Conversation With Governor Wes Moore of Maryland <https://www.cfr.org/event/a-conversation-with-governor-wes-moore-of-maryland>
 December 10, 2026
@@ -76,6 +79,3 @@ November 2, 2026
 Meeting
 Virtual Roundtable: A Conversation With Eli Kowaz on Israeli Elections <https://www.cfr.org/event/virtual-roundtable-a-conversation-with-eli-kowaz-on-israeli-elections>
 November 2, 2026
-Meeting
-Religion, Policy, and the 2026 Midterm Elections <https://www.cfr.org/event/religion-policy-and-the-2026-midterm-elections>
-October 29, 2026

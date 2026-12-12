@@ -1,6 +1,6 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 Events
@@ -14,6 +14,18 @@ Rescuing the American Dream: A Conversation with Senator Rick Scott
 US Senator Rick Scott will examine how decades of irresponsible fiscal policies have contributed to rising costs, growing national debt, and challenges facing American families and businesses.
 8:30 AM to 9:15 AM ET
 Learn More <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
+In-Person Event
+January 5, 2027
+Will Everything Be Different in the New 120th Congress? <https://www.aei.org/events/will-everything-be-different-in-the-new-120th-congress/>
+with 
+Philip Wallach <https://www.aei.org/profile/philip-wallach/>
+ | 
+Yuval Levin <https://www.aei.org/profile/yuval-levin/>
+In-Person Event  ·  January 5, 2027
+Will Everything Be Different in the New 120th Congress?
+Attend a conversation about how large congressional majorities have checked opposite-party presidents in the past and how the new Democratic majorities in the 120th Congress will approach executive power.
+10:00 AM to 11:30 AM ET
+Learn More <https://www.aei.org/events/will-everything-be-different-in-the-new-120th-congress/>
 In-Person Event
 January 7, 2027
 How Reagan’s Military Buildup Won the Cold War: A Conversation with Roger Zakheim <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>

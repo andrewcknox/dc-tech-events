@@ -1,72 +1,8 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
-11
-December 2026
- In-Person Event | Hudson Institute
-Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
-Featured Speakers:
-Arturo Sarukhan
-Daniel Batlle 
-11
-December 2026
- In-Person Event | Hudson Institute
-Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
-Join Hudson Institute for a conversation with Arturo Sarukhan, Mexico’s ambassador to the United States from 2007 to 2013, on the political and security pressures shaping the US-Mexico relationship.
- FRIDAY 9:30 a.m. - 10:30 a.m.
-Add to calendar
-Featured Speakers:
-Arturo Sarukhan
-Daniel Batlle 
-Learn More <https://www.hudson.org/events/mexico-crossroads-conversation-ambassador-arturo-sarukhan>
-11
-December 2026
- Virtual Event | Virtual Only
-Boko Haram since 2015: Taking Stock of a Deadly Jihadist Insurgency
-Featured Speakers:
-James Barnett
-Joshua Meservey
-Michael Nwankpa
-Oliver Coates
-11
-December 2026
- Virtual Event | Virtual Only
-Boko Haram since 2015: Taking Stock of a Deadly Jihadist Insurgency
-Join Hudson Institute for a conversation on the Boko Haram insurgency with three authors of Rethinking Boko Haram: The Evolution of a Jihadist Group Since 2015, a new book that examines the insurgency’s transformation over the past decade. The virtual discussion will be moderated by Senior Fellow Joshua Meservey and feature insights from James Barnett, Michael Nwankpa, and Oliver Coates.
- FRIDAY 12:00 p.m. - 1:00 p.m.
-Add to calendar
-Featured Speakers:
-James Barnett
-Joshua Meservey
-Michael Nwankpa
-Oliver Coates
-Learn More <https://www.hudson.org/events/boko-haram-2015-taking-stock-deadly-jihadist-insurgency>
-11
-December 2026
- In-Person Event | Hudson Institute
-Space and Strategic Competition in the Indo-Pacific
-Featured Speakers:
-Matthew Fulco
-Richard Fisher
-Clayton Swope
-Moderator:
-Riley Walters
-11
-December 2026
- In-Person Event | Hudson Institute
-Space and Strategic Competition in the Indo-Pacific
-Join Hudson Institute for a discussion to examine emerging developments in the Indo-Pacific space industry, opportunities for US partnerships, and the implications of strategic competition for the future of space.
- FRIDAY 2:00 p.m. - 3:00 p.m.
-Add to calendar
-Featured Speakers:
-Matthew Fulco
-Richard Fisher
-Clayton Swope
-Moderator:
-Riley Walters
-Learn More <https://www.hudson.org/events/space-strategic-competition-indo-pacific>
 15
 December 2026
  In-Person Event | Hudson Institute
@@ -80,7 +16,6 @@ December 2026
 America’s Opportunity in the Middle East: A Conversation with Senator Tim Sheehy
 Join Senator Tim Sheehy (R-MT) and Senior Fellow Joel Rayburn for a conversation on how Congress should approach the current dynamics in the Middle East.
  TUESDAY 10:30 a.m. - 11:30 a.m.
-Add to calendar
 Featured Speakers:
 Senator Tim Sheehy
 Joel Rayburn
@@ -98,7 +33,6 @@ December 2026
 Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly 
 Join Hudson Institute for a keynote address by Deputy Secretary of Energy James P. Danly on the Trump administration’s energy dominance agenda, followed by a fireside chat with Fellow Jeremy Hunt. The discussion will cover delivering affordable, reliable, and secure power; meeting surging electricity demand from artificial intelligence, data centers, and manufacturing; modernizing the grid; and expanding American energy exports to our allies.
  TUESDAY 1:30 p.m. - 2:30 p.m.
-Add to calendar
 Featured Speakers:
 James P. Danly
 Jeremy Hunt
@@ -139,6 +73,67 @@ Featured Speakers:
 Matthew Whitaker
 Peter Rough
 Learn More <https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew>
+11
+December 2026
+ Past Event
+Space and Strategic Competition in the Indo-Pacific
+Featured Speakers:
+Matthew Fulco
+Richard Fisher
+Clayton Swope
+Moderator:
+Riley Walters
+11
+December 2026
+ Past Event
+Space and Strategic Competition in the Indo-Pacific
+Join Hudson Institute for a discussion to examine emerging developments in the Indo-Pacific space industry, opportunities for US partnerships, and the implications of strategic competition for the future of space.
+ FRIDAY 2:00 p.m. - 3:00 p.m.
+Featured Speakers:
+Matthew Fulco
+Richard Fisher
+Clayton Swope
+Moderator:
+Riley Walters
+Learn More <https://www.hudson.org/events/space-strategic-competition-indo-pacific>
+11
+December 2026
+ Past Event
+Boko Haram Since 2015: Taking Stock of a Deadly Jihadist Insurgency
+Featured Speakers:
+James Barnett
+Joshua Meservey
+Michael Nwankpa
+Oliver Coates
+11
+December 2026
+ Past Event
+Boko Haram Since 2015: Taking Stock of a Deadly Jihadist Insurgency
+Join Hudson Institute for a conversation on the Boko Haram insurgency with three authors of Rethinking Boko Haram: The Evolution of a Jihadist Group Since 2015, a new book that examines the insurgency’s transformation over the past decade. The virtual discussion will be moderated by Senior Fellow Joshua Meservey and feature insights from James Barnett, Michael Nwankpa, and Oliver Coates.
+ FRIDAY 12:00 p.m. - 1:00 p.m.
+Featured Speakers:
+James Barnett
+Joshua Meservey
+Michael Nwankpa
+Oliver Coates
+Learn More <https://www.hudson.org/events/boko-haram-2015-taking-stock-deadly-jihadist-insurgency>
+11
+December 2026
+ Past Event
+Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
+Featured Speakers:
+Arturo Sarukhan
+Daniel Batlle 
+11
+December 2026
+ Past Event
+Mexico at a Crossroads: A Conversation with Ambassador Arturo Sarukhan
+Join Hudson Institute for a conversation with Arturo Sarukhan, Mexico’s ambassador to the United States from 2007 to 2013, on the political and security pressures shaping the US-Mexico relationship.
+ FRIDAY 9:30 a.m. - 10:30 a.m.
+Featured Speakers:
+Arturo Sarukhan
+Daniel Batlle 
+Learn More <https://www.hudson.org/events/mexico-crossroads-conversation-ambassador-arturo-sarukhan>
 10
 December 2026
  Past Event

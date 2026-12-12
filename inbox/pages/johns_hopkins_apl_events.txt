@@ -1,6 +1,6 @@
 # Johns Hopkins APL events
 # https://www.jhuapl.edu/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: jhu, maryland
 
 Skip to main content

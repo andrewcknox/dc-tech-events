@@ -1,0 +1,22 @@
+{"source": "daily page scan", "tags": [], "events": [
+  {"title": "Subcommittee Hearing: A Review of the Center for Advancing Innovation and Standards for Super Intelligence",
+   "start": "2026-12-17 11:00", "end": null, "location": "138 Dirksen Senate Office Building, Washington, DC", "virtual": false,
+   "url": "https://www.appropriations.senate.gov/hearings/a-review-of-the-center-for-advancing-innovation-and-standards-for-super-intelligence",
+   "host": "Senate Appropriations Subcommittee on Commerce, Justice, Science", "description": "Senate Appropriations CJS subcommittee oversight hearing reviewing the Commerce Department's AI standards and evaluation center (successor to CAISI) at NIST.",
+   "speakers": [], "topics": ["AI"], "fit": 5, "why": "Congressional oversight of the federal AI standards and evaluation center; core AI-governance hearing for ETI.", "tags": ["hill"]},
+  {"title": "Fireside Chat with James Crabtree",
+   "start": "2027-01-12 15:30", "end": null, "location": "CNAS, 1152 15th St NW, Washington, DC", "virtual": false,
+   "url": "https://www.cnas.org/events/fireside-chat-with-james-crabtree",
+   "host": "CNAS", "description": "CNAS Energy, Economics & Security program fireside chat with author and analyst James Crabtree.",
+   "speakers": ["James Crabtree"], "topics": ["tech-geopolitics", "industrial-policy"], "fit": 3, "why": "Economic-security conversation from CNAS's energy and economics program; relevant to tech-geopolitics.", "tags": ["think-tank"]},
+  {"title": "2027 Critical Minerals Supply Chains Summit",
+   "start": "2027-01-28 13:00", "end": null, "location": "Atlantic Council, 1400 L St NW, Washington, DC", "virtual": false,
+   "url": "https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/",
+   "host": "Atlantic Council", "description": "Atlantic Council's annual summit on critical-minerals supply chains, processing and allied economic security.",
+   "speakers": [], "topics": ["industrial-policy", "energy-tech", "tech-geopolitics"], "fit": 4, "why": "Critical minerals underpin chips and energy tech; central to economic-security debates ETI follows.", "tags": ["think-tank"]},
+  {"title": "Iraq's digital transformation",
+   "start": "2027-02-02 09:00", "end": null, "location": "Atlantic Council, 1400 L St NW, Washington, DC", "virtual": false,
+   "url": "https://www.atlanticcouncil.org/event/iraqs-digital-transformation/",
+   "host": "Atlantic Council", "description": "Atlantic Council public event on Iraq's digital transformation, AI, digital currencies and governance.",
+   "speakers": [], "topics": ["AI"], "fit": 2, "why": "Digital-governance case study in a non-core region; peripheral to ETI.", "tags": ["think-tank"]}
+]}

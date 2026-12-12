@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -13,15 +13,6 @@ Filter:
 Filter results
 Close
  Seminars
-Student Seminar | Discipline without Slack: Anti-Corruption in China's Health Sector <https://fsi.stanford.edu/events/student-seminar-discipline-without-slack-anti-corruption-chinas-health-sector>
-Friday, December 11, 2026
-12:00 PM - 1:00 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019fce8bfe6e7e0d90c49e5e1769cb8d>
-Goldman Conference Room, Encina Hall, E409
-This event is only open to those with an active Stanford ID
- Speaker: 
- Victoria Liu, PhD student, Stanford University 
 Convenient Morality: Public Opinion on Wartime Conduct | Nivedita Jhunjhunwala <https://fsi.stanford.edu/events/convenient-morality-public-opinion-wartime-conduct-nivedita-jhunjhunwala>
 Tuesday, January 5, 2027
 12:00 PM - 1:15 PM
@@ -84,6 +75,7 @@ Register <https://app.smartsheet.com/b/form/019faf0688d3701b9055cca7d1ce7eb6>
 Goldman Room E409, Encina Hall
  Speaker: 
  Emma Xiaolu Zang, Associate Professor of Sociology, Biostatistics, and Global Affairs, Yale University 
+ Seminars
 Partners, Not Promises: Subsidized Capacity Building and the Future of Military Alignment | Oriana Skylar Mastro <https://fsi.stanford.edu/events/partners-not-promises-subsidized-capacity-building-and-future-military-alignment-oriana>
 Tuesday, January 19, 2027
 12:00 PM - 1:15 PM
@@ -150,6 +142,19 @@ Tuesday, January 26, 2027
 (Pacific)
 Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
 William J. Perry Conference Room
+ Seminars
+Israel Insights Webinar with Gallia Lindenstrauss & Hay Eytan Cohen Yanarocak — The Future of Israel-Turkey Relations <https://fsi.stanford.edu/events/israel-insights-webinar-gallia-lindenstrauss-hay-eytan-cohen-yanarocak-future-israel-turkey>
+Wednesday, January 27, 2027
+10:00 AM - 11:15 AM
+(Pacific)
+Register Now <https://app.smartsheet.com/b/form/01a26623399d7b9683140810a9a2292b>
+Virtual Only Event.
+ Speakers: 
+ Gallia Lindenstrauss
+,
+ Hay Eytan Cohen Yanarocak 
+ Moderator: 
+Or (Ori) Rabinowitz <https://fsi.stanford.edu/people/or-ori-rabinowitz>
 Information Session: CISAC Undergraduate Honors Program in International Security Studies <https://fsi.stanford.edu/events/information-session-cisac-undergraduate-honors-program-international-security-studies>
 Wednesday, January 27, 2027
 12:00 PM - 1:00 PM
@@ -157,6 +162,20 @@ Wednesday, January 27, 2027
 Register to attend in person <https://airtable.com/app8lop69hfoNtysI/pagFfK7YIomrL5dIr/form>
 Register to attend on Zoom <https://stanford.zoom.us/meeting/register/A7g-EtRnRYKW6lt3F_Za_Q>
 Reuben Hills Conference Room
+ Seminars
+Popular Politics and State Building in Post-Independence Lebanon <https://fsi.stanford.edu/events/popular-politics-and-state-building-post-independence-lebanon>
+Wednesday, January 27, 2027
+4:00 PM - 5:15 PM
+(Pacific)
+Register Now <https://app.smartsheet.com/b/form/01a26771e8307c6496fbe5024d4f4c8a>
+Virtual to Public. If prompted for a password, use: 123456
+Only those with an active Stanford ID with access to 
+William J. Perry Conference Room
+ in Encina Hall may attend in person.
+ Speaker: 
+ Ziad Abu-Rish 
+ Moderator: 
+Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
  Seminars
 Bethany Lacina — Migration Politics in a Local's World <https://fsi.stanford.edu/events/bethany-lacina-migration-politics-locals-world>
 Thursday, January 28, 2027
@@ -271,18 +290,3 @@ Registration required.
  Hon. Bob Rae 
  Moderator: 
 Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
- Seminars
-Cihan Tuğal — Organizational & Economic Foundations of Authoritarian Resilience <https://fsi.stanford.edu/events/cihan-tugal-organizational-economic-foundations-authoritarian-resilience>
-Thursday, February 18, 2027
-12:00 PM - 1:15 PM
-(Pacific)
-join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
-Virtual to Public. If prompted for a password, use: 123456
-Only those with an active Stanford ID with access to 
-Encina Hall East, Conference Room E-008,
-Garden Level,
- may attend in person.
- Speaker: 
- Cihan Tuğal 
- Moderator: 
-Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>

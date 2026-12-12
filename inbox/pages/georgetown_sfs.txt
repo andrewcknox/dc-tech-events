@@ -1,6 +1,6 @@
 # Georgetown SFS
 # https://sfs.georgetown.edu/events-news/
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: university, georgetown
 
 News & Events
@@ -12,6 +12,18 @@ Browse events <https://events.georgetown.edu/sfs/>
 Latest news
 Discover the latest news stories and updates from the School of Foreign Service.
 View all news <https://sfs.georgetown.edu/news>
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Students <https://sfs.georgetown.edu/category/students/>
+Hutcheson Warwick (IBP‘27) navigates SFS while wearing many hats
+December 11, 2026
+Hutcheson Warwick (MA-IBP’27) balanced her graduate studies with a full-time job at the SFS Career Center, weekend bartending and volunteering.
+Read more <https://sfs.georgetown.edu/news/hutcheson-warwick-ibp27-navigates-sfs-while-wearing-many-hats/>
+News <https://sfs.georgetown.edu/category/news/>
+Highlights from Prince Harry’s visit to the Hilltop
+December 10, 2026
+Relive the highlights from the conversation on the Hilltop with Prince Harry, Duke of Sussex, and SFS Dean Joel Hellman.
+Read more <https://sfs.georgetown.edu/news/highlights-from-prince-harrys-visit-to-the-hilltop/>
 News <https://sfs.georgetown.edu/category/news/>
 , 
 Research <https://sfs.georgetown.edu/category/research/>
@@ -37,48 +49,29 @@ Reflections on COP31: A failure of process. A triumph of courage
 December 3, 2026
 Joshua Stone (MSFS’27) reflects on his experiences during week one of COP31 in Antalya, Türkiye, with a delegation of SFS students led by Sir Andrew Steer.
 Read more <https://sfs.georgetown.edu/news/reflections-on-cop31-a-failure-of-process-a-triumph-of-courage/>
-Alumni <https://sfs.georgetown.edu/category/alumni/>
-, 
-News <https://sfs.georgetown.edu/category/news/>
-Bridging disciplines and shaping security: Helen Toner’s (SSP’21) journey from engineering to AI policy
-November 24, 2026
-Learn about Helen Toner’s (SSP ’21) journey that led her to work at the intersection of national security and emerging technologies.
-Read more <https://sfs.georgetown.edu/news/bridging-disciplines-and-shaping-security-helen-toners-ssp21-journey-from-engineering-to-ai-policy/>
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Research <https://sfs.georgetown.edu/category/research/>
-, 
-Students <https://sfs.georgetown.edu/category/students/>
-Grace Liu (SFS’27) and Amrita Sivaram (GHD’28) contribute to research and advocacy on global children’s issues
-November 20, 2026
-Grace Liu and Amrita Sivaram contribute to research on child labor policy and family separation with the Collaborative on Global Children’s Issues.
-Read more <https://sfs.georgetown.edu/news/grace-liu-sfs27-and-amrita-sivaram-ghd28-contribute-to-research-and-advocacy-on-global-childrens-issues/>
 Upcoming events 
 View all upcoming events <https://events.georgetown.edu/sfs>
 Dec
-8
-Meet the Moment: Yemen at a Crossroads
-Virtual
-9:30am
+16
+Russian Conversation Hour
+ICC – Galleria – The MUG
+2:45pm
  – 
-10:30am
-View Event <https://events.georgetown.edu/live/events/45554-meet-the-moment-yemen-at-a-crossroads>
+4:15pm
+View Event <https://events.georgetown.edu/live/events/42788-russian-conversation-hour>
 Dec
-8
-The New Geopolitics of Religion: Sacred Statecraft and World Orders
-Mortara Center for International Studies
-12:30pm
+31
+Test
+6:00am
+View Event <https://events.georgetown.edu/sfs/event/43259-test>
+Jan
+7
+Reddit AMA with SFS Graduate Admissions Directors
+Online
+12:00pm
  – 
 2:00pm
-View Event <https://events.georgetown.edu/live/events/44123-the-new-geopolitics-of-religion-sacred-statecraft>
-Dec
-8
-Climate Action for the Next Generation: Perspectives from COP31
-Mortara Center for International Studies
-4:30pm
- – 
-6:00pm
-View Event <https://events.georgetown.edu/live/events/45564-climate-action-for-the-next-generation>
+View Event <https://events.georgetown.edu/live/events/45883-sfs-admissions-directors-reddit-ask-us-anything>
 Dean’s Coffee Chats
 Coffee Chats provide a unique opportunity to engage directly with influential professionals and successful alumni who have made significant impacts in their fields. During these informal gatherings, you can ask questions about their experiences and gain valuable insights.
 Explore previous guests <https://sfs.georgetown.edu/news-events/coffee-chats/>

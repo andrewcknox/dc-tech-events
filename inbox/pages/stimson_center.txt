@@ -1,6 +1,6 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
@@ -21,6 +21,11 @@ Upcoming Event
 Celebrating the Life and Legacy of Mathew Burrows <https://www.stimson.org/event/celebrating-the-life-and-legacy-of-mathew-burrows/>
  January 11, 2027 
  3:00 PM (US Eastern) 
+ Online or In-Person 
+Upcoming Event
+Combatting Financial Fraud: Improving Detection and Prevention <https://www.stimson.org/event/combatting-financial-fraud-improving-detection-and-prevention/>
+ January 13, 2027 
+ 12:30 PM (US Eastern) 
  Online or In-Person 
 Interact With Us Live
 Pose your questions live at 

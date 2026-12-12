@@ -1,0 +1,9 @@
+{"source": "SAIS mailing lists", "backup": true, "tags": ["sais-internal", "sais"], "events": [
+  {"title": "Career Seminar: Fireside Chat with Rep. Bill Foster, PhD", "start": "2026-12-08 19:30", "end": "2026-12-08 20:30",
+   "location": "Johns Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC 20001", "virtual": false,
+   "url": "https://forms.gle/8WJfr1fmVnfcRc2P7", "host": "Johns Hopkins Science Policy and Diplomacy Group",
+   "description": "Career Seminar Series fireside chat and moderated Q&A with Illinois Rep. Bill Foster on moving from a physics PhD to Congress, the role of science on the Hill, and engaging scientists in the civic process.",
+   "speakers": ["Bill Foster"], "topics": ["AI"], "fit": 3,
+   "why": "A physicist-congressman on science and technology policy on the Hill, held at the Hopkins Bloomberg Center.",
+   "tags": ["sais-internal", "sais"]}
+]}

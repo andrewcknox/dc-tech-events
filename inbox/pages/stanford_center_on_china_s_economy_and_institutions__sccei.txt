@@ -1,6 +1,6 @@
 # Stanford Center on China's Economy and Institutions (SCCEI)
 # https://sccei.fsi.stanford.edu/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: bay-area, university
 
 All SCCEI Events
@@ -13,16 +13,6 @@ Sign Up for Event Announcements <https://app.smartsheet.com/b/form/b85dce57e8ae4
 Filter:
 Filter results
 Close
- Seminars
-Student Seminar | Discipline without Slack: Anti-Corruption in China's Health Sector <https://sccei.fsi.stanford.edu/events/student-seminar-discipline-without-slack-anti-corruption-chinas-health-sector>
-Friday, December 11, 2026
-12:00 PM - 1:00 PM
-(Pacific)
-Register <https://app.smartsheet.com/b/form/019fce8bfe6e7e0d90c49e5e1769cb8d>
-Goldman Conference Room, Encina Hall, E409
-This event is only open to those with an active Stanford ID
- Speaker: 
- Victoria Liu, PhD student, Stanford University 
  Seminars
 Emma Xiaolu Zang | Demographic Constraint: Why Aging Societies Struggle to Invest in the Future <https://sccei.fsi.stanford.edu/events/emma-xiaolu-zang-demographic-constraint-why-aging-societies-struggle-invest-future>
 Friday, January 15, 2027

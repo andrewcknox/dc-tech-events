@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -10,6 +10,7 @@ Events
 Filter:
 Filter results
 Close
+ Seminars
 Convenient Morality: Public Opinion on Wartime Conduct | Nivedita Jhunjhunwala <https://cisac.fsi.stanford.edu/events/convenient-morality-public-opinion-wartime-conduct-nivedita-jhunjhunwala>
 Tuesday, January 5, 2027
 12:00 PM - 1:15 PM
@@ -25,6 +26,7 @@ Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/
 William J. Perry Conference Room
  Speaker: 
  Elsa Kania 
+ Seminars
 Partners, Not Promises: Subsidized Capacity Building and the Future of Military Alignment | Oriana Skylar Mastro <https://cisac.fsi.stanford.edu/events/partners-not-promises-subsidized-capacity-building-and-future-military-alignment-oriana>
 Tuesday, January 19, 2027
 12:00 PM - 1:15 PM

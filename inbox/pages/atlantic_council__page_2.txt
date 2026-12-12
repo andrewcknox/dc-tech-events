@@ -1,11 +1,28 @@
 # Atlantic Council (page 2)
 # https://www.atlanticcouncil.org/events/?ac-page=2
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
-No upcoming events match these filters.
+Public Event
+ Thu, January 28, 2027 • 1:00 pm ET
+ 2027 Critical Minerals Supply Chains Summit <https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/>
+Critical Minerals <https://www.atlanticcouncil.org/issue/critical-minerals/>
+Energy & Environment <https://www.atlanticcouncil.org/issue/energy-environment/>
+Public Event
+ Tue, February 2, 2027 • 9:00 am ET
+ Iraq’s digital transformation <https://www.atlanticcouncil.org/event/iraqs-digital-transformation/>
+Artificial Intelligence <https://www.atlanticcouncil.org/issue/artificial-intelligence/>
+Corruption <https://www.atlanticcouncil.org/issue/corruption/>
+Democracy <https://www.atlanticcouncil.org/issue/democracy/>
+Digital Currencies <https://www.atlanticcouncil.org/issue/digital-currencies/>
+Public Event
+ Tue, February 9, 2027 • 10:00 am ET
+ Syrian repatriation and its impact on global migration <https://www.atlanticcouncil.org/event/syrian-repatriation-and-its-impact-on-global-migration/>
+Middle East <https://www.atlanticcouncil.org/region/middle-east/>
+Migration <https://www.atlanticcouncil.org/issue/migration/>
+Syria <https://www.atlanticcouncil.org/region/syria/>
 #ACFrontPage <https://www.atlanticcouncil.org/acfrontpage/>
  harnesses the convening power and expertise of the Council’s sixteen programs and centers to spotlight the world’s most prominent leaders and the most compelling ideas across sectors. The virtual platform engages new audiences eager for nonpartisan and constructive solutions to current global challenges. This widely promoted forty-five-minute program features the Council’s most important guests and content serving as the highlight of our programming each week.
 Past event

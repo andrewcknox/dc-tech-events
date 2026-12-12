@@ -1,0 +1,284 @@
+{
+ "source": "Caleb Knapp substack",
+ "backup": true,
+ "tags": [
+  "substack"
+ ],
+ "url": "https://calebknapp.substack.com/p/weekly-ai-digest-week-of-dec-7",
+ "events": [
+  {
+   "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
+   "start": "2026-12-09 14:00",
+   "end": null,
+   "location": "2200 Rayburn HOB, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119627",
+   "host": "House Foreign Affairs Subcommittee on South and Central Asia",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "China"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident",
+   "start": "2026-12-10 10:00",
+   "end": "2026-12-10 13:00",
+   "location": "310 Cannon HOB, Washington, DC",
+   "virtual": false,
+   "url": "https://homeland.house.gov/hearing/not-if-but-when-frontier-ai-encryption-risks-and-americas-readiness-for-a-major-incident/",
+   "host": "House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "cyber",
+    "quantum"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
+   "start": "2026-12-10 10:00",
+   "end": null,
+   "location": "2141 Rayburn HOB, Washington, DC",
+   "virtual": false,
+   "url": "https://www.congress.gov/event/119th-congress/house-event/119635",
+   "host": "House Judiciary Subcommittee on Courts, IP, AI and the Internet",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Senate Banking Committee hearing with Commerce Secretary Howard Lutnick (Nvidia chip exports, Megaspeed blacklist)",
+   "start": "2026-12-17",
+   "end": null,
+   "location": "Senate Banking Committee, Washington, DC",
+   "virtual": false,
+   "url": "https://axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
+   "host": "Senate Banking Committee",
+   "description": "Lutnick agreed to testify under oath on Dec. 17 on the Megaspeed blacklist delay and Nvidia chip exports (mentioned under 'Looking Ahead').",
+   "speakers": [],
+   "topics": [
+    "semiconductors",
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "hill"
+   ]
+  },
+  {
+   "title": "Reindustrialization & AI: Who Builds, Pays, and Benefits?",
+   "start": "2026-12-08 17:30",
+   "end": "2026-12-08 20:30",
+   "location": "Conservative Partnership Institute, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/0n1gv6pc",
+   "host": "FORUM",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "The Next Frontier of AI Risks: AI Agents, Loss of Control, and Recursive Self-Improvement",
+   "start": "2026-12-08 09:00",
+   "end": "2026-12-08 10:30",
+   "location": "CTA Innovation House, 21 D St SE, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/b5rhd7tx",
+   "host": "IAPS",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "AIPN Holiday Reception",
+   "start": "2026-12-09 18:00",
+   "end": "2026-12-09 21:00",
+   "location": "Waldorf Astoria, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/zv9yom8y",
+   "host": "The AI Policy Network",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Fathom x PACT AI Holiday Party",
+   "start": "2026-12-09 18:00",
+   "end": "2026-12-09 21:00",
+   "location": "Dirty Habit, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/q3urrig2",
+   "host": "Fathom",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Exit Interview: An Evening with Congressman Darrell Issa",
+   "start": "2026-12-09 17:00",
+   "end": "2026-12-09 19:00",
+   "location": "CTA Innovation House, 21 D St SE, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/nasetg79",
+   "host": "CTA GLA",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "FAS AI Happy Hour",
+   "start": "2026-12-10 18:00",
+   "end": "2026-12-10 21:00",
+   "location": "Wild Days Rooftop at the Eaton Hotel, 1201 K St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/nrt2faq0",
+   "host": "Federation of American Scientists",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Preserving American and Allied Leadership in Semiconductors",
+   "start": "2026-12-07 14:00",
+   "end": "2026-12-07 15:00",
+   "location": "Hudson Institute, Washington, DC",
+   "virtual": false,
+   "url": "https://www.hudson.org/events/postponed-preserving-american-allied-leadership-semiconductors",
+   "host": "Hudson Institute",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "semiconductors"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Reimagining Global Economic Governance: Challenges and Opportunities in a Shifting Geopolitical and Technological Landscape",
+   "start": "2026-12-08 10:00",
+   "end": "2026-12-08 11:45",
+   "location": "Brookings Institution, Washington, DC",
+   "virtual": false,
+   "url": "https://www.brookings.edu/events/reimagining-global-economic-governance-challenges-and-opportunities-in-a-shifting-geopolitical-and-technological-landscape/",
+   "host": "Brookings",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "tech-geopolitics"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "How Can We Protect Consumers from AI-Enabled Fraud, Scams, and Other Abuses?",
+   "start": "2026-12-08 14:00",
+   "end": "2026-12-08 15:00",
+   "location": "Online",
+   "virtual": true,
+   "url": "https://www.brookings.edu/events/how-can-we-protect-consumers-from-ai-enabled-fraud-scams-and-other-abuses/",
+   "host": "Brookings",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "A Conversation with Chairman Carr: The FCC's New National Security Mandate",
+   "start": "2026-12-09 11:00",
+   "end": null,
+   "location": "AEI, 1789 Massachusetts Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.aei.org/events/a-conversation-with-chairman-carr-the-fccs-new-national-security-mandate/",
+   "host": "AEI",
+   "description": "",
+   "speakers": [],
+   "topics": [
+    "cyber",
+    "tech-geopolitics"
+   ],
+   "fit": 4,
+   "why": "Listed in Caleb Knapp's Weekly AI Digest (week of Dec 7).",
+   "tags": [
+    "think-tank"
+   ]
+  }
+ ]
+}

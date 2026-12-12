@@ -1,6 +1,6 @@
 # ITIF
 # https://itif.org/events/
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 Events
@@ -20,11 +20,10 @@ email newsletters <https://itif.org/get-our-newsletters/>
  and 
 YouTube channel <https://www.youtube.com/@itif>
  to stay abreast.
-Upcoming Events
+Past Events
 December 11, 2026
 The Future of Transportation Safety and Automation <https://itif.org/events/2026/12/11/the-future-of-transportation-safety-and-automation/>
-Join ITIF for an expert discussion on the future of transportation policy, exploring how policymakers can harness automation to improve safety and efficiency while supporting workers and navigating the challenges of technological change.
-Past Events
+ITIF hosted an expert panel on the future of transportation policy, exploring how policymakers can harness automation to improve safety and efficiency while supporting workers and navigating the challenges of technological change.
 November 17, 2026
 National Economic Power Conference <https://itif.org/events/2026/11/17/national-economic-power-conference/>
 ITIF convened the National Economic Policy Conference to discuss what U.S. policymakers must do to prevent America from suffering a catastrophic defeat in its techno-economic-trade war with China. 
@@ -37,7 +36,4 @@ Join ITIF for a panel discussion with international experts on a forthcoming rep
 September 30, 2026
 China’s Biopharma Rise: How America Should Respond <https://itif.org/events/2026/09/30/chinas-biopharma-rise-how-america-should-respond/>
 ITIF hosted an expert panel discussion on Capitol Hill to brief policymakers on the growing competition between the United States and China for global biopharmaceutical leadership. 
-September 24, 2026
-AR/VR Policy Conference 2026 <https://itif.org/events/2026/09/24/arvr-policy-conference-2026/>
-The sixth annual AR/VR Policy Conference presented by Information Technology and Innovation Foundation (ITIF) and the XR Association will take place on Thursday, September 24, 2026 in Washington, DC. 
 Browse All Past Events <https://itif.org/events/past/>

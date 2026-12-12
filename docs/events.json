@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T07:18:58-05:00",
- "today": "2026-12-11",
- "window_start": "2026-12-11",
+ "generated_at": "2026-12-12T15:45:49-05:00",
+ "today": "2026-12-12",
+ "window_start": "2026-12-12",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -15,7 +15,7 @@
   },
   {
    "name": "Berkeley Law BCLT",
-   "failures": 7
+   "failures": 8
   },
   {
    "name": "Berkeley Risk & Security Lab",
@@ -8341,6 +8341,35 @@
    "where": "Conservative Partnership Institute, Washington, DC"
   },
   {
+   "id": 937,
+   "title": "Career Seminar: Fireside Chat with Rep. Bill Foster, PhD",
+   "start": "2026-12-08T19:30:00-05:00",
+   "end": "2026-12-08T20:30:00-05:00",
+   "host": "Johns Hopkins Science Policy and Diplomacy Group",
+   "source": "SAIS mailing lists",
+   "location": "Johns Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://forms.gle/8WJfr1fmVnfcRc2P7",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "sais",
+    "sais-internal"
+   ],
+   "fit": 3,
+   "why": "A physicist-congressman on science and technology policy on the Hill, held at the Hopkins Bloomberg Center.",
+   "description": "Career Seminar Series fireside chat and moderated Q&A with Illinois Rep. Bill Foster on moving from a physics PhD to Congress, the role of science on the Hill, and engaging scientists in the civic process.",
+   "speakers": [
+    "Bill Foster"
+   ],
+   "lat": 38.894,
+   "lon": -77.0203,
+   "in_dc": true,
+   "time": "7:30 PM–8:30 PM",
+   "where": "Johns Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC 20001"
+  },
+  {
    "id": 453,
    "title": "Resource Race",
    "start": "2026-12-09T00:00:00-05:00",
@@ -9253,6 +9282,34 @@
    "where": "Virtual"
   },
   {
+   "id": 939,
+   "title": "21st GALLOWAY SPACE LAW SYMPOSIUM, Dec 14, 2026, DC, 8:00 am-5:00 pm ET",
+   "start": "2026-12-14T08:00:00-05:00",
+   "end": "2026-12-14T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": false,
+   "url": "https://spacepolicyonline.com/events/21st-galloway-space-law-symposium-dec-14-2026-dc-800-am-500-pm-et/",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 4,
+   "why": "Annual DC space-law symposium on international space governance; strong space-policy fit.",
+   "description": "The 21st Eilene M. Galloway Symposium on Critical Issues in Space Law will take place on December 14, 2026 at Hogan Lovells Cadwalader, 555 13th St., NW, Washington, DC. The theme is: “International Space Governance at an Inflection Point.” More",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "8:00 AM–11:00 PM",
+   "where": "location TBD"
+  },
+  {
    "id": 861,
    "title": "Managing Data Center Water Use: Impacts and Best Practices",
    "start": "2026-12-14T11:00:00-05:00",
@@ -9333,6 +9390,35 @@
    "in_dc": true,
    "time": "4:30 PM–5:30 PM",
    "where": "U.S. Space Command, Peterson Space Force Base, CO (webcast) (+ virtual)"
+  },
+  {
+   "id": 940,
+   "title": "ONCE \"INCONCEIVABLE\": REFLECTIONS ON SPACE WARFARE W/GEN. STEPHEN WHITING (CSIS), Dec 14, 2026, virtual, 4:30-5:30 pm ET",
+   "start": "2026-12-14T16:30:00-05:00",
+   "end": "2026-12-14T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": true,
+   "url": "https://spacepolicyonline.com/events/once-inconceivable-reflections-on-space-warfare-w-gen-stephen-whiting-csis-dec-14-2026-virtual-430-530-pm-et/",
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 4,
+   "why": "US Space Command commander on space warfare at CSIS; core space-security event.",
+   "description": "The Center for Strategic and International Studies (CSIS) will have a virtual fireside chat with Gen. Stephen Whiting, Commander of U.S. Space Command, and CSIS’s Kari Bingen on December 14, 2026 from 4:30-5:30 pm ET. The topic is “Once ‘Inconceivable’:",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "4:30 PM–11:00 PM",
+   "where": "Virtual"
   },
   {
    "id": 798,
@@ -9815,6 +9901,32 @@
    "where": "Virtual"
   },
   {
+   "id": 944,
+   "title": "Subcommittee Hearing: A Review of the Center for Advancing Innovation and Standards for Super Intelligence",
+   "start": "2026-12-17T11:00:00-05:00",
+   "end": null,
+   "host": "Senate Appropriations Subcommittee on Commerce, Justice, Science",
+   "source": "daily page scan",
+   "location": "138 Dirksen Senate Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://www.appropriations.senate.gov/hearings/a-review-of-the-center-for-advancing-innovation-and-standards-for-super-intelligence",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 5,
+   "why": "Congressional oversight of the federal AI standards and evaluation center; core AI-governance hearing for ETI.",
+   "description": "Senate Appropriations CJS subcommittee oversight hearing reviewing the Commerce Department's AI standards and evaluation center (successor to CAISI) at NIST.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "11:00 AM",
+   "where": "138 Dirksen Senate Office Building, Washington, DC"
+  },
+  {
    "id": 769,
    "title": "Innovating for Community Impact: Science and Technology Policy Fellowship Demo Day",
    "start": "2026-12-17T12:00:00-05:00",
@@ -10016,6 +10128,35 @@
    "in_dc": true,
    "time": "12:00 PM–1:15 PM PT",
    "where": "William J. Perry Conference Room, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 945,
+   "title": "Fireside Chat with James Crabtree",
+   "start": "2027-01-12T15:30:00-05:00",
+   "end": null,
+   "host": "CNAS",
+   "source": "daily page scan",
+   "location": "CNAS, 1152 15th St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.cnas.org/events/fireside-chat-with-james-crabtree",
+   "topics": [
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Economic-security conversation from CNAS's energy and economics program; relevant to tech-geopolitics.",
+   "description": "CNAS Energy, Economics & Security program fireside chat with author and analyst James Crabtree.",
+   "speakers": [
+    "James Crabtree"
+   ],
+   "lat": 38.8994,
+   "lon": -77.0397,
+   "in_dc": true,
+   "time": "3:30 PM",
+   "where": "CNAS, 1152 15th St NW, Washington, DC"
   },
   {
    "id": 409,
@@ -10300,6 +10441,34 @@
    "in_dc": false,
    "time": "5:30 PM–8:00 PM",
    "where": "https://luma.com/event/evt-HU0QGbY9Dl46gcX"
+  },
+  {
+   "id": 946,
+   "title": "2027 Critical Minerals Supply Chains Summit",
+   "start": "2027-01-28T13:00:00-05:00",
+   "end": null,
+   "host": "Atlantic Council",
+   "source": "daily page scan",
+   "location": "Atlantic Council, 1400 L St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/",
+   "topics": [
+    "industrial-policy",
+    "energy-tech",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "Critical minerals underpin chips and energy tech; central to economic-security debates ETI follows.",
+   "description": "Atlantic Council's annual summit on critical-minerals supply chains, processing and allied economic security.",
+   "speakers": [],
+   "lat": 38.903,
+   "lon": -77.0345,
+   "in_dc": true,
+   "time": "1:00 PM",
+   "where": "Atlantic Council, 1400 L St NW, Washington, DC"
   },
   {
    "id": 910,

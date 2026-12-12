@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 Events
@@ -46,13 +46,13 @@ Middle East Program
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
 Image
- Photo: Thomas Kronsteiner/Getty Images
- CSIS Event
- Nuclear Nonproliferation and Verification Challenges: A Conversation with Director General Rafael Mariano Grossi 
+Photo: CSIS
+Nuclear Nonproliferation and Verification Challenges: A Conversation with Director General Rafael Mariano Grossi <https://www.csis.org/events/nuclear-nonproliferation-and-verification-challenges-conversation-director-general-rafael>
 December 10, 2026 • 9:00 – 10:00 am EST
- Hosted by Project on Nuclear Issues <https://www.csis.org/events/nuclear-nonproliferation-and-verification-challenges-conversation-director-general-rafael>
+ Hosted by 
+Project on Nuclear Issues
 Image
-Photo: nick/Adobe Stock
+Photo: CSIS
 Taiwan and the Pacific <https://www.csis.org/events/taiwan-and-pacific>
 December 9, 2026 • 5:00 – 6:00 pm EST
  Hosted by 
@@ -64,30 +64,31 @@ December 9, 2026 • 3:00 – 3:45 pm EST
  Hosted by 
 Energy Security and Climate Change Program
 Image
-Photo: Javier TORRES/AFP/Getty Images
+Photo: CSIS
 Venezuela One Year Later: Public Opinion and the Road Ahead <https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead>
 December 9, 2026 • 12:00 – 1:00 pm EST
  Hosted by 
 Americas Program
 Image
- Photo: jurani/Imazins/Getty Images
- CSIS Event
- The Future of the U.S.-Republic of Korea (ROK) Economic Partnership 
+Photo: CSIS
+The Future of the U.S.-Republic of Korea (ROK) Economic Partnership <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>
 December 8, 2026 • 2:00 – 5:00 pm EST
- Hosted by Economic Security and Technology <https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership>
+ Hosted by 
+Economic Security and Technology
 Image
+Photo: CSIS
 The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
 December 8, 2026 • 9:00 – 9:45 am EST
  Hosted by 
 Global Development
 Image
- Photo: ADEK BERRY / AFP via Getty Images
- CSIS Event
- More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others
+Photo: CSIS
+More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 December 8, 2026 • 9:00 – 10:00 am EST
- Hosted by Chinese Business and Economics <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
+ Hosted by 
+Chinese Business and Economics
 Image
-Photo: iLab/CSIS
+Photo: CSIS
 CommonHealth Live! on Restoring Trust in Public Health <https://www.csis.org/events/commonhealth-live-restoring-trust-public-health>
 December 7, 2026 • 2:00 – 2:45 pm EST
  Hosted by 

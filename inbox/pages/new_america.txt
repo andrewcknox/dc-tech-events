@@ -1,11 +1,11 @@
 # New America
 # https://www.newamerica.org/events/
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
-Who Will Govern AI? <https://www.newamerica.org/events/who-will-govern-ai/>
-December 11, 2026
-Who Will Govern AI?
-Learn how Utah residents came together for a civic assembly to discuss the role the public should play in shaping decisions related to AI and data centers.
+American Pogroms <https://www.newamerica.org/events/american-pogroms/>
+December 15, 2026
+American Pogroms
+Author and terrorism expert Daniel Byman chronicles two centuries of mob violence in American history.
 Virtual
-3PM – 4PM EST
+12PM – 1PM EST

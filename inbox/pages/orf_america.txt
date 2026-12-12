@@ -1,14 +1,12 @@
 # ORF America
 # https://orfamerica.org/events
-# fetched 2026-12-11T07:14:12.126269-05:00
+# fetched 2026-12-12T15:38:46.973725-05:00
 # tags: think-tank
 
 Events
 ORF America is a convener of policy discussions in Washington DC, around the United States, and around the world, as well as virtual discussions online. These are either open to the public or by invitation only. Events from previous years can be found 
 here <https://www.orfamerica.org/archives-home>
 .
-Summary Block
- This block has no content yet. Items you add to the page connected to this block will display here.
 Dec
  9 <https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa>
 December 9, 2026

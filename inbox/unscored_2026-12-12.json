@@ -1,0 +1,126 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 942,
+   "title": "Rooftop Light Show @ Frontier Tower",
+   "start": "2026-12-13T21:00:00-05:00",
+   "location": "Frontier Tower 🧑‍🚀, 995 Market St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/frontier-e77m Address: Frontier Tower 🧑‍🚀 San Francisco, CA United States Hosted by Frontier Tower",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Frontier Tower social event; not tech policy."
+  },
+  {
+   "id": 939,
+   "title": "21st GALLOWAY SPACE LAW SYMPOSIUM, Dec 14, 2026, DC, 8:00 am-5:00 pm ET",
+   "start": "2026-12-14T08:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The 21st Eilene M. Galloway Symposium on Critical Issues in Space Law will take place on December 14, 2026 at Hogan Lovells Cadwalader, 555 13th St., NW, Washington, DC. The theme is: “International Space Governance at an Inflection Point.” More",
+   "url": "https://spacepolicyonline.com/events/21st-galloway-space-law-symposium-dec-14-2026-dc-800-am-500-pm-et/",
+   "fit": 4,
+   "topics": [
+    "space"
+   ],
+   "why": "Annual DC space-law symposium on international space governance; strong space-policy fit."
+  },
+  {
+   "id": 940,
+   "title": "ONCE \"INCONCEIVABLE\": REFLECTIONS ON SPACE WARFARE W/GEN. STEPHEN WHITING (CSIS), Dec 14, 2026, virtual, 4:30-5:30 pm ET",
+   "start": "2026-12-14T16:30:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The Center for Strategic and International Studies (CSIS) will have a virtual fireside chat with Gen. Stephen Whiting, Commander of U.S. Space Command, and CSIS’s Kari Bingen on December 14, 2026 from 4:30-5:30 pm ET. The topic is “Once ‘Inconceivable’:",
+   "url": "https://spacepolicyonline.com/events/once-inconceivable-reflections-on-space-warfare-w-gen-stephen-whiting-csis-dec-14-2026-virtual-430-530-pm-et/",
+   "fit": 4,
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "why": "US Space Command commander on space warfare at CSIS; core space-security event."
+  },
+  {
+   "id": 938,
+   "title": "AI Safety Reading Group - METR Takeaways from practicing incident investigation - pres. by Allister Lundberg",
+   "start": "2026-12-15T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-HueTb2SEqryXaF4",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/lkuhek60 Hosted by Andreas Turanski, Nange & Mmachukwu Osisioma",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Online AI-safety reading group on METR incident investigation; global, not DC policy."
+  },
+  {
+   "id": 943,
+   "title": "New Member Happy Hour 🧑‍🚀🧑‍🚀",
+   "start": "2026-12-17T21:00:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/frontier-lkol Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Frontier Tower",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Frontier Tower member social; off-topic."
+  },
+  {
+   "id": 941,
+   "title": "Data Are Made, Not Found: A Future Knowledge podcast discussion",
+   "start": "2027-02-09T14:00:00-05:00",
+   "location": "VIRTUAL",
+   "virtual": true,
+   "host": "Internet Archive",
+   "source": "Internet Archive",
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "description": "The data that shape our democracy don’t simply appear. They are made by people, institutions, and decisions. In her book, Data Are Made, Not Found, researcher danah boyd takes readers inside the 2020 US census, revealing the work of hundreds",
+   "url": "https://blog.archive.org/event/data-are-made-not-found-a-future-knowledge-podcast-discussion/",
+   "fit": 2,
+   "topics": [
+    "data/privacy"
+   ],
+   "why": "Virtual talk with danah boyd on census data-making; data governance, peripheral."
+  }
+ ]
+}
