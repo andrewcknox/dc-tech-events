@@ -1,6 +1,6 @@
 # Foundation for American Innovation
 # https://www.thefai.org/events-feed.xml
-# fetched 2026-12-12T15:38:46.973725-05:00
+# fetched 2026-12-13T11:15:04.633283-05:00
 # tags: think-tank
 
 ### FAI Christmas Party: Dune: Part Three in IMAX

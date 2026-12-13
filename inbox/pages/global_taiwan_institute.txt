@@ -1,6 +1,6 @@
 # Global Taiwan Institute
 # https://globaltaiwan.org/events/feed/
-# fetched 2026-12-12T15:38:46.973725-05:00
+# fetched 2026-12-13T11:15:04.633283-05:00
 # tags: think-tank
 
 ### December 3: Voices of the Island: How Taiwan’s Indigenous Communities Preserve Cultural Heritage

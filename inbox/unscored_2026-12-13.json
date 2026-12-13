@@ -1,0 +1,27 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 948,
+   "title": "Project-a-thon: Short Timelines",
+   "start": "2026-12-21T21:30:00-05:00",
+   "location": "Mox, 1680 Mission St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society",
+    "bay-area",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/aisafety-iq97 Address: Mox San Francisco, CA United States Hosted by Jen Ba",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "AI-safety project session at Mox SF; community-focused, little policy content."
+  }
+ ]
+}

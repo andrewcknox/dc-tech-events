@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-12T15:38:46.973725-05:00
+# fetched 2026-12-13T11:15:04.633283-05:00
 # tags: think-tank
 
 Events
@@ -77,16 +77,16 @@ December 8, 2026 • 2:00 – 5:00 pm EST
 Economic Security and Technology
 Image
 Photo: CSIS
-The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
-December 8, 2026 • 9:00 – 9:45 am EST
- Hosted by 
-Global Development
-Image
-Photo: CSIS
 More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others <https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others>
 December 8, 2026 • 9:00 – 10:00 am EST
  Hosted by 
 Chinese Business and Economics
+Image
+Photo: CSIS
+The Untapped Power of the Faith Economy <https://www.csis.org/events/untapped-power-faith-economy>
+December 8, 2026 • 9:00 – 9:45 am EST
+ Hosted by 
+Global Development
 Image
 Photo: CSIS
 CommonHealth Live! on Restoring Trust in Public Health <https://www.csis.org/events/commonhealth-live-restoring-trust-public-health>

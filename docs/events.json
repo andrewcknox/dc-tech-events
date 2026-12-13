@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T15:46:32-05:00",
- "today": "2026-12-12",
- "window_start": "2026-12-12",
+ "generated_at": "2026-12-13T11:22:58-05:00",
+ "today": "2026-12-13",
+ "window_start": "2026-12-13",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -15,15 +15,35 @@
   },
   {
    "name": "Berkeley Law BCLT",
-   "failures": 8
+   "failures": 9
   },
   {
    "name": "Berkeley Risk & Security Lab",
    "failures": 10
   },
   {
+   "name": "Hopkins Bloomberg Center",
+   "failures": 3
+  },
+  {
+   "name": "JHU Data Science and AI Institute",
+   "failures": 3
+  },
+  {
+   "name": "JHU Hub Events (SAIS)",
+   "failures": 3
+  },
+  {
+   "name": "JHU Institute for Assured Autonomy (Baltimore)",
+   "failures": 3
+  },
+  {
    "name": "National Academies",
    "failures": 10
+  },
+  {
+   "name": "SNF Agora Institute (JHU, Baltimore)",
+   "failures": 3
   }
  ],
  "events": [
@@ -9618,6 +9638,37 @@
    "in_dc": false,
    "time": "6:00 PM–8:30 PM",
    "where": "https://luma.com/event/evt-f7oIDTN6J5F78RH"
+  },
+  {
+   "id": 949,
+   "title": "The Discovery Series with Kara Swisher featuring Kate Crawford",
+   "start": "2026-12-15T18:00:00-05:00",
+   "end": "2026-12-15T20:30:00-05:00",
+   "host": "Hopkins Bloomberg Center",
+   "source": "daily page scan",
+   "location": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://hub.jhu.edu/events/2026/12/15/the-discovery-series-with-kara-swisher-featuring-kate-crawford/",
+   "topics": [
+    "AI",
+    "data/privacy"
+   ],
+   "tags": [
+    "jhu",
+    "university"
+   ],
+   "fit": 4,
+   "why": "A leading critic of AI's material and political costs, in SAIS's own building.",
+   "description": "Kara Swisher's Discovery Series (tech, science and public policy) with AI scholar Kate Crawford, author of Atlas of AI. Free.",
+   "speakers": [
+    "Kara Swisher",
+    "Kate Crawford"
+   ],
+   "lat": 38.894,
+   "lon": -77.0203,
+   "in_dc": true,
+   "time": "6:00 PM–8:30 PM",
+   "where": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC"
   },
   {
    "id": 619,

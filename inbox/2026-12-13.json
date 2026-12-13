@@ -1,0 +1,18 @@
+{"source": "daily page scan", "tags": [], "events": [
+ {"title": "The Discovery Series with Kara Swisher featuring Kate Crawford", "start": "2026-12-15 18:00", "end": "2026-12-15 20:30",
+  "location": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC", "virtual": false,
+  "url": "https://hub.jhu.edu/events/2026/12/15/the-discovery-series-with-kara-swisher-featuring-kate-crawford/",
+  "host": "Hopkins Bloomberg Center", "description": "Kara Swisher's Discovery Series (tech, science and public policy) with AI scholar Kate Crawford, author of Atlas of AI. Free.",
+  "speakers": ["Kara Swisher", "Kate Crawford"], "topics": ["AI", "data/privacy"], "fit": 4,
+  "why": "A leading critic of AI's material and political costs, in SAIS's own building.", "tags": ["jhu", "university"]},
+ {"title": "Johns Hopkins Research Symposium on Engineering in Healthcare: Embodied AI in Healthcare", "start": "2026-12-14 09:30", "end": null,
+  "location": "Glass Pavilion, Homewood campus, Johns Hopkins University, Baltimore, MD", "virtual": false,
+  "url": "https://ai.jhu.edu/event/2026-johns-hopkins-research-symposium-on-engineering-in-healthcare-embodied-ai-in-healthcare/",
+  "host": "JHU Data Science and AI Institute", "description": "Research symposium on embodied AI and robotics in healthcare at Homewood.",
+  "speakers": [], "topics": ["AI"], "fit": 2, "why": "Technical health-AI research in Baltimore; light on policy.", "tags": ["jhu", "university", "baltimore"]},
+ {"title": "Leadership Dinner with The Hon. Roger Mason", "start": "2027-01-19 17:30", "end": "2027-01-19 21:15",
+  "location": "McLean, VA", "virtual": false,
+  "url": "https://www.insaonline.org/detail-pages/event/2027/01/19/default-calendar/leadership-dinner-with-the-hon.-roger-mason",
+  "host": "INSA", "description": "INSA leadership dinner with former intelligence official Roger Mason.",
+  "speakers": ["Roger Mason"], "topics": ["tech-geopolitics"], "fit": 2, "why": "Intelligence-community networking dinner; paid and members-oriented.", "tags": ["industry"]}
+]}
