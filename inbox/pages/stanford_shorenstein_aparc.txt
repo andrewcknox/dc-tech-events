@@ -1,6 +1,6 @@
 # Stanford Shorenstein APARC
 # https://aparc.fsi.stanford.edu/events
-# fetched 2026-12-13T11:15:04.633283-05:00
+# fetched 2026-12-14T20:39:12.544272-05:00
 # tags: bay-area, university
 
 Shorenstein Asia-Pacific Research Center Events
@@ -22,6 +22,17 @@ Register <https://forms.gle/d4y4UnwFhSFeCQtS7>
     Philippines Conference Room (C330)
     Encina Hall, 3rd Floor
     616 Jane Stanford Way, Stanford, CA 94305
+ Seminars
+Is Labor Protection under the USMCA a New Form of Protectionism? <https://aparc.fsi.stanford.edu/events/labor-protection-under-usmca-new-form-protectionism>
+Wednesday, January 20, 2027
+12:00 PM - 1:30 PM
+(Pacific)
+Register <https://forms.gle/AQqhsWx2k8QCBXp78>
+    Philippines Conference Room (C330)
+    Encina Hall, 3rd Floor
+    616 Jane Stanford Way, Stanford, CA 94305
+ Speaker: 
+ Taro Hamada 
  Seminars
 Tobacco Policy in Asia: Progress and Challenges <https://aparc.fsi.stanford.edu/events/tobacco-policy-asia-progress-and-challenges>
 Wednesday, January 20, 2027

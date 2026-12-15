@@ -1,6 +1,6 @@
 # Scoop News Group (FedScoop/CyberScoop) events
 # https://cyberscoop.com/attend/
-# fetched 2026-12-13T11:15:04.633283-05:00
+# fetched 2026-12-14T20:39:12.544272-05:00
 # tags: media, industry
 
 Advertisement
@@ -21,6 +21,10 @@ Register
 AITalks <https://aitalks.upgather.com/>
 Apr 29, 2027
 Waldorf Astoria, Washington D.C.
+Register
+MongoDB Public Sector Summit: Modernize Data. Advance the Mission <https://mongodbpublicsectorsummit.upgather.com>
+Jun 2, 2027
+Ritz-Carlton, Pentagon City
 Register
 DefenseTalks <https://defensetalks.upgather.com>
 Sept 2027 | Ritz-Carlton, Pentagon City

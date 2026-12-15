@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:34:03-05:00",
+ "generated_at": "2026-12-14T20:42:59-05:00",
  "today": "2026-12-14",
  "window_start": "2026-12-14",
  "window_days": 14,
@@ -15,7 +15,7 @@
   },
   {
    "name": "Berkeley Law BCLT",
-   "failures": 9
+   "failures": 10
   },
   {
    "name": "Berkeley Risk & Security Lab",
@@ -23,19 +23,19 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 3
+   "failures": 4
   },
   {
    "name": "JHU Data Science and AI Institute",
-   "failures": 3
+   "failures": 4
   },
   {
    "name": "JHU Hub Events (SAIS)",
-   "failures": 3
+   "failures": 4
   },
   {
    "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 3
+   "failures": 4
   },
   {
    "name": "National Academies",
@@ -43,7 +43,7 @@
   },
   {
    "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 3
+   "failures": 4
   }
  ],
  "events": [
@@ -9736,6 +9736,36 @@
    "where": "HVC 210, U.S. Capitol, Washington, DC"
   },
   {
+   "id": 958,
+   "title": "The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America",
+   "start": "2026-12-16T10:00:00-05:00",
+   "end": "2026-12-16T11:00:00-05:00",
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": true,
+   "url": "https://www.csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america",
+   "topics": [
+    "Japan-Korea",
+    "industrial-policy",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "A senator on US-Korea economic security and tech competition, from CSIS's Economic Security and Technology program.",
+   "description": "Webcast fireside chat with Sen. Andy Kim on revitalizing the US-Korea economic alliance for an era of geopolitical and technology competition.",
+   "speakers": [
+    "Andy Kim"
+   ],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "10:00 AM–11:00 AM",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC (+ virtual)"
+  },
+  {
    "id": 750,
    "title": "Read & Discuss: Short Timelines",
    "start": "2026-12-16T18:30:00-08:00",
@@ -9792,6 +9822,32 @@
    "in_dc": false,
    "time": "time TBD",
    "where": "Senate Banking Committee, Washington, DC"
+  },
+  {
+   "id": 959,
+   "title": "Space \"Year in Review\": A 2026 Recap and 2027 Outlook",
+   "start": "2026-12-17T00:00:00-05:00",
+   "end": null,
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": true,
+   "url": "https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Quick annual survey of space security and policy from CSIS's space team.",
+   "description": "CSIS Aerospace Security Project's annual Space Year in Review: experts recap 2026 in space security and policy and look ahead to 2027.",
+   "speakers": [],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC (+ virtual)"
   },
   {
    "id": 914,

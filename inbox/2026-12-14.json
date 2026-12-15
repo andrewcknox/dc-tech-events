@@ -1,0 +1,14 @@
+{"source": "daily page scan", "tags": [], "events": [
+ {"title": "The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America", "start": "2026-12-16 10:00", "end": "2026-12-16 11:00",
+  "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC", "virtual": true,
+  "url": "https://www.csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america",
+  "host": "CSIS", "description": "Webcast fireside chat with Sen. Andy Kim on revitalizing the US-Korea economic alliance for an era of geopolitical and technology competition.",
+  "speakers": ["Andy Kim"], "topics": ["Japan-Korea", "industrial-policy", "tech-geopolitics"], "fit": 3,
+  "why": "A senator on US-Korea economic security and tech competition, from CSIS's Economic Security and Technology program.", "tags": ["think-tank"]},
+ {"title": "Space \"Year in Review\": A 2026 Recap and 2027 Outlook", "start": "2026-12-17", "end": null,
+  "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC", "virtual": true,
+  "url": "https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook",
+  "host": "CSIS", "description": "CSIS Aerospace Security Project's annual Space Year in Review: experts recap 2026 in space security and policy and look ahead to 2027.",
+  "speakers": [], "topics": ["space"], "fit": 3,
+  "why": "Quick annual survey of space security and policy from CSIS's space team.", "tags": ["think-tank"]}
+]}

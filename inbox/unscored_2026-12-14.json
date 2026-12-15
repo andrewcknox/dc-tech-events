@@ -1,0 +1,125 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 952,
+   "title": "AI Safety Reading Group - Introducing KORA: the first public benchmark for AI child safety - pres. by Emily Hough-Kovacs",
+   "start": "2026-12-15T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-HueTb2SEqryXaF4",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/lkuhek60 Hosted by Andreas Turanski & Nange",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "why": "Global BlueDot reading group, not in DC."
+  },
+  {
+   "id": 953,
+   "title": "AI Governance Club",
+   "start": "2026-12-17T12:00:00-05:00",
+   "location": "https://luma.com/event/evt-vFZjJxl9PTzSAia",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/oml6kql9 Hosted by Christen Rao, Mariana Hungria & Mmachukwu Osisioma",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Global BlueDot online club, not DC-specific."
+  },
+  {
+   "id": 954,
+   "title": "Spanish Speaking: AI Safety MeetUp",
+   "start": "2026-12-19T13:00:00-05:00",
+   "location": "https://luma.com/event/evt-6a0vDrPSAM9IGNt",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/oe5vhw21 Hosted by Osmani Redondo, Mariana Hungria & Mmachukwu Osisioma",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Spanish-language global AI safety meetup."
+  },
+  {
+   "id": 956,
+   "title": "SPACEX STARSHIP IFT-16, Dec 20, 2026, Starbase, TX, window opens 4:00 pm ET",
+   "start": "2026-12-20T16:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "SpaceX is targeting December 20, 2026 for the next Starship Integrated Flight Test, IFT-16, from Starbase, TX pending regulatory approval. The 75-minute launch window opens at 3:00 pm CENTRAL Time (4:00 pm Eastern). Backup days are December 21 and 22.",
+   "url": "https://spacepolicyonline.com/events/spacex-starship-ift-16-dec-20-2026-starbase-tx-window-opens-400-pm-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "A launch, not a policy event."
+  },
+  {
+   "id": 955,
+   "title": "Data Science Lightning Talks",
+   "start": "2027-01-12T17:30:00-05:00",
+   "location": "2112 Pennsylvania Ave NW, Washington, DC 20037, USA",
+   "virtual": false,
+   "host": "DC Data & AI Events (Luma)",
+   "source": "DC Data & AI Events (Luma)",
+   "tags": [
+    "public",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/dc2-dd5m Address: 2112 Pennsylvania Ave NW Washington, DC United States Hosted by Will Angel & 4 others",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-eCuIBRbS1atJOa6",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Technical data-science talks at a DC meetup; light on policy."
+  },
+  {
+   "id": 957,
+   "title": "From Library School to the Information Age: The Enduring Impact of Libraries and Information Professionals",
+   "start": "2027-02-09T15:00:00-05:00",
+   "location": "Online",
+   "virtual": true,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speakers: Dorothy Lazard & Alan Inouye — Alumni Dorothy Lazard and Alan Inouye reflect on the evolution of librarianship and the information field and the enduring principles of access, public service, and knowledge stewardship. More info: https://www.ischool.berkeley.edu/events/legacywebinars/2027/library-school-information-age-enduring-impact-libraries-and-information",
+   "url": "https://www.ischool.berkeley.edu/events/legacywebinars/2027/library-school-information-age-enduring-impact-libraries-and-information",
+   "fit": 1,
+   "topics": [],
+   "why": "Library-science alumni webinar; off-topic."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-13T11:15:04.633283-05:00
+# fetched 2026-12-14T20:39:12.544272-05:00
 # tags: think-tank
 
 Events
@@ -10,18 +10,9 @@ Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads
 .
  Featured Events
 December
-14
-2026
-Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
- Online only
- Monday, 10:00 am - 11:00 am EST
-Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
- Upcoming Event
-December
 15
 2026
-Higher Education <https://www.brookings.edu/topics/higher-education-2/>
- Undergraduate borrowing in a new federal loan landscape
+Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
  Online only
  Tuesday, 2:00 pm - 3:00 pm EST
 Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
@@ -43,15 +34,6 @@ Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
  The Brookings Institution, Washington D.C.
  Thursday, 9:30 am - 12:00 pm EST
 Upcoming
-Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
- Upcoming Event
-December
-14
-2026
-Political Parties <https://www.brookings.edu/topics/political-parties/>
- Head cases: America’s politics of intellect and indignation
- Online only
- Monday, 10:00 am - 11:00 am EST
 Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
  Upcoming Event
 December
@@ -80,6 +62,15 @@ Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
  The Brookings Institution, Washington D.C.
  Thursday, 9:30 am - 12:00 pm EST
 Recent Past Events
+Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
+ Past Event
+December
+14
+2026
+Political Parties <https://www.brookings.edu/topics/political-parties/>
+ Head cases: America’s politics of intellect and indignation
+ Online only
+ Monday, 10:00 am - 11:00 am EST
 How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
  Past Event
 December
@@ -107,13 +98,4 @@ Health Care Policy <https://www.brookings.edu/topics/health-care-policy/>
  Is the United States prepared to meet the long-term care needs of the baby boom generation?
  The Brookings Institution, Washington D.C.
  Wednesday, 9:00 am - 11:00 am EST
-How can we protect consumers from AI-enabled fraud, scams, and other abuses? <https://www.brookings.edu/events/how-can-we-protect-consumers-from-ai-enabled-fraud-scams-and-other-abuses/>
- Past Event
-December
-08
-2026
-Artificial Intelligence <https://www.brookings.edu/topics/artificial-intelligence/>
- How can we protect consumers from AI-enabled fraud, scams, and other abuses?
- Online only
- Tuesday, 2:00 pm - 3:00 pm EST
 See all past events <https://www.brookings.edu/past-events/>

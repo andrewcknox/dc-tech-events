@@ -1,6 +1,6 @@
 # Asia Society Northern California
 # https://asiasociety.org/northern-california/events
-# fetched 2026-12-13T11:15:04.633283-05:00
+# fetched 2026-12-14T20:39:12.544272-05:00
 # tags: bay-area, think-tank
 
 Upcoming Events <https://asiasociety.org/northern-california/events>
@@ -29,6 +29,14 @@ Friday 15 Jan 2027
  Time
 Calculate your local time » <https://www.thetimezoneconverter.com/>
 WORKSHOP | A full-day invite-only tech workshop on assessing U.S.-China AI Capabilities 
+ In-person and Online
+Executive Roundtable with James Crabtree: Geopolitics, Power & the Future of the Indo-Pacific <https://asiasociety.org/northern-california/events/executive-roundtable-james-crabtree-geopolitics-power-future-indo-pacific>
+Thursday 25 Feb 2027 
+ 11 a.m. - 1 p.m.
+ San Francisco
+ Time
+Calculate your local time » <https://www.thetimezoneconverter.com/>
+EXECUTIVE ROUNDTABLE | Join us for an exclusive roundtable with James Crabtree, author of the newly released "The Perimeter" and one of the leading observers of geopolitics and the Indo-Pacific.
  In-person
 Special Event
 2027 Asia Game Changer West Awards Gala <https://asiasociety.org/northern-california/events/2027-asia-game-changer-west-awards-gala>
