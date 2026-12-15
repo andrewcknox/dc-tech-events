@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T11:22:58-05:00",
- "today": "2026-12-13",
- "window_start": "2026-12-13",
+ "generated_at": "2026-12-14T20:34:03-05:00",
+ "today": "2026-12-14",
+ "window_start": "2026-12-14",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -47,75 +47,6 @@
   }
  ],
  "events": [
-  {
-   "id": 88,
-   "title": "The Many Faces of AI Governance: How Cities and States are Shaping Policy Across the US",
-   "start": "2026-09-14T12:45:00-04:00",
-   "end": "2026-09-14T14:15:00-04:00",
-   "host": "SAIS T&I focus area",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Room 422, Hopkins Bloomberg Center",
-   "virtual": false,
-   "url": null,
-   "topics": [
-    "AI",
-    "trust-and-safety",
-    "data/privacy"
-   ],
-   "tags": [
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 5,
-   "why": "T&I panel on state and city AI policy with FAS, CDT, Public Citizen and the State of Maryland, hosted by Melissa Griffith. In person only.",
-   "description": "",
-   "speakers": [
-    "Melissa Griffith",
-    "Caroline Siegel Singh",
-    "Quinn Anex-Ries",
-    "J.B. Branch",
-    "Lauren Maffeo"
-   ],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "12:45 PM–2:15 PM",
-   "where": "Room 422, Hopkins Bloomberg Center"
-  },
-  {
-   "id": 89,
-   "title": "Who Governs the Machine? Rules, Responsibilities, and the Public Good",
-   "start": "2026-09-14T17:30:00-04:00",
-   "end": "2026-09-14T19:30:00-04:00",
-   "host": "Johns Hopkins University",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Theater, Hopkins Bloomberg Center, 555 Pennsylvania Ave NW",
-   "virtual": false,
-   "url": "https://hub.jhu.edu/events/2026/09/14/next-conversations-who-governs-the-machine/",
-   "topics": [
-    "AI",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "hub",
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 5,
-   "why": "Stuart Russell, Dean Ball (OpenAI) and Gillian Hadfield on who sets the rules for AI; free, registration required.",
-   "description": "",
-   "speakers": [
-    "Stuart Russell",
-    "Dean Ball",
-    "Gillian Hadfield",
-    "Eugene Scott"
-   ],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "5:30 PM–7:30 PM",
-   "where": "Theater, Hopkins Bloomberg Center, 555 Pennsylvania Ave NW"
-  },
   {
    "id": 80,
    "title": "Powering America: The Grid, Affordability, and Energy Dominance",
