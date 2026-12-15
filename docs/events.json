@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T20:42:59-05:00",
- "today": "2026-12-14",
- "window_start": "2026-12-14",
+ "generated_at": "2026-12-15T11:53:22-05:00",
+ "today": "2026-12-15",
+ "window_start": "2026-12-15",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,19 +23,19 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 4
+   "failures": 5
   },
   {
    "name": "JHU Data Science and AI Institute",
-   "failures": 4
+   "failures": 5
   },
   {
    "name": "JHU Hub Events (SAIS)",
-   "failures": 4
+   "failures": 5
   },
   {
    "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 4
+   "failures": 5
   },
   {
    "name": "National Academies",
@@ -43,157 +43,10 @@
   },
   {
    "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 4
+   "failures": 5
   }
  ],
  "events": [
-  {
-   "id": 80,
-   "title": "Powering America: The Grid, Affordability, and Energy Dominance",
-   "start": "2026-09-15T09:00:00-04:00",
-   "end": "2026-09-15T09:30:00-04:00",
-   "host": "CSIS",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "CSIS, 1616 Rhode Island Ave NW",
-   "virtual": true,
-   "url": "https://www.csis.org/events/powering-america-grid-affordability-and-energy-dominance",
-   "topics": [
-    "energy-tech"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "Grid and energy policy that underpins AI compute build-out.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.9061,
-   "lon": -77.0378,
-   "in_dc": true,
-   "time": "9:00 AM–9:30 AM",
-   "where": "CSIS, 1616 Rhode Island Ave NW (+ virtual)"
-  },
-  {
-   "id": 77,
-   "title": "Can Communities Mitigate Their Rising Concerns About Data Centers? A Conversation with Rep. Suhas Subramanyam",
-   "start": "2026-09-15T10:00:00-04:00",
-   "end": "2026-09-15T11:30:00-04:00",
-   "host": "Brookings",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Brookings Institution, 1775 Massachusetts Ave NW",
-   "virtual": true,
-   "url": "https://www.brookings.edu/events/can-communities-mitigate-their-rising-concerns-about-data-centers/",
-   "topics": [
-    "AI",
-    "energy-tech"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "Brookings with a Northern Virginia member on the data-center backlash.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.9093,
-   "lon": -77.041,
-   "in_dc": true,
-   "time": "10:00 AM–11:30 AM",
-   "where": "Brookings Institution, 1775 Massachusetts Ave NW (+ virtual)"
-  },
-  {
-   "id": 78,
-   "title": "Global Guardrails for Agentic AI: Can the UN, or Anybody Else, Provide Them?",
-   "start": "2026-09-15T14:00:00-04:00",
-   "end": "2026-09-15T15:00:00-04:00",
-   "host": "Carnegie Endowment",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://carnegieendowment.org/events/2026/09/global-guardrails-for-agentic-ai-can-the-un-or-anybody-else-provide-them",
-   "topics": [
-    "AI",
-    "tech-geopolitics",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 5,
-   "why": "Carnegie on international governance of agentic AI after the summer's incidents.",
-   "description": "",
-   "speakers": [
-    "Stewart Patrick",
-    "Scott Singer",
-    "Lucia Velasco"
-   ],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "2:00 PM–3:00 PM",
-   "where": "Virtual"
-  },
-  {
-   "id": 79,
-   "title": "Senator Pete Ricketts on the Next Phase of Competition with China",
-   "start": "2026-09-15T15:00:00-04:00",
-   "end": "2026-09-15T16:00:00-04:00",
-   "host": "Hudson Institute",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Hudson Institute, 1201 Pennsylvania Ave NW",
-   "virtual": true,
-   "url": "https://www.hudson.org/events/senator-pete-ricketts-next-phase-competition-china",
-   "topics": [
-    "China",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 5,
-   "why": "A sitting senator on China competition, at Hudson, in person.",
-   "description": "",
-   "speakers": [
-    "Pete Ricketts",
-    "Joel Scanlon"
-   ],
-   "lat": 38.896,
-   "lon": -77.0286,
-   "in_dc": true,
-   "time": "3:00 PM–4:00 PM",
-   "where": "Hudson Institute, 1201 Pennsylvania Ave NW (+ virtual)"
-  },
-  {
-   "id": 73,
-   "title": "Future AI and Diplomacy Symposium: Sovereignty, Innovation, Governance and Ethics",
-   "start": "2026-09-15T18:00:00-04:00",
-   "end": "2026-09-15T21:00:00-04:00",
-   "host": "Ace Health Foundation and The Millennium Project",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "DACOR Bacon House, 1801 F St NW",
-   "virtual": false,
-   "url": "https://luma.com/59bffz9c",
-   "topics": [
-    "AI",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "AI-and-diplomacy evening at DACOR, an IR-flavoured AI event near campus.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8977,
-   "lon": -77.0418,
-   "in_dc": true,
-   "time": "6:00 PM–9:00 PM",
-   "where": "DACOR Bacon House, 1801 F St NW"
-  },
   {
    "id": 74,
    "title": "The AI Doc: A Conversation on Artificial Intelligence",
@@ -9848,6 +9701,36 @@
    "in_dc": true,
    "time": "time TBD",
    "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC (+ virtual)"
+  },
+  {
+   "id": 960,
+   "title": "Powering America: Planning, Pricing, and Partnerships",
+   "start": "2026-12-17T00:00:00-05:00",
+   "end": null,
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.csis.org/events/powering-america-planning-pricing-and-partnerships",
+   "topics": [
+    "energy-tech",
+    "AI"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Grid capacity for large loads like AI data centers is a live tech-energy policy question.",
+   "description": "Joseph Majkut and Southwest Power Pool CEO Lanny Nickell on connecting large energy users such as data centers, where new transmission is needed, and who pays.",
+   "speakers": [
+    "Joseph Majkut",
+    "Lanny Nickell"
+   ],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
   },
   {
    "id": 914,

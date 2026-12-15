@@ -1,6 +1,6 @@
 # Future of Privacy Forum
 # https://fpf.org/fpf-events/
-# fetched 2026-12-14T20:39:12.544272-05:00
+# fetched 2026-12-15T11:49:16.355052-05:00
 # tags: civil-society
 
 Upcoming Events 
@@ -17,11 +17,6 @@ Register <https://fpf.org/fpf-event/agentic-data-flows-a-closer-look-at-data-rea
  Upcoming Events
 Past Events <https://fpf.org/events/past#events-listing>
 Let’s Go 
-Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards
- Public Event 
- What are the privacy governance challenges when AI agents share data, memory, and inferences with each other? We’ll continue exploring that question in the se...
- December 15, 2026 @ 9:30am - 11:00am ET 
- Online <https://fpf.org/fpf-event/agentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards/>
 2nd Europe Privacy Leadership Forum
  Members Only 
  The 2nd Europe Privacy Leadership Forum is a private event taking place in Amsterdam on 2 March 2027 at the Prosus AI House.

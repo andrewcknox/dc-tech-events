@@ -1,0 +1,8 @@
+{"source": "daily page scan", "tags": [], "events": [
+  {"title": "Powering America: Planning, Pricing, and Partnerships", "start": "2026-12-17", "end": null,
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC", "virtual": false,
+   "url": "https://www.csis.org/events/powering-america-planning-pricing-and-partnerships", "host": "CSIS",
+   "description": "Joseph Majkut and Southwest Power Pool CEO Lanny Nickell on connecting large energy users such as data centers, where new transmission is needed, and who pays.",
+   "speakers": ["Joseph Majkut", "Lanny Nickell"], "topics": ["energy-tech", "AI"], "fit": 3,
+   "why": "Grid capacity for large loads like AI data centers is a live tech-energy policy question.", "tags": ["think-tank"]}
+]}

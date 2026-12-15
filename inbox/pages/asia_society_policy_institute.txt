@@ -1,22 +1,12 @@
 # Asia Society Policy Institute
 # https://asiasociety.org/policy-institute/events
-# fetched 2026-12-14T20:39:12.544272-05:00
+# fetched 2026-12-15T11:49:16.355052-05:00
 # tags: think-tank
 
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>
 Events 
 ASPI and other divisions of Asia Society organize public events to engage wider audiences in dialogue about policy matters in Asia and policy solutions developed by staff and experts.  
- Online
-Panel Discussion
-China's Global Clean Tech Investments: Opportunities, Tradeoffs, and Lessons for Host Countries <https://asiasociety.org/policy-institute/events/chinas-global-clean-tech-investments-opportunities-tradeoffs-and-lessons-host-countries>
-Tuesday 15 Dec 2026 
- 8 - 9 a.m.
- New York
- Time
-Calculate your local time » <https://www.thetimezoneconverter.com/>
-Join us for a discussion on how countries can harness Chinese clean tech investment while strengthening domestic industries and advancing the clean energy transition.
-Register Now <https://asiasociety.zoom.us/webinar/register/WN_mGRApxcZQPOxztFKg8Bl9g>
  Online
 Discussion
 From Beijing to Miami: U.S.–China Relations in Review <https://asiasociety.org/policy-institute/events/beijing-miami-us-china-relations-review>
