@@ -1,19 +1,9 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: think-tank
 
 Events
-In-Person Event
-December 16, 2026
-Rescuing the American Dream: A Conversation with Senator Rick Scott <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
-with 
-Michael R. Strain <https://www.aei.org/profile/michael-r-strain/>
-In-Person Event  ·  December 16, 2026
-Rescuing the American Dream: A Conversation with Senator Rick Scott
-US Senator Rick Scott will examine how decades of irresponsible fiscal policies have contributed to rising costs, growing national debt, and challenges facing American families and businesses.
-8:30 AM to 9:15 AM ET
-Learn More <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
 In-Person Event
 January 5, 2027
 Will Everything Be Different in the New 120th Congress? <https://www.aei.org/events/will-everything-be-different-in-the-new-120th-congress/>
@@ -48,6 +38,14 @@ Ronald Reagan Institute Director Roger Zakheim joins AEI’s Mackenzie Eaglen fo
 Learn More <https://www.aei.org/events/how-reagans-military-buildup-won-the-cold-war-a-conversation-with-roger-zakheim/>
 Events Calendar
 Past Events
+December 16, 2026
+Rescuing the American Dream: A Conversation with Senator Rick Scott <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
+with 
+Michael R. Strain <https://www.aei.org/profile/michael-r-strain/>
+December 16, 2026
+Rescuing the American Dream: A Conversation with Senator Rick Scott
+US Senator Rick Scott will examine how decades of irresponsible fiscal policies have contributed to rising costs, growing national debt, and challenges facing American families and businesses.
+Watch Recording <https://www.aei.org/events/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/>
 December 10, 2026
 Cuba the Day After: From Water System Collapse to Recovery <https://www.aei.org/events/cuba-the-day-after-from-water-system-collapse-to-recovery/>
 with 
@@ -114,13 +112,3 @@ November 18, 2026
 The EU Digital Markets Act: Regulatory Template or Threat?
 Join as experts discuss a new report on Europe’s Digital Markets Act and how the act will affect digital competition policy around the world and in the US.
 Watch Recording <https://www.aei.org/events/the-eu-digital-markets-act-regulatory-template-or-threat/>
-November 17, 2026
-“The Path to Zero”: A Documentary Screening and Panel Discussion on the Withdrawal from Afghanistan <https://www.aei.org/events/the-path-to-zero-an-afghanistan-documentary-screening/>
-with 
-Robert Doar <https://www.aei.org/profile/robert-doar/>
- | 
-Marc A. Thiessen <https://www.aei.org/profile/marc-a-thiessen/>
-November 17, 2026
-“The Path to Zero”: A Documentary Screening and Panel Discussion on the Withdrawal from Afghanistan
-We are pleased to host Palladium Pictures for a private screening of their documentary about the 2021 American withdrawal from Afghanistan.
-Watch Recording <https://www.aei.org/events/the-path-to-zero-an-afghanistan-documentary-screening/>

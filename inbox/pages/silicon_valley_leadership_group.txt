@@ -1,17 +1,12 @@
 # Silicon Valley Leadership Group
 # https://svlg.org/events/feed/
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: bay-area, industry
 
 ### Coffee & Conversation: Russell Hancock
 Link: https://www.eventbrite.com/e/coffee-conversation-russell-hancock-tickets-2003679243555?aff=oddtdtcreator
 Published: Thu, 07 Jan 2027 10:00:00 -0800
 Coffee & Conversation is a series of candid discussions with Silicon Valley leaders and policymakers.   Join SVLG Senior Advisor and former Vice Mayor of San Jose Chappie Jones and Joint Venture Silicon Valley President and CEO Russell Hancock for an engaging conversation about the intersection of government, business, and economic factors that affect our...
-
-### Tech & Innovation Summit
-Link: https://www.eventbrite.com/e/tech-innovation-summit-tickets-2002660719121
-Published: Fri, 22 Jan 2027 00:00:00 -0800
-SVLG’s Tech & Innovation Summit returns this December, convening top minds from across industry, government, and academia for a forward-looking series of presentations and panels focused on the technologies, policies, and partnerships shaping our future. Silicon Valley has long been the epicenter of global innovation, and today, its leadership is more vital than ever. As California faces...
 
 ### Coffee & Conversation: Otto Lee
 Link: https://www.eventbrite.com/e/new-date-coffee-conversation-otto-lee-tickets-2002235621643?aff=oddtdtcreator

@@ -1,12 +1,17 @@
 # Foundation for American Innovation
 # https://www.thefai.org/events-feed.xml
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: think-tank
 
 ### FAI Christmas Party: Dune: Part Three in IMAX
 Link: https://luma.com/fai-dune-christmas
 Published: Thu, 03 Dec 2026 17:38:22 GMT
 December 16, 2026 Join us during the most wonderful time of the year for a private screening of Dune: Part Three in IMAX, two days ahead of its theatrical release.
+
+### American Innovation Gala
+Link: https://innovationgala.org/
+Published: Wed, 16 Dec 2026 15:53:32 GMT
+October 21, 2027 | Washington, DC
 
 ### Christmas at Sea Cliff
 Link: https://christmas.thefai.org/

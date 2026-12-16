@@ -1,6 +1,6 @@
 # Stanford Shorenstein APARC
 # https://aparc.fsi.stanford.edu/events
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: bay-area, university
 
 Shorenstein Asia-Pacific Research Center Events
@@ -41,7 +41,7 @@ Wednesday, January 20, 2027
 REGISTER TO ATTEND ONLINE <https://stanford.zoom.us/webinar/register/WN_wTzuSChQRWWs4ItOR2ZekA>
 Zoom
  Seminars
-Accepting Asylum Seekers in the Absence of an Asylum Law: Taiwan's Ad hoc Solutions <https://aparc.fsi.stanford.edu/events/accepting-asylum-seekers-absence-asylum-law-taiwans-ad-hoc-solutions>
+Accepting Asylum Seekers in the Absence of an Asylum Law: Taiwan's Ad Hoc Solutions <https://aparc.fsi.stanford.edu/events/accepting-asylum-seekers-absence-asylum-law-taiwans-ad-hoc-solutions>
 Tuesday, January 26, 2027
 12:00 PM - 1:15 PM
 (Pacific)

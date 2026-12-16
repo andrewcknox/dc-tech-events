@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T11:53:36-05:00",
- "today": "2026-12-15",
- "window_start": "2026-12-15",
+ "generated_at": "2026-12-16T12:30:34-05:00",
+ "today": "2026-12-16",
+ "window_start": "2026-12-16",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,19 +23,19 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 5
+   "failures": 6
   },
   {
    "name": "JHU Data Science and AI Institute",
-   "failures": 5
+   "failures": 6
   },
   {
    "name": "JHU Hub Events (SAIS)",
-   "failures": 5
+   "failures": 6
   },
   {
    "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 5
+   "failures": 6
   },
   {
    "name": "National Academies",
@@ -43,209 +43,10 @@
   },
   {
    "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 5
+   "failures": 6
   }
  ],
  "events": [
-  {
-   "id": 74,
-   "title": "The AI Doc: A Conversation on Artificial Intelligence",
-   "start": "2026-09-16T09:00:00-04:00",
-   "end": null,
-   "host": "The AI Policy Network and The Alliance for Secure AI",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Capitol Visitor Center, South Orientation Theater",
-   "virtual": false,
-   "url": "https://luma.com/nb0lyt3p",
-   "topics": [
-    "AI",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Documentary screening and discussion at the Capitol Visitor Center.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "9:00 AM",
-   "where": "Capitol Visitor Center, South Orientation Theater"
-  },
-  {
-   "id": 70,
-   "title": "Import Controls: Tools to Counter the CCP's Industrial Policy and Supply Chain Threats",
-   "start": "2026-09-16T10:00:00-04:00",
-   "end": null,
-   "host": "House Select Committee on the CCP",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "390 Cannon House Office Building",
-   "virtual": false,
-   "url": "https://chinaselectcommittee.house.gov/committee-activity/hearings/import-controls-tools-to-counter-the-ccp-s-industrial-policy-and-supply-chain-threats",
-   "topics": [
-    "China",
-    "industrial-policy",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 5,
-   "why": "China Select Committee hearing on import controls; core reading for the China track.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "10:00 AM",
-   "where": "390 Cannon House Office Building"
-  },
-  {
-   "id": 71,
-   "title": "Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global Race",
-   "start": "2026-09-16T10:00:00-04:00",
-   "end": null,
-   "host": "House Science, Space & Technology Committee",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "2318 Rayburn House Office Building",
-   "virtual": false,
-   "url": "https://science.house.gov/2026/9/investigations-and-oversight-subcommittee-balancing-biotechnology-innovation-and-biosecurity",
-   "topics": [
-    "biotech",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 4,
-   "why": "Biotech competition and biosecurity hearing.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "10:00 AM",
-   "where": "2318 Rayburn House Office Building"
-  },
-  {
-   "id": 72,
-   "title": "Senate Commerce Executive Session 25 (possible venue for the Thune/Klobuchar frontier AI bill)",
-   "start": "2026-09-16T10:00:00-04:00",
-   "end": null,
-   "host": "Senate Commerce Committee",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "SR-253, Russell Senate Office Building",
-   "virtual": false,
-   "url": "https://www.commerce.senate.gov/meetings/executive-session-25-09-16-2026/",
-   "topics": [
-    "AI"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Nothing AI on the agenda yet, but a possible last-minute slot for the frontier-AI framework.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "10:00 AM",
-   "where": "SR-253, Russell Senate Office Building"
-  },
-  {
-   "id": 82,
-   "title": "Strategic Assurance Dilemma: AI, Strategic Stability, and Nuclear Crises in South Asia",
-   "start": "2026-09-16T11:00:00-04:00",
-   "end": "2026-09-16T12:30:00-04:00",
-   "host": "Belfer Center",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Belfer Center, Harvard Kennedy School, Cambridge, MA",
-   "virtual": true,
-   "url": "https://www.belfercenter.org/event/strategic-assurance-dilemma-ai-strategic-stability-and-nuclear-crises-south-asia",
-   "topics": [
-    "AI",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "AI and nuclear stability; attend virtually, it is in Cambridge.",
-   "description": "",
-   "speakers": [],
-   "lat": 42.3712,
-   "lon": -71.1217,
-   "in_dc": false,
-   "time": "11:00 AM–12:30 PM",
-   "where": "Belfer Center, Harvard Kennedy School, Cambridge, MA (+ virtual)"
-  },
-  {
-   "id": 90,
-   "title": "AAAS Tech & Diplomacy Panel",
-   "start": "2026-09-16T13:00:00-04:00",
-   "end": "2026-09-16T14:30:00-04:00",
-   "host": "SAIS T&I focus area",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Room 422, Hopkins Bloomberg Center",
-   "virtual": false,
-   "url": null,
-   "topics": [
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 4,
-   "why": "How policymakers work with scientists in government, with a SAIS alum and a State Department AAAS fellow; lunch at 1, panel at 1:30.",
-   "description": "",
-   "speakers": [
-    "Olga Belogolova",
-    "Sydney Freeman",
-    "Kyle Nichols"
-   ],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "1:00 PM–2:30 PM",
-   "where": "Room 422, Hopkins Bloomberg Center"
-  },
-  {
-   "id": 75,
-   "title": "IST AI Happy Hour",
-   "start": "2026-09-16T18:00:00-04:00",
-   "end": "2026-09-16T20:00:00-04:00",
-   "host": "Institute for Security and Technology",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "Sudhouse DC, 1340 U St NW",
-   "virtual": false,
-   "url": "https://luma.com/6590krmj",
-   "topics": [
-    "AI",
-    "cyber"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 4,
-   "why": "IST's networking happy hour; the AI-security crowd in one room.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.917,
-   "lon": -77.031,
-   "in_dc": true,
-   "time": "6:00 PM–8:00 PM",
-   "where": "Sudhouse DC, 1340 U St NW"
-  },
   {
    "id": 104,
    "title": "AUKUS at Five: Progress, Challenges, and the Way Forward",
@@ -9297,7 +9098,9 @@
    ],
    "tags": [
     "think-tank",
-    "civil-society"
+    "civil-society",
+    "public",
+    "substack"
    ],
    "fit": 4,
    "why": "Privacy governance for AI agents, an emerging policy question.",
@@ -9363,6 +9166,33 @@
    "in_dc": false,
    "time": "11:30 AM",
    "where": "Virtual"
+  },
+  {
+   "id": 973,
+   "title": "Insuring Frontier AI: Congressional Staff Lunch Briefing",
+   "start": "2026-12-15T12:00:00-05:00",
+   "end": "2026-12-15T13:00:00-05:00",
+   "host": "Institute for Law & AI",
+   "source": "Caleb Knapp substack",
+   "location": "2123 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/23hs6aki",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "public",
+    "substack"
+   ],
+   "fit": 4,
+   "why": "Hill briefing on liability and insurance approaches to frontier AI governance.",
+   "description": "Congressional staff lunch briefing on insurance as a governance tool for frontier AI risk.",
+   "speakers": [],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "12:00 PM–1:00 PM",
+   "where": "2123 Rayburn House Office Building, Washington, DC"
   },
   {
    "id": 819,
@@ -9439,7 +9269,9 @@
    ],
    "tags": [
     "jhu",
-    "university"
+    "university",
+    "public",
+    "substack"
    ],
    "fit": 4,
    "why": "A leading critic of AI's material and political costs, in SAIS's own building.",
@@ -9576,7 +9408,8 @@
     "tech-geopolitics"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 4,
    "why": "China Select Committee hearing on US-China competition, core to ETI's tech-geopolitics focus.",
@@ -9749,7 +9582,8 @@
     "tech-geopolitics"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 5,
    "why": "Direct oversight of chip export controls, core ETI subject, on the Hill.",
@@ -9835,7 +9669,8 @@
     "AI"
    ],
    "tags": [
-    "hill"
+    "hill",
+    "substack"
    ],
    "fit": 5,
    "why": "Congressional oversight of the federal AI standards and evaluation center; core AI-governance hearing for ETI.",
@@ -10080,6 +9915,33 @@
    "where": "CNAS, 1152 15th St NW, Washington, DC"
   },
   {
+   "id": 967,
+   "title": "Affordable Mass in a U.S.-China Conflict",
+   "start": "2027-01-13T00:00:00-05:00",
+   "end": null,
+   "host": "CNAS",
+   "source": "daily page scan",
+   "location": "CNAS, 1152 15th St NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.cnas.org/events/affordable-mass-in-a-u-s-china-conflict",
+   "topics": [
+    "tech-geopolitics",
+    "China"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Attritable autonomous systems and defense-industrial capacity are core military-tech questions in U.S.-China competition.",
+   "description": "CNAS Defense Program event on fielding large numbers of low-cost drones and munitions for a potential U.S.-China conflict.",
+   "speakers": [],
+   "lat": 38.8994,
+   "lon": -77.0397,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "CNAS, 1152 15th St NW, Washington, DC"
+  },
+  {
    "id": 409,
    "title": "2027 Future of U.S. & China Conference",
    "start": "2027-01-14T09:00:00-08:00",
@@ -10278,6 +10140,36 @@
    "where": "Silicon Valley, CA (venue on registration)"
   },
   {
+   "id": 970,
+   "title": "Xiaobo Lü | Relocated Bargains: How Digital Legibility Reshapes State-Business Relations in China",
+   "start": "2027-01-22T12:00:00-08:00",
+   "end": "2027-01-22T13:20:00-08:00",
+   "host": "Stanford SCCEI",
+   "source": "daily page scan",
+   "location": "Goldman Room E409, Encina Hall, Stanford, CA",
+   "virtual": false,
+   "url": "https://sccei.fsi.stanford.edu/events/xiaobo-lu-relocated-bargains-how-digital-legibility-reshapes-state-business-relations-china",
+   "topics": [
+    "China",
+    "data/privacy"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 3,
+   "why": "Digital governance and state-business relations in China, a core China-tech policy theme.",
+   "description": "UC Berkeley political scientist Xiaobo Lü on how digital data infrastructure and state legibility change bargaining between the Chinese state and firms.",
+   "speakers": [
+    "Xiaobo Lü"
+   ],
+   "lat": 37.4273,
+   "lon": -122.1646,
+   "in_dc": true,
+   "time": "12:00 PM–1:20 PM PT",
+   "where": "Goldman Room E409, Encina Hall, Stanford, CA"
+  },
+  {
    "id": 669,
    "title": "Space Boot Camp for Nuclear Policy Professionals",
    "start": "2027-01-25T09:00:00-05:00",
@@ -10362,6 +10254,34 @@
    "in_dc": false,
    "time": "5:30 PM–8:00 PM",
    "where": "https://luma.com/event/evt-HU0QGbY9Dl46gcX"
+  },
+  {
+   "id": 966,
+   "title": "Forecast 2027: What lies ahead for the US-China commercial relationship",
+   "start": "2027-01-27T12:00:00-05:00",
+   "end": "2027-01-27T17:00:00-05:00",
+   "host": "US-China Business Council",
+   "source": "daily page scan",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://www.uschina.org/events/forecast-2027/",
+   "topics": [
+    "China",
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "tags": [
+    "industry"
+   ],
+   "fit": 3,
+   "why": "Industry view on export controls, market access and China's tech-industrial plans for the year ahead.",
+   "description": "USCBC's annual outlook on US-China commercial ties in 2027 as China heads toward its 21st Party Congress and implements the 15th Five-Year Plan.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "12:00 PM–5:00 PM",
+   "where": "Washington, DC"
   },
   {
    "id": 946,
@@ -10648,6 +10568,33 @@
    "in_dc": true,
    "time": "4:30 PM–6:45 PM PT",
    "where": "Bechtel Conference Center, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 968,
+   "title": "Aging at Home with AI: Caregiving, Privacy, and Technology",
+   "start": "2027-03-10T08:30:00-05:00",
+   "end": "2027-03-10T13:00:00-05:00",
+   "host": "Future of Privacy Forum",
+   "source": "daily page scan",
+   "location": "Hill Center DC, 921 Pennsylvania Ave SE, Washington, DC 20003",
+   "virtual": false,
+   "url": "https://fpf.org/fpf-event/save-the-date-aging-at-home-with-ai-caregiving-privacy-and-technology/",
+   "topics": [
+    "AI",
+    "data/privacy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Public DC convening on AI and privacy regulation in a fast-growing consumer use case.",
+   "description": "Save the date: FPF and the University of Arizona Eller College of Management half-day public event on AI caregiving tools for older adults and the privacy questions they raise.",
+   "speakers": [],
+   "lat": 38.8829796,
+   "lon": -76.9931422,
+   "in_dc": true,
+   "time": "8:30 AM–1:00 PM",
+   "where": "Hill Center DC, 921 Pennsylvania Ave SE, Washington, DC 20003"
   }
  ]
 }

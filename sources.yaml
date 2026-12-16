@@ -421,6 +421,16 @@ sources:
     tags: [public, think-tank]
     enabled: true
 
+  # Institute for Law & AI (LawAI): Hill staff briefings on frontier-AI liability/insurance. Its
+  # Dec 15, 2026 Rayburn briefing was an unlisted Luma event (Knapp miss #220); feed is empty for
+  # now but catches its public events. Checked 2026-12-16 with the project UA: HTTP 200.
+  - name: Institute for Law & AI (Luma)
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-e20b0AAMN1pMc9Q
+    type: ics
+    js: false
+    tags: [public, think-tank]
+    enabled: true
+
   # NVIDIA GTC DC side events (Nov 30-Dec 3, 2026), found on luma.com/dc 2026-11-14
   - name: NVIDIA GTC DC side events (Luma)
     url: https://api.lu.ma/ics/get?entity=calendar&id=cal-IGTUtC9M8rJP1tb

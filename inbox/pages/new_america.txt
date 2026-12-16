@@ -1,11 +1,11 @@
 # New America
 # https://www.newamerica.org/events/
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: think-tank
 
-American Pogroms <https://www.newamerica.org/events/american-pogroms/>
-December 15, 2026
-American Pogroms
-Author and terrorism expert Daniel Byman chronicles two centuries of mob violence in American history.
+The Better Animal: A Hopeful Tale of a Future America <https://www.newamerica.org/events/the-better-animal/>
+January 11, 2027
+The Better Animal: A Hopeful Tale of a Future America
+Learn more about this allegorical take on the state of our current political climate and technological advances.
 Virtual
 12PM – 1PM EST

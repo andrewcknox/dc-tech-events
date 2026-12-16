@@ -1,6 +1,6 @@
 # Computer History Museum
 # https://computerhistory.org/events/
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: bay-area, public
 
 Skip to main content
@@ -11,12 +11,14 @@ View past events here <https://computerhistory.org/past-events>
 CHM Live
 CHM Live is our premier event series. It offers original productions exploring historical and current issues in technology, entrepreneurship and innovation, as well as the ongoing transformation of computing and its impact on society.
 CHM Live <https://computerhistory.org/chm-live/>
-CHM Events
-2024 Fellow Awards Ceremony <https://computerhistory.org/events/2024-fellow-awards-ceremony/>
+Recent CHM Events
+20/20 Vision: Is This the Moment for Smart Glasses? <https://computerhistory.org/events/20-20-vision-is-this-the-moment-for-smart-glasses/>
+In Conversation with Boris Cherny, Creator of Claude Code <https://computerhistory.org/events/in-conversation-with-boris-cherny-creator-of-claude-code/>
+SRI at 80 <https://computerhistory.org/events/sri-at-80/>
+The Silicon Gold Rush <https://computerhistory.org/events/the-silicon-gold-rush/>
+2026 Fellow Awards Ceremony <https://computerhistory.org/events/2026-fellow-awards-ceremony/>
 Fei-Fei Li's AI Journey <https://computerhistory.org/events/fei-fei-lis-ai-journey/>
 Insanely Great <https://computerhistory.org/events/insanely-great/>
-NOVA Secrets in Your Data <https://computerhistory.org/events/nova-secrets-in-your-data/>
-Making Smalltalk <https://computerhistory.org/events/making-smalltalk/>
-Educating the Planet with Social Entrepreneur Sal Khan <https://computerhistory.org/events/educating-the-planet-with-social-entrepreneur-sal-khan/>
 Happy 40th Birthday Lisa! <https://computerhistory.org/events/happy-40th-birthday-lisa/>
 Revealing Lost Woman of Science Klári Dán von Neumann <https://computerhistory.org/events/revealing-lost-woman-of-science-klari-dan-von-neumann/>
+Vintage Computer Festival <https://computerhistory.org/events/vintage-computer-festival-4/>

@@ -1,6 +1,6 @@
 # Asia Society Northern California
 # https://asiasociety.org/northern-california/events
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: bay-area, think-tank
 
 Upcoming Events <https://asiasociety.org/northern-california/events>
@@ -13,7 +13,7 @@ Tech Series <https://asiasociety.org/northern-california/tech-series>
 Upcoming Events
  In-person and Online
 Conference
-2027 Future of U.S. & China Conference <https://asiasociety.org/northern-california/events/2027-future-us-china-conference>
+Future of U.S. & China Conference 2027 <https://asiasociety.org/northern-california/events/future-us-china-conference-2027>
 Thursday 14 Jan 2027 
  9 a.m. - 5 p.m.
  San Francisco
@@ -24,7 +24,7 @@ CONFERENCE | Asia Society Northern California’s annual Future of U.S. & China 
 Workshop
 Workshop On Assessing U.S.-China AI Capabilities: Trajectories, Uncertainties, and Strategic Implications <https://asiasociety.org/northern-california/events/workshop-assessing-us-china-ai-capabilities-trajectories-uncertainties-and-strategic-implications>
 Friday 15 Jan 2027 
- 9 a.m. - 4 p.m.
+ 9 a.m. - 5 p.m.
  San Francisco
  Time
 Calculate your local time » <https://www.thetimezoneconverter.com/>

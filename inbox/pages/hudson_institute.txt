@@ -1,42 +1,8 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: think-tank
 
-15
-December 2026
- In-Person Event | Hudson Institute
-America’s Opportunity in the Middle East: A Conversation with Senator Tim Sheehy
-Featured Speakers:
-Senator Tim Sheehy
-Joel Rayburn
-15
-December 2026
- In-Person Event | Hudson Institute
-America’s Opportunity in the Middle East: A Conversation with Senator Tim Sheehy
-Join Senator Tim Sheehy (R-MT) and Senior Fellow Joel Rayburn for a conversation on how Congress should approach the current dynamics in the Middle East.
- TUESDAY 10:30 a.m. - 11:30 a.m.
-Featured Speakers:
-Senator Tim Sheehy
-Joel Rayburn
-Learn More <https://www.hudson.org/events/americas-opportunity-middle-east-conversation-senator-tim-sheehy>
-15
-December 2026
- In-Person Event | Hudson Institute
-Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly 
-Featured Speakers:
-James P. Danly
-Jeremy Hunt
-15
-December 2026
- In-Person Event | Hudson Institute
-Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly 
-Join Hudson Institute for a keynote address by Deputy Secretary of Energy James P. Danly on the Trump administration’s energy dominance agenda, followed by a fireside chat with Fellow Jeremy Hunt. The discussion will cover delivering affordable, reliable, and secure power; meeting surging electricity demand from artificial intelligence, data centers, and manufacturing; modernizing the grid; and expanding American energy exports to our allies.
- TUESDAY 1:30 p.m. - 2:30 p.m.
-Featured Speakers:
-James P. Danly
-Jeremy Hunt
-Learn More <https://www.hudson.org/events/energy-dominance-american-strength-conversation-deputy-secretary-energy-james-p-danly>
 21
 December 2026
  In-Person Event | Hudson Institute
@@ -73,6 +39,40 @@ Featured Speakers:
 Matthew Whitaker
 Peter Rough
 Learn More <https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew>
+15
+December 2026
+ Past Event
+Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly 
+Featured Speakers:
+James P. Danly
+Jeremy Hunt
+15
+December 2026
+ Past Event
+Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly 
+Join Hudson Institute for a keynote address by Deputy Secretary of Energy James P. Danly on the Trump administration’s energy dominance agenda, followed by a fireside chat with Fellow Jeremy Hunt. The discussion will cover delivering affordable, reliable, and secure power; meeting surging electricity demand from artificial intelligence, data centers, and manufacturing; modernizing the grid; and expanding American energy exports to our allies.
+ TUESDAY 1:30 p.m. - 2:30 p.m.
+Featured Speakers:
+James P. Danly
+Jeremy Hunt
+Learn More <https://www.hudson.org/events/energy-dominance-american-strength-conversation-deputy-secretary-energy-james-p-danly>
+15
+December 2026
+ Past Event
+America’s Opportunity in the Middle East: A Conversation with Senator Tim Sheehy
+Featured Speakers:
+Senator Tim Sheehy
+Joel Rayburn
+15
+December 2026
+ Past Event
+America’s Opportunity in the Middle East: A Conversation with Senator Tim Sheehy
+Join Senator Tim Sheehy (R-MT) and Senior Fellow Joel Rayburn for a conversation on how Congress should approach the current dynamics in the Middle East.
+ TUESDAY 10:30 a.m. - 11:30 a.m.
+Featured Speakers:
+Senator Tim Sheehy
+Joel Rayburn
+Learn More <https://www.hudson.org/events/americas-opportunity-middle-east-conversation-senator-tim-sheehy>
 11
 December 2026
  Past Event
@@ -147,7 +147,6 @@ December 2026
 Connected Vehicles, Manufacturing, and National Security: A Conversation with Senator Bernie Moreno
 Join Senator Moreno for a fireside discussion with Executive Vice President Joel Scanlon on protecting American industry from predatory competition and the rapid convergence between industrial and national security being driven by the proliferation of advanced technologies. 
  THURSDAY 12:00 p.m. - 12:45 p.m.
-Add to calendar
 Featured Speakers:
 Senator Bernie Moreno
 Joel Scanlon

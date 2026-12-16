@@ -1,6 +1,6 @@
 # Secure World Foundation
 # https://www.swfound.org/upcoming-events
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: civil-society, space
 
 Upcoming Events
@@ -9,7 +9,9 @@ Explore Our List of Upcoming Events
 Narrow your search with the filters below.
 Thank you! Your submission has been received!
 Oops! Something went wrong while submitting the form.
+01/14/2027 11:00 AMEST (UTC-5)ConferenceIan Christensen to Moderate Panel on Orbital Logistics at SpaceCom 2027OnlineOrange County Convention Center (OCCC) | Orlando, FloridaJanuary 14, 2027Register for Event <https://www.swfound.org/events/ian-christensen-to-moderate-panel-on-orbital-logistics-at-spacecom-2027>
 01/25/2027 9:00 AMEST (UTC-5)WorkshopSpace Boot Camp for Nuclear Policy ProfessionalsOnlineWashington, D.C.SWF will host a weeklong Space Boot Camp in Washington, D.C. for early-career nuclear policy professionals.January 25, 2027Register for Event <https://www.swfound.org/events/space-boot-camp-for-nuclear-policy-professionals>
+02/25/2027 11:40 AMSGT (UTC+8)ConferenceSingapore Space Summit 2027OnlineSands Expo and Convention Centre, Marina Bay Sands, SingaporeFebruary 25, 2027Register for Event <https://www.swfound.org/events/singapore-space-summit-2027>
 1
 No results. Please 
 click here <https://www.swfound.org/upcoming-events>

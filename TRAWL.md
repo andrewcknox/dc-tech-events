@@ -101,7 +101,7 @@ DC's AI/defense-tech community runs almost entirely on Luma. In Chrome, check:
   (cal-WzpdUQqj4iM0Yl6), Center for Technology & Statecraft (cal-cvLhoiSidIrXJIi), Squadra Ventures
   (cal-faJsEcJ06uVdslO; co-hosts ETI's Boundary Breakers), ACE Health Foundation & Millennium Project
   (cal-oFEiXyJHfoilbmL), FORUM (cal-Tn6cyJNXCthwmT1), CTA GLA Events (cal-OxRqSca9MWAMMLA) and FAS
-  (cal-Up6yh1DKuIWHRIm), the last three added 2026-12-08. Feed URL pattern: `https://api.lu.ma/ics/get?entity=calendar&id=<cal-id>`; the
+  (cal-Up6yh1DKuIWHRIm), the last three added 2026-12-08, and Institute for Law & AI (cal-e20b0AAMN1pMc9Q, "LawAI events", added 2026-12-16; its Hill briefings are often unlisted, so also search Luma for "Institute for Law & AI" or "LawAI"). Feed URL pattern: `https://api.lu.ma/ics/get?entity=calendar&id=<cal-id>`; the
   cal id is in the event page HTML (`"calendar":{"api_id":...`).
 - Hosts that post from a *personal* Luma calendar (no org feed to subscribe to), so check them by
   searching Luma for the host name: IAPS, DCMC (AI Governance Happy Hour), Inclusive Abundance,

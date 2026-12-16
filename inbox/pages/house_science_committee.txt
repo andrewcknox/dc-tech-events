@@ -1,12 +1,64 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: hill
 
 ### Full Committee Hearing - The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture
 Link: https://science.house.gov/2026/12/full-committee-hearing-the-next-generation-of-weather-satellites-optimizing-america-s-orbital-architecture
 Published: Wed, 350 Dec 2026 10:00:00 EST
 
+
+### Opening Statement of Chairman Brian Babin at The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture
+Link: https://science.house.gov/2026/12/opening-statement-of-chairman-brian-babin-at-next-gen-of-weather-satellites
+Published: Wed, 350 Dec 2026 12:00:00 EST
+Good morning. Thank you to our witness, Mr. Jordan, for joining us today.
+NOAA’s satellite architecture and forecasting capabilities remain crucial to our national security and the protection of life and property. In fact, satellites provide 95 percent of the data used in weather forecast models. Satellite acquisitions consistently represent one of NOAA’s largest expenditures. As such, this Committee must remain informed of the agency’s plans to develop and modernize these systems.
+One of this Committee’s top priorities is enhancing the accuracy of weather forecasting. Last year, we unanimously passed H.R. 5089, the Weather Act Reauthorization Act, underscoring our bipartisan commitment to this effort.
+NOAA’s short- and long-term forecasts rely on data from multiple sources, including satellites operating in both low Earth orbit (LEO) and geostationary orbit (GEO). While geostationary satellites allow us to continuously monitor weather conditions over specific regions, polar-orbiting satellites provide global coverage and essential atmospheric measurements.
+Unfortunately, over the past three decades, cost overruns, technical challenges, and scheduling delays repeatedly forced NOAA to restructure its satellite programs. As we develop the next generation of these systems, we must learn from past mistakes and break this cycle of overpromising and underdelivering.
+As a Texan, I know all too well the importance of accurate and timely weather warnings. During the tragic flooding along the Guadalupe River in July 2025, National Weather Service forecasters used satellite data and ground-based radar observations to issue early warnings.
+When severe weather strikes, every minute matters. We cannot afford gaps in the observations that make these lifesaving forecasts possible.
+In January, this Committee examined the role NOAA plays in supporting our warfighters abroad. The Department of Defense emphasized the importance of interagency collaboration and access to secure, reliable, and accurate weather data for our national security.
+As a roughly $6 billion agency, NOAA must make the most of every dollar appropriated by Congress. I look forward to discussing how collaboration among NOAA, the commercial sector, and international partners can advance the development of our next generation of weather satellites.
+We must also consider how NOAA can better leverage commercially available weather data to meet its operational requirements while reducing costs and maintaining reliable observations.
+Today, we will examine the progress of NOAA’s Geostationary Extended Observations (GeoXO) program. As NOAA’s flagship next-generation geostationary satellite program, GeoXO must remain on schedule without compromising the quality or continuity of its data.
+This Committee has requested a report from the Government Accountability Office on the progress of GeoXO, including the use of specific instruments. Given the program’s recent restructuring, I hope to gain a clearer understanding of which instruments and capabilities NOAA plans to deploy.
+I am also interested in NOAA’s development of the Near Earth Orbit Network, or NEON, which represents a departure from traditional, larger satellite platforms. By distributing instruments across smaller satellites, NOAA has an opportunity to shorten development timelines, reduce risks, and more readily incorporate new technologies.
+As policymakers, we must identify opportunities to improve forecasting, eliminate unnecessary duplication, and maximize the return on taxpayers’ investments.
+I am eager to hear from our witness about how we can meet our nation’s future weather data needs, keep these programs on schedule, and deliver the accurate and timely forecasts the American people need and deserve.
+
+### Chairman Babin, Ranking Member Lofgren Applaud House Passage of Bipartisan AI Legislation
+Link: https://science.house.gov/2026/12/chairman-babin-ranking-member-lofgren-applaud-house-passage-of-bipartisan-ai-legislation
+Published: Tue, 349 Dec 2026 12:00:00 EST
+(Washington, D.C.) – Today, House Science, Space, and Technology Committee 
+Chairman Brian Babin
+ and 
+Ranking Member Zoe Lofgren 
+issued the following statements after the House passed two bipartisan bills: 
+H.R. 2385, the CREATE AI Act <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001KoI1wvS-_Asy168UX6w0TOWcNdh3-ZFqWHDdu8OjG1Hcf58NX5wBtpfGJp05ePp-n5MHBjmp1Gt-VyZawbXknx_MFxShYDvgRez_TSeOSZLOSghBPB-vXe1GSQ8Zs3sCnVKNG87vsLHilJse_urqUSglZgZi7CDwJLCqe3_NO3WwCUB-KoLAxxaQA3a-t21WkhHgqxle-1g=&c=YC4YE9DbnkSP3AOYkBNyQULW_mFg1mpaK4Hh9s_Rlc98DlkXq_SzeQ==&ch=5yiP18vfH5cnPJc1XI3HyKm7P-nN1lZPUNWRV7o__Vtnwz8bkGG7mg==__;!!BSgrhSFG!C44C4yfHW5z7J3wOMgZIDFCoXsGmjaj5qyNin93SPo36E3ZiT_gxgNUJXeC6AqA0pP3E5bUVRvZ4_cBWL0aFLXzNkkIxeRSlCsjANCbcT0QNiA$>
+, and 
+H.R. 5584, the LIFT AI Act <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001KoI1wvS-_Asy168UX6w0TOWcNdh3-ZFqWHDdu8OjG1Hcf58NX5wBtpfGJp05ePp-T9nFJDPNzNp4Oo-mb3ROi_goB5OVOHXN5_XvR16sug4S9YJpZYkUUaTint78Fs2Cr9DXki5WiYw5XrpKMvpBbdJ5JWYoESeRaNI9Ew_mZdKnf-UBXlXoCT_EVVoLvBJK&c=YC4YE9DbnkSP3AOYkBNyQULW_mFg1mpaK4Hh9s_Rlc98DlkXq_SzeQ==&ch=5yiP18vfH5cnPJc1XI3HyKm7P-nN1lZPUNWRV7o__Vtnwz8bkGG7mg==__;!!BSgrhSFG!C44C4yfHW5z7J3wOMgZIDFCoXsGmjaj5qyNin93SPo36E3ZiT_gxgNUJXeC6AqA0pP3E5bUVRvZ4_cBWL0aFLXzNkkIxeRSlCsjANCZYNkANdA$>
+.
+"The United States must remain at the forefront of AI innovation," 
+said Chairman Babin
+. "These two bipartisan bills will help unleash American ingenuity by giving our researchers the tools to drive scientific discovery and equipping our students with the skills to succeed in the workforce of tomorrow. Our ability to outpace the Chinese Communist Party in this critical technology depends on cultivating talent here at home. I thank Ranking Member Lofgren and our colleagues for their work on these efforts."
+"These bipartisan bills are two steps in the right direction as we work to build a future as a leader in the evolving AI landscape," 
+said
+Ranking Member Zoe Lofgren
+. "As we look to lead the globe in both AI innovation and setting regulations for AI safety, we have to do more to support AI education at every level. I’m so proud that we have now authorized and funded the NAIRR in the House. Full-scale implementation of this program is the pivotal next step that would fuel cutting-edge AI research and expand the talent pool across the country so that the U.S. can continue to lead the world in AI. I’m thankful to my Science Committee colleagues for their partnership on these bills."
+Highlights of 
+H.R. 2385 <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001KoI1wvS-_Asy168UX6w0TOWcNdh3-ZFqWHDdu8OjG1Hcf58NX5wBtk-hpPDYPE7D9GKrmOtfyxsYInj5ey4Axk48BXTSvpg7GFhmzi72l28bMWDWzOkZpmrcrmgCnmZ5JAD8UW-FB67JSs4nG0UoYfB4Dl991gSCRAupSVO8GHEBxMw9z_1A5dZ5nf02GuLBWrq1pI-ZovrXqDRsLCbRGd3o6CzkuROCeqYyMn6cVK7LdbZK_tY-c8r8sp9gZ34i2BecuIKCW4cn8IKaNMWdPYDwnHjOqs-hFjb0xqiqXIE67pIaiwjiiShubMmESdhF3L80Lajk9fa7MO4GvuJfPPpGmuJ3_2BYkLYodlyD9z04TEpmDaxi5w==&c=YC4YE9DbnkSP3AOYkBNyQULW_mFg1mpaK4Hh9s_Rlc98DlkXq_SzeQ==&ch=5yiP18vfH5cnPJc1XI3HyKm7P-nN1lZPUNWRV7o__Vtnwz8bkGG7mg==__;!!BSgrhSFG!C44C4yfHW5z7J3wOMgZIDFCoXsGmjaj5qyNin93SPo36E3ZiT_gxgNUJXeC6AqA0pP3E5bUVRvZ4_cBWL0aFLXzNkkIxeRSlCsjANCbqtQNmXg$>
+:
+Establishes the National Artificial Intelligence Research Resource (NAIRR) to expand access to computing power, datasets, and specialized tools for AI research.
+Provides a free tier of access to reduce barriers for researchers, educators, students, and small businesses.
+Strengthens American innovation and competitiveness by broadening participation in AI research and development.
+Requires privacy and research security safeguards to prevent foreign adversaries from exploiting the program.
+Highlights of 
+H.R. 5584 <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001KoI1wvS-_Asy168UX6w0TOWcNdh3-ZFqWHDdu8OjG1Hcf58NX5wBtk-hpPDYPE7DdR6-uO6vWkqUg5mbqZvnrek8qOvivvgmWhp5sIG5alSJW-TbWkJPU-peMO5Pm-sL9n2g2nvHZZW0WlhIxtXqxXdn8NSjSrPzfkDF-rayXHP8OlM-h3ZiXJSJQ1XxgIgS57676v-XJ8QyYZ-e4g1DY0HuWWRnnXkplGjBOvQUu41eVRMUR7uN3h6SZE0yb6eMWPPe-aaaEpCkV8BmK8k-e5LCNxKQfyeo1XU3EcMK1yQOvglYF5RmGQ1J4JdnNSK77OWawMnsfwIkl_sRlZcvnsSwJI7NMiLhYIN7NcJxpHNwVrXEn_bXjA==&c=YC4YE9DbnkSP3AOYkBNyQULW_mFg1mpaK4Hh9s_Rlc98DlkXq_SzeQ==&ch=5yiP18vfH5cnPJc1XI3HyKm7P-nN1lZPUNWRV7o__Vtnwz8bkGG7mg==__;!!BSgrhSFG!C44C4yfHW5z7J3wOMgZIDFCoXsGmjaj5qyNin93SPo36E3ZiT_gxgNUJXeC6AqA0pP3E5bUVRvZ4_cBWL0aFLXzNkkIxeRSlCsjANCa9bjrp3g$>
+:
+Authorizes the National Science Foundation to support programs promoting AI literacy among K–12 students and educators.
+Supports the development of age-appropriate AI learning materials, teacher training, and hands-on educational tools.
+Helps prepare the next generation of Americans for an AI-driven economy.
 
 ### Chairman Babin Selected to Serve as Republican Leader of the House Science, Space, and Technology Committee for the 120th Congress
 Link: https://science.house.gov/2026/12/chairman-babin-selected-to-serve-as-republican-leader-of-the-house-science-space-and-technology-committee-for-the-120th-congress
@@ -298,38 +350,3 @@ Requires the methodology to meet the needs of federal and state law enforcement,
 Requires pilot studies using red snapper and tuna to test the methodology across both stationary and highly migratory fish stocks.
 Directs agencies, to the extent practicable, to develop a methodology capable of testing prepared seafood, including ceviche, sashimi, sushi, and poke. 
 Following House passage, S. 283 now returns to the Senate for consideration of the House amendment.
-
-### Chairman Babin Issues Statement Following Briefing on AI Agent Cyber Incident
-Link: https://science.house.gov/2026/9/chairman-babin-issues-statement-following-briefing-on-ai-agent-cyber-incident
-Published: Tue, 258 Sep 2026 12:00:00 EST
-(Washington, D.C.) – House Science, Space, and Technology Committee 
-Chairman Brian Babin
- issued the following statement after a bipartisan, Committee-wide briefing with representatives from Hugging Face, METR, OpenAI, and Anthropic regarding security incidents initially disclosed by Hugging Face in July, as well as additional incidents reported more recently. The briefing provided Committee members an opportunity to assess these events, their broader implications for AI development and deployment, and potential policy considerations.
-"I thank these company representatives for appearing before Committee members and for today’s productive discussion surrounding this incident," 
-said Chairman Babin
-. "As AI becomes increasingly capable, we can promote the development of trustworthy and reliable systems without sacrificing the innovation that gives America a competitive edge. I look forward to continued engagement with AI and emerging technology companies as we navigate this evolving landscape. Like any new technology, AI presents both risks and opportunities. Our overarching goal remains clear: ensuring that America—not the Chinese Communist Party—leads the global AI race."
-
-### Opening Statement of Chairman Brian Babin at Innovation in Disaster Prevention: Advancing Technology for Prediction and Response
-Link: https://science.house.gov/2026/9/opening-statement-of-chairman-brian-babin-at-natural-disasters-hearing
-Published: Tue, 258 Sep 2026 12:00:00 EST
-Welcome to today’s hearing, “Innovation in Disaster Prevention: Advancing Technology for Prediction and Response.”
-I want to thank our witnesses for being here this morning to discuss how emerging technologies can help protect our communities from natural disasters.
-This Committee has a long history of examining how science and technology can protect American lives, and few missions are more urgent than helping communities better predict, prepare for, and respond to these events.
-Just last year, in my home state of Texas, we experienced catastrophic flooding in the Hill Country that claimed more than 130 innocent lives, including dozens of children.
-In the aftermath, Texas invested millions of dollars in new flood-warning infrastructure, including river gauges, outdoor sirens, and a real-time warning system. When flooding struck the region again this summer, county officials reported that the new system performed as intended, and no fatalities occurred.
-This is a powerful reminder of what is at stake. When communities have better information and more time to act, technology can help save lives.
-Of course, floods are far from the only threat we face. My district has been hit by hurricanes, tornadoes, floods, ice storms, and the occasional wildfire. Across Texas, we also face drought, earthquakes, and even landslides.
-Pretty much everything except volcanoes—and thankfully, we don’t have to worry much about those.
-Fortunately, our ability to understand and respond to these hazards is advancing rapidly.
-Artificial intelligence can improve forecasting and help emergency managers make sense of enormous amounts of data. Advanced sensors can monitor changing conditions in real time. Satellites can provide detailed information from areas that may be difficult or dangerous to reach. Autonomous systems can help assess damage and support search-and-rescue operations.
-We are well beyond the days when spotting a wildfire meant relying on someone sitting in a fire tower looking for smoke. Today, cameras equipped with machine-learning technology can scan continuously for signs of fire, while satellites can detect and track fires from space. In 2025 alone, ground-based systems detected more than 900 fires before they were reported by the public.
-But developing these technologies is only part of the challenge.
-A forecast is only useful if emergency managers receive it in time. A warning only works if it reaches the people in harm’s way—and gives them information they can understand and act on.
-The “last mile” between collecting and analyzing data and getting actionable information to the public remains a weak link in our disaster-response system. Gaps remain in message clarity, geographic precision, connectivity, and the ability to turn warnings into timely protective action.
-Today, we will hear directly from experts working to close those gaps. We will examine developments in artificial intelligence, autonomous systems, advanced sensing, commercial satellite capabilities, data analytics, and next-generation communications—and, importantly, what it takes to move promising technology out of the lab and into the hands of emergency managers and first responders.
-That means identifying the barriers standing in the way. Lengthy contracting processes, fragmented funding streams, and difficulty integrating new technologies into existing systems can all slow deployment, even when the technology itself is ready.
-This Committee has already taken steps to address some of these challenges. Last year, we advanced the Weather Act Reauthorization Act to strengthen weather research and forecasting, expand the use of commercial data, and improve how critical weather and flood alerts reach the public.
-And just this summer, we advanced legislation to modernize the National Earthquake Hazards Reduction Program, including efforts to improve earthquake monitoring, early warning, hazard mapping, and resilience.
-We must continue that work by breaking down barriers, supporting critical research, and helping ensure American innovation translates into practical tools that protect lives and property. Today’s hearing will help us build on these efforts and identify where emerging technologies can make an even greater difference.
-Again, I appreciate our witnesses being here today, and I look forward to your testimony and our discussion.
-With that, I yield back the balance of my time.

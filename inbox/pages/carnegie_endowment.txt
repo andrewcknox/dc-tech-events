@@ -1,19 +1,9 @@
 # Carnegie Endowment
 # https://carnegieendowment.org/events
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: think-tank
 
 Global - Events
-DECEMBER
-15
-2026
-Event
-After Netanyahu: A Conversation with Anshel Pfeffer <https://carnegieendowment.org/events/2026/12/after-netanyahu-a-conversation-with-anshel-pfeffer>
-December 15, 2026
-10:00 AM - 10:45 AM EST
-Aaron David Miller
-, 
-Anshel Pfeffer
 DECEMBER
 16
 2026

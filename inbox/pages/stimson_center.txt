@@ -1,19 +1,14 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
 Events
 Explore Stimson events where experts, policymakers, and practitioners come together to tackle global challenges and advance practical solutions.
 Upcoming Event
-South Asia and China: The View from Pakistan <https://www.stimson.org/event/south-asia-and-china-the-view-from-pakistan/>
-The geopolitics of South Asia and China have been intertwined for decades, but ties have only become more important and complicated in recent years. Pakistan’s relationship with China is vital and includes defense…
- December 16, 2026 
- 9:30 AM (US Eastern) 
- Online Only 
-Upcoming Event
 Latin America and the “Godzilla” El Niño: Managing Agriculture, Energy, and Migration Risks <https://www.stimson.org/event/latin-america-and-the-godzilla-el-nino-managing-agriculture-energy-and-migration-risks/>
+This year’s El Niño weather event is forecasted to be the strongest on record. As the periodic warming of the Pacific Ocean unfolds on a hotter planet, the impacts in Latin America are…
  December 18, 2026 
  11:00 AM (US Eastern) 
  Online Only 

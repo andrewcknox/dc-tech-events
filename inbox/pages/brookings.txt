@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: think-tank
 
 Events
@@ -10,11 +10,39 @@ Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads
 .
  Featured Events
 December
-15
+17
 2026
-Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
+Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
  Online only
+ Thursday, 9:00 am - 10:00 am EST
+Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
+ Upcoming Event
+December
+17
+2026
+Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
+ Stablecoins: What purpose are they serving and what happens if they go awry?
+ The Brookings Institution, Washington D.C.
+ Thursday, 9:30 am - 12:00 pm EST
+Cutting government: The right way and the wrong way <https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/>
+ Upcoming Event
+January
+07
+2027
+U.S. Government & Politics <https://www.brookings.edu/topics/u-s-politics-government/>
+ Cutting government: The right way and the wrong way
+ The Brookings Institution, Washington D.C.
+ Thursday, 10:00 am - 11:15 am EST
+China’s global ambitions and the future of the international order <https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/>
+ Upcoming Event
+January
+12
+2027
+Security Alliances & Partnerships <https://www.brookings.edu/topics/security-alliances-partnerships/>
+ China’s global ambitions and the future of the international order
+ The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
+Upcoming
 Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
  Upcoming Event
 December
@@ -33,9 +61,27 @@ Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
  Stablecoins: What purpose are they serving and what happens if they go awry?
  The Brookings Institution, Washington D.C.
  Thursday, 9:30 am - 12:00 pm EST
-Upcoming
-Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
+Cutting government: The right way and the wrong way <https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/>
  Upcoming Event
+January
+07
+2027
+U.S. Government & Politics <https://www.brookings.edu/topics/u-s-politics-government/>
+ Cutting government: The right way and the wrong way
+ The Brookings Institution, Washington D.C.
+ Thursday, 10:00 am - 11:15 am EST
+China’s global ambitions and the future of the international order <https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/>
+ Upcoming Event
+January
+12
+2027
+Security Alliances & Partnerships <https://www.brookings.edu/topics/security-alliances-partnerships/>
+ China’s global ambitions and the future of the international order
+ The Brookings Institution, Washington DC
+ Tuesday, 2:00 pm - 3:00 pm EST
+Recent Past Events
+Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
+ Past Event
 December
 15
 2026
@@ -43,25 +89,6 @@ Higher Education <https://www.brookings.edu/topics/higher-education-2/>
  Undergraduate borrowing in a new federal loan landscape
  Online only
  Tuesday, 2:00 pm - 3:00 pm EST
-Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
- Upcoming Event
-December
-17
-2026
-Global Education <https://www.brookings.edu/topics/education-in-developing-nations/>
- Financing early childhood care and education: Tools and resources for costing, budgeting, and planning
- Online only
- Thursday, 9:00 am - 10:00 am EST
-Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
- Upcoming Event
-December
-17
-2026
-Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
- Stablecoins: What purpose are they serving and what happens if they go awry?
- The Brookings Institution, Washington D.C.
- Thursday, 9:30 am - 12:00 pm EST
-Recent Past Events
 Head cases: America’s politics of intellect and indignation <https://www.brookings.edu/events/head-cases-americas-politics-of-intellect-and-indignation/>
  Past Event
 December
@@ -89,13 +116,4 @@ Terrorism & Extremism <https://www.brookings.edu/topics/terrorism-extremism/>
  The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities
  Online Only
  Wednesday, 10:00 am - 11:15 am EST
-Is the United States prepared to meet the long-term care needs of the baby boom generation? <https://www.brookings.edu/events/is-the-united-states-prepared-to-meet-the-long-term-care-needs-of-the-baby-boom-generation/>
- Past Event
-December
-09
-2026
-Health Care Policy <https://www.brookings.edu/topics/health-care-policy/>
- Is the United States prepared to meet the long-term care needs of the baby boom generation?
- The Brookings Institution, Washington D.C.
- Wednesday, 9:00 am - 11:00 am EST
 See all past events <https://www.brookings.edu/past-events/>

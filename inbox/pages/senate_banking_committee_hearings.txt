@@ -1,21 +1,12 @@
 # Senate Banking Committee hearings
 # https://www.banking.senate.gov/hearings
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: hill
 
 Skip to content
 Open menu
 Hearings
 Upcoming Hearings
-December
-15
-Hearing
-Oversight of Prudential Regulators <https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/>
-Dirksen Senate Office Building 538 THE COMMITTEE ON BANKING, HOUSING, AND URBAN AFFAIRS will meet in OPEN SESSION, HYBRID FORMAT to conduct a hearing entitled, “Oversight of Prudential Regulators.” The witnesses will be: The Honorable Michelle Bowman, Vice Chair for Supervision, Board of Governors of the Federal Reserve System; The Honorable Jonathan Gould, Comptroller, Office of the Comptroller of the Currency; The Honorable John Crews, Chairman, National Credit Union Administration; and The Honorable Travis Hill, Chairman, Federal Deposit Insurance Corporation.
-All hearings are webcast live and will not be available until the hearing starts. Individuals with disabilities who require an auxiliary aid or service, including closed captioning service for webcast hearings, should contact the committee clerk at 202-224-7391 at least three business days in advance of the hearing date.
-10:00am
-Watch <https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/#video>
-Witnesses <https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/#witnesses>
 December
 17
 Hearing
@@ -26,9 +17,9 @@ All hearings are webcast live and will not be available until the hearing starts
 Watch <https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/#video>
 Witnesses <https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/#witnesses>
 Calendar
-November <https://www.banking.senate.gov/hearings/?cal=2026-11#calendar>
+November <https://www.banking.senate.gov/hearings/?q=gas+fees&cal=2026-11#calendar>
 December 2026
-January <https://www.banking.senate.gov/hearings/?cal=2027-01#calendar>
+January <https://www.banking.senate.gov/hearings/?q=gas+fees&cal=2027-01#calendar>
 Tuesday, December 
 1
 Wednesday, December 

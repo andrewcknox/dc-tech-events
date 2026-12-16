@@ -1,6 +1,6 @@
 # Stanford Center on China's Economy and Institutions (SCCEI)
 # https://sccei.fsi.stanford.edu/events
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: bay-area, university
 
 All SCCEI Events
@@ -23,7 +23,7 @@ Goldman Room E409, Encina Hall
  Speaker: 
  Emma Xiaolu Zang, Associate Professor of Sociology, Biostatistics, and Global Affairs, Yale University 
  Seminars
-Xiaobo Lü | SCCEI Seminar <https://sccei.fsi.stanford.edu/events/xiaobo-lu-sccei-seminar>
+Xiaobo Lü | Relocated Bargains: How Digital Legibility Reshapes State–Business Relations in China <https://sccei.fsi.stanford.edu/events/xiaobo-lu-relocated-bargains-how-digital-legibility-reshapes-state-business-relations-china>
 Friday, January 22, 2027
 12:00 PM - 1:20 PM
 (Pacific)

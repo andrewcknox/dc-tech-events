@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-15T11:49:16.355052-05:00
+# fetched 2026-12-16T12:19:47.599664-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -96,6 +96,21 @@ Online:
 This event is open to the public. Registration is required.
  Speaker: 
  Utku Balaban 
+ Seminars
+Bruno Brandão — Courts and Authoritarian Populism: Defenders of Democracy or Threats to It? <https://fsi.stanford.edu/events/bruno-brandao-courts-and-authoritarian-populism-defenders-democracy-or-threats-it>
+Wednesday, January 20, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register Now <https://app.smartsheet.com/b/form/01a275e133e17001a026e1f714fd2936>
+Join via Zoom - pw: 123456 <https://stanford.zoom.us/j/94822944581?pwd=0h1k1x8mOOKPifPG2c3Vmc5losDNsv.1>
+This event is hosted by the Program on Capitalism and Democracy, a joint initiative of CDDRL and the Corporations and Society Initiative (CASI) at Stanford’s GSB.  Only those with an active Stanford ID and access to the 
+William J. Perry Conference Room, Encina Hall, 2nd Floor
+, may attend in person. Others may attend virtually, via Zoom.
+Registration required.
+ Speaker: 
+ Bruno Brandão 
+ Moderator: 
+Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
 Information Session — Fisher Family CDDRL Honors Program AY27-28 <https://fsi.stanford.edu/events/information-session-fisher-family-cddrl-honors-program-ay27-28>
 Wednesday, January 20, 2027
 12:00 PM - 1:30 PM
@@ -138,7 +153,7 @@ Conference Room, Garden Level, Encina Hall East,
  Moderator: 
 Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
  Seminars
-Xiaobo Lü | SCCEI Seminar <https://fsi.stanford.edu/events/xiaobo-lu-sccei-seminar>
+Xiaobo Lü | Relocated Bargains: How Digital Legibility Reshapes State–Business Relations in China <https://fsi.stanford.edu/events/xiaobo-lu-relocated-bargains-how-digital-legibility-reshapes-state-business-relations-china>
 Friday, January 22, 2027
 12:00 PM - 1:20 PM
 (Pacific)
@@ -147,14 +162,7 @@ Goldman Room E409, Encina Hall
  Speaker: 
  Xiaobo Lü, Associate Professor of Political Science, University of California, Berkeley 
  Seminars
-A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg <https://fsi.stanford.edu/events/world-without-secrets-international-politics-era-eroding-secrecy-erik-lin-greenberg>
-Tuesday, January 26, 2027
-12:00 PM - 1:15 PM
-(Pacific)
-Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
-William J. Perry Conference Room
- Seminars
-Accepting Asylum Seekers in the Absence of an Asylum Law: Taiwan's Ad hoc Solutions <https://fsi.stanford.edu/events/accepting-asylum-seekers-absence-asylum-law-taiwans-ad-hoc-solutions>
+Accepting Asylum Seekers in the Absence of an Asylum Law: Taiwan's Ad Hoc Solutions <https://fsi.stanford.edu/events/accepting-asylum-seekers-absence-asylum-law-taiwans-ad-hoc-solutions>
 Tuesday, January 26, 2027
 12:00 PM - 1:15 PM
 (Pacific)
@@ -166,6 +174,13 @@ Encina Hall, 3rd Floor
  Angela Ju, Shorenstein APARC Taiwan Program Kwoh-Ting Li Fellow and Associate Professor of International Affairs & Political Science at St. Edward’s University 
  Moderator: 
  Pei-Chia Lan 
+ Seminars
+A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg <https://fsi.stanford.edu/events/world-without-secrets-international-politics-era-eroding-secrecy-erik-lin-greenberg>
+Tuesday, January 26, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
+William J. Perry Conference Room
  Seminars
 Israel Insights Webinar with Gallia Lindenstrauss & Hay Eytan Cohen Yanarocak — The Future of Israel-Turkey Relations <https://fsi.stanford.edu/events/israel-insights-webinar-gallia-lindenstrauss-hay-eytan-cohen-yanarocak-future-israel-turkey>
 Wednesday, January 27, 2027
@@ -253,17 +268,6 @@ Anna Grzymała-Busse <https://fsi.stanford.edu/people/anna-grzymala-busse>
 Kathryn Stoner <https://fsi.stanford.edu/people/kathryn_stoner>
 ,
 Amichai Magen <https://fsi.stanford.edu/people/Amichai_Magen>
- Book Talks
-Book Talk: Capitalism in South Korea, 1945-2025 <https://fsi.stanford.edu/events/book-talk-capitalism-south-korea-1945-2025>
-Tuesday, February 9, 2027
-12:00 AM - 1:15 PM
-(Pacific)
-Register to Attend in Person <https://forms.gle/m7D77B3E67Mnz6i26>
-Philippines Conference Room (C330)
-Encina Hall, 3rd Floor
-616 Jane Stanford Way, Stanford, CA 94305
- Speaker: 
- Keun Lee, Distinguished Professor of Economics, Chung-Ang University; and Distinguished Emeritus Professor of Economics, Seoul National University 
  Seminars
 Asymmetric Deterrence in Contemporary Middle East Conflicts: From October 7 to Epic Fury and Beyond | Daniel Sobelman <https://fsi.stanford.edu/events/asymmetric-deterrence-contemporary-middle-east-conflicts-october-7-epic-fury-and-beyond>
 Tuesday, February 9, 2027
@@ -274,18 +278,14 @@ Register to attend online <https://stanford.zoom.us/webinar/register/WN_eiAwi-xI
 William J. Perry Conference Room
  Speaker: 
  Daniel Sobelman 
- Seminars
-Lina Skogland — The Revolution Will Not Be Telegraphed: Information and Political Realignment During the Eighteenth Brumaire of Louis Bonaparte <https://fsi.stanford.edu/events/lina-skogland-revolution-will-not-be-telegraphed-information-and-political-realignment>
-Thursday, February 11, 2027
-12:00 PM - 1:15 PM
+ Book Talks
+Book Talk: Capitalism in South Korea, 1945-2025 <https://fsi.stanford.edu/events/book-talk-capitalism-south-korea-1945-2025>
+Tuesday, February 9, 2027
+12:00 AM - 1:15 PM
 (Pacific)
-join via zoom <https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1>
-Virtual to Public. If prompted for a password, use: 123456
-Only those with an active Stanford ID with access to 
-Encina Hall East, Conference Room E-008,
-Garden Level,
- may attend in person.
+Register to Attend in Person <https://forms.gle/m7D77B3E67Mnz6i26>
+Philippines Conference Room (C330)
+Encina Hall, 3rd Floor
+616 Jane Stanford Way, Stanford, CA 94305
  Speaker: 
- Lina Skogland 
- Moderator: 
-Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
+ Keun Lee, Distinguished Professor of Economics, Chung-Ang University; and Distinguished Emeritus Professor of Economics, Seoul National University

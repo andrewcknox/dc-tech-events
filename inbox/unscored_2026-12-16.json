@@ -1,0 +1,104 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 962,
+   "title": "CREW-13 PORT RELOCATION, Dec 21, 2026, Earth orbit, coverage begins 6:00 am ET",
+   "start": "2026-12-21T06:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "NASA will move Crew-13’s Crew Dragon from one port to another on the International Space Station’s Harmony module on December 21, 2026. All four members of Crew-13 (NASA’s Jessica Watkins and Luke Delaney, Canada’s Joshua Kutryk, and Russia’s Sergey Teteryatnikov)",
+   "url": "https://spacepolicyonline.com/events/crew-13-port-relocation-dec-21-2026-earth-orbit-coverage-begins-600-am-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "NASA operations coverage, not a policy event."
+  },
+  {
+   "id": 964,
+   "title": "Openhaus: Haus Accelerator Kickoff - Members +3",
+   "start": "2027-01-17T20:00:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/openhaus-haus-accelerator-kickoff Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Elliot Roth & Kirill Satanovsky",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Startup accelerator kickoff, not policy."
+  },
+  {
+   "id": 965,
+   "title": "Women in NeuroTech (WiNT) - Members +3",
+   "start": "2027-01-21T21:00:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/women-in-neurotech-wint Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Morgan Hough & Grace Attalla",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [
+    "biotech"
+   ],
+   "why": "Neurotech community meetup, not policy."
+  },
+  {
+   "id": 961,
+   "title": "Shifting the Gaze: Migrant Mobilities and Immobilities",
+   "start": "2027-03-19T09:00:00-04:00",
+   "location": "Lindner Family Commons (Room 602), Elliott School of International Affairs, 1957 E St NW, Washington, DC 20052, United States",
+   "virtual": false,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "The GW English Graduate Student Association (EGSA) will hold its annual symposium, titled \"Shifting the Gaze: Migrant Mobilities and Immobilities,\" on March 19, 2027. --- Event Details: https://revconnect.gwu.edu/rsvp?id=380175",
+   "url": "https://calendar.gwu.edu/event/shifting-the-gaze-migrant-mobilities-and-immobilities",
+   "fit": 1,
+   "topics": [],
+   "why": "Literature symposium on migration, not tech."
+  },
+  {
+   "id": 963,
+   "title": "Data are Made, Not Found: A Story of Politics, Power, and the Civil Servants Who Saved the US Census",
+   "start": "2027-03-30T15:00:00-04:00",
+   "location": "Banatao Auditorium, Sutardja Dai Hall, UC Berkeley",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: danah boyd — In the United States, the census is democracy’s data. These data make politics — and politics make these data. In this talk, danah boyd discusses what it takes to make democracy’s data — and what those",
+   "url": "https://www.ischool.berkeley.edu/events/lectures/2027/data-are-made-not-found-story-politics-power-and-civil-servants-who-saved-us",
+   "fit": 3,
+   "topics": [
+    "data/privacy"
+   ],
+   "why": "danah boyd on the politics of census data, a core data-governance talk."
+  }
+ ]
+}
