@@ -1,0 +1,25 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 976,
+   "title": "CSTMS Social Dimensions of AI Series | AI, Spirituality, and Social Justice (Father Paolo Benanti)",
+   "start": "2027-01-26T17:00:00-05:00",
+   "location": "Grimes Engineering Center, Berkeley, CA 94720",
+   "virtual": false,
+   "host": "Berkeley campus calendar - artificial intelligence search",
+   "source": "Berkeley campus calendar - artificial intelligence search",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "AI, Spirituality, and Social Justice Tuesday, January 26, 2027 2:00 – 3:30 PM Jarvis Auditorium, Grimes Engineering Center, UC BerkeleyClick Here to (https://forms.gle/hHQu5hMfgjsKGppW9?utm_source=Berkeley+Center+for+the+Study+of+Religion&amp;utm_campaign=00e5e9f54b-EMAIL_CAMPAIGN_2019_02_27_12_30_COPY_01&amp;utm_medium=email&amp;utm_term=0_1fe330e60a-00e5e9f54b-)Register (https://forms.gle/hHQu5hMfgjsKGppW9?utm_source=Berkeley+Center+for+the+Study+of+Religion&amp;utm_campaign=00e5e9f54b-EMAIL_CAMPAIGN_2019_02_27_12_30_COPY_01&amp;utm_medium=email&amp;utm_term=0_1fe330e60a-00e5e9f54b-) As artificial intelligence rapidly reshapes our global institutions, labor, and daily lives, its increasing prominence and",
+   "url": "https://events.berkeley.edu/bcsr/event/341442-cstms-social-dimensions-of-ai-series-ai",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "AI ethics and social justice talk; more ethics than policy."
+  }
+ ]
+}

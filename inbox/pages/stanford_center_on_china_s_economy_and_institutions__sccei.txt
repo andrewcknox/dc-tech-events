@@ -1,6 +1,6 @@
 # Stanford Center on China's Economy and Institutions (SCCEI)
 # https://sccei.fsi.stanford.edu/events
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: bay-area, university
 
 All SCCEI Events
@@ -27,7 +27,7 @@ Xiaobo Lü | Relocated Bargains: How Digital Legibility Reshapes State–Busines
 Friday, January 22, 2027
 12:00 PM - 1:20 PM
 (Pacific)
-Register <https://app.smartsheet.com/b/form/01a18498d96f77ddbbd57b4b530d55c2>
+Register <https://app.smartsheet.com/b/form/01a184a888467285a2f909de86bcdc8b>
 Goldman Room E409, Encina Hall
  Speaker: 
  Xiaobo Lü, Associate Professor of Political Science, University of California, Berkeley 

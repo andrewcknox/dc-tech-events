@@ -1,6 +1,6 @@
 # Stanford Shorenstein APARC
 # https://aparc.fsi.stanford.edu/events
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: bay-area, university
 
 Shorenstein Asia-Pacific Research Center Events
@@ -23,7 +23,7 @@ Register <https://forms.gle/d4y4UnwFhSFeCQtS7>
     Encina Hall, 3rd Floor
     616 Jane Stanford Way, Stanford, CA 94305
  Seminars
-Is Labor Protection under the USMCA a New Form of Protectionism? <https://aparc.fsi.stanford.edu/events/labor-protection-under-usmca-new-form-protectionism>
+Is Labor Protection Under the USMCA a New Form of Protectionism? <https://aparc.fsi.stanford.edu/events/labor-protection-under-usmca-new-form-protectionism>
 Wednesday, January 20, 2027
 12:00 PM - 1:30 PM
 (Pacific)
@@ -56,7 +56,7 @@ Encina Hall, 3rd Floor
  Book Talks
 Book Talk: Capitalism in South Korea, 1945-2025 <https://aparc.fsi.stanford.edu/events/book-talk-capitalism-south-korea-1945-2025>
 Tuesday, February 9, 2027
-12:00 AM - 1:15 PM
+12:00 PM - 1:15 PM
 (Pacific)
 Register to Attend in Person <https://forms.gle/m7D77B3E67Mnz6i26>
 Philippines Conference Room (C330)

@@ -1,17 +1,17 @@
 # Foundation for American Innovation
 # https://www.thefai.org/events-feed.xml
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
-
-### FAI Christmas Party: Dune: Part Three in IMAX
-Link: https://luma.com/fai-dune-christmas
-Published: Thu, 03 Dec 2026 17:38:22 GMT
-December 16, 2026 Join us during the most wonderful time of the year for a private screening of Dune: Part Three in IMAX, two days ahead of its theatrical release.
 
 ### American Innovation Gala
 Link: https://innovationgala.org/
 Published: Wed, 16 Dec 2026 15:53:32 GMT
 October 21, 2027 | Washington, DC
+
+### FAI Christmas Party: Dune: Part Three in IMAX
+Link: https://luma.com/fai-dune-christmas
+Published: Thu, 03 Dec 2026 17:38:22 GMT
+December 16, 2026 Join us during the most wonderful time of the year for a private screening of Dune: Part Three in IMAX, two days ahead of its theatrical release.
 
 ### Christmas at Sea Cliff
 Link: https://christmas.thefai.org/
@@ -258,8 +258,3 @@ March 11, 2025 | 4:30 PM | Butterworth's, Washington, DC The Foundation for Amer
 Link: https://thefai.org/events/make-america-boom-again-supersonic-watch-party
 Published: Tue, 25 Mar 2025 20:09:20 GMT
 January 28, 2025 | Butterworth's FAI co-hosted a watch party with NAIA and Y Combinator to witness the historic breaking of the sound barrier.
-
-### Salon Dinner on Artificial Intelligence and Copyright
-Link: https://thefai.org/events/salon-dinner-on-artificial-intelligence-and-copyright
-Published: Tue, 01 Apr 2025 17:37:18 GMT
-December 5, 2024 | 5:00 PM | Washington, DC With a wave of recent litigation from rights holders challenging AI’s use of creative works, the stakes are high—not only for innovation but also for America’s global competitiveness. How can copyright frameworks support both creators and the rapid advancement of AI technologies? This discussion bri...

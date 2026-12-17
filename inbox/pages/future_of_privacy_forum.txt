@@ -1,6 +1,6 @@
 # Future of Privacy Forum
 # https://fpf.org/fpf-events/
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: civil-society
 
 Upcoming Events 
@@ -8,12 +8,12 @@ Upcoming Events
 FPF Events <https://fpf.org/fpf-events/>
  > Upcoming Events
 Featured Event
-Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards
+SAVE THE DATE: Aging at Home with AI: Caregiving, Privacy, and Technology
  Public Event 
-What are the privacy governance challenges when AI agents share data, memory, and inferences with each other? We’ll continue exploring that question in the second session of agentic data minimization series, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, hosted by FPF’s Center for AI on Tuesday, December 15, 2026, from […]
- December 15, 2026 @ 9:30am – 11:00am ET 
- Online 
-Register <https://fpf.org/fpf-event/agentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards/>
+Join Future of Privacy Forum in collaboration with the University of Arizona Eller College of Management for Aging at Home with AI: Caregiving, Privacy, and Technology, the official launch event of our Alfred P. Sloan Foundation-supported Aging at Home initiative. This event will take place at Hill Center DC on Wednesday, March 10, 2027, from 8:30 […]
+ March 10, 2027 @ 8:30am – 1:00pm ET 
+ Hill Center DC – 921 Pennsylvania Ave. SE, Washington, DC 20003 
+Register <https://fpf.org/fpf-event/save-the-date-aging-at-home-with-ai-caregiving-privacy-and-technology/>
  Upcoming Events
 Past Events <https://fpf.org/events/past#events-listing>
 Let’s Go 

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T12:30:34-05:00",
- "today": "2026-12-16",
- "window_start": "2026-12-16",
+ "generated_at": "2026-12-17T10:50:21-05:00",
+ "today": "2026-12-17",
+ "window_start": "2026-12-17",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,19 +23,19 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 6
+   "failures": 7
   },
   {
    "name": "JHU Data Science and AI Institute",
-   "failures": 6
+   "failures": 7
   },
   {
    "name": "JHU Hub Events (SAIS)",
-   "failures": 6
+   "failures": 7
   },
   {
    "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 6
+   "failures": 7
   },
   {
    "name": "National Academies",
@@ -43,164 +43,10 @@
   },
   {
    "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 6
+   "failures": 7
   }
  ],
  "events": [
-  {
-   "id": 104,
-   "title": "AUKUS at Five: Progress, Challenges, and the Way Forward",
-   "start": "2026-09-17T08:00:00-04:00",
-   "end": "2026-09-17T09:00:00-04:00",
-   "host": "CSIS",
-   "source": "daily page scan 2026-09-15",
-   "location": null,
-   "virtual": true,
-   "url": "https://www.csis.org/events/aukus-five-progress-challenges-and-way-forward",
-   "topics": [
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "AUKUS Pillar II is the allied advanced-technology track; webcast.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "8:00 AM–9:00 AM",
-   "where": "Virtual"
-  },
-  {
-   "id": 83,
-   "title": "A Conversation with Undersecretary Jacob Helberg on Securing America's AI Supply Chain",
-   "start": "2026-09-17T09:00:00-04:00",
-   "end": "2026-09-17T09:45:00-04:00",
-   "host": "AEI",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": "AEI, 1789 Massachusetts Ave NW",
-   "virtual": true,
-   "url": "https://www.aei.org/events/a-conversation-with-undersecretary-jacob-helberg-on-securing-americas-ai-supply-chain/",
-   "topics": [
-    "AI",
-    "semiconductors",
-    "tech-geopolitics",
-    "China"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 5,
-   "why": "A senior administration official on the AI supply chain, in person at AEI.",
-   "description": "",
-   "speakers": [
-    "Jacob Helberg"
-   ],
-   "lat": 38.91,
-   "lon": -77.0426,
-   "in_dc": true,
-   "time": "9:00 AM–9:45 AM",
-   "where": "AEI, 1789 Massachusetts Ave NW (+ virtual)"
-  },
-  {
-   "id": 91,
-   "title": "Conference: Envisioning the Future of Global Supply Chains",
-   "start": "2026-09-17T09:00:00-04:00",
-   "end": "2026-09-17T17:00:00-04:00",
-   "host": "JHU Carey Business School",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Hopkins Bloomberg Center, Washington, DC",
-   "virtual": false,
-   "url": null,
-   "topics": [
-    "AI",
-    "industrial-policy",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 4,
-   "why": "Geoeconomics and resilience workshop; the afternoon panel on supply chains for AI (WSJ moderator, Wharton, McKinsey, CMU) is the T&I-relevant part.",
-   "description": "",
-   "speakers": [
-    "Amrith Ramkumar",
-    "Gad Allon",
-    "Arvind Govindarajan",
-    "Todd Schatzki",
-    "Sridhar Tayur"
-   ],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "9:00 AM–5:00 PM",
-   "where": "Hopkins Bloomberg Center, Washington, DC"
-  },
-  {
-   "id": 84,
-   "title": "Press Briefing: Previewing the Trump-Xi Summit",
-   "start": "2026-09-17T10:00:00-04:00",
-   "end": "2026-09-17T11:00:00-04:00",
-   "host": "CSIS",
-   "source": "Caleb Knapp Weekly AI Digest (Substack)",
-   "location": null,
-   "virtual": true,
-   "url": "https://www.csis.org/events/press-previewing-trump-xi-summit",
-   "topics": [
-    "China",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "CSIS preview of the Trump-Xi summit, where tech controls will be on the table.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "10:00 AM–11:00 AM",
-   "where": "Virtual"
-  },
-  {
-   "id": 108,
-   "title": "Operation Economic Outcast and the China-Iran Nexus: Panel and Fireside Chat with Rep. Zach Nunn",
-   "start": "2026-09-17T11:00:00-04:00",
-   "end": "2026-09-17T12:30:00-04:00",
-   "host": "Hudson Institute",
-   "source": "daily page scan 2026-09-15",
-   "location": "Hudson Institute, 1201 Pennsylvania Ave NW",
-   "virtual": false,
-   "url": "https://www.hudson.org/events/operation-economic-outcast-china-iran-nexus-panel-discussion-fireside-chat-representative",
-   "topics": [
-    "China",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "China-Iran partnership and Beijing strategy; invite-only, so ask ETI staff about access.",
-   "description": "",
-   "speakers": [
-    "Zach Nunn",
-    "Zineb Riboua",
-    "Nick Snyder",
-    "Ken Moriyasu",
-    "Ludovic Hood"
-   ],
-   "lat": 38.896,
-   "lon": -77.0286,
-   "in_dc": true,
-   "time": "11:00 AM–12:30 PM",
-   "where": "Hudson Institute, 1201 Pennsylvania Ave NW"
-  },
   {
    "id": 105,
    "title": "The Future of U.S.-Africa Minerals Diplomacy",
@@ -9513,7 +9359,7 @@
    "id": 959,
    "title": "Space \"Year in Review\": A 2026 Recap and 2027 Outlook",
    "start": "2026-12-17T00:00:00-05:00",
-   "end": null,
+   "end": "2026-12-18T11:00:00-05:00",
    "host": "CSIS",
    "source": "daily page scan",
    "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
@@ -9794,6 +9640,93 @@
    "in_dc": false,
    "time": "10:00 AM–4:00 PM",
    "where": "Clipper Room, Shriver Hall, Johns Hopkins University, Baltimore, MD"
+  },
+  {
+   "id": 977,
+   "title": "All About the Base | Industrial Base Trends: 2026",
+   "start": "2026-12-21T09:00:00-05:00",
+   "end": "2026-12-21T09:30:00-05:00",
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.csis.org/events/all-about-base-industrial-base-trends-2026",
+   "topics": [
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Defense-industrial-base and innovation trends relevant to tech-security policy.",
+   "description": "Jerry McGinn, Celia Barrie and Alek Jovovic examine trends in US defense procurement, competition, innovation and the defense industrial base.",
+   "speakers": [
+    "Jerry McGinn",
+    "Celia Barrie",
+    "Alek Jovovic"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "9:00 AM–9:30 AM",
+   "where": "Virtual"
+  },
+  {
+   "id": 978,
+   "title": "Why AI Could Be Development's Best Tool",
+   "start": "2026-12-22T00:00:00-05:00",
+   "end": null,
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.csis.org/events/why-ai-could-be-developments-best-tool",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "AI applied to development finance policy.",
+   "description": "David McNair of the ONE Campaign and Enoh T. Ebong discuss aid, debt and climate finance, and an AI platform helping governments make sense of the numbers.",
+   "speakers": [
+    "David McNair",
+    "Enoh T. Ebong"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "time TBD",
+   "where": "Virtual"
+  },
+  {
+   "id": 982,
+   "title": "Hearing: The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture (continuation)",
+   "start": "2026-12-23T10:00:00-05:00",
+   "end": null,
+   "host": "House Science, Space, and Technology Committee",
+   "source": "daily page scan",
+   "location": "2318 Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://docs.house.gov/Committee/Calendar/ByWeek.aspx?WeekOf=12202026_12262026",
+   "topics": [
+    "space"
+   ],
+   "tags": [
+    "hill"
+   ],
+   "fit": 3,
+   "why": "Congressional oversight of NOAA satellite and space architecture.",
+   "description": "Continuation of the Dec 16 hearing with NOAA Assistant Secretary Taylor Jordan on next-generation weather satellites and orbital architecture.",
+   "speakers": [
+    "Taylor Jordan"
+   ],
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "in_dc": true,
+   "time": "10:00 AM",
+   "where": "2318 Rayburn House Office Building, Washington, DC"
   },
   {
    "id": 566,
@@ -10198,6 +10131,33 @@
    "where": "Washington, DC"
   },
   {
+   "id": 979,
+   "title": "The DMA at a Crossroads: Regulating AI and Cloud Markets",
+   "start": "2027-01-26T00:00:00-05:00",
+   "end": null,
+   "host": "ITIF",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": false,
+   "url": "https://itif.org/events/2027/01/26/the-dma-at-a-crossroads-regulating-ai-and-cloud-markets/",
+   "topics": [
+    "AI",
+    "EU"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "Transatlantic AI and cloud regulation, squarely tech policy.",
+   "description": "Expert discussion on the EU's expansion of the Digital Markets Act into AI and cloud and what it could mean for innovation, consumers and transatlantic relations.",
+   "speakers": [],
+   "lat": 38.9024,
+   "lon": -77.0221,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "location TBD"
+  },
+  {
    "id": 742,
    "title": "A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg",
    "start": "2027-01-26T12:00:00-08:00",
@@ -10284,6 +10244,33 @@
    "where": "Washington, DC"
   },
   {
+   "id": 981,
+   "title": "Cato Tech Summit 2027",
+   "start": "2027-01-28T09:00:00-05:00",
+   "end": "2027-01-28T17:00:00-05:00",
+   "host": "Cato Institute",
+   "source": "daily page scan",
+   "location": "Cato Institute, 1000 Massachusetts Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.cato.org/events/cato-tech-summit-2027",
+   "topics": [
+    "AI",
+    "data/privacy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 4,
+   "why": "Full-day DC tech-policy conference from a libertarian perspective.",
+   "description": "Cato's day-long conference on US technology policy and how it shapes the ability to embrace the benefits of current innovation.",
+   "speakers": [],
+   "lat": 38.9022,
+   "lon": -77.0247,
+   "in_dc": true,
+   "time": "9:00 AM–5:00 PM",
+   "where": "Cato Institute, 1000 Massachusetts Ave NW, Washington, DC"
+  },
+  {
    "id": 946,
    "title": "2027 Critical Minerals Supply Chains Summit",
    "start": "2027-01-28T13:00:00-05:00",
@@ -10339,6 +10326,33 @@
    "in_dc": true,
    "time": "12:00 PM–1:15 PM PT",
    "where": "William J. Perry Conference Room, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 980,
+   "title": "AI+ Cyber Summit",
+   "start": "2027-02-04T00:00:00-05:00",
+   "end": null,
+   "host": "SCSP",
+   "source": "daily page scan",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://www.scsp.ai/ai-cyber/",
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 5,
+   "why": "AI and cyber national-security summit in DC, central to ETI.",
+   "description": "SCSP AI+ summit on how AI is reshaping the cyber environment and how the US can protect its people, economy, society and national security.",
+   "speakers": [],
+   "lat": 38.8959,
+   "lon": -77.0714,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "Washington, DC"
   },
   {
    "id": 115,

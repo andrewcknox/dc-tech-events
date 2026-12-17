@@ -1,6 +1,6 @@
 # Special Competitive Studies Project (homepage)
 # https://www.scsp.ai/
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 SCSP | Technology. Policy. National Security.
@@ -18,6 +18,16 @@ Join us live
 Tuesdays & Thursdays
 12:00 PM 
 ET
+SCSP Events / AI+ Series
+ai+ 
+cyber
+A summit on how AI is reshaping the cyber environment and how the United States can protect its people, economy, society, national security, and interests.
+Date
+February 4, 2027
+Location
+Washington, DC
+Learn more <https://www.scsp.ai/ai-cyber/>
+REGISTER NOW <https://cvent.me/ADNXYR>
 Programs & commissions / Latest work
 From insight to
 national action.
@@ -28,7 +38,7 @@ Realizing AI’s Promise
 for All Americans
 The SCSP–NVIDIA Task Force on AI and the Future of Work proposes policies to expand opportunity, support workers through disruption, and strengthen American competitiveness.
 Explore the final report <https://www.scsp.ai/realizing-ai-promise-for-all-americans/>
-About the Task Force <https://www.scsp.ai/taskforce/>
+Explore the Task Force <https://www.scsp.ai/taskforce/>
 10
  principal findings 
 19
@@ -37,7 +47,7 @@ Five pillars for the future of work
 Featured program / SCSP × NVIDIA
 Task Force on AI and the Future of Work
 Bringing policy, industry, education, and workforce leaders together to prepare Americans for the jobs and skills shaped by AI.
-Learn more <https://www.scsp.ai/ai-quantum/>
+Explore the Task Force <https://www.scsp.ai/taskforce/>
 Our commissions
 01 / Robotics Commission
  National Security Commission on Robotics for Advanced Manufacturing
@@ -47,26 +57,6 @@ Our commissions
  Commission onU.S. Quantum Primacy
  Advancing U.S. leadership in quantum computing, sensing, and networks—connecting scientific breakthroughs to national security and economic strength.
  Explore the commission <https://www.scsp.ai/quantum-commission/>
-SCSP Events / AI+ Series
-ai+ 
-future of work
-Leading in AI requires leading in workforce and talent. Join policy, industry, education, and workforce leaders as we launch the final report of the Task Force on AI and the Future of Work and turn its recommendations into action.
-Date
-December 3, 2026
-Location
-Washington, DC
-Learn more <https://www.scsp.ai/ai-futureofwork/>
-Convene / Align / Act / Advance
-SCSP Events / AI+ Series
-ai+ 
-quantum
-A summit on how the United States can combine AI with quantum science to turn new capabilities into strategic advantage.
-Date
-November 10, 2026
-Location
-Washington, DC
-Learn more <https://www.scsp.ai/ai-quantum/>
-Panels / Fireside chats / Tech talk demonstrations
 Ideas for the decisive decade
 Policy Work Wrapped
 Each report is a different entry point into the techno-competition shaping 2030.

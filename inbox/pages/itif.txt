@@ -1,6 +1,6 @@
 # ITIF
 # https://itif.org/events/
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 Events
@@ -20,6 +20,10 @@ email newsletters <https://itif.org/get-our-newsletters/>
  and 
 YouTube channel <https://www.youtube.com/@itif>
  to stay abreast.
+Upcoming Events
+January 26, 2027
+The DMA at a Crossroads: Regulating AI and Cloud Markets <https://itif.org/events/2027/01/26/the-dma-at-a-crossroads-regulating-ai-and-cloud-markets/>
+Join ITIF for an expert discussion on the EU's expansion of the Digital Markets Act into AI and cloud, exploring what it could mean for innovation, consumers, and transatlantic relations.
 Past Events
 December 11, 2026
 The Future of Transportation Safety and Automation <https://itif.org/events/2026/12/11/the-future-of-transportation-safety-and-automation/>

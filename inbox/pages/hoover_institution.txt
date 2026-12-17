@@ -1,6 +1,6 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 Events
@@ -35,7 +35,7 @@ Read More <https://www.hoover.org/events/strengthening-american-institutions-nex
  <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-10/250_Graphic-12-08.png?h=4e5b8039&amp;itok=rPDk8hT_" width="680" height="740" alt="Strengthening American Institutions for the Next 250 Years" />
 Events
 Strengthening American Institutions For The Next 250 Years
-The Hoover Institution invites you to a special conversation with Condoleezza Rice, Brandice Canes-Wrone, Ben Ginsberg…
+The Hoover Institution hosted a special conversation with Condoleezza Rice, Brandice Canes-Wrone, Ben Ginsberg, and…
 December 08, 2026
 Hoover Institution, Stanford University
 [Edit] <https://www.hoover.org/node/394940/edit>

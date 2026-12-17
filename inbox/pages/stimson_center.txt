@@ -1,6 +1,6 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
@@ -28,7 +28,12 @@ stimson.org/questions <https://www.stimson.org/questions>
 —we want to hear from you.
 Be part of the exchange as Stimson experts and global leaders unpack the issues shaping international security, shared prosperity, and the future of global affairs.
 Past Events
-Showing 1–12 of 1,340 results
+Showing 1–12 of 1,341 results
+Past Event
+South Asia and China: The View from Pakistan <https://www.stimson.org/event/south-asia-and-china-the-view-from-pakistan/>
+ December 16, 2026 
+ 9:30 AM (US Eastern) 
+ Online Only 
 Past Event
 Ukraine and the Future of Transatlantic Defense: A Conversation with LTG Ben Hodges (Ret.) <https://www.stimson.org/event/ukraine-and-the-future-of-transatlantic-defense-a-conversation-with-ltg-ben-hodges-ret/>
  December 9, 2026 
@@ -83,9 +88,4 @@ Past Event
 US–ROK Shipbuilding Cooperation: Taking Stock and Charting the Next Steps <https://www.stimson.org/event/us-rok-shipbuilding-cooperation-taking-stock-and-charting-the-next-steps/>
  October 26, 2026 
  2:00 to 4:00 PM (US Eastern) 
- Online or In-Person 
-Past Event
-Recovery, Resettlement, and Risk in the Aftermath of Nepal’s Bhotekoshi-Trishuli Disaster <https://www.stimson.org/event/recovery-resettlement-and-risk-in-the-aftermath-of-nepals-bhotekoshi-trishuli-disaster/>
- October 26, 2026 
- 9:45 AM (US Eastern) 
- Online Only
+ Online or In-Person

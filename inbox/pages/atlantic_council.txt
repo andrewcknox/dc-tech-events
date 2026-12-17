@@ -1,17 +1,10 @@
 # Atlantic Council
 # https://www.atlanticcouncil.org/events/
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
-Online Event
- Wed, December 16, 2026 • 1:00 pm ET
- What lies ahead for US-Mexico trade in 2027? <https://www.atlanticcouncil.org/event/what-lies-ahead-for-us-mexico-trade-in-2027/>
-Americas <https://www.atlanticcouncil.org/region/americas/>
-G20 <https://www.atlanticcouncil.org/issue/g20/>
-Latin America <https://www.atlanticcouncil.org/region/latin-america/>
-Mexico <https://www.atlanticcouncil.org/region/mexico/>
 Public Event
  Thu, December 17, 2026 • 2:00 pm ET
  General Adrian Spain on air superiority in a contested era <https://www.atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era/>
@@ -29,6 +22,11 @@ Americas <https://www.atlanticcouncil.org/region/americas/>
 Critical Minerals <https://www.atlanticcouncil.org/issue/critical-minerals/>
 Democracy <https://www.atlanticcouncil.org/issue/democracy/>
 Democratic Transitions <https://www.atlanticcouncil.org/issue/democratic-transitions/>
+Public Event
+ Thu, January 28, 2027 • 1:00 pm ET
+ 2027 Critical Minerals Supply Chains Summit <https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/>
+Critical Minerals <https://www.atlanticcouncil.org/issue/critical-minerals/>
+Energy & Environment <https://www.atlanticcouncil.org/issue/energy-environment/>
 Load More <https://www.atlanticcouncil.org/events/?ac-page=2>
 #ACFrontPage <https://www.atlanticcouncil.org/acfrontpage/>
  harnesses the convening power and expertise of the Council’s sixteen programs and centers to spotlight the world’s most prominent leaders and the most compelling ideas across sectors. The virtual platform engages new audiences eager for nonpartisan and constructive solutions to current global challenges. This widely promoted forty-five-minute program features the Council’s most important guests and content serving as the highlight of our programming each week.

@@ -1,6 +1,6 @@
 # Senate Banking Committee hearings
 # https://www.banking.senate.gov/hearings
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: hill
 
 Skip to content
@@ -17,9 +17,9 @@ All hearings are webcast live and will not be available until the hearing starts
 Watch <https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/#video>
 Witnesses <https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/#witnesses>
 Calendar
-November <https://www.banking.senate.gov/hearings/?q=gas+fees&cal=2026-11#calendar>
+November <https://www.banking.senate.gov/hearings/?cal=2026-11#calendar>
 December 2026
-January <https://www.banking.senate.gov/hearings/?q=gas+fees&cal=2027-01#calendar>
+January <https://www.banking.senate.gov/hearings/?cal=2027-01#calendar>
 Tuesday, December 
 1
 Wednesday, December 

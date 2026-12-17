@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 Events
@@ -8,29 +8,17 @@ Brookings events feature esteemed leaders, thinkers, and experts from around the
 By registering for or attending a Brookings event, you indicate that you agree to our 
 Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads/2024/05/Event-Terms-and-Conditions-2024.pdf>
 .
- Featured Events
 December
 17
 2026
-Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
- Online only
- Thursday, 9:00 am - 10:00 am EST
 Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
- Upcoming Event
-December
-17
-2026
-Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
- Stablecoins: What purpose are they serving and what happens if they go awry?
  The Brookings Institution, Washington D.C.
  Thursday, 9:30 am - 12:00 pm EST
-Cutting government: The right way and the wrong way <https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/>
- Upcoming Event
+ Featured Events
 January
 07
 2027
-U.S. Government & Politics <https://www.brookings.edu/topics/u-s-politics-government/>
- Cutting government: The right way and the wrong way
+Cutting government: The right way and the wrong way <https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/>
  The Brookings Institution, Washington D.C.
  Thursday, 10:00 am - 11:15 am EST
 China’s global ambitions and the future of the international order <https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/>
@@ -43,24 +31,6 @@ Security Alliances & Partnerships <https://www.brookings.edu/topics/security-all
  The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
 Upcoming
-Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
- Upcoming Event
-December
-17
-2026
-Global Education <https://www.brookings.edu/topics/education-in-developing-nations/>
- Financing early childhood care and education: Tools and resources for costing, budgeting, and planning
- Online only
- Thursday, 9:00 am - 10:00 am EST
-Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
- Upcoming Event
-December
-17
-2026
-Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
- Stablecoins: What purpose are they serving and what happens if they go awry?
- The Brookings Institution, Washington D.C.
- Thursday, 9:30 am - 12:00 pm EST
 Cutting government: The right way and the wrong way <https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/>
  Upcoming Event
 January
@@ -80,6 +50,15 @@ Security Alliances & Partnerships <https://www.brookings.edu/topics/security-all
  The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
 Recent Past Events
+Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
+ Past Event
+December
+17
+2026
+Global Education <https://www.brookings.edu/topics/education-in-developing-nations/>
+ Financing early childhood care and education: Tools and resources for costing, budgeting, and planning
+ Online only
+ Thursday, 9:00 am - 10:00 am EST
 Undergraduate borrowing in a new federal loan landscape <https://www.brookings.edu/events/undergraduate-borrowing-in-a-new-federal-loan-landscape/>
  Past Event
 December
@@ -107,13 +86,4 @@ Health & Aging <https://www.brookings.edu/topics/health-aging/>
  How will Medicaid work requirements impact workers?
  Online only
  Thursday, 11:30 am - 12:30 pm EST
-The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities <https://www.brookings.edu/events/the-allied-democratic-forces-iscap-in-the-drc-us-policy-opportunities/>
- Past Event
-December
-09
-2026
-Terrorism & Extremism <https://www.brookings.edu/topics/terrorism-extremism/>
- The Allied Democratic Forces/ISCAP in the DRC: US policy opportunities
- Online Only
- Wednesday, 10:00 am - 11:15 am EST
 See all past events <https://www.brookings.edu/past-events/>

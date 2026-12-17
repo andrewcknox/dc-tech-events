@@ -1,15 +1,10 @@
 # Atlantic Council (page 2)
 # https://www.atlanticcouncil.org/events/?ac-page=2
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
-Public Event
- Thu, January 28, 2027 • 1:00 pm ET
- 2027 Critical Minerals Supply Chains Summit <https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/>
-Critical Minerals <https://www.atlanticcouncil.org/issue/critical-minerals/>
-Energy & Environment <https://www.atlanticcouncil.org/issue/energy-environment/>
 Public Event
  Tue, February 2, 2027 • 9:00 am ET
  Iraq’s digital transformation <https://www.atlanticcouncil.org/event/iraqs-digital-transformation/>

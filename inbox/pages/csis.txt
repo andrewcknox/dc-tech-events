@@ -1,31 +1,17 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 Events
 CSIS organizes & hosts a variety of international relations & policy events featuring expert speakers. Register for live events, webinars, series & conferences.
  Next Up
 Webcast
-Confrontation in Beirut: What's Next for Lebanon's Sovereignty Agenda? <https://www.csis.org/events/confrontation-beirut-whats-next-lebanons-sovereignty-agenda>
-Presented by
-Middle East Program <https://www.csis.org/programs/middle-east-program>
-December 17, 2026 • 9:00 – 10:00 am EST
- Upcoming Events
-Image
-Photo: Reid Wiseman/NASA via Getty Images
-Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
-December 17, 2026 • 10:00 – 11:00 am EST
-Webcast
- Hosted by 
-Aerospace Security Project
-Image
-Photo: iLab/CSIS
 RESCHEDULED: The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America <https://www.csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america>
+Presented by
+Economic Security and Technology <https://www.csis.org/economic-security-and-technology>
 December 17, 2026 • 10:00 – 11:00 am EST
-Webcast
- Hosted by 
-Economic Security and Technology
+ Upcoming Events
 Image
 Photo: Busakorn Pongparnit/Getty Images
 Powering America: Planning, Pricing, and Partnerships <https://www.csis.org/events/powering-america-planning-pricing-and-partnerships>
@@ -41,14 +27,38 @@ In Person
 Webcast
  Hosted by 
 Human Rights Initiative
+Image
+Photo: Reid Wiseman/NASA via Getty Images
+Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
+December 18, 2026 • 10:00 – 11:00 am EST
+Webcast
+ Hosted by 
+Aerospace Security Project
+Image
+Photo: Nataliya Hora/Adobe Stock
+All About the Base | Industrial Base Trends: 2026 <https://www.csis.org/events/all-about-base-industrial-base-trends-2026>
+December 21, 2026 • 9:00 – 9:30 am EST
+Webcast
+ Hosted by 
+All About the Base
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
+Image
+Photo: Anwar AMRO / AFP via Getty Images
+Confrontation in Beirut: What's Next for Lebanon's Sovereignty Agenda? <https://www.csis.org/events/confrontation-beirut-whats-next-lebanons-sovereignty-agenda>
+December 17, 2026 • 9:00 – 10:00 am EST
+Webcast
+ Hosted by 
+Middle East Program
+Image
+Why Wars Aren’t Ending: Ukraine and Iran Drag On <https://www.csis.org/events/why-wars-arent-ending-ukraine-and-iran-drag>
+December 16, 2026 • 1:00 – 1:15 pm EST
+ Hosted by 
+Brzezinski Chair in Global Security and Geostrategy
 Image
 Photo: Allison Joyce/Getty Images
 Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey <https://www.csis.org/events/food-security-united-states-findings-and-implications-2026-csis-gallup-us-food-security>
 December 16, 2026 • 10:30 – 11:30 am EST
-In Person
-Webcast
  Hosted by 
 Global Food and Water Security Program
 Image
@@ -81,18 +91,6 @@ Nuclear Nonproliferation and Verification Challenges: A Conversation with Direct
 December 10, 2026 • 9:00 – 10:00 am EST
  Hosted by 
 Project on Nuclear Issues
-Image
-Photo: CSIS
-Taiwan and the Pacific <https://www.csis.org/events/taiwan-and-pacific>
-December 9, 2026 • 5:00 – 6:00 pm EST
- Hosted by 
-Freeman Chair in China Studies
-Image
-Photo: CSIS
-Energy Shots: Can Trump Forge a New Energy Consensus at the G20? <https://www.csis.org/events/energy-shots-can-trump-forge-new-energy-consensus-g20>
-December 9, 2026 • 3:00 – 3:45 pm EST
- Hosted by 
-Energy Security and Climate Change Program
 See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
@@ -101,6 +99,8 @@ Conference
  (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
  (8) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+Africa
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
 Asia
  (2) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
 China
@@ -117,6 +117,8 @@ Russia
  (2) <https://www.csis.org/events?f%5B0%5D=regions%3A815>
 Allies and Partners
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3091>
+Artificial Intelligence
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Asian Economics
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A853>
 Conflict and Humanitarian Crises
@@ -132,7 +134,7 @@ Defense Industry, Acquisition, and Innovation
 Defense Strategy and Capabilities
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
 Economic Security
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
 Energy and Geopolitics
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A838>
 Energy and Sustainability
@@ -141,14 +143,12 @@ Energy Innovation
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A836>
 Energy Markets, Trends, and Outlooks
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A835>
-Food Security
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A831>
 Geopolitics and International Security
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
-Global Health
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A820>
 Human Rights
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A821>
+International Development
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Nuclear Issues
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
 Space and Aerospace
@@ -168,16 +168,8 @@ Geopolitics and Foreign Policy
 Global Development
  (1) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey <https://www.csis.org/events/food-security-united-states-findings-and-implications-2026-csis-gallup-us-food-security>
-Please join the CSIS Global Food and Water Security Program to discuss the results of the CSIS-Gallup survey, what they mean for food insecurity in the United States, and the path forward for food and nutrition measurement nationwide.
- Event
-— December 16, 2026
 Confrontation in Beirut: What's Next for Lebanon's Sovereignty Agenda? <https://www.csis.org/events/confrontation-beirut-whats-next-lebanons-sovereignty-agenda>
 Please join the CSIS Middle East Program for an expert panel on the escalating confrontation between Hezbollah and the Lebanese state.
- Event
-— December 17, 2026
-Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
-Join the CSIS Aerospace Security Project for its annual Space Year in Review, where our experts will don their best holiday sweaters and tackle some of the biggest questions in space. 
  Event
 — December 17, 2026
 RESCHEDULED: The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America <https://www.csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america>
@@ -192,12 +184,20 @@ Mapping North Korean Forced Labor in Global Supply Chains <https://www.csis.org/
 North Korea’s special economic zones occupy a unique position at the intersection of domestic state-controlled labor and foreign business activities. This event will discuss findings of how these zones facilitate the export of goods produced with forced labor into global supply chains. 
  Event
 — December 17, 2026
+Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
+Join the CSIS Aerospace Security Project for its annual Space Year in Review, where our experts will don their best holiday sweaters and tackle some of the biggest questions in space. 
+ Event
+— December 18, 2026
 All About the Base | Industrial Base Trends: 2026 <https://www.csis.org/events/all-about-base-industrial-base-trends-2026>
 On this episode of 
 All About the Base
 , Dr. Jerry McGinn, Celia Barrie, and Alek Jovovic examine key trends in U.S. defense procurement, exploring shifts in spending, competition, innovation, and the evolving defense industrial base.
  Event
 — December 21, 2026
+Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
+David McNair of the ONE Campaign joins Enoh T. Ebong to discuss aid, debt, and climate finance, and the AI platform helping governments make sense of the numbers
+ Event
+— December 22, 2026
 The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>
 Dr. Eliot Cohen discusses his latest book, The Strategist: How to Think About War and Politics, with General David Petraeus (Ret.).
  Event

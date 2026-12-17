@@ -1,6 +1,6 @@
 # Georgetown SFS
 # https://sfs.georgetown.edu/events-news/
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: university, georgetown
 
 News & Events
@@ -12,6 +12,24 @@ Browse events <https://events.georgetown.edu/sfs/>
 Latest news
 Discover the latest news stories and updates from the School of Foreign Service.
 View all news <https://sfs.georgetown.edu/news>
+Faculty <https://sfs.georgetown.edu/category/faculty/>
+, 
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Research <https://sfs.georgetown.edu/category/research/>
+Understanding the future of U.S. space policy with Professor Matt Daniels
+December 16, 2026
+Matthew Daniels, an adjunct professor in SFS’s Space Studies Program, explains how evolving national security and lunar missions reshape space exploration.
+Read more <https://sfs.georgetown.edu/news/understanding-the-future-of-u-s-space-policy-with-professor-matt-daniels/>
+Faculty <https://sfs.georgetown.edu/category/faculty/>
+, 
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Research <https://sfs.georgetown.edu/category/research/>
+SFS faculty publish 9 new books in 2026
+December 14, 2026
+SFS faculty published nine new books in 2026, spanning multiple disciplines and global issues.
+Read more <https://sfs.georgetown.edu/news/sfs-faculty-publish-9-new-books-in-2026/>
 News <https://sfs.georgetown.edu/category/news/>
 , 
 Students <https://sfs.georgetown.edu/category/students/>
@@ -33,37 +51,21 @@ Annabelle Rogers (SFS’27) takes on astrobiology at NASA
 December 4, 2026
 Annabelle Rogers (SFS’27) studied biosignatures alongside astrobiologists at NASA’s Goddard Space Flight Center through Georgetown’s Space Studies Program.
 Read more <https://sfs.georgetown.edu/news/annabelle-rogers-sfs27-takes-on-astrobiology-at-nasa/>
-Event Highlight <https://sfs.georgetown.edu/category/event-highlight/>
-, 
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Students <https://sfs.georgetown.edu/category/students/>
-Annual Career Trek introduces MSFS students to alumni in New York City
-December 3, 2026
-Last October, a group of Georgetown MSFS students experienced the power of the SFS alumni network on a career trek to New York City.
-Read more <https://sfs.georgetown.edu/news/annual-career-trek-introduces-msfs-students-to-alumni-in-new-york-city/>
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Students <https://sfs.georgetown.edu/category/students/>
-Reflections on COP31: A failure of process. A triumph of courage
-December 3, 2026
-Joshua Stone (MSFS’27) reflects on his experiences during week one of COP31 in Antalya, Türkiye, with a delegation of SFS students led by Sir Andrew Steer.
-Read more <https://sfs.georgetown.edu/news/reflections-on-cop31-a-failure-of-process-a-triumph-of-courage/>
 Upcoming events 
 View all upcoming events <https://events.georgetown.edu/sfs>
-Dec
-16
-Russian Conversation Hour
-ICC – Galleria – The MUG
-2:45pm
- – 
-4:15pm
-View Event <https://events.georgetown.edu/live/events/42788-russian-conversation-hour>
 Dec
 31
 Test
 6:00am
 View Event <https://events.georgetown.edu/sfs/event/43259-test>
+Jan
+6
+Coffee & Conversation with the SSP Ambassadors
+Georgetown Car Barn, Suite 206, 3520 Prospect St NW Washington, DC 20007 United States
+2:00pm
+ – 
+3:30pm
+View Event <https://events.georgetown.edu/live/events/46030-coffee-conversation-with-the-ssp-ambassadors>
 Jan
 7
 Reddit AMA with SFS Graduate Admissions Directors

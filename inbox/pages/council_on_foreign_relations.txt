@@ -1,12 +1,15 @@
 # Council on Foreign Relations
 # https://www.cfr.org/events
-# fetched 2026-12-16T12:19:47.599664-05:00
+# fetched 2026-12-17T10:46:14.806993-05:00
 # tags: think-tank
 
 Archive
-4877
+4878
  result
 s
+Meeting
+Religious Communities and Civil Defense in Taiwan <https://www.cfr.org/event/religious-communities-and-civil-defense-in-taiwan>
+December 15, 2026
 Meeting
 2027 IRC Emergency Watchlist: A Conversation With David Miliband <https://www.cfr.org/event/2027-irc-emergency-watchlist-a-conversation-with-david-miliband>
 December 15, 2026
@@ -17,13 +20,13 @@ Meeting
 A Conversation With Governor Wes Moore of Maryland <https://www.cfr.org/event/a-conversation-with-governor-wes-moore-of-maryland>
 December 10, 2026
 Meeting
-A Conversation With Senator Elizabeth Warren <https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren>
+Immigration and the American Workforce <https://www.cfr.org/event/local-journalists-webinar-immigration-and-the-american-workforce>
 December 9, 2026
 Meeting
 A Conversation With President Nikos Christodoulides of Cyprus <https://www.cfr.org/event/a-conversation-with-president-nikos-christodoulides-of-cyprus>
 December 8, 2026
 Meeting
-Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
+A Conversation With Kalshi Cofounder and CEO Tarek Mansour <https://www.cfr.org/event/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour>
 December 7, 2026
 Meeting
 The Future of Nuclear Regulation <https://www.cfr.org/event/the-future-of-nuclear-regulation>
@@ -35,10 +38,10 @@ Meeting
 A Conversation With President Nikos Christodoulides of Cyprus <https://www.cfr.org/event/a-conversation-with-president-nikos-christodoulides-of-cyprus>
 December 1, 2026
 Meeting
-Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
+Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
 November 19, 2026
 Meeting
-Rearming Europe: AI, Deterrence, and the Next Era of Transatlantic Security <https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security>
+Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
 November 18, 2026
 Meeting
 Rearming Europe: AI, Deterrence, and the Next Era of Transatlantic Security <https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security>
@@ -76,6 +79,3 @@ November 4, 2026
 Meeting
 China’s Challenge to the U.S. Dollar <https://www.cfr.org/event/chinas-challenge-to-the-u-s-dollar>
 November 3, 2026
-Meeting
-C. Peter McColough Series on International Economics With Daron Acemoglu <https://www.cfr.org/event/c-peter-mccolough-series-on-international-economics-with-daron-acemoglu>
-November 2, 2026
