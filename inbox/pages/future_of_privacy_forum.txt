@@ -1,6 +1,6 @@
 # Future of Privacy Forum
 # https://fpf.org/fpf-events/
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: civil-society
 
 Upcoming Events 
@@ -27,6 +27,11 @@ SAVE THE DATE: Aging at Home with AI: Caregiving, Privacy, and Technology
  Join Future of Privacy Forum in collaboration with the University of Arizona Eller College of Management for Aging at Home with AI: Caregiving, Privacy, and Te...
  March 10, 2027 @ 8:30am - 1:00pm ET 
  Hill Center DC - 921 Pennsylvania Ave. SE, Washington, DC 20003 <https://fpf.org/fpf-event/save-the-date-aging-at-home-with-ai-caregiving-privacy-and-technology/>
+SAVE THE DATE: FPF DC Privacy Forum: Privacy, AI, Youth & Digital Policy 2027
+ Public Event 
+ The Annual DC Privacy Forum will explore AI policy, critical topics in privacy, and other priority issues for the new administration and policymakers.
+ May 11, 2027 
+ Washington, D.C. <https://fpf.org/fpf-event/save-the-date-fpf-dc-privacy-forum-privacy-ai-youth-digital-policy-2027/>
 Weekly Privacy Chat with FPF CEO Jules Polonetsky
 Join FPF CEO Jules Polonetsky on Fridays for Privacy Chat on LinkedIn Live! He’ll discuss topical privacy issues, often with invited experts from government, industry, civil society, or academia.
 Follow Jules on LinkedIn for notifications <https://www.linkedin.com/in/julespolonetsky/>

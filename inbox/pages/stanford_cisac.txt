@@ -1,6 +1,6 @@
 # Stanford CISAC
 # https://cisac.fsi.stanford.edu/events
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: bay-area, university
 
 CISAC Events
@@ -26,6 +26,15 @@ Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/
 William J. Perry Conference Room
  Speaker: 
  Elsa Kania 
+ Book Talks
+From the "Three No’s" to the Abraham Accords: How Terrorist Attacks on Two American Embassies Put Sudan and Israel on the Path of Peace | Stuart Newberger <https://cisac.fsi.stanford.edu/events/three-nos-abraham-accords-how-terrorist-attacks-two-american-embassies-put-sudan-and-israel>
+Wednesday, January 13, 2027
+3:30 PM - 5:00 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_4GffhIt48dLGwtM>
+William J. Perry Conference Room
+ Speaker: 
+ Stuart Newberger 
  Seminars
 Partners, Not Promises: Subsidized Capacity Building and the Future of Military Alignment | Oriana Skylar Mastro <https://cisac.fsi.stanford.edu/events/partners-not-promises-subsidized-capacity-building-and-future-military-alignment-oriana>
 Tuesday, January 19, 2027

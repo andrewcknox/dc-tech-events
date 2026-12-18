@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: think-tank
 
 Events
@@ -8,12 +8,6 @@ Brookings events feature esteemed leaders, thinkers, and experts from around the
 By registering for or attending a Brookings event, you indicate that you agree to our 
 Terms and Conditions of Attendance <https://www.brookings.edu/wp-content/uploads/2024/05/Event-Terms-and-Conditions-2024.pdf>
 .
-December
-17
-2026
-Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
- The Brookings Institution, Washington D.C.
- Thursday, 9:30 am - 12:00 pm EST
  Featured Events
 January
 07
@@ -50,6 +44,15 @@ Security Alliances & Partnerships <https://www.brookings.edu/topics/security-all
  The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
 Recent Past Events
+Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
+ Past Event
+December
+17
+2026
+Cryptocurrency <https://www.brookings.edu/topics/cryptocurrency/>
+ Stablecoins: What purpose are they serving and what happens if they go awry?
+ The Brookings Institution, Washington D.C.
+ Thursday, 9:30 am - 12:00 pm EST
 Financing early childhood care and education: Tools and resources for costing, budgeting, and planning <https://www.brookings.edu/events/financing-early-childhood-care-and-education-tools-and-resources-for-costing-budgeting-and-planning/>
  Past Event
 December
@@ -77,13 +80,4 @@ Political Parties <https://www.brookings.edu/topics/political-parties/>
  Head cases: America’s politics of intellect and indignation
  Online only
  Monday, 10:00 am - 11:00 am EST
-How will Medicaid work requirements impact workers? <https://www.hamiltonproject.org/event/how-will-medicaid-work-requirements-impact-workers/>
- Past Event
-December
-10
-2026
-Health & Aging <https://www.brookings.edu/topics/health-aging/>
- How will Medicaid work requirements impact workers?
- Online only
- Thursday, 11:30 am - 12:30 pm EST
 See all past events <https://www.brookings.edu/past-events/>

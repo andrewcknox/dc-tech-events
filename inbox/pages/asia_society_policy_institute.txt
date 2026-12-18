@@ -1,22 +1,26 @@
 # Asia Society Policy Institute
 # https://asiasociety.org/policy-institute/events
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: think-tank
 
 Upcoming Events <https://asiasociety.org/policy-institute/events>
 Past Events <https://asiasociety.org/policy-institute/past-events>
 Events 
 ASPI and other divisions of Asia Society organize public events to engage wider audiences in dialogue about policy matters in Asia and policy solutions developed by staff and experts.  
- Online
+ In-person
+Panel Discussion
+Asia's Resilience in a Turbulent Trade World <https://asiasociety.org/policy-institute/events/asias-resilience-turbulent-trade-world>
+Thursday 28 Jan 2027 
+ 9 - 10 a.m.
+Examining how Asian economies are navigating the future of global trade.
+Register Now <https://www.eventbrite.com/e/asias-resilience-in-a-turbulent-trade-world-tickets-2006850607189?aff=oddtdtcreator>
+ In-person
 Discussion
-From Beijing to Miami: U.S.–China Relations in Review <https://asiasociety.org/policy-institute/events/beijing-miami-us-china-relations-review>
-Thursday 17 Dec 2026 
- 4 - 5 p.m.
- New York
- Time
-Calculate your local time » <https://www.thetimezoneconverter.com/>
-Join ASPI and CCA leadership and experts as they assess the outcomes of the fourth Trump-Xi meeting this year, take stock of U.S.-China relations over the past year, and discuss what to expect next year.
-Register Now <https://asiasociety.zoom.us/webinar/register/WN_TsVgfWEGRI2-qUjbS3oOrg>
+The Perimeter: U.S.-China Relations in 2027 and Beyond <https://asiasociety.org/policy-institute/events/perimeter-us-china-relations-2027-and-beyond>
+Thursday 4 Feb 2027 
+ 6 - 7 p.m.
+Join the Asia Society Policy Institute for a conversation between the Hon. Dr. Kevin Rudd AC and James Crabtree, author of the forthcoming book The Perimeter: America's Struggle for Primacy in the Pacific.
+Buy Tickets <https://join.asiasociety.org/orders/513/tickets?cdEventIds=6b21b6c68350eb39b70e1ad9&date=2027-02-04T18:00:00-05:00&eventId=6b21b6c68350eb39b70e1ad9>
  In-person and Online
 Conference
 2027 Chatham House Climate and Energy Summit <https://asiasociety.org/policy-institute/events/2027-chatham-house-climate-and-energy-summit>

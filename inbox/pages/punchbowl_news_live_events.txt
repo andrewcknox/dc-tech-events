@@ -1,6 +1,6 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
@@ -38,15 +38,15 @@ Confirmed for Thursday, Feb. 11 event at 1:00 PM EST
 PREMIUM+ MEMBERS ONLY
 The Premium+ Community Briefing
 Series
-Thursday, Dec. 17 • 1:00 PM EST • VIRTUAL
-or
-Log In <https://punchbowl.news/wp-json/pb-idm/v1/login>
-Confirmed for Thursday, Dec. 17 event at 1:00 PM EST
-Series
 Thursday, Jan. 28 • 1:00 PM EST • VIRTUAL
 or
 Log In <https://punchbowl.news/wp-json/pb-idm/v1/login>
 Confirmed for Thursday, Jan. 28 event at 1:00 PM EST
+Series
+Thursday, Feb. 25 • 1:00 PM EST • VIRTUAL
+or
+Log In <https://punchbowl.news/wp-json/pb-idm/v1/login>
+Confirmed for Thursday, Feb. 25 event at 1:00 PM EST
 Browse
 Past Events
 Go to The Stakes <https://events.punchbowl.news/thestakes>

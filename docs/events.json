@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T10:50:21-05:00",
- "today": "2026-12-17",
- "window_start": "2026-12-17",
+ "generated_at": "2026-12-18T13:23:57-05:00",
+ "today": "2026-12-18",
+ "window_start": "2026-12-18",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,19 +23,19 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 7
+   "failures": 8
   },
   {
    "name": "JHU Data Science and AI Institute",
-   "failures": 7
+   "failures": 8
   },
   {
    "name": "JHU Hub Events (SAIS)",
-   "failures": 7
+   "failures": 8
   },
   {
    "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 7
+   "failures": 8
   },
   {
    "name": "National Academies",
@@ -43,65 +43,14 @@
   },
   {
    "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 7
+   "failures": 8
+  },
+  {
+   "name": "US Chamber of Commerce events",
+   "failures": 3
   }
  ],
  "events": [
-  {
-   "id": 105,
-   "title": "The Future of U.S.-Africa Minerals Diplomacy",
-   "start": "2026-09-18T00:00:00-04:00",
-   "end": null,
-   "host": "CSIS",
-   "source": "daily page scan 2026-09-15",
-   "location": "CSIS, 1616 Rhode Island Ave NW",
-   "virtual": false,
-   "url": "https://www.csis.org/events/future-us-africa-minerals-diplomacy",
-   "topics": [
-    "industrial-policy",
-    "tech-geopolitics",
-    "China"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "Critical minerals for chips and batteries; CSIS Critical Minerals Security Program forum.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.9061,
-   "lon": -77.0378,
-   "in_dc": true,
-   "time": "time TBD",
-   "where": "CSIS, 1616 Rhode Island Ave NW"
-  },
-  {
-   "id": 106,
-   "title": "Is U.S. Economic Diplomacy Up To Speed?",
-   "start": "2026-09-18T00:00:00-04:00",
-   "end": null,
-   "host": "CSIS",
-   "source": "daily page scan 2026-09-15",
-   "location": "CSIS, 1616 Rhode Island Ave NW",
-   "virtual": false,
-   "url": "https://www.csis.org/events/us-economic-diplomacy-speed",
-   "topics": [
-    "industrial-policy",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "Economic statecraft and State Department structure in the tech-competition era.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.9061,
-   "lon": -77.0378,
-   "in_dc": true,
-   "time": "time TBD",
-   "where": "CSIS, 1616 Rhode Island Ave NW"
-  },
   {
    "id": 152,
    "title": "Responsible Tech Happy Hour",
@@ -9642,6 +9591,35 @@
    "where": "Clipper Room, Shriver Hall, Johns Hopkins University, Baltimore, MD"
   },
   {
+   "id": 983,
+   "title": "THE RACE TO THE MOON AND THE BATTLE FOR POWER ON EARTH (WPost), Dec 18 2026, virtual, 11:00 am-12:00 pm ET",
+   "start": "2026-12-18T11:00:00-05:00",
+   "end": "2026-12-18T23:00:00-05:00",
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "location": null,
+   "virtual": true,
+   "url": "https://spacepolicyonline.com/events/the-race-to-the-moon-and-the-battle-for-power-on-earth-wpost-dec-18-2026-virtual-1100-am-1200-pm-et/",
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "fit": 3,
+   "why": "Washington Post Live on the US-China moon race and space power; virtual.",
+   "description": "Washington Post Intelligence (WP-Intelligence) will hold a virtual discussion on December 18, 2026 from 11:00 am-12:00 pm on “The Race to the Moon and the Battle for Power on Earth.” Participants are: Luiza Savage, WP-Intelligence Editorial Director Christian Davenport, Lead",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "11:00 AM–11:00 PM",
+   "where": "Virtual"
+  },
+  {
    "id": 977,
    "title": "All About the Base | Industrial Base Trends: 2026",
    "start": "2026-12-21T09:00:00-05:00",
@@ -9786,6 +9764,63 @@
    "in_dc": true,
    "time": "4:00 PM–5:00 PM",
    "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
+  },
+  {
+   "id": 991,
+   "title": "Predicting Civic Futures: Democratic Citizenship in the Age of AI",
+   "start": "2027-01-12T00:00:00-08:00",
+   "end": null,
+   "host": "Hoover Institution",
+   "source": "daily page scan",
+   "location": "Hoover Institution, Stanford, CA",
+   "virtual": false,
+   "url": "https://www.hoover.org/events/predicting-civic-futures-democratic-citizenship-age-ai",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area",
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "AI and democracy discussion at Stanford for Bay Area tech-policy followers.",
+   "description": "The Alliance for Civics in the Academy hosts a discussion on democratic citizenship in the age of AI with Archon Fung, Deb Donig and others.",
+   "speakers": [
+    "Archon Fung",
+    "Deb Donig"
+   ],
+   "lat": 37.4272,
+   "lon": -122.1663,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "Hoover Institution, Stanford, CA"
+  },
+  {
+   "id": 987,
+   "title": "China's global ambitions and the future of the international order",
+   "start": "2027-01-12T14:00:00-05:00",
+   "end": "2027-01-12T15:00:00-05:00",
+   "host": "Brookings",
+   "source": "daily page scan",
+   "location": "The Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/",
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "US-China strategic competition framing that underpins tech-geopolitics work; walkable from SAIS.",
+   "description": "Brookings discussion of China's global ambitions and what they mean for the future of the international order.",
+   "speakers": [],
+   "lat": 38.9093,
+   "lon": -77.041,
+   "in_dc": true,
+   "time": "2:00 PM–3:00 PM",
+   "where": "The Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC"
   },
   {
    "id": 909,
@@ -9989,6 +10024,35 @@
    "in_dc": false,
    "time": "9:00 AM–4:00 PM PT",
    "where": "Asia Society Northern California, San Francisco, CA"
+  },
+  {
+   "id": 990,
+   "title": "What American Pharma Leaders See in China's Biotech Rise",
+   "start": "2027-01-15T10:00:00-08:00",
+   "end": "2027-01-15T12:15:00-08:00",
+   "host": "Stanford FSI",
+   "source": "daily page scan",
+   "location": "Stanford University, Stanford, CA",
+   "virtual": false,
+   "url": "https://fsi.stanford.edu/events/what-american-pharma-leaders-see-chinas-biotech-rise",
+   "topics": [
+    "biotech",
+    "China",
+    "industrial-policy"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 4,
+   "why": "US-China biotech competition from the industry side, a live Bay Area tech-policy topic.",
+   "description": "Panel of American pharma leaders on China's rise in biotechnology and what it means for US industry and policy.",
+   "speakers": [],
+   "lat": 37.4313138,
+   "lon": -122.1693654,
+   "in_dc": true,
+   "time": "10:00 AM–12:15 PM PT",
+   "where": "Stanford University, Stanford, CA"
   },
   {
    "id": 834,
@@ -10328,6 +10392,35 @@
    "where": "William J. Perry Conference Room, Encina Hall, Stanford, CA"
   },
   {
+   "id": 992,
+   "title": "A book talk with author Josh Zoffer",
+   "start": "2027-02-03T16:30:00-08:00",
+   "end": "2027-02-03T17:30:00-08:00",
+   "host": "Stanford SIEPR",
+   "source": "daily page scan",
+   "location": "Gunn Building, 366 Galvez Street, Stanford, CA",
+   "virtual": false,
+   "url": "https://siepr.stanford.edu/events/book-talk-author-josh-zoffer",
+   "topics": [
+    "industrial-policy"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 3,
+   "why": "Economic-policy book talk by a former NEC industrial-policy official.",
+   "description": "SIEPR book talk with former White House economic adviser Josh Zoffer.",
+   "speakers": [
+    "Josh Zoffer"
+   ],
+   "lat": 37.4290526,
+   "lon": -122.1656229,
+   "in_dc": true,
+   "time": "4:30 PM–5:30 PM PT",
+   "where": "Gunn Building, 366 Galvez Street, Stanford, CA"
+  },
+  {
    "id": 980,
    "title": "AI+ Cyber Summit",
    "start": "2027-02-04T00:00:00-05:00",
@@ -10582,6 +10675,33 @@
    "in_dc": true,
    "time": "4:30 PM–6:45 PM PT",
    "where": "Bechtel Conference Center, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 986,
+   "title": "Fireside Chat with Sayash Kapoor and Marti Hearst",
+   "start": "2027-03-05T11:30:00-08:00",
+   "end": "2027-03-05T13:30:00-08:00",
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "location": "UC Berkeley",
+   "virtual": false,
+   "url": "https://www.ischool.berkeley.edu/events/2027/fireside-chat-sayash-kapoor-and-marti-hearst",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 4,
+   "why": "Sayash Kapoor (AI Snake Oil) on AI claims and policy at Berkeley.",
+   "description": "An informal chat with new professor Sayash Kapoor and professor Marti Hearst. More info: https://www.ischool.berkeley.edu/events/2027/fireside-chat-sayash-kapoor-and-marti-hearst",
+   "speakers": [],
+   "lat": 37.8719,
+   "lon": -122.2585,
+   "in_dc": true,
+   "time": "11:30 AM–1:30 PM PT",
+   "where": "UC Berkeley"
   },
   {
    "id": 968,

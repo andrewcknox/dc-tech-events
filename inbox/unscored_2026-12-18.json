@@ -1,0 +1,86 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 983,
+   "title": "THE RACE TO THE MOON AND THE BATTLE FOR POWER ON EARTH (WPost), Dec 18 2026, virtual, 11:00 am-12:00 pm ET",
+   "start": "2026-12-18T11:00:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "Washington Post Intelligence (WP-Intelligence) will hold a virtual discussion on December 18, 2026 from 11:00 am-12:00 pm on “The Race to the Moon and the Battle for Power on Earth.” Participants are: Luiza Savage, WP-Intelligence Editorial Director Christian Davenport, Lead",
+   "url": "https://spacepolicyonline.com/events/the-race-to-the-moon-and-the-battle-for-power-on-earth-wpost-dec-18-2026-virtual-1100-am-1200-pm-et/",
+   "fit": 3,
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "why": "Washington Post Live on the US-China moon race and space power; virtual."
+  },
+  {
+   "id": 984,
+   "title": "NASA LEADERS, GENE KRANZ TO DISCUSS MOON BASE MISSION CONTROL, Dec 21, 2026, JSC/virtual,10:30 am ET",
+   "start": "2026-12-21T10:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "Current NASA leaders and former Apollo flight director Gene Kranz will participate in a fireside chat on December 21, 2026 at 10:30 am ET at Johnson Space Center to discuss what the future of Mission Control will look like in",
+   "url": "https://spacepolicyonline.com/events/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control-dec-21-2026-jsc-virtual1030-am-et/",
+   "fit": 2,
+   "topics": [
+    "space"
+   ],
+   "why": "NASA moon-base mission-control discussion; more program than policy."
+  },
+  {
+   "id": 986,
+   "title": "Fireside Chat with Sayash Kapoor and Marti Hearst",
+   "start": "2027-03-05T14:30:00-05:00",
+   "location": "UC Berkeley",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "An informal chat with new professor Sayash Kapoor and professor Marti Hearst. More info: https://www.ischool.berkeley.edu/events/2027/fireside-chat-sayash-kapoor-and-marti-hearst",
+   "url": "https://www.ischool.berkeley.edu/events/2027/fireside-chat-sayash-kapoor-and-marti-hearst",
+   "fit": 4,
+   "topics": [
+    "AI"
+   ],
+   "why": "Sayash Kapoor (AI Snake Oil) on AI claims and policy at Berkeley."
+  },
+  {
+   "id": 985,
+   "title": "Introduction to CATMA 7 Software for Digital Text Annotation and Analysis",
+   "start": "2027-03-15T17:10:00-04:00",
+   "location": "202 South Hall",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speakers: Evelyn Gius & Svenja Guhr — A hands-on workshop on digital text annotation practices for humanities research. More info: https://www.ischool.berkeley.edu/events/2027/introduction-catma-7-software-digital-text-annotation-and-analysis",
+   "url": "https://www.ischool.berkeley.edu/events/2027/introduction-catma-7-software-digital-text-annotation-and-analysis",
+   "fit": 1,
+   "topics": [],
+   "why": "Software tutorial, not tech policy."
+  }
+ ]
+}

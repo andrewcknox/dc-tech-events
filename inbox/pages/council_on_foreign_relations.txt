@@ -1,12 +1,15 @@
 # Council on Foreign Relations
 # https://www.cfr.org/events
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: think-tank
 
 Archive
-4878
+4879
  result
 s
+Meeting
+The Cost of Natural Disasters <https://www.cfr.org/event/state-and-local-officials-webinar-the-cost-of-natural-disasters>
+December 17, 2026
 Meeting
 Religious Communities and Civil Defense in Taiwan <https://www.cfr.org/event/religious-communities-and-civil-defense-in-taiwan>
 December 15, 2026
@@ -17,13 +20,13 @@ Meeting
 Media Briefing: Previewing the G20 Summit <https://www.cfr.org/event/media-briefing-previewing-the-g20-summit>
 December 11, 2026
 Meeting
-A Conversation With Governor Wes Moore of Maryland <https://www.cfr.org/event/a-conversation-with-governor-wes-moore-of-maryland>
+A Conversation With Kalshi Cofounder and CEO Tarek Mansour <https://www.cfr.org/event/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour>
 December 10, 2026
 Meeting
 Immigration and the American Workforce <https://www.cfr.org/event/local-journalists-webinar-immigration-and-the-american-workforce>
 December 9, 2026
 Meeting
-A Conversation With President Nikos Christodoulides of Cyprus <https://www.cfr.org/event/a-conversation-with-president-nikos-christodoulides-of-cyprus>
+Venezuela in Transition: Political Change and Economic Opportunity <https://www.cfr.org/event/venezuela-in-transition-political-change-and-economic-opportunity>
 December 8, 2026
 Meeting
 A Conversation With Kalshi Cofounder and CEO Tarek Mansour <https://www.cfr.org/event/a-conversation-with-kalshi-cofounder-and-ceo-tarek-mansour>
@@ -35,10 +38,10 @@ Meeting
 Immigration and the American Workforce <https://www.cfr.org/event/local-journalists-webinar-immigration-and-the-american-workforce>
 December 2, 2026
 Meeting
-A Conversation With President Nikos Christodoulides of Cyprus <https://www.cfr.org/event/a-conversation-with-president-nikos-christodoulides-of-cyprus>
+Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
 December 1, 2026
 Meeting
-Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
+Faith Perspectives on Nuclear Proliferation and Warfare <https://www.cfr.org/event/religion-and-foreign-policy-faith-perspectives-on-nuclear-proliferation-and-warfare>
 November 19, 2026
 Meeting
 Screening and Discussion of PBS NOVA "Space Wars" <https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars>
@@ -76,6 +79,3 @@ November 9, 2026
 Meeting
 Science Fair Series: When the Sun Strikes <https://www.cfr.org/event/science-fair-series-when-the-sun-strikes>
 November 4, 2026
-Meeting
-China’s Challenge to the U.S. Dollar <https://www.cfr.org/event/chinas-challenge-to-the-u-s-dollar>
-November 3, 2026

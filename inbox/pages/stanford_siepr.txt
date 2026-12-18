@@ -1,12 +1,24 @@
 # Stanford SIEPR
 # https://siepr.stanford.edu/events
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: bay-area, university
 
 Events
 Skip Secondary Navigation
 Main content start
 All upcoming events
+A book talk with author Josh Zoffer <https://siepr.stanford.edu/events/book-talk-author-josh-zoffer>
+Wednesday, February 3, 2027 | 4:30pm
+ - 
+5:30pm PST
+Stanford Institute for Economic Policy Research
+John A. and Cynthia Fry Gunn Building
+366 Galvez Street
+Stanford
+, 
+CA
+94305
+United States
 Summit <https://siepr.stanford.edu/events/summit>
 2027 SIEPR Economic Summit <https://siepr.stanford.edu/events/summit/2027-siepr-economic-summit>
 Friday, March 12, 2027 | 8:30am
@@ -14,6 +26,18 @@ Friday, March 12, 2027 | 8:30am
 5:30pm PST
 Frances C. Arrillaga Alumni Center
 326 Galvez St. 
+Stanford
+, 
+CA
+94305
+United States
+2027 Summer Economic Institute for Teachers <https://siepr.stanford.edu/events/2027-summer-economic-institute-teachers>
+Teachable Topics in Economics
+Monday, July 19, 2027
+ - 
+Friday, July 23, 2027
+John A. and Cynthia Fry Gunn Building
+366 Galvez Street
 Stanford
 , 
 CA

@@ -1,7 +1,12 @@
 # Foundation for American Innovation
 # https://www.thefai.org/events-feed.xml
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: think-tank
+
+### How the Next Congress Could Organize Itself for Artificial Intelligence
+Link: https://thefai.org/events/how-the-next-congress-could-organize-itself-for-artificial-intelligence
+Published: Thu, 17 Dec 2026 23:52:10 GMT
+December 21, 2026 | 3:30 PM Congress is weighing how to organize itself for artificial intelligence, not just what policies to pass. Several proposals would have the next Congress create a joint select committee, a House or Senate select committee, or another formal structure to guide AI legislation. Supporters point to how Co...
 
 ### American Innovation Gala
 Link: https://innovationgala.org/

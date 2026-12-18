@@ -1,15 +1,17 @@
 # Atlantic Council
 # https://www.atlanticcouncil.org/events/
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
-Public Event
- Thu, December 17, 2026 • 2:00 pm ET
- General Adrian Spain on air superiority in a contested era <https://www.atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era/>
-Security & Defense <https://www.atlanticcouncil.org/issue/security-defense/>
-United States and Canada <https://www.atlanticcouncil.org/region/united-states-canada/>
+Online Event
+ Tue, December 22, 2026 • 9:00 am ET
+ The military and diplomatic fronts of Russia’s war on Ukraine after the G20 <https://www.atlanticcouncil.org/event/the-military-and-diplomatic-fronts-of-russias-war-on-ukraine-after-the-g20/>
+Eastern Europe <https://www.atlanticcouncil.org/region/eastern-europe/>
+Europe & Eurasia <https://www.atlanticcouncil.org/region/europe-eurasia/>
+Politics & Diplomacy <https://www.atlanticcouncil.org/issue/politics-diplomacy/>
+Russia <https://www.atlanticcouncil.org/region/russia/>
 Online Event
  Thu, January 7, 2027 • 9:30 am ET
  Bots, bonds, and the global economy in 2027 <https://www.atlanticcouncil.org/event/bots-bonds-and-the-global-economy-in-2027/>

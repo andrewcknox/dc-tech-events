@@ -1,12 +1,40 @@
 # ORF America
 # https://orfamerica.org/events
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-18T13:19:26.892774-05:00
 # tags: think-tank
 
 Events
 ORF America is a convener of policy discussions in Washington DC, around the United States, and around the world, as well as virtual discussions online. These are either open to the public or by invitation only. Events from previous years can be found 
 here <https://www.orfamerica.org/archives-home>
 .
+Dec
+ 15 <https://orfamerica.org/recent-events/annual-gala-dinner-2026>
+December 15, 2026
+2026 Annual Gala Dinner <https://orfamerica.org/recent-events/annual-gala-dinner-2026>
+December 15, 2026
+Read more → <https://orfamerica.org/recent-events/annual-gala-dinner-2026>
+December 15, 2026
+Dec
+ 15 <https://orfamerica.org/recent-events/ai-adoption-bringing-the-benefits-to-more-people-from-delhi-to-geneva>
+December 15, 2026
+Private Roundtable: AI Adoption: Bringing the Benefits to More People, from Delhi to Geneva <https://orfamerica.org/recent-events/ai-adoption-bringing-the-benefits-to-more-people-from-delhi-to-geneva>
+December 15, 2026
+Read more → <https://orfamerica.org/recent-events/ai-adoption-bringing-the-benefits-to-more-people-from-delhi-to-geneva>
+December 15, 2026
+Dec
+ 14 <https://orfamerica.org/recent-events/us-india-dialogue-energy-intelligence-and-access>
+December 14, 2026
+U.S.-India Dialogue: Energy, Intelligence, and Access <https://orfamerica.org/recent-events/us-india-dialogue-energy-intelligence-and-access>
+December 14, 2026
+Read more → <https://orfamerica.org/recent-events/us-india-dialogue-energy-intelligence-and-access>
+December 14, 2026
+Dec
+ 10 <https://orfamerica.org/recent-events/developing-an-access-framework-for-frontier-ai>
+December 10, 2026
+Private Roundtable: Developing an Access Framework for Frontier AI <https://orfamerica.org/recent-events/developing-an-access-framework-for-frontier-ai>
+December 10, 2026
+Read more → <https://orfamerica.org/recent-events/developing-an-access-framework-for-frontier-ai>
+December 10, 2026
 Dec
  9 <https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa>
 December 9, 2026
@@ -189,31 +217,3 @@ Building the Clean-Tech Corridor: An IBSA+Indonesia Roundtable on Clean Trade an
 August 1, 2026
 Read more → <https://orfamerica.org/recent-events/building-the-clean-tech-corridor-an-ibsa-indonesia-roundtable-on-clean-trade-and-supply-chain-collaboration>
 August 1, 2026
-Jul
- 22 <https://orfamerica.org/recent-events/young-professionals-ai-trivia>
-July 22, 2026
-Young Professionals Event: AI Trivia Night <https://orfamerica.org/recent-events/young-professionals-ai-trivia>
-July 22, 2026
-Read more → <https://orfamerica.org/recent-events/young-professionals-ai-trivia>
-July 22, 2026
-Jul
- 22 <https://orfamerica.org/recent-events/ai-infrastructure-middle-east>
-July 22, 2026
-Virtual Roundtable: AI Infrastructure Under Fire <https://orfamerica.org/recent-events/ai-infrastructure-middle-east>
-July 22, 2026
-Read more → <https://orfamerica.org/recent-events/ai-infrastructure-middle-east>
-July 22, 2026
-Jun
- 30 <https://orfamerica.org/recent-events/indias-economic-diplomacy-roundtable-trade>
-June 30, 2026
-Private Roundtable: India’s Economic Diplomacy in a Shifting Global Trade Landscape <https://orfamerica.org/recent-events/indias-economic-diplomacy-roundtable-trade>
-June 30, 2026
-Read more → <https://orfamerica.org/recent-events/indias-economic-diplomacy-roundtable-trade>
-June 30, 2026
-Jun
- 24 <https://orfamerica.org/recent-events/steering-indias-economy-through-global-turbulence>
-June 24, 2026
-Private Lunch Roundtable: Steering India's Economy through Global Turbulence <https://orfamerica.org/recent-events/steering-indias-economy-through-global-turbulence>
-June 24, 2026
-Read more → <https://orfamerica.org/recent-events/steering-indias-economy-through-global-turbulence>
-June 24, 2026
