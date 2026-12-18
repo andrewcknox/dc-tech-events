@@ -1,9 +1,176 @@
-{"source": "daily page scan", "tags": [], "events": [
-  {"title": "China's global ambitions and the future of the international order", "start": "2027-01-12 14:00", "end": "2027-01-12 15:00", "location": "The Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC", "virtual": false, "url": "https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/", "host": "Brookings", "description": "Brookings discussion of China's global ambitions and what they mean for the future of the international order.", "speakers": [], "topics": ["China", "tech-geopolitics"], "fit": 3, "why": "US-China strategic competition framing that underpins tech-geopolitics work; walkable from SAIS.", "tags": ["think-tank"]},
-  {"title": "Annual DC Privacy Forum 2027: Privacy, AI, Youth & Digital Policy", "start": "2027-05-11", "end": null, "location": "Washington, DC", "virtual": false, "url": "https://fpf.org/fpf-event/save-the-date-fpf-dc-privacy-forum-privacy-ai-youth-digital-policy-2027/", "host": "Future of Privacy Forum", "description": "Save the date: FPF's annual DC Privacy Forum on AI policy, privacy and priority digital-policy issues for policymakers.", "speakers": [], "topics": ["data/privacy", "AI"], "fit": 4, "why": "Flagship DC privacy/AI policy convening with officials and practitioners.", "tags": ["advocacy"]},
-  {"title": "The MeriTalk Mission Room: Cybersecurity at Machine Speed", "start": "2027-03-09 08:00", "end": "2027-03-09 10:00", "location": "Washington, DC area", "virtual": false, "url": "https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary", "host": "MeriTalk", "description": "Executive briefing with federal and industry leaders on securing mission AI, governing agent access and cyber defense at machine speed.", "speakers": [], "topics": ["cyber", "AI"], "fit": 2, "why": "Federal IT-executive briefing on AI security; mostly for government/industry IT leaders.", "tags": ["media"]},
-  {"title": "The Perimeter: U.S.-China Relations in 2027 and Beyond (Kevin Rudd and James Crabtree)", "start": "2027-02-04 18:00", "end": "2027-02-04 19:00", "location": null, "virtual": true, "url": "https://asiasociety.org/policy-institute/events/perimeter-us-china-relations-2027-and-beyond", "host": "Asia Society Policy Institute", "description": "Kevin Rudd in conversation with James Crabtree, author of The Perimeter: America's Struggle for Primacy in the Pacific. In person and online.", "speakers": ["Kevin Rudd", "James Crabtree"], "topics": ["China", "tech-geopolitics"], "fit": 2, "why": "US-China strategy conversation; venue not given (ASPI often hosts in New York), watchable online.", "tags": ["think-tank"]},
-  {"title": "What American Pharma Leaders See in China's Biotech Rise", "start": "2027-01-15T10:00:00-08:00", "end": "2027-01-15T12:15:00-08:00", "location": "Stanford University, Stanford, CA", "virtual": false, "url": "https://fsi.stanford.edu/events/what-american-pharma-leaders-see-chinas-biotech-rise", "host": "Stanford FSI", "description": "Panel of American pharma leaders on China's rise in biotechnology and what it means for US industry and policy.", "speakers": [], "topics": ["biotech", "China", "industrial-policy"], "fit": 4, "why": "US-China biotech competition from the industry side, a live Bay Area tech-policy topic.", "tags": ["university", "bay-area"]},
-  {"title": "Predicting Civic Futures: Democratic Citizenship in the Age of AI", "start": "2027-01-12", "end": null, "location": "Hoover Institution, Stanford, CA", "virtual": false, "url": "https://www.hoover.org/events/predicting-civic-futures-democratic-citizenship-age-ai", "host": "Hoover Institution", "description": "The Alliance for Civics in the Academy hosts a discussion on democratic citizenship in the age of AI with Archon Fung, Deb Donig and others.", "speakers": ["Archon Fung", "Deb Donig"], "topics": ["AI"], "fit": 3, "why": "AI and democracy discussion at Stanford for Bay Area tech-policy followers.", "tags": ["think-tank", "bay-area"]},
-  {"title": "A book talk with author Josh Zoffer", "start": "2027-02-03T16:30:00-08:00", "end": "2027-02-03T17:30:00-08:00", "location": "Gunn Building, 366 Galvez Street, Stanford, CA", "virtual": false, "url": "https://siepr.stanford.edu/events/book-talk-author-josh-zoffer", "host": "Stanford SIEPR", "description": "SIEPR book talk with former White House economic adviser Josh Zoffer.", "speakers": ["Josh Zoffer"], "topics": ["industrial-policy"], "fit": 3, "why": "Economic-policy book talk by a former NEC industrial-policy official.", "tags": ["university", "bay-area"]}
-]}
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "China's global ambitions and the future of the international order",
+   "start": "2027-01-12 14:00",
+   "end": "2027-01-12 15:00",
+   "location": "The Brookings Institution, 1775 Massachusetts Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/",
+   "host": "Brookings",
+   "description": "Brookings discussion of China's global ambitions and what they mean for the future of the international order.",
+   "speakers": [],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 3,
+   "why": "US-China strategic competition framing that underpins tech-geopolitics work; walkable from SAIS.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Annual DC Privacy Forum 2027: Privacy, AI, Youth & Digital Policy",
+   "start": "2027-05-11",
+   "end": null,
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://fpf.org/fpf-event/save-the-date-fpf-dc-privacy-forum-privacy-ai-youth-digital-policy-2027/",
+   "host": "Future of Privacy Forum",
+   "description": "Save the date: FPF's annual DC Privacy Forum on AI policy, privacy and priority digital-policy issues for policymakers.",
+   "speakers": [],
+   "topics": [
+    "data/privacy",
+    "AI"
+   ],
+   "fit": 4,
+   "why": "Flagship DC privacy/AI policy convening with officials and practitioners.",
+   "tags": [
+    "advocacy"
+   ]
+  },
+  {
+   "title": "The MeriTalk Mission Room: Cybersecurity at Machine Speed",
+   "start": "2027-03-09 08:00",
+   "end": "2027-03-09 10:00",
+   "location": "Washington, DC area",
+   "virtual": false,
+   "url": "https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary",
+   "host": "MeriTalk",
+   "description": "Executive briefing with federal and industry leaders on securing mission AI, governing agent access and cyber defense at machine speed.",
+   "speakers": [],
+   "topics": [
+    "cyber",
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Federal IT-executive briefing on AI security; mostly for government/industry IT leaders.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "The Perimeter: U.S.-China Relations in 2027 and Beyond (Kevin Rudd and James Crabtree)",
+   "start": "2027-02-04 18:00",
+   "end": "2027-02-04 19:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://asiasociety.org/policy-institute/events/perimeter-us-china-relations-2027-and-beyond",
+   "host": "Asia Society Policy Institute",
+   "description": "Kevin Rudd in conversation with James Crabtree, author of The Perimeter: America's Struggle for Primacy in the Pacific. In person and online.",
+   "speakers": [
+    "Kevin Rudd",
+    "James Crabtree"
+   ],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 2,
+   "why": "US-China strategy conversation; venue not given (ASPI often hosts in New York), watchable online.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "What American Pharma Leaders See in China's Biotech Rise",
+   "start": "2027-01-15T10:00:00-08:00",
+   "end": "2027-01-15T12:15:00-08:00",
+   "location": "Stanford University, Stanford, CA",
+   "virtual": false,
+   "url": "https://fsi.stanford.edu/events/what-american-pharma-leaders-see-chinas-biotech-rise",
+   "host": "Stanford FSI",
+   "description": "Panel of American pharma leaders on China's rise in biotechnology and what it means for US industry and policy.",
+   "speakers": [],
+   "topics": [
+    "biotech",
+    "China",
+    "industrial-policy"
+   ],
+   "fit": 4,
+   "why": "US-China biotech competition from the industry side, a live Bay Area tech-policy topic.",
+   "tags": [
+    "university",
+    "bay-area"
+   ]
+  },
+  {
+   "title": "Predicting Civic Futures: Democratic Citizenship in the Age of AI",
+   "start": "2027-01-12",
+   "end": null,
+   "location": "Hoover Institution, Stanford, CA",
+   "virtual": false,
+   "url": "https://www.hoover.org/events/predicting-civic-futures-democratic-citizenship-age-ai",
+   "host": "Hoover Institution",
+   "description": "The Alliance for Civics in the Academy hosts a discussion on democratic citizenship in the age of AI with Archon Fung, Deb Donig and others.",
+   "speakers": [
+    "Archon Fung",
+    "Deb Donig"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "AI and democracy discussion at Stanford for Bay Area tech-policy followers.",
+   "tags": [
+    "think-tank",
+    "bay-area"
+   ]
+  },
+  {
+   "title": "A book talk with author Josh Zoffer",
+   "start": "2027-02-03T16:30:00-08:00",
+   "end": "2027-02-03T17:30:00-08:00",
+   "location": "Gunn Building, 366 Galvez Street, Stanford, CA",
+   "virtual": false,
+   "url": "https://siepr.stanford.edu/events/book-talk-author-josh-zoffer",
+   "host": "Stanford SIEPR",
+   "description": "SIEPR book talk with former White House economic adviser Josh Zoffer.",
+   "speakers": [
+    "Josh Zoffer"
+   ],
+   "topics": [
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Economic-policy book talk by a former NEC industrial-policy official.",
+   "tags": [
+    "university",
+    "bay-area"
+   ]
+  },
+  {
+   "title": "The Discovery Series with Kara Swisher featuring Mayor Craig Greenberg",
+   "start": "2027-01-19 17:30",
+   "end": "2027-01-19 19:15",
+   "location": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://hub.jhu.edu/events/?locations=555-pennsylvania-ave",
+   "host": "Hopkins Bloomberg Center",
+   "description": "Johns Hopkins and Vox Media live recording of On With Kara Swisher with Louisville Mayor Craig Greenberg. Free.",
+   "speakers": [
+    "Kara Swisher",
+    "Craig Greenberg"
+   ],
+   "topics": [],
+   "fit": 2,
+   "why": "Kara Swisher's HBC series, here with a mayor rather than a tech-policy guest; easy to attend from SAIS.",
+   "tags": [
+    "university"
+   ]
+  }
+ ]
+}
