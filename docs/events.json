@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:30:08-05:00",
+ "generated_at": "2026-12-19T12:33:29-05:00",
  "today": "2026-12-19",
  "window_start": "2026-12-19",
  "window_days": 14,
@@ -23,19 +23,19 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 9
+   "failures": 10
   },
   {
    "name": "JHU Data Science and AI Institute",
-   "failures": 9
+   "failures": 10
   },
   {
    "name": "JHU Hub Events (SAIS)",
-   "failures": 9
+   "failures": 10
   },
   {
    "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 9
+   "failures": 10
   },
   {
    "name": "National Academies",
@@ -43,11 +43,11 @@
   },
   {
    "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 9
+   "failures": 10
   },
   {
    "name": "US Chamber of Commerce events",
-   "failures": 4
+   "failures": 5
   }
  ],
  "events": [
