@@ -1,6 +1,6 @@
 # Stanford Shorenstein APARC
 # https://aparc.fsi.stanford.edu/events
-# fetched 2026-12-17T10:46:14.806993-05:00
+# fetched 2026-12-19T12:22:04.144248-05:00
 # tags: bay-area, university
 
 Shorenstein Asia-Pacific Research Center Events
@@ -22,6 +22,15 @@ Register <https://forms.gle/d4y4UnwFhSFeCQtS7>
     Philippines Conference Room (C330)
     Encina Hall, 3rd Floor
     616 Jane Stanford Way, Stanford, CA 94305
+ Panel Discussions
+What American Pharma Leaders See in China’s Biotech Rise <https://aparc.fsi.stanford.edu/events/what-american-pharma-leaders-see-chinas-biotech-rise>
+Friday, January 15, 2027
+10:00 AM - 12:15 PM
+(Pacific)
+REGISTER TO ATTEND IN PERSON <https://forms.gle/m3LXjVkWu7zJxU1f6>
+Oksenberg Conference Room
+Encina Hall, 3rd Floor
+616 Jane Stanford Way, Stanford, CA 94305
  Seminars
 Is Labor Protection Under the USMCA a New Form of Protectionism? <https://aparc.fsi.stanford.edu/events/labor-protection-under-usmca-new-form-protectionism>
 Wednesday, January 20, 2027
@@ -64,6 +73,17 @@ Encina Hall, 3rd Floor
 616 Jane Stanford Way, Stanford, CA 94305
  Speaker: 
  Keun Lee, Distinguished Professor of Economics, Chung-Ang University; and Distinguished Emeritus Professor of Economics, Seoul National University 
+ Seminars
+Investigating the Green and AI Boom: Press Freedom, Media Resilience and Innovation in Southeast Asia <https://aparc.fsi.stanford.edu/events/investigating-green-and-ai-boom-press-freedom-media-resilience-and-innovation-southeast-asia>
+Monday, February 22, 2027
+12:00 PM - 1:30 PM
+(Pacific)
+Register <https://forms.gle/tx52eQvoEc9qJ6hJA>
+    Philippines Conference Room (C330)
+    Encina Hall, 3rd Floor
+    616 Jane Stanford Way, Stanford, CA 94305
+ Speaker: 
+ Kuang Keng Kuek Ser 
  Conferences
 Save the Date | Asia’s Health Futures: Celebrating 20 Years of the Asia Health Policy Program <https://aparc.fsi.stanford.edu/events/save-date-asias-health-futures-celebrating-20-years-asia-health-policy-program>
 Tuesday, April 20, 2027

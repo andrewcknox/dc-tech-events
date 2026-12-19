@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-18T13:19:26.892774-05:00
+# fetched 2026-12-19T12:22:04.144248-05:00
 # tags: think-tank
 
 Events
@@ -15,7 +15,7 @@ December 21, 2026 • 9:00 – 9:30 am EST
 Image
 Photo: CSIS
 The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago <https://www.csis.org/events/impossible-state-live-podcast-us-korea-summit-mar-lago>
-December 21, 2026 • 10:00 – 10:30 am EST
+December 21, 2026 • 10:00 – 10:45 am EST
 Webcast
  Hosted by 
 Korea Chair
@@ -52,7 +52,6 @@ Image
 Photo: CSIS
 Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
 December 18, 2026 • 10:00 – 11:00 am EST
-Webcast
  Hosted by 
 Aerospace Security Project
 Image
@@ -71,8 +70,6 @@ Image
 Photo: Costfoto/NurPhoto/Getty Images
 Mapping North Korean Forced Labor in Global Supply Chains <https://www.csis.org/events/mapping-north-korean-forced-labor-global-supply-chains>
 December 17, 2026 • 2:00 – 3:00 pm EST
-In Person
-Webcast
  Hosted by 
 Human Rights Initiative
 Image
@@ -100,25 +97,17 @@ Filter by
 Conference
  (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
- (7) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+ (4) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
 Asia
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
-China
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A801>
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
 Korea
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
-Middle East
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A785>
-North America
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A800>
-Russia
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A815>
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
 Artificial Intelligence
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Defense and Security
- (5) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
+ (3) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
 Defense Budget and Acquisition
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A828>
 Defense Industrial Base
@@ -127,43 +116,23 @@ Defense Industry, Acquisition, and Innovation
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A825>
 Defense Strategy and Capabilities
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
-Economic Security
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
 Geopolitics and International Security
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
 International Development
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Nuclear Issues
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
-Space and Aerospace
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A845>
 Technology and Innovation
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A847>
-Trade and International Business
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A851>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A847>
 2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
- (4) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
-Economic Security and Technology
- (1) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
+ (3) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
 Geopolitics and Foreign Policy
- (2) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
+ (1) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
 Global Development
  (1) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-Trump-Lee Summit: State of the U.S.-Korea Alliance | The Capital Cable #149 <https://www.csis.org/events/trump-lee-summit-state-us-korea-alliance-capital-cable-149>
-On the CSIS Capital Cable, experts discuss the Trump-Lee summit at Mar-a-Lago, and the overall state of the U.S.-Korea alliance as we move into 2027.
- Event
-— December 18, 2026
-Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
-Join the CSIS Aerospace Security Project for its annual Space Year in Review, where our experts will don their best holiday sweaters and tackle some of the biggest questions in space. 
- Event
-— December 18, 2026
-Is China Winning? Xi and the Public May Differ. <https://www.csis.org/events/china-winning-xi-and-public-may-differ>
-Is China as confident as its tech boom suggests? Jon Alterman and Scott Kennedy examine the anxiety beneath China’s rise, how Beijing views America’s war with Iran, and whether time is really on China’s side.
- Event
-— December 18, 2026
 All About the Base | Industrial Base Trends: 2026 <https://www.csis.org/events/all-about-base-industrial-base-trends-2026>
 On this episode of 
 All About the Base

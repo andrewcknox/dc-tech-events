@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T13:24:35-05:00",
- "today": "2026-12-18",
- "window_start": "2026-12-18",
+ "generated_at": "2026-12-19T12:24:59-05:00",
+ "today": "2026-12-19",
+ "window_start": "2026-12-19",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,19 +23,19 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 8
+   "failures": 9
   },
   {
    "name": "JHU Data Science and AI Institute",
-   "failures": 8
+   "failures": 9
   },
   {
    "name": "JHU Hub Events (SAIS)",
-   "failures": 8
+   "failures": 9
   },
   {
    "name": "JHU Institute for Assured Autonomy (Baltimore)",
-   "failures": 8
+   "failures": 9
   },
   {
    "name": "National Academies",
@@ -43,11 +43,11 @@
   },
   {
    "name": "SNF Agora Institute (JHU, Baltimore)",
-   "failures": 8
+   "failures": 9
   },
   {
    "name": "US Chamber of Commerce events",
-   "failures": 3
+   "failures": 4
   }
  ],
  "events": [
@@ -10055,6 +10055,34 @@
    "where": "Stanford University, Stanford, CA"
   },
   {
+   "id": 999,
+   "title": "Training the Future Workforce for the World of AI by Harnessing the Common Cognitive Core",
+   "start": "2027-01-19T14:00:00-05:00",
+   "end": "2027-01-19T15:15:00-05:00",
+   "host": "AEI",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.aei.org/events/training-the-future-workforce-for-the-world-of-ai-by-harnessing-the-common-cognitive-core/",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "AI workforce policy from a major DC think tank; easy to join online.",
+   "description": "Online AEI event on brain-science-based design principles for education and training programs that prepare the workforce for AI.",
+   "speakers": [
+    "Brent Orrell"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "2:00 PM–3:15 PM",
+   "where": "Virtual"
+  },
+  {
    "id": 834,
    "title": "Securing America’s Financial Infrastructure in the Age of AI",
    "start": "2027-01-19T17:00:00-05:00",
@@ -10108,6 +10136,34 @@
    "in_dc": false,
    "time": "5:30 PM–8:00 PM",
    "where": "location TBD"
+  },
+  {
+   "id": 1001,
+   "title": "Lobito and TAZARA Railways: Ensuring a \"Win-Win\" Approach in Africa's Copperbelt",
+   "start": "2027-01-20T09:30:00-05:00",
+   "end": null,
+   "host": "Stimson Center",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.stimson.org/event/lobito-and-tazara-railways-ensuring-a-win-win-approach-in-africas-copperbelt/",
+   "topics": [
+    "industrial-policy",
+    "tech-geopolitics",
+    "China"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Critical-minerals supply chains and US-China infrastructure competition count as tech-adjacent economic security.",
+   "description": "Online Stimson discussion of the Lobito and TAZARA rail corridors and US-China competition over Copperbelt critical-mineral supply chains.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "9:30 AM",
+   "where": "Virtual"
   },
   {
    "id": 776,
@@ -10527,6 +10583,33 @@
    "in_dc": false,
    "time": "time TBD",
    "where": "Washington, DC"
+  },
+  {
+   "id": 1000,
+   "title": "Agentic Data Flows: Technical Safeguards to Enhance Privacy",
+   "start": "2027-02-17T10:30:00-05:00",
+   "end": "2027-02-17T12:00:00-05:00",
+   "host": "Future of Privacy Forum",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://fpf.org/fpf-event/agentic-data-flows-technical-safeguards-to-enhance-privacy/",
+   "topics": [
+    "AI",
+    "data/privacy"
+   ],
+   "tags": [
+    "advocacy"
+   ],
+   "fit": 4,
+   "why": "Agentic-AI privacy governance is a live policy question; public and online.",
+   "description": "Public online FPF session on privacy governance challenges when AI agents share data, memory and inferences, and technical safeguards.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "10:30 AM–12:00 PM",
+   "where": "Virtual"
   },
   {
    "id": 398,

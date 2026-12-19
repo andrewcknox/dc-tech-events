@@ -1,6 +1,6 @@
 # Georgetown SFS
 # https://sfs.georgetown.edu/events-news/
-# fetched 2026-12-18T13:19:26.892774-05:00
+# fetched 2026-12-19T12:22:04.144248-05:00
 # tags: university, georgetown
 
 News & Events
@@ -12,6 +12,13 @@ Browse events <https://events.georgetown.edu/sfs/>
 Latest news
 Discover the latest news stories and updates from the School of Foreign Service.
 View all news <https://sfs.georgetown.edu/news>
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Students <https://sfs.georgetown.edu/category/students/>
+Katherine Kim (MIMR’27) devotes her studies to building better migration systems
+December 18, 2026
+Katherine Kim (MIMR’27) paired campus research with policy work to create migration policies directly with migrants as empowered agents of change.
+Read more <https://sfs.georgetown.edu/news/katherine-kim-mimr27-devotes-her-studies-to-building-better-migration-systems/>
 Faculty <https://sfs.georgetown.edu/category/faculty/>
 , 
 News <https://sfs.georgetown.edu/category/news/>
@@ -42,15 +49,6 @@ Highlights from Prince Harry’s visit to the Hilltop
 December 10, 2026
 Relive the highlights from the conversation on the Hilltop with Prince Harry, Duke of Sussex, and SFS Dean Joel Hellman.
 Read more <https://sfs.georgetown.edu/news/highlights-from-prince-harrys-visit-to-the-hilltop/>
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Research <https://sfs.georgetown.edu/category/research/>
-, 
-Students <https://sfs.georgetown.edu/category/students/>
-Annabelle Rogers (SFS’27) takes on astrobiology at NASA
-December 4, 2026
-Annabelle Rogers (SFS’27) studied biosignatures alongside astrobiologists at NASA’s Goddard Space Flight Center through Georgetown’s Space Studies Program.
-Read more <https://sfs.georgetown.edu/news/annabelle-rogers-sfs27-takes-on-astrobiology-at-nasa/>
 Upcoming events 
 View all upcoming events <https://events.georgetown.edu/sfs>
 Dec

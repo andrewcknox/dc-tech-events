@@ -1,6 +1,6 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-18T13:19:26.892774-05:00
+# fetched 2026-12-19T12:22:04.144248-05:00
 # tags: think-tank
 
 21
@@ -39,6 +39,23 @@ Featured Speakers:
 Matthew Whitaker
 Peter Rough
 Learn More <https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew>
+18
+December 2026
+ Past Event
+An Update on Azerbaijani–Armenian Normalization: A Conversation with Ambassador Elchin Amirbayov
+Featured Speakers:
+Ambassador Elchin Amirbayov
+Luke Coffey
+18
+December 2026
+ Past Event
+An Update on Azerbaijani–Armenian Normalization: A Conversation with Ambassador Elchin Amirbayov
+Hudson Institute will welcome Ambassador Elchin Amirbayov, representative of the president of the Republic of Azerbaijan on special assignments.
+ FRIDAY 4:00 p.m. - 5:00 p.m.
+Featured Speakers:
+Ambassador Elchin Amirbayov
+Luke Coffey
+Learn More <https://www.hudson.org/events/update-azerbaijani-armenian-normalization-conversation-ambassador-elchin-amirbayov>
 15
 December 2026
  Past Event
@@ -230,28 +247,3 @@ Ichiro Takahara
 Kenneth R. Weinstein
 Shinsuke Ito
 Learn More <https://www.hudson.org/events/strengthening-japanese-allied-critical-minerals-supply-chains-conversation-jogmec-chairman>
-07
-December 2026
- Past Event
-Postponed | Preserving American and Allied Leadership in Semiconductors
-Featured Speakers:
-Jonathan Hoganson
-Mario Palacios
-Paul Treadgold
-Moderator:
-Jason Hsu
-07
-December 2026
- Past Event
-Postponed | Preserving American and Allied Leadership in Semiconductors
-Join Hudson Institute Senior Fellow Jason Hsu and Heberto Limas-Villers for the launch of their new report, 
-Tools of Leverage: Preserving US and Allied Leadership in Semiconductor Equipment
-. The discussion will highlight the vast ecosystem of semiconductor toolmakers and how China is moving to replace and surpass the US.
- MONDAY 2:00 p.m. - 3:00 p.m.
-Featured Speakers:
-Jonathan Hoganson
-Mario Palacios
-Paul Treadgold
-Moderator:
-Jason Hsu
-Learn More <https://www.hudson.org/events/postponed-preserving-american-allied-leadership-semiconductors>

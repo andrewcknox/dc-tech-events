@@ -1,6 +1,6 @@
 # Stimson Center
 # https://www.stimson.org/events/
-# fetched 2026-12-18T13:19:26.892774-05:00
+# fetched 2026-12-19T12:22:04.144248-05:00
 # tags: think-tank
 
 EVENTS AND ENGAGEMENT
@@ -13,10 +13,20 @@ A distinguished public servant, pioneering thinker, and beloved mentor, Mat dedi
  3:00 PM (US Eastern) 
  Online or In-Person 
 Upcoming Event
+A World Out of Balance: Global Risks and Opportunities in 2027 <https://www.stimson.org/event/a-world-out-of-balance-global-risks-and-opportunities-in-2027/>
+ January 12, 2027 
+ 9:30 AM (US Eastern) 
+ Online or In-Person 
+Upcoming Event
 Combatting Financial Fraud: Improving Detection and Prevention <https://www.stimson.org/event/combatting-financial-fraud-improving-detection-and-prevention/>
  January 13, 2027 
  12:30 PM (US Eastern) 
  Online or In-Person 
+Upcoming Event
+Lobito and TAZARA Railways: Ensuring a “Win-Win” Approach in Africa’s Copperbelt <https://www.stimson.org/event/lobito-and-tazara-railways-ensuring-a-win-win-approach-in-africas-copperbelt/>
+ January 20, 2027 
+ 9:30 AM (US Eastern) 
+ Online Only 
 Interact With Us Live
 Pose your questions live at 
 stimson.org/questions <https://www.stimson.org/questions>
