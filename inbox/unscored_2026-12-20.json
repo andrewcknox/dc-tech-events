@@ -1,0 +1,47 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 1004,
+   "title": "Women4AISafety – AIxBio Risk and Policy Landscape",
+   "start": "2026-12-21T13:00:00-05:00",
+   "location": "https://luma.com/event/evt-A1X0EE8GNlngmC9",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/qfa53j0h Hosted by Osmani Redondo, Mariana Hungria & Mmachukwu Osisioma",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 2,
+   "topics": [
+    "AI",
+    "biotech"
+   ],
+   "why": "Online AI-bio risk and policy session from a global calendar; not in DC."
+  },
+  {
+   "id": 1005,
+   "title": "MID-DECADAL ASSESSMENT OF PATHWAYS TO DISCOVERY IN ASTRONOMY AND ASTROPHYSICS (Natl Acad), Dec 21, 2026, virtual, 4:15-5:45 pm ET",
+   "start": "2026-12-21T16:15:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "The National Academies of Sciences, Engineering, and Medicine will hold a virtual public session on their mid-decadal review of the Decadal Survey on Pathways to Discovery in Astronomy and Astrophysics on December 21, 2026 from 4:15-5:45 pm ET. The event",
+   "url": "https://spacepolicyonline.com/events/mid-decadal-assessment-of-pathways-to-discovery-in-astronomy-and-astrophysics-natl-acad-dec-21-2026-virtual-415-545-pm-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "National Academies astronomy decadal review meeting; science, not tech policy."
+  }
+ ]
+}

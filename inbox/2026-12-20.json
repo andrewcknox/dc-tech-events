@@ -1,0 +1,20 @@
+{"source": "daily page scan", "tags": [], "events": [
+  {"title": "2027 Sine Fellows Launch: Technology, AI and the Future of Democracy", "start": "2027-01-27 13:00", "end": "2027-01-27 15:00",
+   "location": "Abramson Family Founders Room, American University, 4400 Massachusetts Ave NW, Washington, DC", "virtual": false,
+   "url": "https://american.swoogo.com/2027-fellows-launch", "host": "American University Sine Institute",
+   "description": "AU's Sine Institute of Politics & Policy introduces its 2027 fellows, who will run spring seminars on the theme Technology, AI and the Future of Democracy.",
+   "speakers": [], "topics": ["AI"], "fit": 3, "why": "Launch of a semester-long AI-and-democracy seminar series in DC that ETI students can join.",
+   "tags": ["university"]},
+  {"title": "FCC February 2027 Open Commission Meeting", "start": "2027-02-25 10:30",
+   "location": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554", "virtual": false,
+   "url": "https://www.fcc.gov/news-events/events", "host": "FCC",
+   "description": "Monthly open meeting of the Federal Communications Commission; agenda (spectrum, broadband, communications security) published about three weeks ahead.",
+   "speakers": [], "topics": ["data/privacy", "cyber"], "fit": 3, "why": "Public FCC votes on spectrum and telecom-security rules, open to attend in person.",
+   "tags": ["government"]},
+  {"title": "The Discovery Series with Kara Swisher featuring Mayor Craig Greenberg", "start": "2027-01-19 17:30", "end": "2027-01-19 19:15",
+   "location": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC", "virtual": false,
+   "url": "https://hub.jhu.edu/events/?locations=555-pennsylvania-ave", "host": "Hopkins Bloomberg Center",
+   "description": "Live recording of On With Kara Swisher with Louisville Mayor Craig Greenberg, presented by Johns Hopkins and Vox Media.",
+   "speakers": ["Kara Swisher", "Craig Greenberg"], "topics": [], "fit": 2, "why": "Tech journalist's live show at HBC, but this guest is a city mayor rather than a tech-policy figure.",
+   "tags": ["university"]}
+]}

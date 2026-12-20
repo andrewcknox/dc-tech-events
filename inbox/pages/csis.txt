@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-19T12:22:04.144248-05:00
+# fetched 2026-12-20T16:04:31.707567-05:00
 # tags: think-tank
 
 Events
@@ -44,16 +44,16 @@ See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&
  Recent Events
 Image
 Photo: CSIS
-Is China Winning? Xi and the Public May Differ. <https://www.csis.org/events/china-winning-xi-and-public-may-differ>
-December 18, 2026 • 10:00 – 10:15 am EST
- Hosted by 
-Brzezinski Chair in Global Security and Geostrategy
-Image
-Photo: CSIS
 Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
 December 18, 2026 • 10:00 – 11:00 am EST
  Hosted by 
 Aerospace Security Project
+Image
+Photo: CSIS
+Is China Winning? Xi and the Public May Differ. <https://www.csis.org/events/china-winning-xi-and-public-may-differ>
+December 18, 2026 • 10:00 – 10:15 am EST
+ Hosted by 
+Brzezinski Chair in Global Security and Geostrategy
 Image
 Photo: Greg Baker/POOL/AFP/Getty Images
 Trump-Lee Summit: State of the U.S.-Korea Alliance | The Capital Cable #149 <https://www.csis.org/events/trump-lee-summit-state-us-korea-alliance-capital-cable-149>

@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-19T12:22:04.144248-05:00
+# fetched 2026-12-20T16:04:31.707567-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -129,14 +129,6 @@ Registration required.
  Bruno Brandão 
  Moderator: 
 Hesham Sallam <https://fsi.stanford.edu/people/hesham_sallam>
-Information Session — Fisher Family CDDRL Honors Program AY27-28 <https://fsi.stanford.edu/events/information-session-fisher-family-cddrl-honors-program-ay27-28>
-Wednesday, January 20, 2027
-12:00 PM - 1:30 PM
-(Pacific)
-Register Now <https://forms.gle/fZQTRpF1YoCSbcDC6>
- Encina Ground Floor Conference Room E008
-Encina Hall, Ground Floor, East Wing 
-616 Jane Stanford Way, Stanford, CA 94305
  Seminars
 Is Labor Protection Under the USMCA a New Form of Protectionism? <https://fsi.stanford.edu/events/labor-protection-under-usmca-new-form-protectionism>
 Wednesday, January 20, 2027
@@ -148,6 +140,14 @@ Register <https://forms.gle/AQqhsWx2k8QCBXp78>
     616 Jane Stanford Way, Stanford, CA 94305
  Speaker: 
  Taro Hamada 
+Information Session — Fisher Family CDDRL Honors Program AY27-28 <https://fsi.stanford.edu/events/information-session-fisher-family-cddrl-honors-program-ay27-28>
+Wednesday, January 20, 2027
+12:00 PM - 1:30 PM
+(Pacific)
+Register Now <https://forms.gle/fZQTRpF1YoCSbcDC6>
+ Encina Ground Floor Conference Room E008
+Encina Hall, Ground Floor, East Wing 
+616 Jane Stanford Way, Stanford, CA 94305
  Seminars
 Tobacco Policy in Asia: Progress and Challenges <https://fsi.stanford.edu/events/tobacco-policy-asia-progress-and-challenges>
 Wednesday, January 20, 2027
@@ -180,13 +180,6 @@ Goldman Room E409, Encina Hall
  Speaker: 
  Xiaobo Lü, Associate Professor of Political Science, University of California, Berkeley 
  Seminars
-A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg <https://fsi.stanford.edu/events/world-without-secrets-international-politics-era-eroding-secrecy-erik-lin-greenberg>
-Tuesday, January 26, 2027
-12:00 PM - 1:15 PM
-(Pacific)
-Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
-William J. Perry Conference Room
- Seminars
 Accepting Asylum Seekers in the Absence of an Asylum Law: Taiwan's Ad Hoc Solutions <https://fsi.stanford.edu/events/accepting-asylum-seekers-absence-asylum-law-taiwans-ad-hoc-solutions>
 Tuesday, January 26, 2027
 12:00 PM - 1:15 PM
@@ -199,6 +192,13 @@ Encina Hall, 3rd Floor
  Angela Ju, Shorenstein APARC Taiwan Program Kwoh-Ting Li Fellow and Associate Professor of International Affairs & Political Science at St. Edward’s University 
  Moderator: 
  Pei-Chia Lan 
+ Seminars
+A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg <https://fsi.stanford.edu/events/world-without-secrets-international-politics-era-eroding-secrecy-erik-lin-greenberg>
+Tuesday, January 26, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
+William J. Perry Conference Room
  Seminars
 Israel Insights Webinar with Gallia Lindenstrauss & Hay Eytan Cohen Yanarocak — The Future of Israel-Turkey Relations <https://fsi.stanford.edu/events/israel-insights-webinar-gallia-lindenstrauss-hay-eytan-cohen-yanarocak-future-israel-turkey>
 Wednesday, January 27, 2027
