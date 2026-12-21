@@ -1,7 +1,50 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: hill
+
+### Congress Sends Weather Act to President Trump
+Link: https://science.house.gov/2026/12/congress-sends-weather-act-to-president-trump
+Published: Mon, 355 Dec 2026 12:00:00 EST
+(Washington, D.C.) – Today, the House of Representatives unanimously passed S. 3923, the 
+Weather Research and Forecasting Innovation Reauthorization Act of 2026 <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001m7pPfpkmt8mez0qDzuE9lnznZL3JwzFRg3LPHQf37kcaJQoHenJ5ox29_mmbBK3_FL_8KFQ0Dn3hrHTC7FucH8XHd2aTnCiG50sHJqmJw6a9QUjOEc9kU639oTvixuPnWc3w55q5ckPKzzN0l9JUoS9ZVWogt1xpgmz2IrUFssXXbt2Fhmh0qVdBwT5nr2IJBX3VGgthH5gsMmvQL01xTaqiFpjEY85Uo7fHzQRI6x0=&c=66PwChE9Xo5xzBSLrw0wB5CrjcpU9qI3kdyxr1FmDLUVaGOL4gkRGw==&ch=CN3OKdj97S4o9w0Y2uzZ3TJJKiFA0Ou6aOpOboBSJQEyrrVK5vqpnA==__;!!BSgrhSFG!HotffZbsiuwZElbj5Tub6mcPowdKzF3BgyVv1KqPa33IUFPG2m8tq--pONoQBMQ2E3P2lBxX02rv8kNv0eVQ_p4N3Z76n6IjZh3eJvNzk8jEmg$>
+ (Weather Act). The legislation now heads to the President’s desk.
+The Weather Act incorporates more than a dozen bipartisan bills, including the 
+NOAA Weather Radio Modernization Act <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001m7pPfpkmt8mez0qDzuE9lnznZL3JwzFRg3LPHQf37kcaJQoHenJ5ox29_mmbBK3_UG3RpqKSOgx91T5g-cmtHnATv0hHWqlFa4G788LzT16SldVkG-GxGNIyg58ScJmNvzUNK2UW5zf_i966hBv65Q6Hqq5oRMYS3LoV_cl_brEBe4HFLIiCJ13BW8aWn6eXCXCVC3V0JCDT0H9CrebdrIqvzsS9SZRGWR18bLm9pSY=&c=66PwChE9Xo5xzBSLrw0wB5CrjcpU9qI3kdyxr1FmDLUVaGOL4gkRGw==&ch=CN3OKdj97S4o9w0Y2uzZ3TJJKiFA0Ou6aOpOboBSJQEyrrVK5vqpnA==__;!!BSgrhSFG!HotffZbsiuwZElbj5Tub6mcPowdKzF3BgyVv1KqPa33IUFPG2m8tq--pONoQBMQ2E3P2lBxX02rv8kNv0eVQ_p4N3Z76n6IjZh3eJvPEJdY_nQ$>
+, introduced in the House by Chairman Brian Babin, and the 
+Fog Observations and Geographic Forecasting (FOG) Act <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001m7pPfpkmt8mez0qDzuE9lnznZL3JwzFRg3LPHQf37kcaJQoHenJ5ox29_mmbBK3_MZCz3RZCgcp3WquLbIbZYqHTPuuIwJhIggoKmEpKigcE5E4cGsXfWBZ1dwFQ91oYzFGtegZ6y4BT2xpM9U3Bn0aeTgprU0MiiA1dC8--lMNOBEl1t6z-X8JrM59GWUXDsMQ5nybrfiVdU9yt2gXffTF1ehySpYp_uX_3SWycIc0=&c=66PwChE9Xo5xzBSLrw0wB5CrjcpU9qI3kdyxr1FmDLUVaGOL4gkRGw==&ch=CN3OKdj97S4o9w0Y2uzZ3TJJKiFA0Ou6aOpOboBSJQEyrrVK5vqpnA==__;!!BSgrhSFG!HotffZbsiuwZElbj5Tub6mcPowdKzF3BgyVv1KqPa33IUFPG2m8tq--pONoQBMQ2E3P2lBxX02rv8kNv0eVQ_p4N3Z76n6IjZh3eJvMMNH1xaw$>
+, introduced by Chairman Babin and Ranking Member Zoe Lofgren.
+The NOAA Weather Radio Modernization Act addresses gaps in emergency weather communications exposed by the devastating July 2025 floods in the Texas Hill Country. The legislation modernizes NOAA’s weather radio infrastructure to make emergency broadcasts more reliable and accessible nationwide, particularly in areas with limited or no cell service. It also directs NOAA to consult with schools, camps, public safety officials, and outdoor recreation providers to improve access to location-specific weather alerts.
+The FOG Act improves coastal fog forecasting to enhance maritime safety and reduce disruptions to commerce. Additional provisions in the Weather Act improve hurricane, storm surge, and tornado forecasting and help farmers and ranchers better prepare for droughts and wildfires and make more informed planting and harvesting decisions.
+Upon passage, House Science, Space, and Technology Committee Chairman Brian Babin (R-TX-36) said:
+ “The devastating floods in Texas last year were a stark reminder of why we must continue improving our ability to predict severe weather and get critical information to those in harm’s way. With the House passage of the Weather Act, Congress has delivered on its commitment to providing the American people with more accurate forecasts and better emergency preparedness. This legislation will also advance the development of next-generation weather models, modernize our forecasting infrastructure, and help ensure the United States maintains its position as the world leader in weather prediction. We have worked tirelessly alongside our colleagues in both chambers to advance this bipartisan legislation, and I’m grateful to Rep. Lucas, Ranking Member Lofgren, Senate Commerce Committee Chairman Cruz, Senate Commerce Committee Ranking Member Cantwell, and everyone whose hard work brought us to this point. I look forward to the President signing this legislation into law.” 
+House Science, Space, and Technology Committee Ranking Member Zoe Lofgren (D-CA-18) said:
+ “By passing this bill, Congress is giving NOAA the resources it needs to bolster our nation’s forecasting capabilities to protect lives, property, the economy, and national security. This week, the National Weather Service is forecasting widespread storms that can bring heavy rain, strong winds, or snow across much of the country during peak holiday travel for many Americans. Significant weather events like these remind us that we must ensure NOAA has the tools, staffing, and infrastructure to help support communities in preparing for and responding to disasters. This bill will help us do that. I want to thank Chairman Babin, my former Committee partner, Mr. Lucas, and the dedicated staff on both sides of the aisle for getting this to the finish line. I hope the president will see the importance of this legislation and sign it into law as soon as it hits his desk.”
+Senate Commerce Committee Chairman Ted Cruz (R-TX) said:
+ “The devastating floods in the Texas Hill Country underscored why we need more accurate forecasts and timely emergency warnings. Republicans and Democrats came together to pass the Weather Act and improve radar systems and warnings, so families and first responders have more time to act when disaster strikes. The bill also helps farmers and ranchers prepare for droughts and wildfires and keep commerce moving through our nation’s ports. These improvements will ultimately save lives in Texas and across the country. I look forward to President Trump signing the Weather Act and delivering results to the American people.”
+Senate Commerce Committee Ranking Member Maria Cantwell (D-WA) said:
+ “From the 73 landslides during last December’s atmospheric rivers to the 860,000 acres burned by wildfires this summer, Washingtonians know all too well the devastation extreme weather can cause. The Weather Act will strengthen our nation’s weather readiness, giving firefighters better tools to predict dangerous wildfire conditions, farmers more accurate forecasts to protect their crops and emergency managers more time to prepare their communities. I thank my colleagues in both chambers for their work to get this important legislation to the President’s desk.”
+Background:
+Originally enacted in 2017, the Weather Act established a framework for advancing America’s weather research and forecasting capabilities to better protect life and property. On September 2, 2025, former House Science, Space, and Technology Committee Chairman Frank Lucas (R-OK-03), Ranking Member Zoe Lofgren (D-CA-18), Chairman Brian Babin (R-TX-36), and a bipartisan group of Members introduced H.R. 5089, the 
+Weather Act Reauthorization Act of 2025 <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001m7pPfpkmt8mez0qDzuE9lnznZL3JwzFRg3LPHQf37kcaJQoHenJ5ox29_mmbBK3_3PedZNeILIY-i0X07oXuj_EbAkWEven4f-g0OMSpza1Ki8KADwav8S4CNkjwby_ER8VEXCmJNDy1Af9zmbNXMR7tlm7N_RBGXGQoDFt_mM-RNmA49hvklX7SsWN0lCOV6jkrlfTSNLW1kr6VJBwy-l6_DILDzxhQzIy2MEDq2Fc=&c=66PwChE9Xo5xzBSLrw0wB5CrjcpU9qI3kdyxr1FmDLUVaGOL4gkRGw==&ch=CN3OKdj97S4o9w0Y2uzZ3TJJKiFA0Ou6aOpOboBSJQEyrrVK5vqpnA==__;!!BSgrhSFG!HotffZbsiuwZElbj5Tub6mcPowdKzF3BgyVv1KqPa33IUFPG2m8tq--pONoQBMQ2E3P2lBxX02rv8kNv0eVQ_p4N3Z76n6IjZh3eJvMWfjdUlg$>
+. The legislation was unanimously 
+advanced <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001m7pPfpkmt8mez0qDzuE9lnznZL3JwzFRg3LPHQf37kcaJQoHenJ5ox29_mmbBK3_1lsi3pWNssQH1R_bmJ6viez3oc-_A2mgfb_WqQ3LSbR2Ms37JDUqMrKSPn7alzAckXYp0Th9RHJuml1OWq_gh2H97_bbEZrTmyogTurus-BhOQVkU3qoH0FcIK64g_5Z9h_fzYudbuW3hWcXNYauviwKXAwNhrqRIhSMPHwlDgU=&c=66PwChE9Xo5xzBSLrw0wB5CrjcpU9qI3kdyxr1FmDLUVaGOL4gkRGw==&ch=CN3OKdj97S4o9w0Y2uzZ3TJJKiFA0Ou6aOpOboBSJQEyrrVK5vqpnA==__;!!BSgrhSFG!HotffZbsiuwZElbj5Tub6mcPowdKzF3BgyVv1KqPa33IUFPG2m8tq--pONoQBMQ2E3P2lBxX02rv8kNv0eVQ_p4N3Z76n6IjZh3eJvNPlT3g5w$>
+ by the Committee on September 10, 2025.
+In February 2026, Senate Commerce Committee Chairman Ted Cruz (R-TX) and Ranking Member Maria Cantwell (D-WA), along with a bipartisan group of senators, introduced the Senate companion bill, which unanimously passed out of the Senate Commerce Committee the following month.
+Key provisions in the Weather Act include:
+Reauthorizing critical weather research and forecasting programs, advancing next-generation forecasting technologies, and accelerating the transition of research into operational capabilities.
+Improving forecasting for floods, hurricanes, storm surges, tornadoes, droughts, landslides, wildfires, and atmospheric rivers.
+Modernizing NOAA’s weather radio system and improving emergency communications to ensure weather warnings are clear, timely, accessible, and actionable.
+Modernizing NOAA’s aging radar network and addressing coverage gaps, particularly in flood-prone and underserved regions, including the Texas Hill Country.
+Enhancing coastal fog forecasting to improve maritime safety and reduce disruptions to commerce.
+Advancing long-range weather forecasting to help farmers, ranchers, and water managers prepare for droughts, manage irrigation, and make informed planting and harvesting decisions.
+Improving wildfire detection, forecasting, and emergency warnings to protect lives, property, livestock, and agricultural lands.
+Enhancing rainfall and precipitation forecasting to help communities better prepare for flash flooding and urban flooding.
+Improving tornado forecasting and warning lead times to give families and first responders more time to prepare for severe weather.
+Advancing aviation weather forecasting, including predictions of turbulence and icing, to improve passenger safety and reduce disruptions to air travel.
+For bill text, click 
+here <https://urldefense.com/v3/__https:/cieufo5ab.cc.rs6.net/tn.jsp?f=001m7pPfpkmt8mez0qDzuE9lnznZL3JwzFRg3LPHQf37kcaJQoHenJ5ox29_mmbBK3_oaYApJNnrnKhPqzkfqWBZwTa4dzvf11OQifZmF0P1aAqFbnehAm-OfBckWxyXgRfC-Msw50XawRd-JYJibztla9zdxjC3SBaWc0oa47c9JdJcH8iiS1HSUF30cAWT_ZvT8n56h-TmfCQXIuSAy3MhGFhLQcqAQxYtwx_arBg4EznWYJWIhY1pQ==&c=66PwChE9Xo5xzBSLrw0wB5CrjcpU9qI3kdyxr1FmDLUVaGOL4gkRGw==&ch=CN3OKdj97S4o9w0Y2uzZ3TJJKiFA0Ou6aOpOboBSJQEyrrVK5vqpnA==__;!!BSgrhSFG!HotffZbsiuwZElbj5Tub6mcPowdKzF3BgyVv1KqPa33IUFPG2m8tq--pONoQBMQ2E3P2lBxX02rv8kNv0eVQ_p4N3Z76n6IjZh3eJvNT0RnUtg$>
+.
 
 ### Chairman Babin, Ranking Member Lofgren Commend House Passage of Bipartisan, Bicameral NASA Authorization Act of 2026
 Link: https://science.house.gov/2026/12/chairman-babin-ranking-member-lofgren-commend-house-passage-of-bipartisan-bicameral-nasa-authorization-act-of-2026
@@ -347,14 +390,3 @@ With that, I yield back the balance of my time
 Link: https://science.house.gov/2026/9/full-committee-hearing-innovation-in-disaster-prevention-advancing-tech-for-prediction-and-response
 Published: Tue, 258 Sep 2026 10:00:00 EST
 
-
-### Babin, Cruz: U.S. Space Academy Belongs in Texas
-Link: https://science.house.gov/2026/9/babin-cruz-u-s-space-academy-belongs-in-texas
-Published: Tue, 258 Sep 2026 12:00:00 EST
-(Washington, D.C.) – Today, House Science, Space, and Technology Committee 
-Chairman Brian Babin 
-and 
-Senate Commerce Committee Chairman Ted Cruz
- released the following joint statement expressing support for Texas Governor Greg Abbott's decision to submit a proposal for Texas to host the U.S. Space Academy:
-"For more than six decades, Texas has been where America’s human spaceflight dreams become reality. We thank President Trump for his leadership in launching the U.S. Space Academy. Texas is ready to turn that vision into reality. If America is going to build the world’s premier academy for space, Texas has all the right stuff – the talent, institutions, infrastructure, and experience to launch the next generation of American space leaders. From Gemini and Apollo to Space Shuttle and Artemis, Texas has trained astronauts, managed missions, and helped advance America’s exploration pursuits beyond Earth’s orbit. America’s space program is built across the country, but Texas is where the pieces come together. We are ready to lead the next generation of space pioneers and look forward to showing why Texas is the right home for the U.S. Space Academy."
-On August 28th, President Trump signed an executive order establishing a new academy to advance U.S. interests in space, with a focus on NASA, the U.S. Space Force, and the commercial aerospace industry. Site selection for the academy is currently underway, with Texas Governor Greg Abbott advocating for it to be located near Johnson Space Center in Houston.

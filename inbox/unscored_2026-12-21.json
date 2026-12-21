@@ -1,0 +1,45 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 1009,
+   "title": "Computational Foundations for Proactive AI in Everyday Life",
+   "start": "2027-02-09T13:30:00-05:00",
+   "location": "202 South Hall",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Riku Arakawa — Intelligent assistants have the potential to bring expert guidance and personalized support into everyday life, from learning new hands-on skills to managing our health. More info: https://www.ischool.berkeley.edu/events/lectures/2027/computational-foundations-proactive-ai-everyday-life",
+   "url": "https://www.ischool.berkeley.edu/events/lectures/2027/computational-foundations-proactive-ai-everyday-life",
+   "fit": 1,
+   "topics": [
+    "AI"
+   ],
+   "why": "Technical HCI job talk on AI assistants; no policy angle."
+  },
+  {
+   "id": 1008,
+   "title": "Interactive Systems for Community-Centered AI",
+   "start": "2027-02-12T13:30:00-05:00",
+   "location": "202 South Hall",
+   "virtual": false,
+   "host": "Berkeley School of Information",
+   "source": "Berkeley School of Information",
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "description": "Speaker: Tzu-Sheng Kuo — Tzu-Sheng Kuo envisions a future where AI is directly shaped by the people it serves, who best understand their own contexts and local needs. More info: https://www.ischool.berkeley.edu/events/lectures/2027/interactive-systems-community-centered-ai",
+   "url": "https://www.ischool.berkeley.edu/events/lectures/2027/interactive-systems-community-centered-ai",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Participatory AI design talk; tangential governance angle for Bay Area followers."
+  }
+ ]
+}

@@ -1,17 +1,17 @@
 # German Marshall Fund
 # https://www.gmfus.org/events
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: think-tank
 
 Events
  GMF organizes events and strategic convenings that bring together current policymakers, leaders across GMF networks, and GMF experts for frank and forward-looking exchanges. By convening with purpose, GMF helps move policy conversations forward and strengthen the transatlantic relationship to meet the challenges of the 21st century.
 Next Event
 Washington, DC
- Technology Supply Chain Security for Space and Defense
- GMF and Swedish aerospace company ECAPS are partnering to host a closed-door roundtable...
- 11
- March
- 10:00am EST 1:00pm EST <https://www.gmfus.org/event/technology-supply-chain-security-space-and-defense>
+ Deepfaked: Restoring Trust in the Age of AI Impersonation
+ As artificial intelligence makes it increasingly difficult to distinguish authentic fro...
+ 15
+ January
+ 5:30pm EST 7:30pm EST <https://www.gmfus.org/event/deepfaked-restoring-trust-age-ai-impersonation>
 Share This
 Featured
 Ukraine Recovery Conference: Unbreakable Ukraine Forum
@@ -30,6 +30,13 @@ Berlin <https://www.gmfus.org/events?location[12]=12>
 Online <https://www.gmfus.org/events?location[16]=16>
 Upcoming Events
 Washington, DC
+ Deepfaked: Restoring Trust in the Age of AI Impersonation
+ As artificial intelligence makes it increasingly difficult to distinguish authentic fro...
+ 15
+ January
+ 5:30pm EST 7:30pm EST <https://www.gmfus.org/event/deepfaked-restoring-trust-age-ai-impersonation>
+Share This
+Washington, DC
  Technology Supply Chain Security for Space and Defense
  GMF and Swedish aerospace company ECAPS are partnering to host a closed-door roundtable...
  11
@@ -38,7 +45,16 @@ Washington, DC
 Share This
 All Events
  Filter By:
- 1 Results for: 
+ 2 Results for: 
+AI Safety + Security <https://www.gmfus.org/events?&topics%5B291%5D=291>
+Artificial Intelligence <https://www.gmfus.org/events?&topics%5B254%5D=254>
+Deepfaked: Restoring Trust in the Age of AI Impersonation <https://www.gmfus.org/event/deepfaked-restoring-trust-age-ai-impersonation>
+Washington, DC <https://www.gmfus.org/taxonomy/term/8>
+15
+January
+ 5:30pm EST 
+ 7:30pm EST
+Share This
 Technology Supply Chain Security for Space and Defense <https://www.gmfus.org/event/technology-supply-chain-security-space-and-defense>
 Washington, DC <https://www.gmfus.org/taxonomy/term/8>
 11
@@ -46,4 +62,4 @@ March
  10:00am EST 
  1:00pm EST
 Share This
- Showing 1 of 1 Results
+ Showing 2 of 2 Results

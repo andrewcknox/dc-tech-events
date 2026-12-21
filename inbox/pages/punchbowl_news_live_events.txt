@@ -1,6 +1,6 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
@@ -71,6 +71,10 @@ Go to Pop-Up Conversation with California Assemblymember Buffy Wicks <https://ev
 Presented by Google and YouTube
 Pop-Up Conversation with California Assemblymember Buffy Wicks
 Presented by Google and YouTube
- Presented by Crypto Watchdog 
-As the crypto industry tries to embed itself into the American financial system, concerns around protection and security are becoming increasingly important policy issues that will impact everyday Americans. Crypto Watchdog exists to hold the industry accountable. Understand the risks and get the facts at 
-thecryptowatchdog.com. <https://thecryptowatchdog.com/survey-findings/>
+ Presented by Meta 
+A message to our peers: We urge you to adopt Meta’s new industry standards
+– A two-hour daily time limit
+– Turning off access to our apps at night as a default
+– No notifications during school hours
+– New parental supervision controls
+Together we can empower parents and support teens. <https://about.fb.com/news/2026/08/agreement-with-state-attorneys-general-supporting-teens/?utm_source=display&utm_medium=paid-ads&utm_campaign=teensafety>

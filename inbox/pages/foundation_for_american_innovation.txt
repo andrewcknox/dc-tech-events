@@ -1,6 +1,6 @@
 # Foundation for American Innovation
 # https://www.thefai.org/events-feed.xml
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: think-tank
 
 ### How the Next Congress Could Organize Itself for Artificial Intelligence

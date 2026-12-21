@@ -1,6 +1,6 @@
 # Silicon Valley Leadership Group
 # https://svlg.org/events/feed/
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: bay-area, industry
 
 ### Coffee & Conversation: Russell Hancock
@@ -12,3 +12,8 @@ Coffee & Conversation is a series of candid discussions with Silicon Valley lead
 Link: https://www.eventbrite.com/e/new-date-coffee-conversation-otto-lee-tickets-2002235621643?aff=oddtdtcreator
 Published: Thu, 04 Feb 2027 10:00:00 -0800
 Coffee & Conversation is a series of candid discussions with Silicon Valley leaders and policymakers.   Join SVLG Senior Advisor and former Vice Mayor of San Jose Chappie Jones and Santa Clara County Supervisor Otto Lee for an intimate conversation about policy priorities and issues impacting the county.
+
+### Coffee & Conversation: Michelle Bouchard
+Link: https://www.eventbrite.com/e/coffee-conversation-michelle-bouchard-tickets-2006899270743?keep_tld=true
+Published: Wed, 24 Mar 2027 10:00:00 -0700
+Join SVLG Senior Advisor and former Vice Mayor of San Jose Chappie Jones and Caltrain Executive Director Michell Bouchard for an intimate conversation about the challenges, successes, and future of one of Silicon Valley’s most vital public transportation services.   For SVLG members only.

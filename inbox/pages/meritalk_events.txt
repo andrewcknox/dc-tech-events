@@ -1,12 +1,12 @@
 # MeriTalk events
 # https://www.meritalk.com/events/
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: media, industry
 
 Events <https://www.meritalk.com/events>
 Upcoming Events
 Mar 9, 2027 8:00 am - 10:00 am
-The MeriTalk Mission Room – Cybersecurity at Machine Speed <https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary?RefId=MTEvents#new_tab>
+Cybersecurity at Machine Speed <https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary?RefId=MTEvents#new_tab>
 Join federal and industry leaders to examine how agencies are securing mission AI, governing agent access, and using AI-enabled defense to strengthen enterprise resilience.
 […] <https://web.cvent.com/event/c35970bf-8a20-4978-af54-295ad1fa17ae/summary?RefId=MTEvents#new_tab>
 Jun 9, 2027 8:00 am - 10:00 am
@@ -14,6 +14,10 @@ The New Quantum Timeline <https://web.cvent.com/event/2d7e6c67-0a17-4dcd-9d2e-90
 In this executive briefing, 50 senior Federal Information Technology leaders will cut through the hype to address the immediate, practical reality of quantum technology. 
 […] <https://web.cvent.com/event/2d7e6c67-0a17-4dcd-9d2e-909d3deba79e/summary?RefId=MTEvents#new_tab>
 On-Demand Events
+Dec, 2026 1:00 pm - 2:00 pm
+Scale Agentic AI in Government with Visibility and Control <https://www.meritalk.com/event/scale-agentic-ai-in-government-with-visibility-and-control/>
+This on-demand discussion explores how identity security can help agencies scale agentic AI with greater confidence. Okta experts examine four questions critical to securing agents throughout their lifecycle. Where are my agents? What can they do? What are they doing? And how do I respond?
+[…] <https://www.meritalk.com/event/scale-agentic-ai-in-government-with-visibility-and-control/>
 Aug 18, 2026 1:00 pm - 2:00 pm
 Turning Data Insights Into Mission Outcomes <https://www.meritalk.com/event/turning-data-insights-into-mission-outcomes/>
 This executive discussion explores how public sector organizations build trusted, composable data foundations that connect strategy to execution. 
@@ -22,11 +26,11 @@ Jul 14, 2026 8:30 am - 1:00 pm
 Shift Happens <https://www.meritalk.com/event/shift-happens/>
 Shift Happens is a one-day MeriTalk forum where government and industry leaders examine what’s changing in how agencies fund, buy, secure, authorize, and scale technology – and what those shifts mean in practice.
 […] <https://www.meritalk.com/event/shift-happens/>
-Jun 9, 2026 8:00 am - 5:00 pm
-IBM Think Gov 2026 <https://www.meritalk.com/event/ibm-think-gov-2026/>
-Explore recordings from Think Gov and access the insights, perspectives, and conversations shared by industry and government leaders. Watch sessions on demand to revisit key takeaways or catch up on content you may have missed.
-[…] <https://www.meritalk.com/event/ibm-think-gov-2026/>
 Past Events
+Dec, 2026 1:00 pm - 2:00 pm
+Scale Agentic AI in Government with Visibility and Control <https://www.meritalk.com/event/scale-agentic-ai-in-government-with-visibility-and-control/>
+This on-demand discussion explores how identity security can help agencies scale agentic AI with greater confidence. Okta experts examine four questions critical to securing agents throughout their lifecycle. Where are my agents? What can they do? What are they doing? And how do I respond?
+[…] <https://www.meritalk.com/event/scale-agentic-ai-in-government-with-visibility-and-control/>
 Dec 2, 2026 9:00 am - 1:25 pm
 GDIT Emerge: Zero Trust <https://zerotrust.billingtonevents.com/#new_tab>
 Emerge: Zero Trust takes participants beyond theory. Across sessions with government leaders and technology partners, we will discuss the mission imperative of Zero Trust, break down the core elements of our architecture and explore what implementation takes for any mission environment.
@@ -169,7 +173,3 @@ Mar 11, 2025 8:30 am - 4:00 pm
 Atlassian Team on Tour Government <https://events.atlassian.com/teamontour-government?utm_medium=event-web-referral&utm_source=partner_name&utm_context=events_page&utm_campaign=K:event|H:in-person|N:tt_government|P:agnostic|O:event-marketing|F:pre-event|C:event-home&utm_content=Meritalk&event_id=222427#new_tab>
 Experience the ultimate teamwork event where you can learn about strategies for unleashing the potential of every team, increasing efficiency, and achieving mission success.
 […] <https://events.atlassian.com/teamontour-government?utm_medium=event-web-referral&utm_source=partner_name&utm_context=events_page&utm_campaign=K:event|H:in-person|N:tt_government|P:agnostic|O:event-marketing|F:pre-event|C:event-home&utm_content=Meritalk&event_id=222427#new_tab>
-Feb 25, 2025 1:00 pm - 2:00 pm
-Mission Software Unleashed <https://www.meritalk.com/event/mission-software-unleashed/>
-In this webinar, hosted by MeriTalk and Leidos, we will explore how mission software is central to achieving this goal and what innovations can be applied for better mission outcomes. 
-[…] <https://www.meritalk.com/event/mission-software-unleashed/>

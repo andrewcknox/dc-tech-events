@@ -1,31 +1,25 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: think-tank
 
 Events
 CSIS organizes & hosts a variety of international relations & policy events featuring expert speakers. Register for live events, webinars, series & conferences.
  Next Up
 Webcast
-All About the Base | Industrial Base Trends: 2026 <https://www.csis.org/events/all-about-base-industrial-base-trends-2026>
+Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
 Presented by
-All About the Base <https://www.csis.org/programs/center-industrial-base/focus-areas/all-about-base>
-December 21, 2026 • 9:00 – 9:30 am EST
+Global Development <https://www.csis.org/global-development>
+December 22, 2026 • 9:00 – 9:45 am EST
  Upcoming Events
 Image
-Photo: CSIS
-The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago <https://www.csis.org/events/impossible-state-live-podcast-us-korea-summit-mar-lago>
-December 21, 2026 • 10:00 – 10:45 am EST
+Photo: Michelle/Adobe Stock
+Terms of Connection: A New Large Load Energy Strategy <https://www.csis.org/events/terms-connection-new-large-load-energy-strategy>
+January 5, 2027 • 10:00 – 11:00 am EST
+In Person
 Webcast
  Hosted by 
-Korea Chair
-Image
-Photo: CSIS
-Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
-December 22, 2026 • 9:00 – 9:45 am EST
-Webcast
- Hosted by 
-Global Development
+Energy Security and Climate Change Program
 Image
 Photo: U.S. Navy photo/DVIDS
 The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>
@@ -33,6 +27,14 @@ January 11, 2027 • 11:30 am – 12:30 pm EST
 Webcast
  Hosted by 
 Arleigh A. Burke Chair in Strategy
+Image
+Photo: Chip Somodevilla/Getty Images
+2027 U.S.-Japan Security Seminar <https://www.csis.org/events/2027-us-japan-security-seminar>
+January 22, 2027 • 9:00 – 10:30 am EST
+In Person
+Webcast
+ Hosted by 
+Japan Chair
 Image
 Photo: SIMON WOHLFAHRT/AFP/Getty Images
 PONI 2027 Virtual Winter Conference <https://www.csis.org/events/poni-2027-virtual-winter-conference>
@@ -42,6 +44,23 @@ Webinar
 Project on Nuclear Issues
 See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&f%5B1%5D=event_type%3A3005&f%5B2%5D=event_type%3A3012>
  Recent Events
+Image
+Photo: CSIS
+The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago <https://www.csis.org/events/impossible-state-live-podcast-us-korea-summit-mar-lago>
+December 21, 2026 • 10:00 – 10:45 am EST
+ Hosted by 
+Korea Chair
+Image
+How Drones, Satellites, and AI Are Changing War <https://www.csis.org/events/how-drones-satellites-and-ai-are-changing-war>
+December 21, 2026 • 10:00 – 10:15 am EST
+ Hosted by 
+Brzezinski Chair in Global Security and Geostrategy
+Image
+Photo: Nataliya Hora/Adobe Stock
+All About the Base | Industrial Base Trends: 2026 <https://www.csis.org/events/all-about-base-industrial-base-trends-2026>
+December 21, 2026 • 9:00 – 9:30 am EST
+ Hosted by 
+All About the Base
 Image
 Photo: CSIS
 Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
@@ -72,24 +91,6 @@ Mapping North Korean Forced Labor in Global Supply Chains <https://www.csis.org/
 December 17, 2026 • 2:00 – 3:00 pm EST
  Hosted by 
 Human Rights Initiative
-Image
-Photo: CSIS
-What's next for the U.S.-Australia economic security partnership? | The Trade Off <https://www.csis.org/events/whats-next-us-australia-economic-security-partnership-trade>
-December 17, 2026 • 12:00 – 1:00 pm EST
- Hosted by 
-Economics Program and Scholl Chair in International Business
-Image
-Photo: CSIS
-Powering America: Planning, Pricing, and Partnerships <https://www.csis.org/events/powering-america-planning-pricing-and-partnerships>
-December 17, 2026 • 11:00 – 11:45 am EST
- Hosted by 
-Energy Security and Climate Change Program
-Image
-Photo: CSIS
-RESCHEDULED: The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America <https://www.csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america>
-December 17, 2026 • 10:00 – 11:00 am EST
- Hosted by 
-Economic Security and Technology
 See all past events <https://www.csis.org/events?past_events=1>
 Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
@@ -97,27 +98,51 @@ Filter by
 Conference
  (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
- (4) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+ (7) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
 Asia
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
+ (2) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
+China
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A801>
+Iran
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A3119>
+Japan
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A799>
 Korea
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
+Middle East
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A785>
+Russia
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A815>
+Ukraine
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A3104>
 Artificial Intelligence
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
+Climate Change
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A837>
 Defense and Security
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
+ (5) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
 Defense Budget and Acquisition
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A828>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A828>
 Defense Industrial Base
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3096>
 Defense Industry, Acquisition, and Innovation
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A825>
 Defense Strategy and Capabilities
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
+Economic Security
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+Energy and Geopolitics
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A838>
+Energy and Sustainability
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A819>
+Energy Innovation
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A836>
+Energy Markets, Trends, and Outlooks
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A835>
 Geopolitics and International Security
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
+ (3) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
 International Development
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Nuclear Issues
@@ -128,8 +153,10 @@ Technology and Innovation
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
  (3) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
+Economic Security and Technology
+ (1) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
 Geopolitics and Foreign Policy
- (1) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
+ (2) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
 Global Development
  (1) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
@@ -143,14 +170,27 @@ The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago <https://www.
 On an emergency episode of The Impossible State Live podcast, experts discuss the summit between President Trump and President Lee at Mar-a-Lago on December 18, and its implications for the future of the U.S.-ROK alliance.
  Event
 — December 21, 2026
+How Drones, Satellites, and AI Are Changing War <https://www.csis.org/events/how-drones-satellites-and-ai-are-changing-war>
+How are cheap drones and commercial satellites changing war? Jon Alterman and Kari Bingen examine why Gulf states no longer feel protected, how Iran is using Chinese satellite imagery against U.S. forces, and the future of air power.
+ Event
+— December 21, 2026
 Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
 David McNair of the ONE Campaign joins Enoh T. Ebong to discuss aid, debt, and climate finance, and the AI platform helping governments make sense of the numbers
  Event
 — December 22, 2026
+Terms of Connection: A New Large Load Energy Strategy <https://www.csis.org/events/terms-connection-new-large-load-energy-strategy>
+Please join the CSIS Energy Security and Climate Change Program for the launch of 
+Terms of Connection: A New Large Load Energy Strategy.
+ Event
+— January 5, 2027
 The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>
 Dr. Eliot Cohen discusses his latest book, The Strategist: How to Think About War and Politics, with General David Petraeus (Ret.).
  Event
 — January 11, 2027
+2027 U.S.-Japan Security Seminar <https://www.csis.org/events/2027-us-japan-security-seminar>
+Join the CSIS Japan Chair in collaboration with The Japan Institute of International Affairs (JIIA) for the 2027 U.S.-Japan Security Seminar.
+ Event
+— January 22, 2027
 PONI 2027 Virtual Winter Conference <https://www.csis.org/events/poni-2027-virtual-winter-conference>
 The Project on Nuclear Issues (PONI) will host its 2027 Virtual Winter Conference on Tuesday, February 16, 2027.
  Event

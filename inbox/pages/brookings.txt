@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-20T16:04:31.707567-05:00
+# fetched 2026-12-21T18:00:01.270191-05:00
 # tags: think-tank
 
 Events
@@ -24,6 +24,15 @@ Security Alliances & Partnerships <https://www.brookings.edu/topics/security-all
  China’s global ambitions and the future of the international order
  The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
+Principles and goals for Social Security: A conference in honor of Henry Aaron <https://www.brookings.edu/events/principles-and-goals-for-social-security-a-conference-in-honor-of-henry-aaron/>
+ Upcoming Event
+January
+28
+2027
+Retirement <https://www.brookings.edu/topics/retirement-pensions-social-security/>
+ Principles and goals for Social Security: A conference in honor of Henry Aaron
+ The Brookings Institution, Washington D.C.
+ Thursday, 1:00 pm - 4:15 pm EST
 Upcoming
 Cutting government: The right way and the wrong way <https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/>
  Upcoming Event
@@ -43,6 +52,15 @@ Security Alliances & Partnerships <https://www.brookings.edu/topics/security-all
  China’s global ambitions and the future of the international order
  The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
+Principles and goals for Social Security: A conference in honor of Henry Aaron <https://www.brookings.edu/events/principles-and-goals-for-social-security-a-conference-in-honor-of-henry-aaron/>
+ Upcoming Event
+January
+28
+2027
+Retirement <https://www.brookings.edu/topics/retirement-pensions-social-security/>
+ Principles and goals for Social Security: A conference in honor of Henry Aaron
+ The Brookings Institution, Washington D.C.
+ Thursday, 1:00 pm - 4:15 pm EST
 Recent Past Events
 Stablecoins: What purpose are they serving and what happens if they go awry? <https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry/>
  Past Event
