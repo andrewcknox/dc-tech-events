@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T16:11:10-05:00",
- "today": "2026-12-20",
- "window_start": "2026-12-20",
+ "generated_at": "2026-12-21T17:57:42-05:00",
+ "today": "2026-12-21",
+ "window_start": "2026-12-21",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -51,34 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": 152,
-   "title": "Responsible Tech Happy Hour",
-   "start": "2026-09-21T18:00:00-04:00",
-   "end": "2026-09-21T20:00:00-04:00",
-   "host": "ATIHx DC (All Tech Is Human)",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": "Teaism Penn Quarter, 400 8th St NW",
-   "virtual": false,
-   "url": "https://luma.com/ngo0tpyj",
-   "topics": [
-    "AI",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Networking with DC's responsible-tech community.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8951,
-   "lon": -77.0232,
-   "in_dc": true,
-   "time": "6:00 PM–8:00 PM",
-   "where": "Teaism Penn Quarter, 400 8th St NW"
-  },
   {
    "id": 102,
    "title": "Pfizer's Albert Bourla on AI, health, and innovation in a changing world",
