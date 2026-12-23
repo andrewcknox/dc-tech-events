@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:37:12-05:00",
+ "generated_at": "2026-12-23T17:38:12-05:00",
  "today": "2026-12-23",
  "window_start": "2026-12-23",
  "window_days": 14,
@@ -9948,9 +9948,9 @@
    "why": "In-person DC evening event on deepfakes and AI impersonation policy, core trust-and-safety topic.",
    "description": "GMF evening event on how AI makes it harder to tell authentic from fabricated content, and on policy responses to AI impersonation and deepfakes.",
    "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
+   "lat": 38.9127,
+   "lon": -77.0415,
+   "in_dc": true,
    "time": "5:30 PM–7:30 PM",
    "where": "German Marshall Fund, 1744 R St NW, Washington, DC"
   },
@@ -10004,9 +10004,9 @@
    "why": "AI-enabled attacks on financial infrastructure, at Carey in Baltimore.",
    "description": "AI tools like ARTEX can automate the work of finding and exploiting security weaknesses. Attackers have already used it in a campaign against South Korean banks. Zero-day attacks pose a different challenge: They exploit flaws before a fix is available.",
    "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
+   "lat": 39.2827,
+   "lon": -76.6013,
+   "in_dc": true,
    "time": "5:00 PM–8:00 PM",
    "where": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD, United States"
   },
@@ -10283,9 +10283,9 @@
    "why": "Launch of a semester-long AI-and-democracy seminar series in DC that ETI students can join.",
    "description": "AU's Sine Institute of Politics & Policy introduces its 2027 fellows, who will run spring seminars on the theme Technology, AI and the Future of Democracy.",
    "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
+   "lat": 38.9365,
+   "lon": -77.088,
+   "in_dc": true,
    "time": "1:00 PM–3:00 PM",
    "where": "Abramson Family Founders Room, American University, 4400 Massachusetts Ave NW, Washington, DC"
   },
@@ -10620,9 +10620,9 @@
     "Rep. Beth Van Duyne",
     "Bernadette Meehan"
    ],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
+   "lat": 38.8973,
+   "lon": -77.0322,
+   "in_dc": true,
    "time": "time TBD",
    "where": "Convene, 600 14th St NW, Washington, DC 20005"
   },
@@ -11014,9 +11014,9 @@
    "why": "Aerospace industrial policy with senior officials, a short trip from SAIS.",
    "description": "Annual summit of aerospace industry leaders, policymakers and innovators.",
    "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
+   "lat": 38.9005,
+   "lon": -77.0372,
+   "in_dc": true,
    "time": "time TBD",
    "where": "U.S. Chamber of Commerce, 1615 H St NW, Washington, DC 20062"
   },
@@ -11043,8 +11043,8 @@
    "speakers": [
     "Eyck Freymann"
    ],
-   "lat": 37.7932,
-   "lon": -122.3926,
+   "lat": 37.8858,
+   "lon": -122.118,
    "in_dc": true,
    "time": "6:30 PM PT",
    "where": "Lafayette, CA"

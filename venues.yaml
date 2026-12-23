@@ -14,6 +14,54 @@ venues:
     lat: 38.8940
     lon: -77.0203
 
+  - name: Convene, 600 14th St NW
+    match: ["600 14th st"]
+    address: 600 14th St NW, Washington, DC 20005
+    lat: 38.8973
+    lon: -77.0322
+
+  - name: Walter E. Washington Convention Center
+    match: ["walter e. washington convention", "801 mt vernon"]
+    address: 801 Mt Vernon Pl NW, Washington, DC 20001
+    lat: 38.9049
+    lon: -77.0230
+
+  - name: U.S. Chamber of Commerce
+    match: ["1615 h st"]
+    address: 1615 H St NW, Washington, DC 20062
+    lat: 38.9005
+    lon: -77.0372
+
+  - name: Gaylord National Resort
+    match: ["gaylord national"]
+    address: 201 Waterfront St, National Harbor, MD 20745
+    lat: 38.7820
+    lon: -77.0166
+
+  - name: German Marshall Fund
+    match: ["1744 r st"]
+    address: 1744 R St NW, Washington, DC 20009
+    lat: 38.9127
+    lon: -77.0415
+
+  - name: American University
+    match: ["4400 massachusetts"]
+    address: 4400 Massachusetts Ave NW, Washington, DC 20016
+    lat: 38.9365
+    lon: -77.0880
+
+  - name: Johns Hopkins Carey Business School
+    match: ["100 international dr"]
+    address: 100 International Dr, Baltimore, MD 21202
+    lat: 39.2827
+    lon: -76.6013
+
+  - name: Lafayette, CA (town centre)
+    match: ["lafayette, ca"]
+    address: Lafayette, CA 94549
+    lat: 37.8858
+    lon: -122.1180
+
   - name: FCC Headquarters
     match: ["45 l street", "fcc headquarters"]
     address: 45 L Street NE, Washington, DC 20554
