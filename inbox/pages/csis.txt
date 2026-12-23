@@ -1,25 +1,26 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-21T18:00:01.270191-05:00
+# fetched 2026-12-22T20:24:40.775294-05:00
 # tags: think-tank
 
 Events
 CSIS organizes & hosts a variety of international relations & policy events featuring expert speakers. Register for live events, webinars, series & conferences.
  Next Up
+In Person
 Webcast
-Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
+Terms of Connection: A New Large Load Energy Strategy <https://www.csis.org/events/terms-connection-new-large-load-energy-strategy>
 Presented by
-Global Development <https://www.csis.org/global-development>
-December 22, 2026 • 9:00 – 9:45 am EST
+Energy Security and Climate Change Program <https://www.csis.org/programs/energy-security-and-climate-change-program>
+January 5, 2027 • 10:00 – 11:00 am EST
  Upcoming Events
 Image
-Photo: Michelle/Adobe Stock
-Terms of Connection: A New Large Load Energy Strategy <https://www.csis.org/events/terms-connection-new-large-load-energy-strategy>
-January 5, 2027 • 10:00 – 11:00 am EST
+Photo: Emma/Adobe Stock
+Save the Date: Inaugural CSIS Geopolitics Forecast <https://www.csis.org/events/save-date-inaugural-csis-geopolitics-forecast>
+January 7, 2027 • 8:45 am – 12:00 pm EST
 In Person
 Webcast
  Hosted by 
-Energy Security and Climate Change Program
+Geopolitics and Foreign Policy
 Image
 Photo: U.S. Navy photo/DVIDS
 The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>
@@ -46,6 +47,12 @@ See all upcoming events <https://www.csis.org/events?f%5B0%5D=event_type%3A3004&
  Recent Events
 Image
 Photo: CSIS
+Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
+December 22, 2026 • 9:00 – 9:45 am EST
+ Hosted by 
+Global Development
+Image
+Photo: CSIS
 The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago <https://www.csis.org/events/impossible-state-live-podcast-us-korea-summit-mar-lago>
 December 21, 2026 • 10:00 – 10:45 am EST
  Hosted by 
@@ -63,28 +70,22 @@ December 21, 2026 • 9:00 – 9:30 am EST
 All About the Base
 Image
 Photo: CSIS
-Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
-December 18, 2026 • 10:00 – 11:00 am EST
- Hosted by 
-Aerospace Security Project
-Image
-Photo: CSIS
 Is China Winning? Xi and the Public May Differ. <https://www.csis.org/events/china-winning-xi-and-public-may-differ>
 December 18, 2026 • 10:00 – 10:15 am EST
  Hosted by 
 Brzezinski Chair in Global Security and Geostrategy
+Image
+Photo: CSIS
+Space “Year in Review”: A 2026 Recap and 2027 Outlook <https://www.csis.org/events/space-year-review-2026-recap-and-2027-outlook>
+December 18, 2026 • 10:00 – 11:00 am EST
+ Hosted by 
+Aerospace Security Project
 Image
 Photo: Greg Baker/POOL/AFP/Getty Images
 Trump-Lee Summit: State of the U.S.-Korea Alliance | The Capital Cable #149 <https://www.csis.org/events/trump-lee-summit-state-us-korea-alliance-capital-cable-149>
 December 18, 2026 • 9:15 – 10:00 am EST
  Hosted by 
 Korea Chair
-Image
-Photo: CSIS
-The U.S.-Australia Economic Relationship in Numbers <https://www.csis.org/events/us-australia-economic-relationship-numbers>
-December 17, 2026 • 2:00 – 2:30 pm EST
- Hosted by 
-Australia Chair
 Image
 Photo: Costfoto/NurPhoto/Getty Images
 Mapping North Korean Forced Labor in Global Supply Chains <https://www.csis.org/events/mapping-north-korean-forced-labor-global-supply-chains>
@@ -96,11 +97,13 @@ Upcoming Events <https://www.csis.org/events?upcoming_events=1>
 Past Events <https://www.csis.org/events?past_events=1>
 Filter by
 Conference
- (1) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
+ (2) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
- (7) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+ (4) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
+ (2) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
+Americas
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
 Asia
  (2) <https://www.csis.org/events?f%5B0%5D=regions%3A797>
 China
@@ -108,31 +111,29 @@ China
 Iran
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A3119>
 Japan
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A799>
+ (2) <https://www.csis.org/events?f%5B0%5D=regions%3A799>
 Korea
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A798>
 Middle East
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A785>
+North America
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A800>
 Russia
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A815>
-Ukraine
- (1) <https://www.csis.org/events?f%5B0%5D=regions%3A3104>
+Russia and Eurasia
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A802>
 Artificial Intelligence
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Climate Change
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A837>
 Defense and Security
- (5) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
+ (3) <https://www.csis.org/events?f%5B0%5D=topics%3A817>
 Defense Budget and Acquisition
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A828>
-Defense Industrial Base
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3096>
-Defense Industry, Acquisition, and Innovation
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A825>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A828>
 Defense Strategy and Capabilities
- (2) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
+ (1) <https://www.csis.org/events?f%5B0%5D=topics%3A826>
 Economic Security
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A823>
 Energy and Geopolitics
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A838>
 Energy and Sustainability
@@ -142,17 +143,15 @@ Energy Innovation
 Energy Markets, Trends, and Outlooks
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A835>
 Geopolitics and International Security
- (3) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
+ (2) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
 International Development
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Nuclear Issues
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
-Technology and Innovation
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A847>
 2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
- (3) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
+ (2) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
 Economic Security and Technology
  (1) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
 Geopolitics and Foreign Policy
@@ -160,20 +159,6 @@ Geopolitics and Foreign Policy
 Global Development
  (1) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-All About the Base | Industrial Base Trends: 2026 <https://www.csis.org/events/all-about-base-industrial-base-trends-2026>
-On this episode of 
-All About the Base
-, Dr. Jerry McGinn, Celia Barrie, and Alek Jovovic examine key trends in U.S. defense procurement, exploring shifts in spending, competition, innovation, and the evolving defense industrial base.
- Event
-— December 21, 2026
-The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago <https://www.csis.org/events/impossible-state-live-podcast-us-korea-summit-mar-lago>
-On an emergency episode of The Impossible State Live podcast, experts discuss the summit between President Trump and President Lee at Mar-a-Lago on December 18, and its implications for the future of the U.S.-ROK alliance.
- Event
-— December 21, 2026
-How Drones, Satellites, and AI Are Changing War <https://www.csis.org/events/how-drones-satellites-and-ai-are-changing-war>
-How are cheap drones and commercial satellites changing war? Jon Alterman and Kari Bingen examine why Gulf states no longer feel protected, how Iran is using Chinese satellite imagery against U.S. forces, and the future of air power.
- Event
-— December 21, 2026
 Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
 David McNair of the ONE Campaign joins Enoh T. Ebong to discuss aid, debt, and climate finance, and the AI platform helping governments make sense of the numbers
  Event
@@ -183,6 +168,10 @@ Please join the CSIS Energy Security and Climate Change Program for the launch o
 Terms of Connection: A New Large Load Energy Strategy.
  Event
 — January 5, 2027
+Save the Date: Inaugural CSIS Geopolitics Forecast <https://www.csis.org/events/save-date-inaugural-csis-geopolitics-forecast>
+The inaugural CSIS Geo Forecast will feature predictions by Geopolitics and Foreign Policy Department scholars about key issues to watch in the upcoming year. 
+ Event
+— January 7, 2027
 The Strategist: How to Think About War and Politics <https://www.csis.org/events/strategist-how-think-about-war-and-politics>
 Dr. Eliot Cohen discusses his latest book, The Strategist: How to Think About War and Politics, with General David Petraeus (Ret.).
  Event

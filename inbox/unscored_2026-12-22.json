@@ -1,0 +1,132 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 1017,
+   "title": "Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends",
+   "start": "2026-12-22T21:30:00-05:00",
+   "location": "Mox, 1680 Mission St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "Mox SF (Luma)",
+   "source": "Mox SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/aisafety-j26o Address: Mox San Francisco, CA United States Hosted by Jen Ba & j",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-nfkEvDFat3zN1fe",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "AI-safety networking night, not a policy event."
+  },
+  {
+   "id": 1014,
+   "title": "NASA/CSA SPACEWALK AT ISS, Dec 24, 2026, Earth orbit, 7:00 am ET (coverage begins 5:30 am ET)",
+   "start": "2026-12-24T05:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "NASA announced on December 22, 2026 that two and possibly three spacewalks will take place over the Christmas holidays to repair one of two ISS external cooling loops that failed suddenly on December 21, 2026. More information is in the",
+   "url": "https://spacepolicyonline.com/events/nasa-csa-spacewalk-at-iss-dec-24-2026-earth-orbit-700-am-et-coverage-begins-530-am-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Spacewalk operation, not an event to attend."
+  },
+  {
+   "id": 1015,
+   "title": "SPACEWALK AT ISS, Dec 26, 2026, Earth orbit, time TBA",
+   "start": "2026-12-26T05:30:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "NASA announced on December 22, 2026 that two and possibly three spacewalks will take place over the Christmas holidays to repair one of two ISS external cooling loops that failed suddenly on December 21, 2026. More information is in the",
+   "url": "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-26-2026-earth-orbit-time-tba/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Spacewalk operation, not an event to attend."
+  },
+  {
+   "id": 1016,
+   "title": "ROLL-OUT OF ARTEMIS III FOR SHORT-STACK TEST, Dec 28, 2026, KSC, 6:00 am ET",
+   "start": "2026-12-28T06:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "NASA will roll out the Artemis III Space Launch System (SLS) rocket for a “short-stack” test on December 28, 2026 starting at 6:00 am ET. The test is of the SLS core stage and Solid Rocket Boosters, but not the",
+   "url": "https://spacepolicyonline.com/events/roll-out-of-artemis-iii-for-short-stack-test-dec-28-2026-ksc-600-am-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "Rocket roll-out in Florida, not a policy event."
+  },
+  {
+   "id": 1018,
+   "title": "Meetup: Academics pivoting to AI Safety (PhD) - Gauging interest",
+   "start": "2027-01-07T21:30:00-05:00",
+   "location": "https://luma.com/event/evt-GN6FCtg6Pp73dCC",
+   "virtual": false,
+   "host": "Mox SF (Luma)",
+   "source": "Mox SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/aisafety-academics Address: Check event page for more details. Hosted by Jen Ba & Theresa Geber",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-nfkEvDFat3zN1fe",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Career meetup for academics moving into AI safety."
+  },
+  {
+   "id": 1019,
+   "title": "HackNight - Secured Agents - Members +3",
+   "start": "2027-01-26T19:30:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/hacknight-secured-agents Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Dev Relations",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "why": "Members' technical hack night."
+  }
+ ]
+}

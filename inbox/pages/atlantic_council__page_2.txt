@@ -1,6 +1,6 @@
 # Atlantic Council (page 2)
 # https://www.atlanticcouncil.org/events/?ac-page=2
-# fetched 2026-12-21T18:00:01.270191-05:00
+# fetched 2026-12-22T20:24:40.775294-05:00
 # tags: think-tank
 
 Upcoming events
@@ -12,7 +12,7 @@ Artificial Intelligence <https://www.atlanticcouncil.org/issue/artificial-intell
 Corruption <https://www.atlanticcouncil.org/issue/corruption/>
 Democracy <https://www.atlanticcouncil.org/issue/democracy/>
 Digital Currencies <https://www.atlanticcouncil.org/issue/digital-currencies/>
-Public Event
+Online Event
  Tue, February 9, 2027 • 10:00 am ET
  Syrian repatriation and its impact on global migration <https://www.atlanticcouncil.org/event/syrian-repatriation-and-its-impact-on-global-migration/>
 Middle East <https://www.atlanticcouncil.org/region/middle-east/>

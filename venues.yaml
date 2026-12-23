@@ -14,6 +14,24 @@ venues:
     lat: 38.8940
     lon: -77.0203
 
+  - name: FCC Headquarters
+    match: ["45 l street", "fcc headquarters"]
+    address: 45 L Street NE, Washington, DC 20554
+    lat: 38.9035
+    lon: -77.0071
+
+  - name: National Academy of Sciences Building
+    match: ["2101 constitution"]
+    address: 2101 Constitution Ave NW, Washington, DC 20418
+    lat: 38.8922
+    lon: -77.0468
+
+  - name: Stanford Law School
+    match: ["559 nathan abbott", "crown quadrangle"]
+    address: 559 Nathan Abbott Way, Stanford, CA 94305
+    lat: 37.4241
+    lon: -122.1676
+
   - name: CSIS
     match: [csis, "center for strategic and international", "1616 rhode island"]
     address: 1616 Rhode Island Ave NW, Washington, DC 20036

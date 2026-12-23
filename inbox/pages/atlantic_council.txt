@@ -1,17 +1,10 @@
 # Atlantic Council
 # https://www.atlanticcouncil.org/events/
-# fetched 2026-12-21T18:00:01.270191-05:00
+# fetched 2026-12-22T20:24:40.775294-05:00
 # tags: think-tank
 
 Upcoming events
 We convene in Washington DC, internationally, and virtually to inspire global engagement and to shape solutions to the defining challenges of our times. Through small, focused events and larger public gatherings, we inform and build connections. Register for upcoming events or subscribe to watch live on YouTube.
-Online Event
- Tue, December 22, 2026 • 9:00 am ET
- The military and diplomatic fronts of Russia’s war on Ukraine after the G20 <https://www.atlanticcouncil.org/event/the-military-and-diplomatic-fronts-of-russias-war-on-ukraine-after-the-g20/>
-Eastern Europe <https://www.atlanticcouncil.org/region/eastern-europe/>
-Europe & Eurasia <https://www.atlanticcouncil.org/region/europe-eurasia/>
-Politics & Diplomacy <https://www.atlanticcouncil.org/issue/politics-diplomacy/>
-Russia <https://www.atlanticcouncil.org/region/russia/>
 Online Event
  Thu, January 7, 2027 • 9:30 am ET
  Bots, bonds, and the global economy in 2027 <https://www.atlanticcouncil.org/event/bots-bonds-and-the-global-economy-in-2027/>
@@ -24,6 +17,11 @@ Americas <https://www.atlanticcouncil.org/region/americas/>
 Critical Minerals <https://www.atlanticcouncil.org/issue/critical-minerals/>
 Democracy <https://www.atlanticcouncil.org/issue/democracy/>
 Democratic Transitions <https://www.atlanticcouncil.org/issue/democratic-transitions/>
+Mon, January 11, 2027 • 11:30 am ET
+ What’s next for Venezuela a year after Maduro’s removal? <https://www.atlanticcouncil.org/event/whats-next-for-venezuela-a-year-after-maduros-removal/>
+Democratic Transitions <https://www.atlanticcouncil.org/issue/democratic-transitions/>
+Latin America <https://www.atlanticcouncil.org/region/latin-america/>
+Venezuela <https://www.atlanticcouncil.org/region/venezuela/>
 Public Event
  Thu, January 28, 2027 • 1:00 pm ET
  2027 Critical Minerals Supply Chains Summit <https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/>

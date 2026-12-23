@@ -1,6 +1,6 @@
 # Brookings
 # https://www.brookings.edu/events/
-# fetched 2026-12-21T18:00:01.270191-05:00
+# fetched 2026-12-22T20:24:40.775294-05:00
 # tags: think-tank
 
 Events
@@ -24,6 +24,15 @@ Security Alliances & Partnerships <https://www.brookings.edu/topics/security-all
  China’s global ambitions and the future of the international order
  The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
+The forces affecting the United States’ fiscal future <https://www.brookings.edu/events/the-forces-affecting-the-united-states-fiscal-future/>
+ Upcoming Event
+January
+15
+2027
+Federal Fiscal & Tax Policy <https://www.brookings.edu/topics/federal-fiscal-tax-policy/>
+ The forces affecting the United States’ fiscal future
+ The Brookings Institution, Washington D.C.
+ Friday, 9:30 am - 12:00 pm EST
 Principles and goals for Social Security: A conference in honor of Henry Aaron <https://www.brookings.edu/events/principles-and-goals-for-social-security-a-conference-in-honor-of-henry-aaron/>
  Upcoming Event
 January
@@ -52,6 +61,15 @@ Security Alliances & Partnerships <https://www.brookings.edu/topics/security-all
  China’s global ambitions and the future of the international order
  The Brookings Institution, Washington DC
  Tuesday, 2:00 pm - 3:00 pm EST
+The forces affecting the United States’ fiscal future <https://www.brookings.edu/events/the-forces-affecting-the-united-states-fiscal-future/>
+ Upcoming Event
+January
+15
+2027
+Federal Fiscal & Tax Policy <https://www.brookings.edu/topics/federal-fiscal-tax-policy/>
+ The forces affecting the United States’ fiscal future
+ The Brookings Institution, Washington D.C.
+ Friday, 9:30 am - 12:00 pm EST
 Principles and goals for Social Security: A conference in honor of Henry Aaron <https://www.brookings.edu/events/principles-and-goals-for-social-security-a-conference-in-honor-of-henry-aaron/>
  Upcoming Event
 January

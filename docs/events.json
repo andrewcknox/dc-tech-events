@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T18:11:58-05:00",
- "today": "2026-12-21",
- "window_start": "2026-12-21",
+ "generated_at": "2026-12-22T20:40:07-05:00",
+ "today": "2026-12-22",
+ "window_start": "2026-12-22",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -19,10 +19,6 @@
   },
   {
    "name": "Berkeley Risk & Security Lab",
-   "failures": 10
-  },
-  {
-   "name": "Hopkins Bloomberg Center",
    "failures": 10
   },
   {
@@ -47,129 +43,10 @@
   },
   {
    "name": "US Chamber of Commerce events",
-   "failures": 7
+   "failures": 8
   }
  ],
  "events": [
-  {
-   "id": 102,
-   "title": "Pfizer's Albert Bourla on AI, health, and innovation in a changing world",
-   "start": "2026-09-22T00:00:00-04:00",
-   "end": null,
-   "host": "Atlantic Council",
-   "source": "daily page scan 2026-09-15",
-   "location": "Atlantic Council, 1030 15th St NW",
-   "virtual": true,
-   "url": "https://www.atlanticcouncil.org/event/pfizers-albert-bourla-on-ai-health-and-innovation-in-a-changing-world/",
-   "topics": [
-    "AI",
-    "biotech",
-    "data/privacy"
-   ],
-   "tags": [
-    "think-tank",
-    "substack"
-   ],
-   "fit": 4,
-   "why": "AI-and-biotech regulation from a pharma CEO in the AC Front Page series; time to be announced.",
-   "description": "Pfizer CEO on how AI is reshaping drug discovery and the data, policy and regulatory frameworks needed.",
-   "speakers": [
-    "Albert Bourla"
-   ],
-   "lat": 38.903,
-   "lon": -77.0345,
-   "in_dc": true,
-   "time": "time TBD",
-   "where": "Atlantic Council, 1030 15th St NW (+ virtual)"
-  },
-  {
-   "id": 157,
-   "title": "Navigating the U.S.-China Relationship: A Conversation With Sen. Tammy Duckworth",
-   "start": "2026-09-22T11:00:00-04:00",
-   "end": "2026-09-22T12:00:00-04:00",
-   "host": "Center for American Progress",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": "Center for American Progress, 1333 H St NW",
-   "virtual": true,
-   "url": "https://www.americanprogress.org/events/navigating-the-u-s-china-relationship-a-conversation-with-sen-tammy-duckworth/",
-   "topics": [
-    "China",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "A senator's view on US-China relations after the summit.",
-   "description": "",
-   "speakers": [
-    "Tammy Duckworth"
-   ],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "11:00 AM–12:00 PM",
-   "where": "Center for American Progress, 1333 H St NW (+ virtual)"
-  },
-  {
-   "id": 158,
-   "title": "Exelon CEO Calvin Butler on Powering the AI Future",
-   "start": "2026-09-22T11:00:00-04:00",
-   "end": null,
-   "host": "Atlantic Council",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": null,
-   "virtual": true,
-   "url": "https://www.atlanticcouncil.org/event/exelon-ceo-calvin-butler-on-powering-the-ai-future/",
-   "topics": [
-    "AI",
-    "energy-tech"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "Utility CEO on AI power demand and the grid.",
-   "description": "",
-   "speakers": [
-    "Calvin Butler"
-   ],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "11:00 AM",
-   "where": "Virtual"
-  },
-  {
-   "id": 153,
-   "title": "Verifying Science in the Age of AI",
-   "start": "2026-09-22T18:00:00-04:00",
-   "end": "2026-09-22T20:00:00-04:00",
-   "host": "DC Industrial Policy Salon",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": "Teaism Penn Quarter, 400 8th St NW",
-   "virtual": false,
-   "url": "https://luma.com/6q0yr47r",
-   "topics": [
-    "AI",
-    "industrial-policy"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Industrial-policy salon on AI and science; good crowd for ETI students.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8951,
-   "lon": -77.0232,
-   "in_dc": true,
-   "time": "6:00 PM–8:00 PM",
-   "where": "Teaism Penn Quarter, 400 8th St NW"
-  },
   {
    "id": 92,
    "title": "The Economic Impact of AI",
@@ -9735,6 +9612,91 @@
    "where": "Hybrid; California Privacy Protection Agency, Sacramento, CA (+ virtual)"
   },
   {
+   "id": 1033,
+   "title": "AI and the Economy, with SF Fed's Mary C. Daly",
+   "start": "2027-01-06T10:00:00-08:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-feds-mary-c-daly",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "fit": 4,
+   "why": "A sitting Fed president on AI's macroeconomic effects.",
+   "description": "San Francisco Fed president on AI's economic implications for productivity, employment and growth. In person and livestream.",
+   "speakers": [
+    "Mary C. Daly"
+   ],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "10:00 AM PT",
+   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
+  },
+  {
+   "id": 1020,
+   "title": "Inaugural CSIS Geopolitics Forecast",
+   "start": "2027-01-07T08:45:00-05:00",
+   "end": "2027-01-07T12:00:00-05:00",
+   "host": "CSIS",
+   "source": "daily page scan",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.csis.org/events/save-date-inaugural-csis-geopolitics-forecast",
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Broad geopolitics outlook, with US-China trade on the agenda and easy to attend from SAIS.",
+   "description": "CSIS scholars preview 2027 across geopolitics, including whether the U.S.-China trade truce holds and priorities for the 120th Congress. In person and webcast.",
+   "speakers": [],
+   "lat": 38.9061,
+   "lon": -77.0378,
+   "in_dc": true,
+   "time": "8:45 AM–12:00 PM",
+   "where": "CSIS, 1616 Rhode Island Ave NW, Washington, DC"
+  },
+  {
+   "id": 1031,
+   "title": "AI Initiative Speaker Series - The Case for Administrative Regulation of Frontier AI with Ketan Ramakrishnan, Yale Law School",
+   "start": "2027-01-07T12:45:00-08:00",
+   "end": "2027-01-07T14:00:00-08:00",
+   "host": "Stanford Law School AI Initiative",
+   "source": "daily page scan",
+   "location": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA",
+   "virtual": false,
+   "url": "https://law.stanford.edu/event/regulating-frontier-ai/",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area",
+    "university"
+   ],
+   "fit": 4,
+   "why": "Squarely on how to regulate frontier AI labs.",
+   "description": "Yale Law's Ketan Ramakrishnan argues administrative regulation should be the centerpiece of frontier AI governance.",
+   "speakers": [
+    "Ketan Ramakrishnan"
+   ],
+   "lat": 37.4241,
+   "lon": -122.1676,
+   "in_dc": true,
+   "time": "12:45 PM–2:00 PM PT",
+   "where": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA"
+  },
+  {
    "id": 646,
    "title": "Transatlantic Defense Industrial Cooperation and NATO 3.0: A Conversation with US Ambassador to NATO Matthew Whitaker",
    "start": "2027-01-07T16:00:00-05:00",
@@ -9909,6 +9871,33 @@
    "where": "CNAS, 1152 15th St NW, Washington, DC"
   },
   {
+   "id": 1025,
+   "title": "Planning and Building the Electricity System of the Future: A Workshop",
+   "start": "2027-01-13T00:00:00-05:00",
+   "end": "2027-01-14T00:00:00-05:00",
+   "host": "National Academies",
+   "source": "daily page scan",
+   "location": "Keck Center, 500 5th St NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/CAST-PSSI-26-09/event/47063",
+   "topics": [
+    "energy-tech"
+   ],
+   "tags": [
+    "government",
+    "science"
+   ],
+   "fit": 3,
+   "why": "Grid capacity is a core constraint on US technology build-out.",
+   "description": "Two-day workshop on strengthening and modernizing the US grid to meet growing electricity demand. In person and online.",
+   "speakers": [],
+   "lat": 38.8965917,
+   "lon": -77.0193973,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "Keck Center, 500 5th St NW, Washington, DC 20001"
+  },
+  {
    "id": 409,
    "title": "2027 Future of U.S. & China Conference",
    "start": "2027-01-14T09:00:00-08:00",
@@ -9959,9 +9948,9 @@
    "speakers": [
     "Jon Palmer"
    ],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
+   "lat": 37.4241,
+   "lon": -122.1676,
+   "in_dc": true,
    "time": "12:45 PM–2:00 PM PT",
    "where": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA"
   },
@@ -10416,6 +10405,33 @@
    "where": "Abramson Family Founders Room, American University, 4400 Massachusetts Ave NW, Washington, DC"
   },
   {
+   "id": 1023,
+   "title": "FCC January 2027 Open Commission Meeting",
+   "start": "2027-01-28T00:00:00-05:00",
+   "end": null,
+   "host": "FCC",
+   "source": "daily page scan",
+   "location": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554",
+   "virtual": false,
+   "url": "https://www.fcc.gov/january2027",
+   "topics": [
+    "data/privacy",
+    "cyber"
+   ],
+   "tags": [
+    "government"
+   ],
+   "fit": 3,
+   "why": "Public FCC votes on spectrum and telecom-security rules, open to attend in person.",
+   "description": "Monthly open meeting of the Federal Communications Commission; agenda is published about three weeks ahead.",
+   "speakers": [],
+   "lat": 38.9035,
+   "lon": -77.0071,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554"
+  },
+  {
    "id": 981,
    "title": "Cato Tech Summit 2027",
    "start": "2027-01-28T09:00:00-05:00",
@@ -10471,6 +10487,34 @@
    "where": "Atlantic Council, 1400 L St NW, Washington, DC"
   },
   {
+   "id": 1026,
+   "title": "Resource Optimization for Critical Minerals Workshop 1: Recovery and Reuse from Electronic Waste and Related Waste Streams",
+   "start": "2027-02-02T00:00:00-05:00",
+   "end": "2027-02-03T00:00:00-05:00",
+   "host": "National Academies",
+   "source": "daily page scan",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC 20418",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/CHPP-ESR-26-06/event/47594",
+   "topics": [
+    "industrial-policy",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "government",
+    "science"
+   ],
+   "fit": 4,
+   "why": "Critical-mineral supply security is central to ETI's economic-security work.",
+   "description": "Public workshop on recovering critical minerals from electronic waste, in Washington and online. Registration opens in early January 2027.",
+   "speakers": [],
+   "lat": 38.8922,
+   "lon": -77.0468,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC 20418"
+  },
+  {
    "id": 910,
    "title": "The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie",
    "start": "2027-02-02T12:00:00-08:00",
@@ -10498,6 +10542,36 @@
    "in_dc": true,
    "time": "12:00 PM–1:15 PM PT",
    "where": "William J. Perry Conference Room, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 1035,
+   "title": "Josh Zoffer: U.S. vs. China",
+   "start": "2027-02-02T18:00:00-08:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china",
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "fit": 3,
+   "why": "US-China competition talk; he also speaks at Stanford SIEPR the next day.",
+   "description": "Author Josh Zoffer on US-China competition.",
+   "speakers": [
+    "Josh Zoffer"
+   ],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "6:00 PM PT",
+   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
   },
   {
    "id": 992,
@@ -10812,6 +10886,33 @@
    "where": "Bechtel Conference Center, Encina Hall, Stanford, CA"
   },
   {
+   "id": 1027,
+   "title": "Accelerating Advanced Manufacturing at Scale: Enabling a New Vision for the Manufacturing USA Program: A Workshop",
+   "start": "2027-02-24T00:00:00-05:00",
+   "end": "2027-02-25T00:00:00-05:00",
+   "host": "National Academies",
+   "source": "daily page scan",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC 20418",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/DEPS-NMMB-24-01/event/47553",
+   "topics": [
+    "industrial-policy"
+   ],
+   "tags": [
+    "government",
+    "science"
+   ],
+   "fit": 4,
+   "why": "Direct look at a flagship US industrial-policy program.",
+   "description": "Workshop on the future of the Manufacturing USA program and US manufacturing competitiveness. In person and online.",
+   "speakers": [],
+   "lat": 38.8922,
+   "lon": -77.0468,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC 20418"
+  },
+  {
    "id": 1007,
    "title": "FCC February 2027 Open Commission Meeting",
    "start": "2027-02-25T10:30:00-05:00",
@@ -10832,11 +10933,41 @@
    "why": "Public FCC votes on spectrum and telecom-security rules, open to attend in person.",
    "description": "Monthly open meeting of the Federal Communications Commission; agenda (spectrum, broadband, communications security) published about three weeks ahead.",
    "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
+   "lat": 38.9035,
+   "lon": -77.0071,
+   "in_dc": true,
    "time": "10:30 AM",
    "where": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554"
+  },
+  {
+   "id": 1036,
+   "title": "Timnit Gebru: The Rise of AI and the Radicalization of a Tech Idealist",
+   "start": "2027-02-25T19:00:00-08:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-02-25/timnit-gebru-rise-ai-and-radicalization-tech-idealist",
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "fit": 3,
+   "why": "Leading AI-accountability voice.",
+   "description": "AI researcher Timnit Gebru on the rise of AI and her path to becoming a critic of the industry.",
+   "speakers": [
+    "Timnit Gebru"
+   ],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "7:00 PM PT",
+   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
   },
   {
    "id": 986,

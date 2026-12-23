@@ -1,6 +1,6 @@
 # Hudson Institute
 # https://www.hudson.org/events
-# fetched 2026-12-21T18:00:01.270191-05:00
+# fetched 2026-12-22T20:24:40.775294-05:00
 # tags: think-tank
 
 07
@@ -20,6 +20,46 @@ Featured Speakers:
 Matthew Whitaker
 Peter Rough
 Learn More <https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew>
+ 08 - 10
+January 2027
+ In-Person Event | Hudson Institute
+Herodotus: Regime Change in an Age of International Warfare
+Featured Speakers:
+Matthew Reising
+Frank Pagano
+Brendan McBreen
+ 08 - 10
+January 2027
+ In-Person Event | Hudson Institute
+Herodotus: Regime Change in an Age of International Warfare
+This certificate program is designed to provide young professionals and graduate students with a course focused on Herodotus’ 
+Histories
+. Participants will engage in seminars and an interactive simulation.
+ FRIDAY 5:00 p.m. - SUNDAY 5:00 p.m.
+Featured Speakers:
+Matthew Reising
+Frank Pagano
+Brendan McBreen
+Learn More <https://www.hudson.org/events/herodotus-regime-change-age-international-warfare>
+22
+December 2026
+ Past Event
+Regaining the High Ground on Future Battlefields 
+Featured Speakers:
+Bryan Clark
+Ryan Tseng
+JJ Cummings
+22
+December 2026
+ Past Event
+Regaining the High Ground on Future Battlefields 
+Join Hudson Institute Senior Fellow Bryan Clark, Shield co-founder and President Ryan Tseng, and Shield Senior Principal JJ Cummings for a discussion of alternative approaches to naval and expeditionary airpower. 
+ TUESDAY 12:00 p.m. - 1:00 p.m.
+Featured Speakers:
+Bryan Clark
+Ryan Tseng
+JJ Cummings
+Learn More <https://www.hudson.org/events/regaining-high-ground-future-battlefields>
 21
 December 2026
  Past Event
@@ -205,45 +245,3 @@ Seok-hoon Han
 Jung Yeop Woo
 Sung Eui Lee
 Learn More <https://www.hudson.org/events/twenty-fourth-international-symposium-north-korean-human-rights>
-09
-December 2026
- Past Event
-The Dynamics and Implications of US Tariff Policy
-Featured Speakers:
-Wendy Cutler
-Mary Lovely
-Emily Kilcrease
-Riley Walters
-09
-December 2026
- Past Event
-The Dynamics and Implications of US Tariff Policy
-Join Hudson Institute for a discussion about the evolving dynamics of US trade and investment policies.
- WEDNESDAY 9:30 a.m. - 10:30 a.m.
-Featured Speakers:
-Wendy Cutler
-Mary Lovely
-Emily Kilcrease
-Riley Walters
-Learn More <https://www.hudson.org/events/dynamics-implications-us-tariff-policy>
-08
-December 2026
- Past Event
-Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
-Featured Speakers:
-William Chou
-Ichiro Takahara
-Kenneth R. Weinstein
-Shinsuke Ito
-08
-December 2026
- Past Event
-Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
-Join Hudson Institute for remarks from JOGMEC Chairman and CEO Ichiro Takahara on critical mineral resilience and allied cooperation. Japan Chair Kenneth R. Weinstein will introduce Chairman Takahara. After the chairman’s remarks, Senior Fellow William Chou will engage in a fireside discussion with him.
- TUESDAY 11:00 a.m. - 12:00 p.m.
-Featured Speakers:
-William Chou
-Ichiro Takahara
-Kenneth R. Weinstein
-Shinsuke Ito
-Learn More <https://www.hudson.org/events/strengthening-japanese-allied-critical-minerals-supply-chains-conversation-jogmec-chairman>

@@ -1,17 +1,17 @@
 # Foundation for American Innovation
 # https://www.thefai.org/events-feed.xml
-# fetched 2026-12-21T18:00:01.270191-05:00
+# fetched 2026-12-22T20:24:40.775294-05:00
 # tags: think-tank
-
-### How the Next Congress Could Organize Itself for Artificial Intelligence
-Link: https://thefai.org/events/how-the-next-congress-could-organize-itself-for-artificial-intelligence
-Published: Thu, 17 Dec 2026 23:52:10 GMT
-December 21, 2026 | 3:30 PM Congress is weighing how to organize itself for artificial intelligence, not just what policies to pass. Several proposals would have the next Congress create a joint select committee, a House or Senate select committee, or another formal structure to guide AI legislation. Supporters point to how Co...
 
 ### American Innovation Gala
 Link: https://innovationgala.org/
 Published: Wed, 16 Dec 2026 15:53:32 GMT
 October 21, 2027 | Washington, DC
+
+### How the Next Congress Could Organize Itself for Artificial Intelligence
+Link: https://thefai.org/events/how-the-next-congress-could-organize-itself-for-artificial-intelligence
+Published: Thu, 17 Dec 2026 23:52:10 GMT
+December 21, 2026 | 3:30 PM Congress is weighing how to organize itself for artificial intelligence, not just what policies to pass. Several proposals would have the next Congress create a joint select committee, a House or Senate select committee, or another formal structure to guide AI legislation. Supporters point to how Co...
 
 ### FAI Christmas Party: Dune: Part Three in IMAX
 Link: https://luma.com/fai-dune-christmas
@@ -258,8 +258,3 @@ March 11, 2025 - March 12, 2025 | 10:30 PM | Washington, DC The Foundation for A
 Link: https://thefai.org/events/lunch-roundtable-on-artificial-intelligence
 Published: Tue, 11 Mar 2025 14:18:54 GMT
 March 11, 2025 | 4:30 PM | Butterworth's, Washington, DC The Foundation for American Innovation hosted an exclusive lunch roundtable featuring high-level dialogue between influential policy architects and executives from one of the nation's most consequential artificial intelligence companies. The intimate gathering convened a carefully selected group of...
-
-### Make America Boom Again: Supersonic Watch Party
-Link: https://thefai.org/events/make-america-boom-again-supersonic-watch-party
-Published: Tue, 25 Mar 2025 20:09:20 GMT
-January 28, 2025 | Butterworth's FAI co-hosted a watch party with NAIA and Y Combinator to witness the historic breaking of the sound barrier.

@@ -1,0 +1,361 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "Inaugural CSIS Geopolitics Forecast",
+   "start": "2027-01-07 08:45",
+   "end": "2027-01-07 12:00",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.csis.org/events/save-date-inaugural-csis-geopolitics-forecast",
+   "host": "CSIS",
+   "description": "CSIS scholars preview 2027 across geopolitics, including whether the U.S.-China trade truce holds and priorities for the 120th Congress. In person and webcast.",
+   "speakers": [],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 3,
+   "why": "Broad geopolitics outlook, with US-China trade on the agenda and easy to attend from SAIS.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Addressing Transboundary Mining Pollution in the Mekong: A Conversation with H.E. Dr. Yodchanan Wongsawat",
+   "start": "2027-01-07 16:30",
+   "end": null,
+   "location": "Stimson Center, 1211 Connecticut Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.stimson.org/event/addressing-transboundary-mining-pollution-in-the-mekong-a-conversation-with-h-e-dr-yodchanan-wongsawat/",
+   "host": "Stimson Center",
+   "description": "Thailand's deputy prime minister and minister of higher education, science, research and innovation discusses mining pollution in the Mekong. Online or in person.",
+   "speakers": [
+    "Yodchanan Wongsawat"
+   ],
+   "topics": [
+    "tech-geopolitics"
+   ],
+   "fit": 2,
+   "why": "Touches mineral supply chains, but the focus is river pollution.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "POLITICO Power Shift",
+   "start": "2027-01-13 09:00",
+   "end": null,
+   "location": null,
+   "virtual": true,
+   "url": "https://politicopowershiftvirtual.splashthat.com/",
+   "host": "POLITICO Live",
+   "description": "Kick-off of a weekly series with policymakers in the new Congress, covering trade, health care, technology and energy. Livestream; in-person attendance by request, venue not listed.",
+   "speakers": [],
+   "topics": [],
+   "fit": 2,
+   "why": "New committee leaders on tech and trade agendas, but a general-politics series.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "FCC January 2027 Open Commission Meeting",
+   "start": "2027-01-28",
+   "end": null,
+   "location": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554",
+   "virtual": false,
+   "url": "https://www.fcc.gov/january2027",
+   "host": "FCC",
+   "description": "Monthly open meeting of the Federal Communications Commission; agenda is published about three weeks ahead.",
+   "speakers": [],
+   "topics": [
+    "data/privacy",
+    "cyber"
+   ],
+   "fit": 3,
+   "why": "Public FCC votes on spectrum and telecom-security rules, open to attend in person.",
+   "tags": [
+    "government"
+   ]
+  },
+  {
+   "title": "FCC March 2027 Open Commission Meeting",
+   "start": "2027-03-25",
+   "end": null,
+   "location": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554",
+   "virtual": false,
+   "url": "https://www.fcc.gov/march2027",
+   "host": "FCC",
+   "description": "Monthly open meeting of the Federal Communications Commission; agenda is published about three weeks ahead.",
+   "speakers": [],
+   "topics": [
+    "data/privacy",
+    "cyber"
+   ],
+   "fit": 3,
+   "why": "Public FCC votes on spectrum and telecom-security rules, open to attend in person.",
+   "tags": [
+    "government"
+   ]
+  },
+  {
+   "title": "Planning and Building the Electricity System of the Future: A Workshop",
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "location": "Keck Center, 500 5th St NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/CAST-PSSI-26-09/event/47063",
+   "host": "National Academies",
+   "description": "Two-day workshop on strengthening and modernizing the US grid to meet growing electricity demand. In person and online.",
+   "speakers": [],
+   "topics": [
+    "energy-tech"
+   ],
+   "fit": 3,
+   "why": "Grid capacity is a core constraint on US technology build-out.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Resource Optimization for Critical Minerals Workshop 1: Recovery and Reuse from Electronic Waste and Related Waste Streams",
+   "start": "2027-02-02",
+   "end": "2027-02-03",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC 20418",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/CHPP-ESR-26-06/event/47594",
+   "host": "National Academies",
+   "description": "Public workshop on recovering critical minerals from electronic waste, in Washington and online. Registration opens in early January 2027.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy",
+    "tech-geopolitics"
+   ],
+   "fit": 4,
+   "why": "Critical-mineral supply security is central to ETI's economic-security work.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Accelerating Advanced Manufacturing at Scale: Enabling a New Vision for the Manufacturing USA Program: A Workshop",
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC 20418",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/DEPS-NMMB-24-01/event/47553",
+   "host": "National Academies",
+   "description": "Workshop on the future of the Manufacturing USA program and US manufacturing competitiveness. In person and online.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy"
+   ],
+   "fit": 4,
+   "why": "Direct look at a flagship US industrial-policy program.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Building a Science and Engineering Workforce Fit for the Future: A Symposium",
+   "start": "2027-04-19",
+   "end": "2027-04-21",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC 20418",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/CAST-SEEW-26-03/event/47695",
+   "host": "National Academies",
+   "description": "Hybrid symposium of industry, university, government and research leaders on changing science and engineering careers and skills.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Talent pipeline questions behind US technology competitiveness.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Artificial Intelligence in Hiring: Evidence, Opportunities, and Risks",
+   "start": "2027-01-14T09:00:00-08:00",
+   "end": "2027-01-14T14:30:00-08:00",
+   "location": "Arnold and Mabel Beckman Center, 100 Academy Way, Irvine, CA 92617 (also online)",
+   "virtual": true,
+   "url": "https://www.nationalacademies.org/units/PGA-CWSE-21-P-362/event/47604",
+   "host": "National Academies",
+   "description": "Workshop on evidence, opportunities and risks as employers use AI across the hiring process. In person in Irvine or online.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Relevant AI-governance evidence, but held in California; only the online option works from DC.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Toward Responsible Innovation in Health and Medicine: A Playbook for Action",
+   "start": "2027-01-13 13:00",
+   "end": "2027-01-13 14:15",
+   "location": null,
+   "virtual": true,
+   "url": "https://nam.edu/event/toward-responsible-innovation-in-health-and-medicine-playbook-launch-webinar/",
+   "host": "National Academy of Medicine",
+   "description": "Webinar launching a playbook for putting responsible innovation into practice across biomedicine.",
+   "speakers": [
+    "Victor Dzau"
+   ],
+   "topics": [
+    "biotech"
+   ],
+   "fit": 2,
+   "why": "Biomedical innovation governance; health-sector focus and online only.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "AI Initiative Speaker Series - The Case for Administrative Regulation of Frontier AI with Ketan Ramakrishnan, Yale Law School",
+   "start": "2027-01-07T12:45:00-08:00",
+   "end": "2027-01-07T14:00:00-08:00",
+   "location": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA",
+   "virtual": false,
+   "url": "https://law.stanford.edu/event/regulating-frontier-ai/",
+   "host": "Stanford Law School AI Initiative",
+   "description": "Yale Law's Ketan Ramakrishnan argues administrative regulation should be the centerpiece of frontier AI governance.",
+   "speakers": [
+    "Ketan Ramakrishnan"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "fit": 4,
+   "why": "Squarely on how to regulate frontier AI labs.",
+   "tags": [
+    "bay-area",
+    "university"
+   ]
+  },
+  {
+   "title": "AI Initiative Speaker Series - AI, Work Redesign, and Reskilling in Law Firms with Arvind Karunakaran, Stanford University",
+   "start": "2027-01-21T12:45:00-08:00",
+   "end": "2027-01-21T14:00:00-08:00",
+   "location": "Room 270, Crown Quadrangle, Stanford Law School, 559 Nathan Abbott Way, Stanford, CA",
+   "virtual": false,
+   "url": "https://law.stanford.edu/event/ai-initiative-speaker-series-2/",
+   "host": "Stanford Law School AI Initiative",
+   "description": "How law firms are redesigning work, job roles and training as AI arrives.",
+   "speakers": [
+    "Arvind Karunakaran"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "AI and work, but about law-firm management rather than policy.",
+   "tags": [
+    "bay-area",
+    "university"
+   ]
+  },
+  {
+   "title": "AI and the Economy, with SF Fed's Mary C. Daly",
+   "start": "2027-01-06T10:00:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-feds-mary-c-daly",
+   "host": "Commonwealth Club World Affairs",
+   "description": "San Francisco Fed president on AI's economic implications for productivity, employment and growth. In person and livestream.",
+   "speakers": [
+    "Mary C. Daly"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "fit": 4,
+   "why": "A sitting Fed president on AI's macroeconomic effects.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  },
+  {
+   "title": "From Cyberselfish to the Nerd Reich: The Rise of Radical Silicon Valley",
+   "start": "2027-01-14T18:30:00-08:00",
+   "end": null,
+   "location": "Lafayette, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-01-14/cyberselfish-nerd-reich-rise-radical-silicon-valley",
+   "host": "Commonwealth Club World Affairs",
+   "description": "Paulina Borsook revisits her critique of Silicon Valley's anti-regulation political culture.",
+   "speakers": [
+    "Paulina Borsook"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Tech politics and culture more than policy.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  },
+  {
+   "title": "Josh Zoffer: U.S. vs. China",
+   "start": "2027-02-02T18:00:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china",
+   "host": "Commonwealth Club World Affairs",
+   "description": "Author Josh Zoffer on US-China competition.",
+   "speakers": [
+    "Josh Zoffer"
+   ],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 3,
+   "why": "US-China competition talk; he also speaks at Stanford SIEPR the next day.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  },
+  {
+   "title": "Timnit Gebru: The Rise of AI and the Radicalization of a Tech Idealist",
+   "start": "2027-02-25T19:00:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-02-25/timnit-gebru-rise-ai-and-radicalization-tech-idealist",
+   "host": "Commonwealth Club World Affairs",
+   "description": "AI researcher Timnit Gebru on the rise of AI and her path to becoming a critic of the industry.",
+   "speakers": [
+    "Timnit Gebru"
+   ],
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "fit": 3,
+   "why": "Leading AI-accountability voice.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  }
+ ]
+}

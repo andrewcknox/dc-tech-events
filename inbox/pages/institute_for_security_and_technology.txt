@@ -1,6 +1,6 @@
 # Institute for Security and Technology
 # https://securityandtechnology.org/events/
-# fetched 2026-12-21T18:00:01.270191-05:00
+# fetched 2026-12-22T20:24:40.775294-05:00
 # tags: think-tank
 
 Skip to content
@@ -130,7 +130,7 @@ vulnerability management <https://securityandtechnology.org/resource_topic/vulne
 HOME PAGE <https://securityandtechnology.org/catalinknew/>
 GET IN TOUCH
 Email: 
-[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#4427253025282d2a2f0437212731362d303d252a203021272c2a2b282b233d6a2b3623>
+[email protected] <https://securityandtechnology.org/cdn-cgi/l/email-protection#aecdcfdacfc2c7c0c5eeddcbcddbdcc7dad7cfc0cadacbcdc6c0c1c2c1c9d780c1dcc9>
 Send us a message: 
 Contact <https://securityandtechnology.org/catalinknew/contact/>
 JOIN THE CATALINK MAILING LIST
