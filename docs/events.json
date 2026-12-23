@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T20:40:07-05:00",
- "today": "2026-12-22",
- "window_start": "2026-12-22",
+ "generated_at": "2026-12-23T17:37:12-05:00",
+ "today": "2026-12-23",
+ "window_start": "2026-12-23",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -43,125 +43,10 @@
   },
   {
    "name": "US Chamber of Commerce events",
-   "failures": 8
+   "failures": 9
   }
  ],
  "events": [
-  {
-   "id": 92,
-   "title": "The Economic Impact of AI",
-   "start": "2026-09-23T13:00:00-04:00",
-   "end": "2026-09-23T14:15:00-04:00",
-   "host": "SAIS T&I speaker series",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Room 422, Hopkins Bloomberg Center",
-   "virtual": false,
-   "url": null,
-   "topics": [
-    "AI",
-    "industrial-policy"
-   ],
-   "tags": [
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 4,
-   "why": "Fabio Curto of Google on the macroeconomic shifts driven by AI, hosted by Deb Watuski. In person only.",
-   "description": "",
-   "speakers": [
-    "Fabio Curto",
-    "Deb Watuski"
-   ],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "1:00 PM–2:15 PM",
-   "where": "Room 422, Hopkins Bloomberg Center"
-  },
-  {
-   "id": 154,
-   "title": "Trust but Verify: Evaluating AI for the Public Interest",
-   "start": "2026-09-23T13:30:00-04:00",
-   "end": "2026-09-23T18:00:00-04:00",
-   "host": "VALS AI",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": "STATION DC",
-   "virtual": false,
-   "url": "https://luma.com/anjcuxwz?tk=CrgQ7H",
-   "topics": [
-    "AI"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "AI evaluation and public-interest assurance, a core governance question.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8983696,
-   "lon": -77.0058628,
-   "in_dc": true,
-   "time": "1:30 PM–6:00 PM",
-   "where": "STATION DC"
-  },
-  {
-   "id": 151,
-   "title": "Always Watching: Flock's Nationwide AI Surveillance Network",
-   "start": "2026-09-23T14:30:00-04:00",
-   "end": null,
-   "host": "Senate Judiciary Subcommittee on Crime and Counterterrorism",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": "SD-562, Dirksen Senate Office Building",
-   "virtual": false,
-   "url": "https://www.judiciary.senate.gov/committee-activity/hearings/always-watching-flocks-nationwide-ai-surveillance-network",
-   "topics": [
-    "AI",
-    "data/privacy"
-   ],
-   "tags": [
-    "hill",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Hawley-led hearing on AI license-plate surveillance; a live AI-and-privacy oversight thread.",
-   "description": "Post listed it as Wed Sept 16; the hearing was held Wed Sept 23 (news coverage).",
-   "speakers": [],
-   "lat": 38.8899,
-   "lon": -77.0091,
-   "in_dc": true,
-   "time": "2:30 PM",
-   "where": "SD-562, Dirksen Senate Office Building"
-  },
-  {
-   "id": 155,
-   "title": "Talking Tech: A Mixer for Privacy, AI, and Youth Safety Policy",
-   "start": "2026-09-23T17:00:00-04:00",
-   "end": "2026-09-23T20:00:00-04:00",
-   "host": "Future of Privacy Forum and SIIA",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": "Union Pub, 201 Massachusetts Ave NE",
-   "virtual": false,
-   "url": "https://forms.monday.com/forms/f0b325a0f474239d71077add1210bdef?r=use1",
-   "topics": [
-    "AI",
-    "data/privacy",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Privacy and AI policy mixer near the Hill.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.8946397,
-   "lon": -77.0028364,
-   "in_dc": true,
-   "time": "5:00 PM–8:00 PM",
-   "where": "Union Pub, 201 Massachusetts Ave NE"
-  },
   {
    "id": 111,
    "title": "AR/VR Policy Conference 2026",
@@ -10630,6 +10515,33 @@
    "where": "Washington, DC"
   },
   {
+   "id": 1041,
+   "title": "Enhancing Visioning Impacts on Computing Research: A Workshop",
+   "start": "2027-02-04T00:00:00-05:00",
+   "end": "2027-02-05T00:00:00-05:00",
+   "host": "National Academies",
+   "source": "daily page scan",
+   "location": "Keck Center, 500 5th St NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/DEPS-CSTB-24-02/event/47708",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "government",
+    "science"
+   ],
+   "fit": 3,
+   "why": "How US computing research agendas get set, relevant to science and technology policy.",
+   "description": "Workshop on how the computing research community identifies and shapes high-impact research directions and initiatives.",
+   "speakers": [],
+   "lat": 38.8965917,
+   "lon": -77.0193973,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "Keck Center, 500 5th St NW, Washington, DC 20001"
+  },
+  {
    "id": 115,
    "title": "Fourth Annual Cyber Policy Awards",
    "start": "2027-02-04T18:00:00-05:00",
@@ -10682,6 +10594,65 @@
    "in_dc": true,
    "time": "6:30 PM–9:30 PM PT",
    "where": "Internet Archive, 300 Funston Avenue, San Francisco, CA, 94118, United States"
+  },
+  {
+   "id": 1037,
+   "title": "State of the Net 2027",
+   "start": "2027-02-09T00:00:00-05:00",
+   "end": null,
+   "host": "Internet Education Foundation",
+   "source": "daily page scan",
+   "location": "Convene, 600 14th St NW, Washington, DC 20005",
+   "virtual": false,
+   "url": "https://www.stateofthenet.org/sotn-27/",
+   "topics": [
+    "AI",
+    "data/privacy",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "conference"
+   ],
+   "fit": 4,
+   "why": "The main yearly DC internet-policy conference, with Hill staff and platform policy leads in the room.",
+   "description": "Annual internet policy conference with congressional and industry keynotes, panels and lightning talks.",
+   "speakers": [
+    "Rep. Beth Van Duyne",
+    "Bernadette Meehan"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "time TBD",
+   "where": "Convene, 600 14th St NW, Washington, DC 20005"
+  },
+  {
+   "id": 1042,
+   "title": "Resilient and Enduring Data Infrastructure (REDI) Initiative: Summit #1",
+   "start": "2027-02-09T00:00:00-05:00",
+   "end": "2027-02-10T00:00:00-05:00",
+   "host": "National Academies",
+   "source": "daily page scan",
+   "location": "Keck Center, 500 5th St NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/units/HMD-HSP-25-07/event/47582",
+   "topics": [
+    "biotech",
+    "data/privacy"
+   ],
+   "tags": [
+    "government",
+    "science"
+   ],
+   "fit": 3,
+   "why": "Biodata infrastructure underpins AI-bio and biotech competitiveness.",
+   "description": "Public summit on the sustainability, resilience and accessibility of biomedical and life-sciences data infrastructure. Webcast available.",
+   "speakers": [],
+   "lat": 38.8965917,
+   "lon": -77.0193973,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "Keck Center, 500 5th St NW, Washington, DC 20001"
   },
   {
    "id": 397,
@@ -10995,6 +10966,88 @@
    "in_dc": true,
    "time": "11:30 AM–1:30 PM PT",
    "where": "UC Berkeley"
+  },
+  {
+   "id": 1049,
+   "title": "Reforming the U.S. Health-Care System in 2027: The Role of AI and Digital Transformation",
+   "start": "2027-03-08T17:30:00-08:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-08/reforming-us-health-care-system-2027-role-ai-and-digital-transformation",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area"
+   ],
+   "fit": 3,
+   "why": "Policy and market incentives behind AI adoption in a major sector.",
+   "description": "What the digitization of US health care teaches about AI deployment, policy and market incentives. In person and livestreamed.",
+   "speakers": [],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "5:30 PM PT",
+   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
+  },
+  {
+   "id": 1040,
+   "title": "2027 Global Aerospace Summit",
+   "start": "2027-03-09T00:00:00-05:00",
+   "end": "2027-03-11T00:00:00-05:00",
+   "host": "US Chamber of Commerce",
+   "source": "daily page scan",
+   "location": "U.S. Chamber of Commerce, 1615 H St NW, Washington, DC 20062",
+   "virtual": false,
+   "url": "https://events.uschamber.com/2027GlobalAerospaceSummit",
+   "topics": [
+    "space",
+    "industrial-policy"
+   ],
+   "tags": [
+    "industry"
+   ],
+   "fit": 3,
+   "why": "Aerospace industrial policy with senior officials, a short trip from SAIS.",
+   "description": "Annual summit of aerospace industry leaders, policymakers and innovators.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "time TBD",
+   "where": "U.S. Chamber of Commerce, 1615 H St NW, Washington, DC 20062"
+  },
+  {
+   "id": 1050,
+   "title": "Defending Taiwan: How to Avoid a War with China",
+   "start": "2027-03-09T18:30:00-08:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Lafayette, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-09/defending-taiwan-how-avoid-war-china",
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "bay-area"
+   ],
+   "fit": 3,
+   "why": "Taiwan deterrence and its technology stakes, from the author.",
+   "description": "Eyck Freymann on his book Defending Taiwan: deterrence, the alliance system and the technology the US depends on.",
+   "speakers": [
+    "Eyck Freymann"
+   ],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "6:30 PM PT",
+   "where": "Lafayette, CA"
   },
   {
    "id": 968,

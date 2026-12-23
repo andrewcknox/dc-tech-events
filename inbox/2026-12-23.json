@@ -1,0 +1,313 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "State of the Net 2027",
+   "start": "2027-02-09",
+   "end": null,
+   "location": "Convene, 600 14th St NW, Washington, DC 20005",
+   "virtual": false,
+   "url": "https://www.stateofthenet.org/sotn-27/",
+   "host": "Internet Education Foundation",
+   "description": "Annual internet policy conference with congressional and industry keynotes, panels and lightning talks.",
+   "speakers": [
+    "Rep. Beth Van Duyne",
+    "Bernadette Meehan"
+   ],
+   "topics": [
+    "AI",
+    "data/privacy",
+    "trust-and-safety"
+   ],
+   "fit": 4,
+   "why": "The main yearly DC internet-policy conference, with Hill staff and platform policy leads in the room.",
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "title": "Billington State and Local CyberSecurity Summit 2027",
+   "start": "2027-03-17",
+   "end": "2027-03-19",
+   "location": "Gaylord National Resort & Convention Center, 201 Waterfront St, National Harbor, MD",
+   "virtual": false,
+   "url": "https://statelocal.billingtoncybersummit.com/",
+   "host": "Billington CyberSecurity",
+   "description": "Three-day summit connecting federal, state and local government cybersecurity leaders.",
+   "speakers": [],
+   "topics": [
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "Government cyber leadership in one place, but paid, practitioner-focused and at National Harbor.",
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "title": "Billington CyberSecurity Summit 2027",
+   "start": "2027-09-07",
+   "end": "2027-09-09",
+   "location": "Walter E. Washington Convention Center, 801 Mt Vernon Pl NW, Washington, DC",
+   "virtual": false,
+   "url": "https://billingtoncybersecurity.com/",
+   "host": "Billington CyberSecurity",
+   "description": "Large annual government cybersecurity summit; save the date.",
+   "speakers": [],
+   "topics": [
+    "cyber"
+   ],
+   "fit": 3,
+   "why": "Senior US and allied cyber officials speak here each year.",
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "title": "2027 Global Aerospace Summit",
+   "start": "2027-03-09",
+   "end": "2027-03-11",
+   "location": "U.S. Chamber of Commerce, 1615 H St NW, Washington, DC 20062",
+   "virtual": false,
+   "url": "https://events.uschamber.com/2027GlobalAerospaceSummit",
+   "host": "US Chamber of Commerce",
+   "description": "Annual summit of aerospace industry leaders, policymakers and innovators.",
+   "speakers": [],
+   "topics": [
+    "space",
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Aerospace industrial policy with senior officials, a short trip from SAIS.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "Enhancing Visioning Impacts on Computing Research: A Workshop",
+   "start": "2027-02-04",
+   "end": "2027-02-05",
+   "location": "Keck Center, 500 5th St NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/projects/DEPS-CSTB-24-02/event/47708",
+   "host": "National Academies",
+   "description": "Workshop on how the computing research community identifies and shapes high-impact research directions and initiatives.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "How US computing research agendas get set, relevant to science and technology policy.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Resilient and Enduring Data Infrastructure (REDI) Initiative: Summit #1",
+   "start": "2027-02-09",
+   "end": "2027-02-10",
+   "location": "Keck Center, 500 5th St NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/units/HMD-HSP-25-07/event/47582",
+   "host": "National Academies",
+   "description": "Public summit on the sustainability, resilience and accessibility of biomedical and life-sciences data infrastructure. Webcast available.",
+   "speakers": [],
+   "topics": [
+    "biotech",
+    "data/privacy"
+   ],
+   "fit": 3,
+   "why": "Biodata infrastructure underpins AI-bio and biotech competitiveness.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "The New US Congress and US-China Relations: What American companies can expect in 2027",
+   "start": "2027-01-14 08:30",
+   "end": "2027-01-14 09:30",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.uschina.org/events/the-new-us-congress-and-us-china-relations-what-american-companies-can-expect-in-2027/",
+   "host": "US-China Business Council",
+   "description": "Webinar on the new Congress and China: tariffs, investment restrictions, export controls and supply chains. USCBC members only.",
+   "speakers": [],
+   "topics": [
+    "China",
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "fit": 2,
+   "why": "On topic for export controls, but open to USCBC members only.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "2027 Geostrategic Outlook Report Briefing With EY-Parthenon",
+   "start": "2027-01-13 08:30",
+   "end": "2027-01-13 09:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.uschina.org/events/2027-geostrategic-outlook-report-briefing-with-ey-parthenon/",
+   "host": "US-China Business Council",
+   "description": "Thirty-minute online briefing on the EY-Parthenon 2027 outlook. USCBC members only.",
+   "speakers": [],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 2,
+   "why": "Members-only webinar.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "Trade Secret Protection and Enforcement in China and the US",
+   "start": "2027-01-20 08:00",
+   "end": "2027-01-20 09:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.uschina.org/events/67829/",
+   "host": "US-China Business Council",
+   "description": "Webinar on China's proposed trade secret provisions and recent US enforcement. USCBC members only.",
+   "speakers": [
+    "Gary Hnath",
+    "Jing Zhang",
+    "Hans She"
+   ],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 2,
+   "why": "Relevant to tech transfer, but members only.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "ATARC Super Intelligence Summit: From Development to Deployment",
+   "start": "2027-02-25 08:00",
+   "end": "2027-02-25 15:00",
+   "location": "Reston, VA",
+   "virtual": false,
+   "url": "https://events.govexec.com/",
+   "host": "ATARC / GovExec",
+   "description": "Government-industry summit on developing and deploying advanced AI in federal agencies.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Federal AI adoption, but vendor-oriented and out in Reston.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "Trusted Data. Confident Decisions. Building the Foundation Federal AI Depends On.",
+   "start": "2027-02-24 09:00",
+   "end": "2027-02-24 11:00",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://events.govexec.com/",
+   "host": "GovExec",
+   "description": "Morning briefing on data foundations for federal AI.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Federal AI implementation, aimed at government IT staff.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "Michael Auerbach: Prediction Markets and the Future of Democracy",
+   "start": "2027-02-17T18:00:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-02-17/michael-auerbach-prediction-markets-and-future-democracy",
+   "host": "Commonwealth Club World Affairs",
+   "description": "Talk on prediction markets and their effect on democracy.",
+   "speakers": [
+    "Michael Auerbach"
+   ],
+   "topics": [],
+   "fit": 2,
+   "why": "Adjacent to tech policy rather than central to it.",
+   "tags": [
+    "bay-area"
+   ]
+  },
+  {
+   "title": "Reforming the U.S. Health-Care System in 2027: The Role of AI and Digital Transformation",
+   "start": "2027-03-08T17:30:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-08/reforming-us-health-care-system-2027-role-ai-and-digital-transformation",
+   "host": "Commonwealth Club World Affairs",
+   "description": "What the digitization of US health care teaches about AI deployment, policy and market incentives. In person and livestreamed.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "Policy and market incentives behind AI adoption in a major sector.",
+   "tags": [
+    "bay-area"
+   ]
+  },
+  {
+   "title": "Defending Taiwan: How to Avoid a War with China",
+   "start": "2027-03-09T18:30:00-08:00",
+   "end": null,
+   "location": "Lafayette, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-09/defending-taiwan-how-avoid-war-china",
+   "host": "Commonwealth Club World Affairs",
+   "description": "Eyck Freymann on his book Defending Taiwan: deterrence, the alliance system and the technology the US depends on.",
+   "speakers": [
+    "Eyck Freymann"
+   ],
+   "topics": [
+    "China",
+    "tech-geopolitics"
+   ],
+   "fit": 3,
+   "why": "Taiwan deterrence and its technology stakes, from the author.",
+   "tags": [
+    "bay-area"
+   ]
+  },
+  {
+   "title": "Spelman College President Ayanna Howard: A New Human Vision for AI",
+   "start": "2027-03-25T18:00:00-07:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-25/spelman-college-president-ayanna-howard-new-human-vision-ai",
+   "host": "Commonwealth Club World Affairs",
+   "description": "Roboticist and Spelman president Ayanna Howard on a human-centered vision for AI.",
+   "speakers": [
+    "Ayanna Howard"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "fit": 3,
+   "why": "Public AI talk by a leading roboticist and university president.",
+   "tags": [
+    "bay-area"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # CSIS
 # https://www.csis.org/events
-# fetched 2026-12-22T20:24:40.775294-05:00
+# fetched 2026-12-23T17:17:51.245880-05:00
 # tags: think-tank
 
 Events
@@ -99,9 +99,9 @@ Filter by
 Conference
  (2) <https://www.csis.org/events?f%5B0%5D=event_type%3A3004>
 Event
- (4) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
+ (3) <https://www.csis.org/events?f%5B0%5D=event_type%3A3012>
 Africa
- (2) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
+ (1) <https://www.csis.org/events?f%5B0%5D=regions%3A789>
 Americas
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A792>
 Asia
@@ -122,8 +122,6 @@ Russia
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A815>
 Russia and Eurasia
  (1) <https://www.csis.org/events?f%5B0%5D=regions%3A802>
-Artificial Intelligence
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A3056>
 Climate Change
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A837>
 Defense and Security
@@ -144,11 +142,8 @@ Energy Markets, Trends, and Outlooks
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A835>
 Geopolitics and International Security
  (2) <https://www.csis.org/events?f%5B0%5D=topics%3A824>
-International Development
- (1) <https://www.csis.org/events?f%5B0%5D=topics%3A818>
 Nuclear Issues
  (1) <https://www.csis.org/events?f%5B0%5D=topics%3A829>
-2026 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2026>
 2027 <https://www.csis.org/events?f%5B0%5D=event_dates%3A2027>
 Defense and Security
  (2) <https://www.csis.org/events?f%5B0%5D=department%3ADefense%20and%20Security>
@@ -156,13 +151,7 @@ Economic Security and Technology
  (1) <https://www.csis.org/events?f%5B0%5D=department%3AEconomic%20Security%20and%20Technology>
 Geopolitics and Foreign Policy
  (2) <https://www.csis.org/events?f%5B0%5D=department%3AGeopolitics%20and%20Foreign%20Policy>
-Global Development
- (1) <https://www.csis.org/events?f%5B0%5D=department%3AGlobal%20Development>
  Display Archived Results
-Why AI Could Be Development's Best Tool <https://www.csis.org/events/why-ai-could-be-developments-best-tool>
-David McNair of the ONE Campaign joins Enoh T. Ebong to discuss aid, debt, and climate finance, and the AI platform helping governments make sense of the numbers
- Event
-— December 22, 2026
 Terms of Connection: A New Large Load Energy Strategy <https://www.csis.org/events/terms-connection-new-large-load-energy-strategy>
 Please join the CSIS Energy Security and Climate Change Program for the launch of 
 Terms of Connection: A New Large Load Energy Strategy.
