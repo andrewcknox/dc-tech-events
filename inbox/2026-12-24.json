@@ -1,0 +1,192 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "D.C. Art Science Evening Rendezvous: Mining and Renewable Energy",
+   "start": "2027-01-21 18:30",
+   "end": "2027-01-21 21:00",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/events/1212",
+   "host": "National Academies",
+   "description": "Short talks, discussion and reception on mining and renewable energy, with minerals economist Rod Eggert.",
+   "speakers": [
+    "Rod G. Eggert",
+    "Jamey Stillings",
+    "Diane Waggoner",
+    "Lisa Margonelli"
+   ],
+   "topics": [
+    "energy-tech"
+   ],
+   "fit": 3,
+   "why": "A leading critical-minerals economist speaks, in an informal evening format near SAIS.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Building for the Future: The Infrastructure and Support Behind Long-Horizon Science",
+   "start": "2027-01-13 12:00",
+   "end": "2027-01-13 13:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.nationalacademies.org/projects/NRCEO-OFELL-26-P-750/event/47683",
+   "host": "National Academies",
+   "description": "New Voices webinar on the teams, infrastructure and data continuity that long-term research needs.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy"
+   ],
+   "fit": 2,
+   "why": "Science-funding policy, only loosely tied to emerging tech.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "2027 TRB Annual Meeting",
+   "start": "2027-01-10",
+   "end": "2027-01-14",
+   "location": "Walter E. Washington Convention Center, 801 Mt Vernon Pl NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/events",
+   "host": "Transportation Research Board",
+   "description": "Large annual transportation research conference, held at the convention center and Marriott Marquis.",
+   "speakers": [],
+   "topics": [],
+   "fit": 1,
+   "why": "Transportation research conference, mostly outside tech policy.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Action Collaborative on Education and Workforce Trajectories in Tech: Third Annual Summit",
+   "start": "2027-03-31",
+   "end": "2027-04-01",
+   "location": null,
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/units/PGA-CWSE-23-01/event/47696",
+   "host": "National Academies",
+   "description": "Summit of higher education, industry, government and philanthropy on tech education and workforce.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy"
+   ],
+   "fit": 2,
+   "why": "Tech workforce policy; venue not yet confirmed.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Netskope Government Summit 2027",
+   "start": "2027-01-20 08:00",
+   "end": "2027-01-20 17:00",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://events.netskope.com/netskope-government-summit-27/govexecevent",
+   "host": "Netskope / GovExec",
+   "description": "Vendor summit on government cybersecurity: AI governance, zero trust, critical infrastructure and post-quantum preparation.",
+   "speakers": [],
+   "topics": [
+    "cyber",
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Government cyber speakers, but a vendor event for agency IT staff.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "We have Superintelligence – Now what? A look ahead at Federal IT in 2027",
+   "start": "2027-01-19 14:00",
+   "end": "2027-01-19 15:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://events.govexec.com/superintelligence-now-what/",
+   "host": "GovExec",
+   "description": "Webcast on federal CIO priorities for AI adoption, security and data governance.",
+   "speakers": [
+    "Chris Kraft",
+    "Ramesh Nagarajah"
+   ],
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "Federal AI adoption, aimed at government IT staff.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "Oracle Public Sector Summit 2027",
+   "start": "2027-02-10 08:00",
+   "end": "2027-02-10 16:30",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://www.oracle.com/government/public-sector-summit/",
+   "host": "Oracle",
+   "description": "Vendor conference on technology in government, healthcare, public safety and education.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 1,
+   "why": "Vendor conference, not a policy event.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "Beyond the Molecule: The Convergence of Biopharma, Health Care & Technology",
+   "start": "2027-01-11T20:00:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-01-11/beyond-molecule-convergence-biopharma-health-care-technology",
+   "host": "Commonwealth Club World Affairs",
+   "description": "JPM Week panel on AI, biopharma and health-care business models. In person and livestreamed.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "biotech"
+   ],
+   "fit": 2,
+   "why": "Biotech investment and business focus rather than policy.",
+   "tags": [
+    "bay-area"
+   ]
+  },
+  {
+   "title": "Amory Lovins on Disruptive Energy Futures",
+   "start": "2027-02-23T18:30:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-02-23/amory-lovins-disruptive-energy-futures",
+   "host": "Commonwealth Club World Affairs",
+   "description": "Energy analyst Amory Lovins on disruptive energy futures.",
+   "speakers": [
+    "Amory Lovins"
+   ],
+   "topics": [
+    "energy-tech"
+   ],
+   "fit": 3,
+   "why": "A well-known energy-policy thinker on where energy technology is heading.",
+   "tags": [
+    "bay-area"
+   ]
+  }
+ ]
+}

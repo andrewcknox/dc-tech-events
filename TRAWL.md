@@ -65,13 +65,13 @@ scripts get past their blocking.
 | BSA / The Software Alliance | https://www.bsa.org/events (404 on 2026-11-13; find the new events page) | AI and data policy, industry view |
 | CEPA | https://cepa.org/events/ | transatlantic tech/cyber; page needs a human check |
 | House committees | https://docs.house.gov/Committee/Calendar/ByWeek.aspx (all House hearings this week) | E&C, Science, Homeland, Foreign Affairs, Armed Services |
-| Senate Commerce markups | https://www.commerce.senate.gov/meetings (executive sessions list every bill on the agenda; congress.gov names only one. Use this page's meeting URL and full agenda as the event's url/title so backups match it) | chips, biosecurity, telecom-security bills |
+| Senate Commerce markups | https://www.commerce.senate.gov/meetings (showed a bot check in Chrome on 2026-12-24; fall back to congress.gov then) (executive sessions list every bill on the agenda; congress.gov names only one. Use this page's meeting URL and full agenda as the event's url/title so backups match it) | chips, biosecurity, telecom-security bills |
 | Senate Banking | https://www.banking.senate.gov/hearings (also tier 1 since 2026-12-08; chip-export oversight, e.g. Lutnick on Nvidia exports) | export controls, Commerce Dept. oversight |
 | Senate committees | https://www.congress.gov/committee-schedule (the week view lists committees only; hearing titles are on the daily view, `/committee-schedule/daily/YYYY/MM/DD`, which also covers House hearings; filter Commerce, Judiciary, HSGAC, Banking, Foreign Relations, Armed Services) | hearings on AI, chips, export controls |
 | House China Select Committee | https://chinaselectcommittee.house.gov/committee-activity/hearings/all (old `/hearings` 404 on 2026-11-10; titles appear here and on congress.gov a few days ahead) | China tech hearings |
 | FTC / FCC open meetings | https://www.ftc.gov/news-events/events · https://www.fcc.gov/news-events/events (add every listed open meeting, not just the next; each has its own URL, e.g. fcc.gov/march2027) | AI enforcement, spectrum, broadband |
 | Annual DC tech/cyber conferences | https://www.cyberwarcon.com · https://events.govexec.com (GovExec / Google Public Sector Summit and similar vendor-government summits) · https://www.stateofthenet.org (Feb 9, 2027) · https://billingtoncybersecurity.com (Mar 17–19, 2027, National Harbor) · ITI's The Intersect (February) | one-off yearly events that never appear on a think-tank page; check monthly. As soon as a date is known, add the event to the inbox file: State of the Net and the Billington summits sat here with dates but were not in the database until 2026-12-23 |
-| Media live events | https://www.axios.com/events · https://www.politico.com/live-events · https://www.washingtonpost.com/washington-post-live/ · https://www.semafor.com/events · https://thehillevents.splashthat.com/ · https://events.defenseone.com/ | on-record officials, often in-person in DC |
+| Media live events | https://www.axios.com/events · https://www.politico.com/live-events (dated list: https://www.politico.com/live-events/upcoming) · https://www.washingtonpost.com/washington-post-live/ · https://www.semafor.com/events · https://thehillevents.splashthat.com/ · https://events.defenseone.com/ | on-record officials, often in-person in DC |
 | Jamestown Foundation | https://jamestown.org/events/ | China/Eurasia; China Brief conferences |
 | NBR (DC) | https://www.nbr.org/events/ | Asia tech, supply chains, Indo-Pacific |
 | CSBA | https://csbaonline.org/about/events | defense strategy and technology |
@@ -79,7 +79,7 @@ scripts get past their blocking.
 | NTI | https://www.nti.org/events/ | biosecurity, AI-bio, nuclear |
 | Aerospace Corp. Center for Space Policy & Strategy | https://csps.aerospace.org/events | space policy, DC events |
 | American University SIS | https://www.american.edu/sis/events/ | tech and security events |
-| Library of Congress (Kluge Center) | https://www.loc.gov/events/ | AI/tech talks |
+| Library of Congress (Kluge Center) | https://www.loc.gov/events/ (showed a bot check in Chrome on 2026-12-24; skip when it does) | AI/tech talks |
 | GMU National Security Institute | https://nationalsecurity.gmu.edu/upcoming-events/ | AI Edge series, FISA, cyber, space (Arlington); listing has no dates, so open each item |
 
 Orgs without a working events page yet (find it once, then move it into tier 1 or 2):
@@ -144,7 +144,7 @@ shown in Pacific.
 | Org | Page | Why it matters |
 |---|---|---|
 | Commonwealth Club World Affairs | https://www.commonwealthclub.org/events (paged: read `?page=1` to `?page=4` too; AI and China talks are listed months ahead) | SF's biggest public forum for tech/AI and geopolitics (403 to scripts) |
-| Stanford Tech Impact & Policy Center (ex-Cyber Policy Center) | https://cyber.fsi.stanford.edu/events | trust & safety, AI governance (403); usually also on the FSI listing |
+| Stanford Tech Impact & Policy Center (ex-Cyber Policy Center) | https://cyber.fsi.stanford.edu/events ("Access denied" even in Chrome on 2026-12-24; rely on the FSI listing) | trust & safety, AI governance (403); usually also on the FSI listing |
 | Stanford Law tech centers (CodeX, CIS, LST, privacy) | https://law.stanford.edu/events/ | tech-law talks, e.g. CPPA officials (blocks scripts) |
 | EFF | https://www.eff.org/events | digital rights; its ICS is per month (`/calendar/ics/export.ics/YYYY-MM`) |
 | Hoover Institution (Stanford) | https://www.hoover.org/events | the DC source already lists these; tag any event at Stanford `bay-area` |

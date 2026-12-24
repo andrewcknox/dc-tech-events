@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T17:38:12-05:00",
- "today": "2026-12-23",
- "window_start": "2026-12-23",
+ "generated_at": "2026-12-24T12:29:29-05:00",
+ "today": "2026-12-24",
+ "window_start": "2026-12-24",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -43,98 +43,10 @@
   },
   {
    "name": "US Chamber of Commerce events",
-   "failures": 9
+   "failures": 10
   }
  ],
  "events": [
-  {
-   "id": 111,
-   "title": "AR/VR Policy Conference 2026",
-   "start": "2026-09-24T00:00:00-04:00",
-   "end": null,
-   "host": "ITIF and XR Association",
-   "source": "daily page scan 2026-09-15",
-   "location": "Washington, DC",
-   "virtual": false,
-   "url": "https://itif.org/events/2026/09/24/arvr-policy-conference-2026/",
-   "topics": [
-    "data/privacy",
-    "trust-and-safety"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 3,
-   "why": "Annual immersive-tech policy conference; venue to be announced.",
-   "description": "Sixth annual AR/VR Policy Conference from ITIF and the XR Association.",
-   "speakers": [],
-   "lat": 38.9024,
-   "lon": -77.0221,
-   "in_dc": true,
-   "time": "time TBD",
-   "where": "Washington, DC"
-  },
-  {
-   "id": 110,
-   "title": "Ending Self-Imposed Scarcity: Expanding Defense Production with New Technology and Techniques",
-   "start": "2026-09-24T13:00:00-04:00",
-   "end": "2026-09-24T14:00:00-04:00",
-   "host": "Hudson Institute",
-   "source": "daily page scan 2026-09-15",
-   "location": "Hudson Institute, 1201 Pennsylvania Ave NW",
-   "virtual": false,
-   "url": "https://www.hudson.org/events/manufacturing-summit",
-   "topics": [
-    "industrial-policy",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "How new manufacturing technology changes defense production; Hudson with Nadia Schadlow and Bryan Clark.",
-   "description": "",
-   "speakers": [
-    "Jeff Frankston",
-    "Andy Magliochetti",
-    "Rolf Ziesing",
-    "Bryan Clark",
-    "Nadia Schadlow",
-    "Jai Malik"
-   ],
-   "lat": 38.896,
-   "lon": -77.0286,
-   "in_dc": true,
-   "time": "1:00 PM–2:00 PM",
-   "where": "Hudson Institute, 1201 Pennsylvania Ave NW"
-  },
-  {
-   "id": 156,
-   "title": "CTS Launch Party",
-   "start": "2026-09-24T17:30:00-04:00",
-   "end": "2026-09-24T20:00:00-04:00",
-   "host": "Center for Technology & Statecraft (CTS)",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": "Signal House",
-   "virtual": false,
-   "url": "https://luma.com/8e8u7wji",
-   "topics": [
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "public",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Launch of a new tech-and-statecraft center; squarely ETI territory for networking.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.908588,
-   "lon": -77.0005651,
-   "in_dc": true,
-   "time": "5:30 PM–8:00 PM",
-   "where": "Signal House"
-  },
   {
    "id": 160,
    "title": "What Did Trump and Xi Agree to at the White House? State of Play",
@@ -10066,6 +9978,38 @@
    "where": "Virtual"
   },
   {
+   "id": 1052,
+   "title": "D.C. Art Science Evening Rendezvous: Mining and Renewable Energy",
+   "start": "2027-01-21T18:30:00-05:00",
+   "end": "2027-01-21T21:00:00-05:00",
+   "host": "National Academies",
+   "source": "daily page scan",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/events/1212",
+   "topics": [
+    "energy-tech"
+   ],
+   "tags": [
+    "government",
+    "science"
+   ],
+   "fit": 3,
+   "why": "A leading critical-minerals economist speaks, in an informal evening format near SAIS.",
+   "description": "Short talks, discussion and reception on mining and renewable energy, with minerals economist Rod Eggert.",
+   "speakers": [
+    "Rod G. Eggert",
+    "Jamey Stillings",
+    "Diane Waggoner",
+    "Lisa Margonelli"
+   ],
+   "lat": 38.8922,
+   "lon": -77.0468,
+   "in_dc": true,
+   "time": "6:30 PM–9:00 PM",
+   "where": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC"
+  },
+  {
    "id": 776,
    "title": "SVLG Tech & Innovation Summit",
    "start": "2027-01-22T00:00:00-08:00",
@@ -10855,6 +10799,34 @@
    "in_dc": true,
    "time": "4:30 PM–6:45 PM PT",
    "where": "Bechtel Conference Center, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 1060,
+   "title": "Amory Lovins on Disruptive Energy Futures",
+   "start": "2027-02-23T18:30:00-08:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-02-23/amory-lovins-disruptive-energy-futures",
+   "topics": [
+    "energy-tech"
+   ],
+   "tags": [
+    "bay-area"
+   ],
+   "fit": 3,
+   "why": "A well-known energy-policy thinker on where energy technology is heading.",
+   "description": "Energy analyst Amory Lovins on disruptive energy futures.",
+   "speakers": [
+    "Amory Lovins"
+   ],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "6:30 PM PT",
+   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
   },
   {
    "id": 1027,
