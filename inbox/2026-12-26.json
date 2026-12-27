@@ -1,0 +1,148 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "Turning Research Security Data into Actionable Intelligence",
+   "start": "2027-01-27 14:00",
+   "end": "2027-01-27 15:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://events.govexec.com/turning-research-security-data/",
+   "host": "GovExec / Digital Science",
+   "description": "Webinar on a report measuring research-security risk in federally funded science: funding patterns, researcher affiliations and oversight gaps.",
+   "speakers": [
+    "Xueying (Shirley) Han"
+   ],
+   "topics": [
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Research security is a core tech-competition issue, though the session is vendor-sponsored.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "Securing the Mission: AI, Zero Trust, and the Next Phase of Cyber Defense",
+   "start": "2027-01-19 14:00",
+   "end": "2027-01-19 15:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://events.govexec.com/ai-zero-trust-and-the-next-phase-of-cyber-defense/",
+   "host": "GovExec",
+   "description": "Rebroadcast on AI, zero trust and the cyber workforce at the defense department.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "A vendor-oriented webinar rebroadcast; useful only for defense-cyber followers.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "The POLITICO Stage at Generation National Nuclear Summit",
+   "start": "2027-01-21 15:00",
+   "end": null,
+   "location": null,
+   "virtual": true,
+   "url": "https://www.politico.com/events/2027/01/21/the-politico-stage-at-generation-national-nuclear-summit-00001662",
+   "host": "POLITICO Live",
+   "description": "Livestreamed interviews on nuclear energy regulation and business from a summit in Southern California.",
+   "speakers": [],
+   "topics": [
+    "energy-tech"
+   ],
+   "fit": 2,
+   "why": "Nuclear policy interviews, but the event is in California and only watchable online.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "Space Science Week 2027",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "location": "National Academy of Sciences Building, 2101 Constitution Ave NW, Washington, DC",
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/events/1166",
+   "host": "National Academies",
+   "description": "Joint meeting of the National Academies' space science discipline committees, with plenary and parallel sessions.",
+   "speakers": [],
+   "topics": [
+    "space"
+   ],
+   "fit": 2,
+   "why": "Mostly science-committee business with some space-policy content.",
+   "tags": [
+    "government",
+    "science"
+   ]
+  },
+  {
+   "title": "Fourth Federal Trade Commission Conference on Marketing and Public Policy",
+   "start": "2027-04-29",
+   "end": "2027-04-30",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://www.ftc.gov/news-events/events/2027/04/fourth-federal-trade-commission-conference-marketing-public-policy",
+   "host": "FTC",
+   "description": "Academic research conference hosted by the FTC's Bureau of Economics.",
+   "speakers": [],
+   "topics": [
+    "data/privacy"
+   ],
+   "fit": 2,
+   "why": "Consumer-protection economics, only partly about technology.",
+   "tags": [
+    "government"
+   ]
+  },
+  {
+   "title": "Zephyr Teachout: Anti-Monopoly, a Citizen's Guide",
+   "start": "2027-03-23T18:00:00-07:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-23/zephyr-teachout-anti-monopoly-citizens-guide",
+   "host": "Commonwealth Club World Affairs",
+   "description": "Book talk by antitrust scholar Zephyr Teachout on anti-monopoly policy.",
+   "speakers": [
+    "Zephyr Teachout"
+   ],
+   "topics": [
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Antitrust is central to Big Tech policy, and Teachout is a leading voice.",
+   "tags": [
+    "bay-area"
+   ]
+  },
+  {
+   "title": "NPR's Emily Feng on How China's Repression Fueled a Militant Movement in Syria",
+   "start": "2027-01-26T17:30:00-08:00",
+   "end": null,
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-01-26/nprs-emily-feng-how-chinas-repression-fueled-militant-movementin-syria",
+   "host": "Commonwealth Club World Affairs",
+   "description": "NPR correspondent Emily Feng on China's repression and its links to militancy in Syria.",
+   "speakers": [
+    "Emily Feng"
+   ],
+   "topics": [
+    "China"
+   ],
+   "fit": 2,
+   "why": "China politics rather than technology.",
+   "tags": [
+    "bay-area"
+   ]
+  }
+ ]
+}

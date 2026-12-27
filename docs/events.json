@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T12:29:29-05:00",
- "today": "2026-12-24",
- "window_start": "2026-12-24",
+ "generated_at": "2026-12-26T20:27:15-05:00",
+ "today": "2026-12-26",
+ "window_start": "2026-12-26",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -20,6 +20,10 @@
   {
    "name": "Berkeley Risk & Security Lab",
    "failures": 10
+  },
+  {
+   "name": "Hopkins Bloomberg Center",
+   "failures": 5
   },
   {
    "name": "JHU Data Science and AI Institute",
@@ -47,34 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": 160,
-   "title": "What Did Trump and Xi Agree to at the White House? State of Play",
-   "start": "2026-09-25T09:00:00-04:00",
-   "end": "2026-09-25T10:00:00-04:00",
-   "host": "CSIS",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": null,
-   "virtual": true,
-   "url": "https://www.csis.org/events/what-did-trump-and-xi-agree-white-house-state-play",
-   "topics": [
-    "China",
-    "tech-geopolitics"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "Readout of the Trump-Xi summit outcomes, including tech and trade.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "9:00 AM–10:00 AM",
-   "where": "Virtual"
-  },
   {
    "id": 164,
    "title": "Takeaways from the Trump-Xi Summit: The Economic Security Angles",
@@ -10234,6 +10210,35 @@
    "where": "Abramson Family Founders Room, American University, 4400 Massachusetts Ave NW, Washington, DC"
   },
   {
+   "id": 1061,
+   "title": "Turning Research Security Data into Actionable Intelligence",
+   "start": "2027-01-27T14:00:00-05:00",
+   "end": "2027-01-27T15:00:00-05:00",
+   "host": "GovExec / Digital Science",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": true,
+   "url": "https://events.govexec.com/turning-research-security-data/",
+   "topics": [
+    "tech-geopolitics",
+    "industrial-policy"
+   ],
+   "tags": [
+    "media"
+   ],
+   "fit": 3,
+   "why": "Research security is a core tech-competition issue, though the session is vendor-sponsored.",
+   "description": "Webinar on a report measuring research-security risk in federally funded science: funding patterns, researcher affiliations and oversight gaps.",
+   "speakers": [
+    "Xueying (Shirley) Han"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "2:00 PM–3:00 PM",
+   "where": "Virtual"
+  },
+  {
    "id": 1023,
    "title": "FCC January 2027 Open Commission Meeting",
    "start": "2027-01-28T00:00:00-05:00",
@@ -11047,6 +11052,89 @@
    "in_dc": true,
    "time": "8:30 AM–1:00 PM",
    "where": "Hill Center DC, 921 Pennsylvania Ave SE, Washington, DC 20003"
+  },
+  {
+   "id": 1066,
+   "title": "Zephyr Teachout: Anti-Monopoly, a Citizen's Guide",
+   "start": "2027-03-23T18:00:00-07:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-23/zephyr-teachout-anti-monopoly-citizens-guide",
+   "topics": [
+    "industrial-policy"
+   ],
+   "tags": [
+    "bay-area"
+   ],
+   "fit": 3,
+   "why": "Antitrust is central to Big Tech policy, and Teachout is a leading voice.",
+   "description": "Book talk by antitrust scholar Zephyr Teachout on anti-monopoly policy.",
+   "speakers": [
+    "Zephyr Teachout"
+   ],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "6:00 PM PT",
+   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
+  },
+  {
+   "id": 1024,
+   "title": "FCC March 2027 Open Commission Meeting",
+   "start": "2027-03-25T00:00:00-04:00",
+   "end": null,
+   "host": "FCC",
+   "source": "daily page scan",
+   "location": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554",
+   "virtual": false,
+   "url": "https://www.fcc.gov/march2027",
+   "topics": [
+    "data/privacy",
+    "cyber"
+   ],
+   "tags": [
+    "government"
+   ],
+   "fit": 3,
+   "why": "Public FCC votes on spectrum and telecom-security rules, open to attend in person.",
+   "description": "Monthly open meeting of the Federal Communications Commission; agenda is published about three weeks ahead.",
+   "speakers": [],
+   "lat": 38.9035,
+   "lon": -77.0071,
+   "in_dc": true,
+   "time": "time TBD",
+   "where": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554"
+  },
+  {
+   "id": 1051,
+   "title": "Spelman College President Ayanna Howard: A New Human Vision for AI",
+   "start": "2027-03-25T18:00:00-07:00",
+   "end": null,
+   "host": "Commonwealth Club World Affairs",
+   "source": "daily page scan",
+   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
+   "virtual": false,
+   "url": "https://www.commonwealthclub.org/events/2027-03-25/spelman-college-president-ayanna-howard-new-human-vision-ai",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area"
+   ],
+   "fit": 3,
+   "why": "Public AI talk by a leading roboticist and university president.",
+   "description": "Roboticist and Spelman president Ayanna Howard on a human-centered vision for AI.",
+   "speakers": [
+    "Ayanna Howard"
+   ],
+   "lat": 37.7932,
+   "lon": -122.3926,
+   "in_dc": true,
+   "time": "6:00 PM PT",
+   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
   }
  ]
 }

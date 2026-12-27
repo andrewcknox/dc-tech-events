@@ -1,6 +1,6 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-24T12:17:25.357214-05:00
+# fetched 2026-12-26T20:12:43.987743-05:00
 # tags: think-tank
 
 Events
@@ -88,23 +88,23 @@ August 26, 2026
 Shultz Auditorium, George P. Shultz Building
 [Edit] <https://www.hoover.org/node/391075/edit>
 Upcoming Events
-Choosing Freedom: Lives That Defied Tyranny <https://www.hoover.org/events/choosing-freedom-lives-defied-tyranny>
+Choosing Freedom: Lives That Defied Tyranny <https://www.hoover.org/index%2Ephp/events/choosing-freedom-lives-defied-tyranny>
 Wednesday, June 17, 2026 
 Choosing Freedom: Lives That Defied Tyranny 
 Uncover personal stories of courage in the pursuit of freedom in a new exhibition from the Hoover Institution Library & Archives 
 Lou Henry Hoover Gallery, Hoover Tower
-Who Owns History? The Li Rui Papers and the Fight for Open Inquiry <https://www.hoover.org/events/who-owns-history-li-rui-papers-and-fight-open-inquiry>
+Who Owns History? The Li Rui Papers and the Fight for Open Inquiry <https://www.hoover.org/index%2Ephp/events/who-owns-history-li-rui-papers-and-fight-open-inquiry>
 Monday, January 11, 2027 
 4:00 PM Pacific Time
 Who Owns History? The Li Rui Papers and the Fight for Open Inquiry 
 The Hoover Institution Library & Archives, in partnership with Hoover’s Program on the US, China, and the World, invites you to a panel… 
 Shultz Auditorium, George P. Shultz Building
-Predicting Civic Futures: Democratic Citizenship in the Age of AI <https://www.hoover.org/events/predicting-civic-futures-democratic-citizenship-age-ai>
+Predicting Civic Futures: Democratic Citizenship in the Age of AI <https://www.hoover.org/index%2Ephp/events/predicting-civic-futures-democratic-citizenship-age-ai>
 Tuesday, January 12, 2027 
 Predicting Civic Futures: Democratic Citizenship in the Age of AI 
 The Alliance for Civics in the Academy host "Predicting Civic Futures: Democratic Citizenship in the Age of AI" with Archon Fung, Deb Donig, Mark… 
 Hoover Institution, Stanford University
-Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
+Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/index%2Ephp/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
 Thursday, February 18, 2027 
 Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology 
 The Hoover Institution's Bio-Strategies and Leadership Congressional Leadership Accelerator for Biotechnology (C-LAB) is an intensive two-day program… 
@@ -120,4 +120,4 @@ Additional Filters
 Filtering By:
 Showing
 Join the Hoover Institution’s community of supporters in ideas advancing freedom.
-Support <https://www.hoover.org/get-involved>
+Support <https://www.hoover.org/index%2Ephp/get-involved>

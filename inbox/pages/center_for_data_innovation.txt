@@ -1,18 +1,110 @@
 # Center for Data Innovation
 # https://datainnovation.org/category/events/
-# fetched 2026-12-24T12:17:25.357214-05:00
+# fetched 2026-12-26T20:12:43.987743-05:00
 # tags: think-tank
 
-Events <https://datainnovation.org/category/events/>
+EVENTS
 Tools, Skills, and Culture: Unpacking Global Trends in Public Sector AI Adoption <https://datainnovation.org/2026/02/tools-skills-and-culture-unpacking-global-trends-in-public-sector-ai-adoption/>
-by 
 Hodan Omaar <https://datainnovation.org/author/homaar/>
-February 17, 2026
-by 
+Feb 17, 2026
+AI is reshaping how the public sector operates, with public servants in many countries already using AI tools in their day-to-day work. But the…
+EVENTS
+Advancing Multilateral AI Partnerships: A Pre-Summit Event for 2026 AI Impact Summit <https://datainnovation.org/2026/01/advancing-multilateral-ai-partnerships-innovation-governance-and-global-impact-an-official-pre-summit-event-for-india-ai-impact-summit/>
 Hodan Omaar <https://datainnovation.org/author/homaar/>
-February 17, 2026
-0
-Facebook <https://www.facebook.com/sharer/sharer.php?u=https://datainnovation.org/2026/02/tools-skills-and-culture-unpacking-global-trends-in-public-sector-ai-adoption/>
-Twitter <https://x.com/intent/tweet?text=Check%20out%20this%20article:%20Tools%2C%20Skills%2C%20and%20Culture%3A%20Unpacking%20Global%20Trends%20in%20Public%20Sector%20AI%20Adoption%20-%20https://datainnovation.org/2026/02/tools-skills-and-culture-unpacking-global-trends-in-public-sector-ai-adoption/>
-Pinterest <https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdatainnovation.org%2F2026%2F02%2Ftools-skills-and-culture-unpacking-global-trends-in-public-sector-ai-adoption%2F&media=https%3A%2F%2Fdatainnovation.org%2Fwp-content%2Fuploads%2F2026%2F02%2F2.17.26_face-card_FINAL.jpg&description=Tools%2C+Skills%2C+and+Culture%3A+Unpacking+Global+Trends+in+Public+Sector+AI+Adoption>
-Email
+Jan 20, 2026
+Ahead of the 2026 AI Impact Summit in New Delhi, the Center for Data Innovation and The Dialogue are convening an official pre-summit event, sponsored…
+EVENTS
+Improving Workplaces With Data and Technology <https://datainnovation.org/2025/11/improving-workplaces-with-data-and-technology/>
+Eli Clemens <https://datainnovation.org/author/eclemensdatainnovation-org/>
+Nov 20, 2025
+Data-rich technology is reshaping workplaces across industries—from factories and logistics centers to offices and hospitals. Wearable health monitors, environmental sensors, and automated tracking systems…
+EVENTS
+What It Will Take to Bring the Global South into the US AI Alliance <https://datainnovation.org/2025/09/what-it-will-take-to-bring-the-global-south-into-the-us-ai-alliance/>
+Hodan Omaar <https://datainnovation.org/author/homaar/>
+Sep 16, 2025
+The Trump administration’s AI Action Plan outlines an ambitious global strategy: export the full U.S. AI technology stack—hardware, models, software, applications, and standards—to countries…
+EVENTS
+How Americans Feel About AI—and Why It Matters for Policy <https://datainnovation.org/2025/05/how-americans-feel-about-ai-and-why-it-matters-for-policy/>
+Daniel Castro <https://datainnovation.org/author/daniel-castro/>
+May 13, 2025
+As artificial intelligence (AI) becomes more embedded in everyday life, public opinion is playing a growing role in shaping how policymakers respond to the…
+EVENTS
+Is U.S. Policy Ready for Agentic AI? <https://datainnovation.org/2025/04/is-u-s-policy-ready-for-agentic-ai/>
+Hodan Omaar <https://datainnovation.org/author/homaar/>
+Apr 17, 2025
+Chinese startups like Manus are moving fast to develop and deploy AI agents that can execute real-world tasks—rebooking flights, managing online services, and automating…
+EVENTS
+Why the UK Needs a Broad Text and Data Mining Exception to Support AI Innovation <https://datainnovation.org/2025/04/why-the-uk-needs-a-broad-text-and-data-mining-exception-to-support-ai-innovation/>
+Ayesha Bhatti <https://datainnovation.org/author/abhatti/>
+Apr 8, 2025
+The UK government is considering copyright law amendments that could significantly impact AI innovation. The government favours a proposal allowing text and data mining…
+EVENTS
+How Policymakers Should Navigate Tensions in Global AI Governance <https://datainnovation.org/2024/11/how-policymakers-should-navigate-tensions-in-global-ai-governance/>
+Hodan Omaar <https://datainnovation.org/author/homaar/>
+Nov 21, 2024
+As AI governance rapidly evolves around the world, governments are confronting complex policy tensions such as balancing innovation with security, managing observable versus speculative…
+EVENTS
+Insights on U.S. Public Opinion on AI <https://datainnovation.org/2024/05/insights-on-u-s-public-opinion-on-ai/>
+Daniel Castro <https://datainnovation.org/author/daniel-castro/>
+May 21, 2024
+From trust and optimism to fear and skepticism, the attitudes and opinion of Americans about AI will likely shape not only the adoption of…
+EVENTS
+How Can Policymakers Address AI Voice-Cloning Scams? <https://datainnovation.org/2024/05/how-can-policymakers-address-ai-voice-cloning-scams/>
+Hodan Omaar <https://datainnovation.org/author/homaar/>
+May 15, 2024
+There has been a concerning rise in nefarious uses of AI-enabled voice cloning recently. Bad actors have targeted families and small businesses with disturbing…
+EVENTS
+Harnessing AI for Carbon Neutrality <https://datainnovation.org/2024/04/harnessing-ai-for-carbon-neutrality/>
+Daniel Castro <https://datainnovation.org/author/daniel-castro/>
+Apr 24, 2024
+As policymakers consider initiatives to address climate change, artificial intelligence (AI) presents a promising avenue for innovative solutions. Indeed, many sectors are using AI…
+EVENTS
+How Can the UK Encourage the Uptake of AI in the Public Sector? <https://datainnovation.org/2024/04/how-can-the-uk-encourage-the-uptake-of-ai-in-the-public-sector/>
+Ayesha Bhatti <https://datainnovation.org/author/abhatti/>
+Apr 16, 2024
+With government bodies already overstretching their budgets to try to meet the increased demand on public services, artificial intelligence (AI) stands out as a…
+EVENTS
+How Can Policymakers Support the Adoption of Drones for Package Deliveries? <https://datainnovation.org/2023/08/how-can-policymakers-support-the-adoption-of-drones-for-package-deliveries/>
+Becca Trate <https://datainnovation.org/author/btrate/>
+Aug 17, 2023
+Drones have long been touted as a game changer in product delivery. Drone delivery can improve efficiency, cut delivery time, and clear backlogs in…
+EVENTS
+How Will AI Impact Digital Service Workers in the Global South? <https://datainnovation.org/2023/06/how-can-the-global-south-benefit-from-ai-innovation/>
+Gillian Diebold <https://datainnovation.org/author/gdiebolddatainnovation-org/>
+Jun 21, 2023
+The Internet has boosted opportunities for the Global South to participate in the market of digital services. But as multinationals race to adopt artificial…
+EVENTS
+Does the US Need a New AI Regulator? <https://datainnovation.org/2023/06/does-the-us-need-a-new-ai-regulator-2/>
+Daniel Castro <https://datainnovation.org/author/daniel-castro/>
+Jun 6, 2023
+In response to concerns about artificial intelligence (AI), some are calling for Congress to establish a new regulatory agency dedicated to overseeing this emerging…
+EVENTS
+What Should Congress Include in The Next National Quantum Initiative Act? <https://datainnovation.org/2023/05/what-should-congress-include-in-the-next-national-quantum-initiative-act/>
+Hodan Omaar <https://datainnovation.org/author/homaar/>
+May 2, 2023
+When Congress enacted the National Quantum Initiative Act (NQIA) in 2018, it was one of the most significant pieces of legislation related to the…
+EVENTS
+What Are the Consequences of Backdoors for Online Privacy? <https://datainnovation.org/2023/04/what-are-the-consequences-of-backdoors-for-online-privacy/>
+Kir Nuthi <https://datainnovation.org/author/knuthi/>
+Apr 6, 2023
+Law enforcement agencies are concerned about Apple’s new end-to-end encryption protections for iCloud, arguing more warrant-proof encryption compromises their ability to protect the global…
+EVENTS
+AI-Generated Art: Boom or Bust for Human Creativity? <https://datainnovation.org/2023/03/ai-generated-art-boom-or-bust-for-human-creativity/>
+Patrick Grady <https://datainnovation.org/author/pgrady/>
+Mar 21, 2023
+From children’s book illustrations to portraits that populate users’ Instagram feeds, the number of art pieces produced with generative AI tools continues to grow.…
+EDUCATION
+Will ChatGPT Forever Change Education? <https://datainnovation.org/2023/03/will-chatgpt-forever-change-education/>
+Gillian Diebold <https://datainnovation.org/author/gdiebolddatainnovation-org/>
+Mar 7, 2023
+Generative AI has made waves in the news cycle lately, with new developments like ChatGPT inciting both excitement and panic from educators. Some call…
+EUROPE
+Can Regulators Handle the Mastodons of the World? <https://datainnovation.org/2023/02/can-regulators-handle-the-mastodons-of-the-world/>
+Kir Nuthi <https://datainnovation.org/author/knuthi/>
+Feb 28, 2023
+Policymakers have spent years designing laws and regulations to go after Big Tech. But they were not prepared for the rise of decentralized alternatives.…
+1
+2
+…
+7
+Next <https://datainnovation.org/category/events/page/2/>

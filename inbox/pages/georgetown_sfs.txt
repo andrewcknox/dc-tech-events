@@ -1,6 +1,6 @@
 # Georgetown SFS
 # https://sfs.georgetown.edu/events-news/
-# fetched 2026-12-24T12:17:25.357214-05:00
+# fetched 2026-12-26T20:12:43.987743-05:00
 # tags: university, georgetown
 
 News & Events
@@ -12,6 +12,22 @@ Browse events <https://events.georgetown.edu/sfs/>
 Latest news
 Discover the latest news stories and updates from the School of Foreign Service.
 View all news <https://sfs.georgetown.edu/news>
+Faculty <https://sfs.georgetown.edu/category/faculty/>
+, 
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Research <https://sfs.georgetown.edu/category/research/>
+International relations and parenting with Elizabeth Grimm
+December 21, 2026
+SFS Professor Elizabeth Grimm previews her new book “Mama Strangelove,” where she uses international relations theories as a satirical guide to parenting.
+Read more <https://sfs.georgetown.edu/news/international-relations-and-parenting-with-elizabeth-grimm/>
+News <https://sfs.georgetown.edu/category/news/>
+, 
+Students <https://sfs.georgetown.edu/category/students/>
+SFS students design wargames for real-world policy challenges
+December 18, 2026
+In Professor Mullick’s Basics of Wargaming class, SSP students designed five games for military and policy partners.
+Read more <https://sfs.georgetown.edu/news/sfs-students-design-wargames-for-real-world-policy-challenges/>
 News <https://sfs.georgetown.edu/category/news/>
 , 
 Students <https://sfs.georgetown.edu/category/students/>
@@ -37,18 +53,6 @@ SFS faculty publish 9 new books in 2026
 December 14, 2026
 SFS faculty published nine new books in 2026, spanning multiple disciplines and global issues.
 Read more <https://sfs.georgetown.edu/news/sfs-faculty-publish-9-new-books-in-2026/>
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Students <https://sfs.georgetown.edu/category/students/>
-Hutcheson Warwick (IBP‘27) navigates SFS while wearing many hats
-December 11, 2026
-Hutcheson Warwick (MA-IBP’27) balanced her graduate studies with a full-time job at the SFS Career Center, weekend bartending and volunteering.
-Read more <https://sfs.georgetown.edu/news/hutcheson-warwick-ibp27-navigates-sfs-while-wearing-many-hats/>
-News <https://sfs.georgetown.edu/category/news/>
-Highlights from Prince Harry’s visit to the Hilltop
-December 10, 2026
-Relive the highlights from the conversation on the Hilltop with Prince Harry, Duke of Sussex, and SFS Dean Joel Hellman.
-Read more <https://sfs.georgetown.edu/news/highlights-from-prince-harrys-visit-to-the-hilltop/>
 Upcoming events 
 View all upcoming events <https://events.georgetown.edu/sfs>
 Dec
