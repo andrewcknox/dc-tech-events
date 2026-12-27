@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T20:27:15-05:00",
- "today": "2026-12-26",
- "window_start": "2026-12-26",
+ "generated_at": "2026-12-27T12:37:47-05:00",
+ "today": "2026-12-27",
+ "window_start": "2026-12-27",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,7 +23,7 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 5
+   "failures": 6
   },
   {
    "name": "JHU Data Science and AI Institute",
@@ -10291,6 +10291,39 @@
    "in_dc": true,
    "time": "9:00 AM–5:00 PM",
    "where": "Cato Institute, 1000 Massachusetts Ave NW, Washington, DC"
+  },
+  {
+   "id": 1068,
+   "title": "Asia's Resilience in a Turbulent Trade World",
+   "start": "2027-01-28T09:00:00-05:00",
+   "end": "2027-01-28T10:00:00-05:00",
+   "host": "Asia Society Policy Institute",
+   "source": "daily page scan",
+   "location": "1779 Massachusetts Avenue NW, Washington, DC 20036",
+   "virtual": false,
+   "url": "https://asiasociety.org/policy-institute/events/asias-resilience-turbulent-trade-world",
+   "topics": [
+    "tech-geopolitics",
+    "China",
+    "industrial-policy"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Trade and economic-security panel a short walk from Dupont Circle, touching supply chains and digital trade rules.",
+   "description": "Panel on how Asian economies are handling US tariffs, US-China tension, Chinese overcapacity, AI-goods demand and supply-chain vulnerabilities, including ASEAN's digital economy agreement.",
+   "speakers": [
+    "Wendy Cutler",
+    "Kensuke Yanagida",
+    "Mohan Kumar",
+    "Shay Wester"
+   ],
+   "lat": 38.9096,
+   "lon": -77.0415,
+   "in_dc": true,
+   "time": "9:00 AM–10:00 AM",
+   "where": "1779 Massachusetts Avenue NW, Washington, DC 20036"
   },
   {
    "id": 946,

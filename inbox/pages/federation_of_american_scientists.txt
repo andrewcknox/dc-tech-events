@@ -1,6 +1,6 @@
 # Federation of American Scientists
 # https://fas.org/events/
-# fetched 2026-12-26T20:12:43.987743-05:00
+# fetched 2026-12-27T12:29:09.100335-05:00
 # tags: think-tank
 
 Events

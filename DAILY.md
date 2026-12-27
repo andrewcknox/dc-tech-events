@@ -30,6 +30,9 @@ reading yourself. Work inside this repo. Be economical: skip anything already in
      Struggle* at Georgetown on Nov 10 and at SAIS on Nov 11). Each date/venue is a separate event:
      add every one, don't drop a later page's copy as a duplicate. Read `jhu_hub_events__sais.txt` in
      full; it is our main public source for Hopkins Bloomberg Center events now that sais.jhu.edu/events is gone.
+   - **Asia Society Policy Institute:** the listing page gives no city. "In-person" events are often in DC
+     (1779 Massachusetts Ave NW), not New York, so open the event page for the address before skipping one
+     (the Jan 28, 2027 trade-resilience panel was skipped this way until 2026-12-27).
    - **Hill hearings and markups:** title them by the full agenda (every bill or nominee listed, e.g.
      "Executive Session 26 (Chip EQUIP Act; ...)"), and use the committee's own meeting URL
      (commerce.senate.gov/meetings/..., hsgac.senate.gov/hearings/...) rather than the congress.gov

@@ -79,7 +79,7 @@ scripts get past their blocking.
 | NTI | https://www.nti.org/events/ | biosecurity, AI-bio, nuclear |
 | Aerospace Corp. Center for Space Policy & Strategy | https://csps.aerospace.org/events | space policy, DC events |
 | American University SIS | https://www.american.edu/sis/events/ | tech and security events |
-| Library of Congress (Kluge Center) | https://www.loc.gov/events/ (showed a bot check in Chrome on 2026-12-24; skip when it does) | AI/tech talks |
+| Library of Congress (Kluge Center) | https://www.loc.gov/events/ (showed a bot check in Chrome on 2026-12-24; on 2026-12-27 it cleared by itself after a few seconds, so re-read once, then skip) | AI/tech talks |
 | GMU National Security Institute | https://nationalsecurity.gmu.edu/upcoming-events/ | AI Edge series, FISA, cyber, space (Arlington); listing has no dates, so open each item |
 
 Orgs without a working events page yet (find it once, then move it into tier 1 or 2):

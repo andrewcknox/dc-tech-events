@@ -1,0 +1,200 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "Asia's Resilience in a Turbulent Trade World",
+   "start": "2027-01-28 09:00",
+   "end": "2027-01-28 10:00",
+   "location": "1779 Massachusetts Avenue NW, Washington, DC 20036",
+   "virtual": false,
+   "url": "https://asiasociety.org/policy-institute/events/asias-resilience-turbulent-trade-world",
+   "host": "Asia Society Policy Institute",
+   "description": "Panel on how Asian economies are handling US tariffs, US-China tension, Chinese overcapacity, AI-goods demand and supply-chain vulnerabilities, including ASEAN's digital economy agreement.",
+   "speakers": [
+    "Wendy Cutler",
+    "Kensuke Yanagida",
+    "Mohan Kumar",
+    "Shay Wester"
+   ],
+   "topics": [
+    "tech-geopolitics",
+    "China",
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Trade and economic-security panel a short walk from Dupont Circle, touching supply chains and digital trade rules.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "AI, Data & Digital Roundtable: What to Watch in 2027",
+   "start": "2027-01-20 13:00",
+   "end": "2027-01-20 14:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://www.steptoe.com/en/events/ai-data-and-digital-roundtable-what-to-watch-in-2027.html",
+   "host": "Steptoe",
+   "description": "Law-firm webinar on the AI legal, regulatory and business developments likely to shape 2027.",
+   "speakers": [
+    "Evan Abrams",
+    "Tyler Evans",
+    "Anne-Gabrielle Haie",
+    "Michel Paradis"
+   ],
+   "topics": [
+    "AI",
+    "data/privacy"
+   ],
+   "fit": 2,
+   "why": "Useful regulatory overview, but aimed at corporate counsel.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "title": "From Data to Decisions: AI and the Future of Federal Research Intelligence",
+   "start": "2027-02-17 14:00",
+   "end": "2027-02-17 15:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://events.govexec.com/data-to-decisions/",
+   "host": "GovExec / Digital Science",
+   "description": "Webinar on using AI to manage federal research portfolios, spot emerging technologies and assess research-security risk.",
+   "speakers": [
+    "Brad Bower",
+    "Derek Denning",
+    "Yoram Vodovotz"
+   ],
+   "topics": [
+    "AI",
+    "tech-geopolitics"
+   ],
+   "fit": 2,
+   "why": "Touches research security, but is vendor-sponsored.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "Beyond The Model: The Power of an Integrated Super Intelligence (SI) Foundation for Government",
+   "start": "2027-01-21 14:00",
+   "end": "2027-01-21 15:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://events.govexec.com/the-power-of-an-integrated-si-foundation-for-government/",
+   "host": "GovExec",
+   "description": "Webcast on scaling AI across federal agencies, covering models, agents, identity, security and governance.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 1,
+   "why": "Federal IT vendor webcast.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "Mission Ready Summit: The Technologies Transforming the Public Sector",
+   "start": "2027-03-11 08:00",
+   "end": "2027-03-11 14:00",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://events.govexec.com/mission-ready-summit/",
+   "host": "GovExec",
+   "description": "Half-day summit on AI, cyber resilience, IT modernization, workforce and technology acquisition in government.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "Government-IT event with some AI and cyber policy content.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "The Federal Cybersecurity Executive Summit 2027 (Optiv + ClearShark)",
+   "start": "2027-04-08 08:30",
+   "end": "2027-04-08 12:30",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://events.govexec.com/optiv-clearshark-the-federal-cybersecurity-executive-summit-2027/",
+   "host": "GovExec / Optiv + ClearShark",
+   "description": "Government and industry leaders on AI-enabled adversaries, identity, data governance and the quantum threat to federal networks.",
+   "speakers": [],
+   "topics": [
+    "cyber",
+    "AI",
+    "quantum"
+   ],
+   "fit": 2,
+   "why": "Vendor-run federal cyber summit.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "2027 Carnegie International Nuclear Policy Conference",
+   "start": "2027-06-07",
+   "end": null,
+   "location": null,
+   "virtual": false,
+   "url": "https://carnegieendowment.org/events/2026/10/2027-carnegie-international-nuclear-policy-conference",
+   "host": "Carnegie Endowment",
+   "description": "Carnegie's flagship nuclear policy conference.",
+   "speakers": [],
+   "topics": [
+    "tech-geopolitics"
+   ],
+   "fit": 2,
+   "why": "Major nuclear policy conference; technology is a secondary theme.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "FCC April 2027 Open Commission Meeting",
+   "start": "2027-04-22",
+   "end": null,
+   "location": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554",
+   "virtual": false,
+   "url": "https://www.fcc.gov/april2027",
+   "host": "FCC",
+   "description": "Monthly open meeting where the FCC votes on spectrum, satellite, broadband and telecom-security items.",
+   "speakers": [],
+   "topics": [
+    "cyber",
+    "space"
+   ],
+   "fit": 3,
+   "why": "Open to the public; the agenda is set about three weeks ahead.",
+   "tags": [
+    "government"
+   ]
+  },
+  {
+   "title": "FCC May 2027 Open Commission Meeting",
+   "start": "2027-05-20",
+   "end": null,
+   "location": "Commission Meeting Room, FCC Headquarters, 45 L Street NE, Washington, DC 20554",
+   "virtual": false,
+   "url": "https://www.fcc.gov/may2027",
+   "host": "FCC",
+   "description": "Monthly open meeting where the FCC votes on spectrum, satellite, broadband and telecom-security items.",
+   "speakers": [],
+   "topics": [
+    "cyber",
+    "space"
+   ],
+   "fit": 3,
+   "why": "Open to the public; the agenda is set about three weeks ahead.",
+   "tags": [
+    "government"
+   ]
+  }
+ ]
+}
