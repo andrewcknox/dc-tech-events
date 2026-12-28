@@ -8,6 +8,18 @@
 # Tip: Google Maps -> right-click a spot -> the first line is "lat, lon".
 
 venues:
+  - name: Sheppard (Sheppard Mullin), DC office
+    match: ["sheppard, pennsylvania", "2099 pennsylvania"]
+    address: 2099 Pennsylvania Ave NW, Washington, DC 20006
+    lat: 38.9016
+    lon: -77.0463
+
+  - name: Virtru
+    match: ["virtru, 1801", "1801 pennsylvania"]
+    address: 1801 Pennsylvania Ave NW, Washington, DC 20006
+    lat: 38.9004
+    lon: -77.0420
+
   - name: Johns Hopkins SAIS (Bloomberg Center)
     match: [sais, "555 pennsylvania", bloomberg center, "hopkins bloomberg", nitze, "emerging technologies initiative"]
     address: 555 Pennsylvania Ave NW, Washington, DC 20001

@@ -1,0 +1,116 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 1082,
+   "title": "SPACEWALK AT ISS, Dec 29, 2026, Earth orbit, 7:30 am ET (coverage begins 6:00 am ET)",
+   "start": "2026-12-29T06:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "SpacePolicyOnline events calendar",
+   "source": "SpacePolicyOnline events calendar",
+   "tags": [
+    "aggregator",
+    "space",
+    "public"
+   ],
+   "description": "Update, December 27, 4:00 pm ET: Menon and Kutryk completed much of the work today, but a third spacewalk is needed to finish some of the tasks. It’s currently planned for “no earlier than” Tuesday, December 29, starting at 7:30",
+   "url": "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-29-2026-earth-orbit-730-am-et-coverage-begins-600-am-et/",
+   "fit": 1,
+   "topics": [
+    "space"
+   ],
+   "why": "ISS operations coverage, not a policy event."
+  },
+  {
+   "id": 1078,
+   "title": "Elliott School: Virtual Information Session",
+   "start": "2027-01-06T12:00:00-05:00",
+   "location": null,
+   "virtual": true,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "Join us for a virtual information session led by a member of our admissions team. Get an inside look at the Elliott School, explore our diverse academic programs, and learn what to expect from the admissions process. You’ll also discover",
+   "url": "https://calendar.gwu.edu/event/elliott-school-virtual-information-session",
+   "fit": 1,
+   "topics": [],
+   "why": "Elliott School admissions session, not a tech-policy event."
+  },
+  {
+   "id": 1081,
+   "title": "Elliott School: MA in Global Communications Program Information Session",
+   "start": "2027-01-20T10:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "Join our program directors to explore the MA in Global Communications—get an inside look at the program, learn about the admissions process, and discover how an Elliott School degree can help shape your future. Register HERE",
+   "url": "https://calendar.gwu.edu/event/elliott-school-ma-in-global-communications-program-information-session",
+   "fit": 1,
+   "topics": [],
+   "why": "Elliott School admissions session, not a tech-policy event."
+  },
+  {
+   "id": 1080,
+   "title": "Elliott School: MA in International Development Studies Information Session",
+   "start": "2027-01-21T12:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "Join our program directors to explore the MA in International Development Studies—get an inside look at the program, learn about the admissions process, and discover how an Elliott School degree can help shape your future. Register HERE",
+   "url": "https://calendar.gwu.edu/event/elliott-school-ma-in-international-development-studies-information-session",
+   "fit": 1,
+   "topics": [],
+   "why": "Elliott School admissions session, not a tech-policy event."
+  },
+  {
+   "id": 1079,
+   "title": "Elliott School: MA in Asian Studies Program Information Session",
+   "start": "2027-02-03T10:00:00-05:00",
+   "location": null,
+   "virtual": false,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "Join our program directors to explore the MA in Asian Studies Program—get an inside look at the program, learn about the admissions process, and discover how an Elliott School degree can help shape your future. Register HERE",
+   "url": "https://calendar.gwu.edu/event/elliott-school-ma-in-asian-studies-program-information-session",
+   "fit": 1,
+   "topics": [],
+   "why": "Elliott School admissions session, not a tech-policy event."
+  },
+  {
+   "id": 1077,
+   "title": "Elliott School: In-Person Information Session",
+   "start": "2027-02-10T18:00:00-05:00",
+   "location": "Elliott School of International Affairs",
+   "virtual": false,
+   "host": "GW Elliott School",
+   "source": "GW Elliott School",
+   "tags": [
+    "university",
+    "gwu"
+   ],
+   "description": "Join us on campus for an information session led by the admissions team. Get an inside look at the Elliott School, explore our diverse academic programs, and learn what to expect from the admissions process. You’ll also discover how an",
+   "url": "https://calendar.gwu.edu/event/elliott-school-in-person-information-session-5877",
+   "fit": 1,
+   "topics": [],
+   "why": "Elliott School admissions session, not a tech-policy event."
+  }
+ ]
+}

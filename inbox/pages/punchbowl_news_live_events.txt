@@ -1,6 +1,6 @@
 # Punchbowl News live events
 # https://punchbowl.news/events/
-# fetched 2026-12-27T12:29:09.100335-05:00
+# fetched 2026-12-28T14:02:53.268002-05:00
 # tags: media
 
 Subscribe to be notified about all upcoming Punchbowl News events.
@@ -71,10 +71,5 @@ Go to Pop-Up Conversation with California Assemblymember Buffy Wicks <https://ev
 Presented by Google and YouTube
 Pop-Up Conversation with California Assemblymember Buffy Wicks
 Presented by Google and YouTube
- Presented by Meta 
-A message to our peers: We urge you to adopt Meta’s new industry standards
-– A two-hour daily time limit
-– Turning off access to our apps at night as a default
-– No notifications during school hours
-– New parental supervision controls
-Together we can empower parents and support teens. <https://about.fb.com/news/2026/08/agreement-with-state-attorneys-general-supporting-teens/?utm_source=display&utm_medium=paid-ads&utm_campaign=teensafety>
+New year, new Portal. Our revamped legislative intelligence platform makes it even easier to orient your day and get critical intelligence, from transcripts within an hour of a hearing concluding to insights into when members vote against their party.
+Schedule a demo today <https://share.hsforms.com/23ffBGDa3S2Olnb_X_ftHFwbmwiy>

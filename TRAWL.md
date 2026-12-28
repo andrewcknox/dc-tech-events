@@ -30,7 +30,7 @@ on Mondays, covering the next 14 days.
 
 ## Tier 1 — scripted (`uv run dte fetch`)
 
-Everything enabled in `sources.yaml` (112 enabled sources; Atlantic Council is read as pages 1-5 because each page shows only about a day of events: about 75 for DC/Baltimore and 24 for the Bay Area,
+Everything enabled in `sources.yaml` (114 enabled sources; Atlantic Council is read as pages 1-5 because each page shows only about a day of events: about 75 for DC/Baltimore and 24 for the Bay Area,
 which are listed below. The 2026-11-07 additions include SpacePolicyOnline's ICS, Global Taiwan Institute,
 AAAS, JHU APL, UMD GPI/CISSM, Scoop News Group, MeriTalk, Punchbowl, INSA, US Chamber, CTA, and in
 Baltimore SNF Agora, JHU IAA, GBC and Baltimore Tech Meetup. Also included are Luma iCal feeds for Fathom, FORUM, CTA GLA, FAS, IFP, Center for Technology & Statecraft, Squadra Ventures and ACE Health/Millennium Project). Covers: JHU/SAIS, the core think tanks (CSIS, CNAS,
@@ -92,11 +92,21 @@ IAPS, Americans for Responsible Innovation, Public Knowledge, NTIA, House Energy
 DC's AI/defense-tech community runs almost entirely on Luma. In Chrome, check:
 - Luma discover, Washington DC (https://luma.com/dc; the list is virtualised and event cards have no plain links, so read it with get_page_text after scrolling, then search Luma for any title worth adding) and search "AI", "policy",
   "defense tech", "chips".
+- **Luma DC category pages (added 2026-12-28, read both every tier-3 run):** https://luma.com/discover/dc/ai and
+  https://luma.com/discover/dc/tech. They list far more than luma.com/dc (which shows only about five "popular" events)
+  and run about four months ahead: the first read found the Feb 18 Quantum Computing and National Security Forum, the
+  Apr 2 Georgetown National Security & Technology Conference and a Jan 20 defense-tech happy hour, all on personal or
+  small calendars we don't follow. The list is virtualised, so scroll in steps of about 700px and collect
+  `a[aria-label]` links as you go; each event's date, venue and text are in the page's `__NEXT_DATA__`. Keep any one
+  script under 45 seconds (Chrome's limit) or run it on a timer and read the result afterwards. Luma's search box
+  needs a sign-in, so signed-out runs use these pages plus a web search. The SF version is
+  https://luma.com/discover/sf/ai (120 events on 2026-12-28, none about policy).
 - Calendars seen in our data so far: The AI Collective DC, Deep Tech Week, All Tech Is Human (ATIHx DC).
   (BlueDot Impact, cal-4g8MKXGW8nmoHby, a global calendar, and Human Friendly Tech, cal-JhOxDIdiNDtJH2g,
   moved to tier 1 via iCal on 2026-11-11; score BlueDot's non-DC events fit 1.) (STATION DC, Defense Tech DC, DC Industrial Policy Salon and DC Data & AI Events moved to
-  tier 1 via iCal on 2026-11-07. The AI Collective and All Tech Is Human share one *global* calendar each,
-  so they stay here: look for the DC chapter's events by hand.)
+  tier 1 via iCal on 2026-11-07. The AI Collective shares one *global* calendar,
+  so it stays here: look for the DC chapter's events by hand. All Tech Is Human's DC chapter has its own calendar,
+  cal-ZM1Lp1xKbdvbaYs, in tier 1 via iCal since 2026-12-28.)
   When you find a calendar's own Luma URL, record it here; if Luma offers an "Add iCal subscription"
   link for it, add that to `sources.yaml` as `type: ics` and move it to tier 1.
 - Luma iCal feeds already in tier 1: Fathom (cal-WpSrRMVxhflSAm6), Institute for Progress

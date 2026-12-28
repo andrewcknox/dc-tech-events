@@ -506,6 +506,13 @@ sources:
     tags: [public, meetup]
     enabled: true
 
+  - name: ATIHx DC Chapter (Luma)
+    url: https://api.lu.ma/ics/get?entity=calendar&id=cal-ZM1Lp1xKbdvbaYs
+    type: ics
+    js: false
+    tags: [public, meetup]
+    enabled: true   # All Tech Is Human's DC chapter; its own calendar, found 2026-12-28 via luma.com/discover/dc/tech
+
   - name: Defense Tech DC (Luma)
     url: https://api.lu.ma/ics/get?entity=calendar&id=cal-9cB78glcBH8tHvA
     type: ics

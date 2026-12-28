@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T12:37:47-05:00",
- "today": "2026-12-27",
- "window_start": "2026-12-27",
+ "generated_at": "2026-12-28T14:20:21-05:00",
+ "today": "2026-12-28",
+ "window_start": "2026-12-28",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,7 +23,7 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 6
+   "failures": 7
   },
   {
    "name": "JHU Data Science and AI Institute",
@@ -51,91 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": 164,
-   "title": "Takeaways from the Trump-Xi Summit: The Economic Security Angles",
-   "start": "2026-09-28T09:00:00-04:00",
-   "end": "2026-09-28T10:00:00-04:00",
-   "host": "CSIS",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": null,
-   "virtual": true,
-   "url": "https://www.csis.org/events/takeaways-trump-xi-summit-economic-security-angles",
-   "topics": [
-    "China",
-    "tech-geopolitics",
-    "industrial-policy"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 5,
-   "why": "Economic-security takeaways from the summit, including export controls.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "9:00 AM–10:00 AM",
-   "where": "Virtual"
-  },
-  {
-   "id": 118,
-   "title": "Following the Money On-Chain: Crypto Tracing for Illicit Finance",
-   "start": "2026-09-28T12:30:00-04:00",
-   "end": "2026-09-28T14:00:00-04:00",
-   "host": "SAIS T&I focus area, Defense and Intelligence Club, and TRM Labs",
-   "source": "SAIS mailing lists (sais.ti@lists.jh.edu, CampusGroups), messages of 2026-09-14 to 2026-09-21",
-   "location": "Room 422, Hopkins Bloomberg Center, 555 Pennsylvania Ave NW",
-   "virtual": false,
-   "url": "https://cglink.me/2dh/r1993936",
-   "topics": [
-    "cyber"
-   ],
-   "tags": [
-    "campusgroups",
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 5,
-   "why": "Rare hands-on tradecraft session at SAIS on tracing crypto used for sanctions evasion and illicit finance; RSVP required and seating is limited.",
-   "description": "Hands-on TRM Labs workshop on reading a blockchain as an analyst: transaction models, address-clustering heuristics on a real Bitcoin transaction, and money-laundering typologies. Free browser-based tools; no prerequisites. Lunch from 12:15.",
-   "speakers": [],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "12:30 PM–2:00 PM",
-   "where": "Room 422, Hopkins Bloomberg Center, 555 Pennsylvania Ave NW"
-  },
-  {
-   "id": 166,
-   "title": "Building a US Technology Strategy for the Global South",
-   "start": "2026-09-28T12:30:00-04:00",
-   "end": null,
-   "host": "Atlantic Council",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": null,
-   "virtual": true,
-   "url": "https://www.atlanticcouncil.org/event/building-a-us-technology-strategy-for-the-global-south/",
-   "topics": [
-    "tech-geopolitics",
-    "AI"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "US tech diplomacy toward the Global South, a core tech-geopolitics question.",
-   "description": "",
-   "speakers": [],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "12:30 PM",
-   "where": "Virtual"
-  },
   {
    "id": 93,
    "title": "Energy Trading Institute Annual Conference: Power Markets at a Crossroads",
@@ -9385,35 +9300,6 @@
    "where": "Hybrid; California Privacy Protection Agency, Sacramento, CA (+ virtual)"
   },
   {
-   "id": 1033,
-   "title": "AI and the Economy, with SF Fed's Mary C. Daly",
-   "start": "2027-01-06T10:00:00-08:00",
-   "end": null,
-   "host": "Commonwealth Club World Affairs",
-   "source": "daily page scan",
-   "location": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA",
-   "virtual": false,
-   "url": "https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-feds-mary-c-daly",
-   "topics": [
-    "AI"
-   ],
-   "tags": [
-    "bay-area",
-    "public"
-   ],
-   "fit": 4,
-   "why": "A sitting Fed president on AI's macroeconomic effects.",
-   "description": "San Francisco Fed president on AI's economic implications for productivity, employment and growth. In person and livestream.",
-   "speakers": [
-    "Mary C. Daly"
-   ],
-   "lat": 37.7932,
-   "lon": -122.3926,
-   "in_dc": true,
-   "time": "10:00 AM PT",
-   "where": "Commonwealth Club World Affairs, 110 The Embarcadero, San Francisco, CA"
-  },
-  {
    "id": 1020,
    "title": "Inaugural CSIS Geopolitics Forecast",
    "start": "2027-01-07T08:45:00-05:00",
@@ -9498,6 +9384,33 @@
    "in_dc": true,
    "time": "4:00 PM–5:00 PM",
    "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
+  },
+  {
+   "id": 1086,
+   "title": "ATIHx DC: January 2027 Responsible Tech Happy Hour",
+   "start": "2027-01-11T18:00:00-05:00",
+   "end": "2027-01-11T20:00:00-05:00",
+   "host": "ATIHx DC Chapter",
+   "source": "daily page scan",
+   "location": "Teaism Penn Quarter, 400 8th St NW, Washington, DC 20004",
+   "virtual": false,
+   "url": "https://luma.com/rmq9njtc",
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "tags": [
+    "public"
+   ],
+   "fit": 3,
+   "why": "Informal networking with DC's responsible-tech and trust-and-safety community.",
+   "description": "Informal gathering on public interest technology, responsible AI, tech policy, trust and safety, and cyber and democracy.",
+   "speakers": [],
+   "lat": 38.8951,
+   "lon": -77.0232,
+   "in_dc": true,
+   "time": "6:00 PM–8:00 PM",
+   "where": "Teaism Penn Quarter, 400 8th St NW, Washington, DC 20004"
   },
   {
    "id": 991,
@@ -9843,6 +9756,33 @@
    "where": "German Marshall Fund, 1744 R St NW, Washington, DC"
   },
   {
+   "id": 1089,
+   "title": "HardTech x PubKey",
+   "start": "2027-01-16T18:00:00-05:00",
+   "end": "2027-01-17T01:00:00-05:00",
+   "host": "DC HardTech / Institute for American Manufacturing & Technology",
+   "source": "daily page scan",
+   "location": "Pubkey, 410 7th St NW, Washington, DC 20004",
+   "virtual": false,
+   "url": "https://luma.com/tbko1j0z",
+   "topics": [
+    "industrial-policy",
+    "energy-tech"
+   ],
+   "tags": [
+    "public"
+   ],
+   "fit": 3,
+   "why": "Mixes reindustrialization founders with policy people, relevant to industrial-policy students.",
+   "description": "Evening for founders, investors and policy leaders in manufacturing, energy, defense and frontier technology.",
+   "speakers": [],
+   "lat": 38.8951524,
+   "lon": -77.0221377,
+   "in_dc": true,
+   "time": "6:00 PM–1:00 AM",
+   "where": "Pubkey, 410 7th St NW, Washington, DC 20004"
+  },
+  {
    "id": 999,
    "title": "Training the Future Workforce for the World of AI by Harnessing the Common Cognitive Core",
    "start": "2027-01-19T14:00:00-05:00",
@@ -9886,7 +9826,9 @@
    ],
    "tags": [
     "industry",
-    "baltimore"
+    "baltimore",
+    "sais",
+    "sais-internal"
    ],
    "fit": 3,
    "why": "AI-enabled attacks on financial infrastructure, at Carey in Baltimore.",
@@ -9952,6 +9894,61 @@
    "in_dc": false,
    "time": "9:30 AM",
    "where": "Virtual"
+  },
+  {
+   "id": 1085,
+   "title": "Defense Tech Happy Hour | Washington, DC",
+   "start": "2027-01-20T18:00:00-05:00",
+   "end": "2027-01-20T20:30:00-05:00",
+   "host": "Defense Tech Legal Network / Sheppard / STATION DC",
+   "source": "daily page scan",
+   "location": "Sheppard, Pennsylvania Avenue NW, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/0tyuo7f4",
+   "topics": [
+    "space",
+    "industrial-policy"
+   ],
+   "tags": [
+    "public"
+   ],
+   "fit": 3,
+   "why": "Low-key way to meet people working in DC defense tech and space.",
+   "description": "Networking for attorneys, founders, industry experts and investors in the defense tech and space ecosystems.",
+   "speakers": [],
+   "lat": 38.9016,
+   "lon": -77.0463,
+   "in_dc": true,
+   "time": "6:00 PM–8:30 PM",
+   "where": "Sheppard, Pennsylvania Avenue NW, Washington, DC"
+  },
+  {
+   "id": 1087,
+   "title": "WISE DC Author Series: Disrupting Politics with Katie Harbath",
+   "start": "2027-01-20T18:00:00-05:00",
+   "end": "2027-01-20T20:00:00-05:00",
+   "host": "WISE DC",
+   "source": "daily page scan",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/wl3s8vxo",
+   "topics": [
+    "trust-and-safety"
+   ],
+   "tags": [
+    "public"
+   ],
+   "fit": 3,
+   "why": "A former Facebook elections lead on how social media reshaped politics.",
+   "description": "Author talk on Disrupting Politics, about the collision of technology and democracy, by Facebook's former global elections lead.",
+   "speakers": [
+    "Katie Harbath"
+   ],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "6:00 PM–8:00 PM",
+   "where": "Washington, DC"
   },
   {
    "id": 1052,
@@ -10744,6 +10741,34 @@
    "in_dc": true,
    "time": "time TBD",
    "where": "Hoover Institution, Stanford, CA"
+  },
+  {
+   "id": 1083,
+   "title": "Quantum Computing and National Security Forum",
+   "start": "2027-02-18T16:30:00-05:00",
+   "end": "2027-02-18T19:30:00-05:00",
+   "host": "RACC-IT",
+   "source": "daily page scan",
+   "location": "The Watergate Hotel, 2650 Virginia Ave NW, Washington, DC 20037",
+   "virtual": false,
+   "url": "https://luma.com/y3u70uf5",
+   "topics": [
+    "quantum",
+    "tech-geopolitics",
+    "cyber"
+   ],
+   "tags": [
+    "public"
+   ],
+   "fit": 4,
+   "why": "Quantum and national security in one forum at the Watergate, close to SAIS students' core interests.",
+   "description": "Inaugural strategic forum on quantum computing and national security, hosted by DHT Solutions USA and the Romanian-American Chamber of Commerce for IT with Aurelion Geopolitical.",
+   "speakers": [],
+   "lat": 38.8993379,
+   "lon": -77.0558434,
+   "in_dc": true,
+   "time": "4:30 PM–7:30 PM",
+   "where": "The Watergate Hotel, 2650 Virginia Ave NW, Washington, DC 20037"
   },
   {
    "id": 670,

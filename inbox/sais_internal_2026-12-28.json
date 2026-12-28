@@ -1,0 +1,12 @@
+{"source": "SAIS mailing lists", "backup": true, "tags": ["sais-internal", "sais"], "events": [
+  {"title": "Securing America’s Financial Infrastructure in the Age of AI", "start": "2027-01-19 17:00", "end": "2027-01-19 19:30",
+   "location": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD", "virtual": false,
+   "url": "https://gbc.org/event/securing-americas-financial-infrastructure-in-the-age-of-ai/", "host": "Johns Hopkins Carey Business School",
+   "description": "Maryland Comptroller Brooke Lierman interviews John DeLong, Morgan Stanley's global head of cyber and technology risk, on protecting payment systems. Listed in the JHU Hub Daily email of Dec 21.",
+   "speakers": ["Brooke Lierman", "John DeLong"], "topics": ["AI", "cyber"], "fit": 3, "why": "AI and financial-sector cyber risk, but in Baltimore."},
+  {"title": "The Discovery Series with Kara Swisher featuring Mayor Craig Greenberg", "start": "2027-01-19 17:30", "end": "2027-01-19 19:15",
+   "location": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC", "virtual": false,
+   "url": "https://hub.jhu.edu/events/2027/01/19/the-discovery-series-with-kara-swisher-featuring-craig-greenberg/", "host": "Hopkins Bloomberg Center",
+   "description": "Live recording of On With Kara Swisher with Louisville Mayor Craig Greenberg. Listed in the JHU Hub Daily email of Dec 22.",
+   "speakers": ["Kara Swisher", "Craig Greenberg"], "topics": [], "fit": 2, "why": "Tech journalist's live show at HBC, but the guest is a city mayor rather than a tech-policy figure."}
+]}

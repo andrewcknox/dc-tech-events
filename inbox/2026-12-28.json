@@ -1,0 +1,291 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "Quantum Computing and National Security Forum",
+   "start": "2027-02-18 16:30",
+   "end": "2027-02-18 19:30",
+   "location": "The Watergate Hotel, 2650 Virginia Ave NW, Washington, DC 20037",
+   "virtual": false,
+   "url": "https://luma.com/y3u70uf5",
+   "host": "RACC-IT",
+   "description": "Inaugural strategic forum on quantum computing and national security, hosted by DHT Solutions USA and the Romanian-American Chamber of Commerce for IT with Aurelion Geopolitical.",
+   "speakers": [],
+   "topics": [
+    "quantum",
+    "tech-geopolitics",
+    "cyber"
+   ],
+   "fit": 4,
+   "why": "Quantum and national security in one forum at the Watergate, close to SAIS students' core interests.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "2nd Annual Georgetown National Security & Technology Conference",
+   "start": "2027-04-02 08:30",
+   "end": "2027-04-02 16:30",
+   "location": "125 E St NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://luma.com/w3wivaqc",
+   "host": "Georgetown National Security Technology Club",
+   "description": "Student-led full-day conference of keynotes, panels and conversations at the intersection of national security and technology.",
+   "speakers": [],
+   "topics": [
+    "tech-geopolitics",
+    "AI",
+    "cyber"
+   ],
+   "fit": 5,
+   "why": "Student-run national security and technology conference a short walk from the Hopkins Bloomberg Center.",
+   "tags": [
+    "public",
+    "university"
+   ]
+  },
+  {
+   "title": "Defense Tech Happy Hour | Washington, DC",
+   "start": "2027-01-20 18:00",
+   "end": "2027-01-20 20:30",
+   "location": "Sheppard, Pennsylvania Avenue NW, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/0tyuo7f4",
+   "host": "Defense Tech Legal Network / Sheppard / STATION DC",
+   "description": "Networking for attorneys, founders, industry experts and investors in the defense tech and space ecosystems.",
+   "speakers": [],
+   "topics": [
+    "space",
+    "industrial-policy"
+   ],
+   "fit": 3,
+   "why": "Low-key way to meet people working in DC defense tech and space.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "ATIHx DC: January 2027 Responsible Tech Happy Hour",
+   "start": "2027-01-11 18:00",
+   "end": "2027-01-11 20:00",
+   "location": "Teaism Penn Quarter, 400 8th St NW, Washington, DC 20004",
+   "virtual": false,
+   "url": "https://luma.com/rmq9njtc",
+   "host": "ATIHx DC Chapter",
+   "description": "Informal gathering on public interest technology, responsible AI, tech policy, trust and safety, and cyber and democracy.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "trust-and-safety"
+   ],
+   "fit": 3,
+   "why": "Informal networking with DC's responsible-tech and trust-and-safety community.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "WISE DC Author Series: Disrupting Politics with Katie Harbath",
+   "start": "2027-01-20 18:00",
+   "end": "2027-01-20 20:00",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/wl3s8vxo",
+   "host": "WISE DC",
+   "description": "Author talk on Disrupting Politics, about the collision of technology and democracy, by Facebook's former global elections lead.",
+   "speakers": [
+    "Katie Harbath"
+   ],
+   "topics": [
+    "trust-and-safety"
+   ],
+   "fit": 3,
+   "why": "A former Facebook elections lead on how social media reshaped politics.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "AI x Philosophy Series Session 1: Being Human in the Age of Intelligent Machines",
+   "start": "2027-01-21 18:00",
+   "end": "2027-01-21 20:30",
+   "location": "Hopkins Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC 20001",
+   "virtual": false,
+   "url": "https://luma.com/aic-dc-1-21",
+   "host": "The AI Collective DC / JHU Human Capital Development Lab",
+   "description": "Discussion session with assigned readings on tools that think for us, first in an AI and philosophy series.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "At the Hopkins Bloomberg Center, but philosophy rather than policy.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "HardTech x PubKey",
+   "start": "2027-01-16 18:00",
+   "end": "2027-01-17 01:00",
+   "location": "Pubkey, 410 7th St NW, Washington, DC 20004",
+   "virtual": false,
+   "url": "https://luma.com/tbko1j0z",
+   "host": "DC HardTech / Institute for American Manufacturing & Technology",
+   "description": "Evening for founders, investors and policy leaders in manufacturing, energy, defense and frontier technology.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy",
+    "energy-tech"
+   ],
+   "fit": 3,
+   "why": "Mixes reindustrialization founders with policy people, relevant to industrial-policy students.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "ControlAI January In-Person Meeting",
+   "start": "2027-01-16 15:30",
+   "end": "2027-01-16 17:30",
+   "location": "West End Neighborhood Library, 2301 L St NW, Washington, DC 20037",
+   "virtual": false,
+   "url": "https://luma.com/hszbevh4",
+   "host": "ControlAI - Washington, DC Citizen Group",
+   "description": "Advocacy meeting on extinction risk from AI and how to contact representatives.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Citizen advocacy meeting on AI risk rather than a policy discussion.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Civic Tech DC Project Night",
+   "start": "2027-01-13 18:00",
+   "end": "2027-01-13 20:30",
+   "location": "Virtru, 1801 Pennsylvania Ave NW 5th Floor, Washington, DC 20036",
+   "virtual": false,
+   "url": "https://luma.com/p9wh125a",
+   "host": "Civic Tech DC",
+   "description": "Collaborative volunteer evening on local civic technology projects.",
+   "speakers": [],
+   "topics": [
+    "data/privacy"
+   ],
+   "fit": 2,
+   "why": "Hands-on volunteering, not a policy event.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "DC Frontier Summit",
+   "start": "2027-04-05 13:00",
+   "end": "2027-04-05 18:00",
+   "location": "Pubkey, 410 7th St NW, Washington, DC 20004",
+   "virtual": false,
+   "url": "https://luma.com/02qrs1i5",
+   "host": "DC DAO",
+   "description": "Paid single-track networking event for fintech builders on stablecoins, privacy, compliance, agents and tokenization.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "data/privacy"
+   ],
+   "fit": 2,
+   "why": "Builder-focused fintech and crypto event, explicitly less about policy.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "ClimateTech Connect 2027",
+   "start": "2027-04-07 09:00",
+   "end": "2027-04-08 17:00",
+   "location": "Walter E. Washington Convention Center, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/6uavvbs7",
+   "host": "ClimateTech Connect",
+   "description": "Conference on climate risk, adaptation and resilience technology for insurance, finance, disaster management and the public sector.",
+   "speakers": [],
+   "topics": [
+    "energy-tech"
+   ],
+   "fit": 2,
+   "why": "Industry conference on climate-risk technology.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Future of AI in Peace & War (Demo Day)",
+   "start": "2027-04-29 08:30",
+   "end": "2027-04-29 11:00",
+   "location": "Crystal City, Arlington, VA",
+   "virtual": false,
+   "url": "https://luma.com/yhfiom2c",
+   "host": "Shane Ray Martin",
+   "description": "PeaceTech founder pitches to investors, with defense and national-security firms attending.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Startup pitch event with a dual-use theme.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "The Year Ahead in Privacy, Cybersecurity and AI: What Companies Need to Know for 2027",
+   "start": "2027-01-28 17:00",
+   "end": "2027-01-28 19:30",
+   "location": null,
+   "virtual": false,
+   "url": "https://www.wilmerhale.com/en/insights/events/20270126-the-year-ahead-in-privacy-cybersecurity-and-ai-what-companies-need-to-know-for-2027",
+   "host": "WilmerHale",
+   "description": "In-person law-firm panel and reception on 2027 privacy, cyber and AI requirements. The page does not state the venue; all speakers are in the DC office.",
+   "speakers": [
+    "Kirk Nahra",
+    "Ali Jessani",
+    "Hilary Hurd",
+    "Sam Kane",
+    "Amy Olivero"
+   ],
+   "topics": [
+    "AI",
+    "cyber",
+    "data/privacy"
+   ],
+   "fit": 2,
+   "why": "Compliance briefing for business lawyers.",
+   "tags": [
+    "law-firm"
+   ]
+  },
+  {
+   "title": "Industry and Technology Lecture: Liz Pelly",
+   "start": "2027-03-23 19:00",
+   "end": "2027-03-23 21:00",
+   "location": "Library of Congress, James Madison Building, Mumford Room (LM-649), Washington, DC",
+   "virtual": false,
+   "url": "https://www.loc.gov/events/?q=technology",
+   "host": "Library of Congress",
+   "description": "Journalist Liz Pelly, author of Mood Machine, on the industry and technologies shaping music.",
+   "speakers": [
+    "Liz Pelly"
+   ],
+   "topics": [],
+   "fit": 2,
+   "why": "About music streaming, only loosely tech policy.",
+   "tags": [
+    "public"
+   ]
+  }
+ ]
+}
