@@ -65,7 +65,7 @@ scripts get past their blocking.
 | BSA / The Software Alliance | https://www.bsa.org/events (404 on 2026-11-13; find the new events page) | AI and data policy, industry view |
 | CEPA | https://cepa.org/events/ | transatlantic tech/cyber; page needs a human check |
 | House committees | https://docs.house.gov/Committee/Calendar/ByWeek.aspx (all House hearings this week) | E&C, Science, Homeland, Foreign Affairs, Armed Services |
-| Senate Commerce markups | https://www.commerce.senate.gov/meetings (showed a bot check in Chrome on 2026-12-24; fall back to congress.gov then) (executive sessions list every bill on the agenda; congress.gov names only one. Use this page's meeting URL and full agenda as the event's url/title so backups match it) | chips, biosecurity, telecom-security bills |
+| Senate Commerce markups | https://www.commerce.senate.gov/meetings (showed a bot check in Chrome on 2026-12-24 and 2026-12-29; on 12-29 it cleared by itself after a few minutes, so re-read later in the run; fall back to congress.gov if not) (executive sessions list every bill on the agenda; congress.gov names only one. Use this page's meeting URL and full agenda as the event's url/title so backups match it) | chips, biosecurity, telecom-security bills |
 | Senate Banking | https://www.banking.senate.gov/hearings (also tier 1 since 2026-12-08; chip-export oversight, e.g. Lutnick on Nvidia exports) | export controls, Commerce Dept. oversight |
 | Senate committees | https://www.congress.gov/committee-schedule (the week view lists committees only; hearing titles are on the daily view, `/committee-schedule/daily/YYYY/MM/DD`, which also covers House hearings; filter Commerce, Judiciary, HSGAC, Banking, Foreign Relations, Armed Services) | hearings on AI, chips, export controls |
 | House China Select Committee | https://chinaselectcommittee.house.gov/committee-activity/hearings/all (old `/hearings` 404 on 2026-11-10; titles appear here and on congress.gov a few days ahead) | China tech hearings |
@@ -100,7 +100,8 @@ DC's AI/defense-tech community runs almost entirely on Luma. In Chrome, check:
   `a[aria-label]` links as you go; each event's date, venue and text are in the page's `__NEXT_DATA__`. Keep any one
   script under 45 seconds (Chrome's limit) or run it on a timer and read the result afterwards. Luma's search box
   needs a sign-in, so signed-out runs use these pages plus a web search. The SF version is
-  https://luma.com/discover/sf/ai (120 events on 2026-12-28, none about policy).
+  https://luma.com/discover/sf/ai (275 links on 2026-12-29 when scrolled to the end; it does carry a few policy
+  events, e.g. UC Law SF's SB 574 session and the Korea-US AI Conference, so scroll to the bottom and scan the titles).
 - Calendars seen in our data so far: The AI Collective DC, Deep Tech Week, All Tech Is Human (ATIHx DC).
   (BlueDot Impact, cal-4g8MKXGW8nmoHby, a global calendar, and Human Friendly Tech, cal-JhOxDIdiNDtJH2g,
   moved to tier 1 via iCal on 2026-11-11; score BlueDot's non-DC events fit 1.) (STATION DC, Defense Tech DC, DC Industrial Policy Salon and DC Data & AI Events moved to

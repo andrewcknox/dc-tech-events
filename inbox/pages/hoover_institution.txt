@@ -1,6 +1,6 @@
 # Hoover Institution
 # https://www.hoover.org/events
-# fetched 2026-12-28T14:02:53.268002-05:00
+# fetched 2026-12-29T16:55:04.042707-05:00
 # tags: think-tank
 
 Events
@@ -11,7 +11,7 @@ Read More <https://www.hoover.org/events/ideas-uncorked-historys-dead-hand-grip-
  <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-12/Ideas-Uncorked_rectangle-templateJan.jpg?h=69c8baf2&amp;itok=6muZDbfd" width="680" height="740" alt="Ideas Uncorked: History&#039;s Dead-Hand Grip Book Launch" />
 Events
 Ideas Uncorked: History's Dead-Hand Grip Book Launch
-The Hoover Institution in DC hosts Ideas Uncorked: History's Dead-Hand Grip Book Launch on Thursday, January 14 from 5:…
+The Hoover Institution in DC hosts Ideas Uncorked: History's Dead-Hand Grip Book Launch on Thursday, January…
 January 14, 2026
 Hoover Institution in DC
 [Edit] <https://www.hoover.org/node/396437/edit>
@@ -19,7 +19,7 @@ Read More <https://www.hoover.org/events/securing-freedom-innovation-industry-an
  <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-11/250_Graphic-Dec3.png?h=5055962e&amp;itok=PXyujyyT" width="680" height="740" alt="Securing Freedom: Innovation, Industry, and the Future of Deterrence" />
 Events
 Securing Freedom: Innovation, Industry, And The Future Of Deterrence
-An advance screening of Deterrence: Winning the 2nd Cold War and a conversation with Shyam Sankar and H.R. McMaster…
+An advance screening of Deterrence: Winning the 2nd Cold War and a conversation with Shyam Sankar and H.R.…
 December 03, 2026
 Hoover Institution, Stanford University
 [Edit] <https://www.hoover.org/node/395835/edit>
@@ -27,7 +27,7 @@ Read More <https://www.hoover.org/events/ideas-uncorked-billionaire-tax-act-cali
  <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-10/Ideas-Uncorked_rectangle-templateNov.jpg?h=e5c98efa&amp;itok=FPdjkv8d" width="680" height="740" alt="Ideas Uncorked | The Billionaire Tax Act: From California to Capitol Hill" />
 Events
 Ideas Uncorked | The Billionaire Tax Act: From California To Capitol Hill
-The Hoover Institution in DC hosts Ideas Uncorked: The Billionaire Tax Act: From California to Capitol Hill on Tuesday…
+The Hoover Institution in DC hosts Ideas Uncorked: The Billionaire Tax Act: From California to Capitol Hill on…
 November 17, 2026
 Hoover Institution in DC
 [Edit] <https://www.hoover.org/node/395283/edit>
@@ -59,7 +59,7 @@ Read More <https://www.hoover.org/events/ideas-uncorked-china-after-communism-pr
  <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-09/Ideas-Uncorked_rectangle-Oct.jpg?h=69c8baf2&amp;itok=VmZ2WRAL" width="680" height="740" alt="Ideas Uncorked | China After Communism: Preparing for What Comes Next" />
 Events
 Ideas Uncorked | China After Communism: Preparing For What Comes Next
-The Hoover Institution in DC hosts Ideas Uncorked: China After Communism: Preparing For What Comes Next on Wednesday,…
+The Hoover Institution in DC hosts Ideas Uncorked: China After Communism: Preparing For What Comes Next on…
 October 14, 2026
 Hoover Institution in DC
 [Edit] <https://www.hoover.org/node/393746/edit>
@@ -67,7 +67,7 @@ Read More <https://www.hoover.org/events/ideas-uncorked-reclaiming-liberal-educa
  <img loading="lazy" src="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/340x370/public/2026-08/Ideas-Uncorked_Sept.jpg?h=f2efee0b&amp;itok=Tt5Y3LZf" width="680" height="740" alt="Ideas Uncorked: Reclaiming Liberal Education in America Book Launch" />
 Events
 Ideas Uncorked: Reclaiming Liberal Education In America Book Launch
-The Hoover Institution in DC hosts Ideas Uncorked: Reclaiming Liberal Education in America Book Launch on Tuesday,…
+The Hoover Institution in DC hosts Ideas Uncorked: Reclaiming Liberal Education in America Book Launch on…
 September 15, 2026
 Hoover Institution in DC
 [Edit] <https://www.hoover.org/node/391582/edit>
@@ -102,7 +102,7 @@ Shultz Auditorium, George P. Shultz Building
 Predicting Civic Futures: Democratic Citizenship in the Age of AI <https://www.hoover.org/events/predicting-civic-futures-democratic-citizenship-age-ai>
 Tuesday, January 12, 2027 
 Predicting Civic Futures: Democratic Citizenship in the Age of AI 
-The Alliance for Civics in the Academy host "Predicting Civic Futures: Democratic Citizenship in the Age of AI" with Archon Fung, Deb Donig, Mark… 
+The Alliance for Civics in the Academy host "Predicting Civic Futures: Democratic Citizenship in the Age of AI" with Archon Fung, Deb Donig… 
 Hoover Institution, Stanford University
 Bio-Strategies & Leadership Congressional Leadership Accelerator For Biotechnology <https://www.hoover.org/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology>
 Thursday, February 18, 2027 

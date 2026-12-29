@@ -1,0 +1,67 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 1097,
+   "title": "Meetup: Short Timelines",
+   "start": "2027-01-05T21:30:00-05:00",
+   "location": "Mox, 1680 Mission St, San Francisco, CA 94103, USA",
+   "virtual": false,
+   "host": "BlueDot Impact (Luma)",
+   "source": "BlueDot Impact (Luma)",
+   "tags": [
+    "public",
+    "civil-society",
+    "bay-area",
+    "meetup"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/aisafety-iq97 Address: Mox San Francisco, CA United States Hosted by Jen Ba",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-4g8MKXGW8nmoHby",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "AI-safety community meetup on short timelines."
+  },
+  {
+   "id": 1098,
+   "title": "Meetup: Academics pivoting to AI Safety (PhD) - Gauging interest",
+   "start": "2027-01-13T21:30:00-05:00",
+   "location": "https://luma.com/event/evt-GN6FCtg6Pp73dCC",
+   "virtual": false,
+   "host": "Mox SF (Luma)",
+   "source": "Mox SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/aisafety-academics Address: Check event page for more details. Hosted by Jen Ba & Theresa Geber",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-nfkEvDFat3zN1fe",
+   "fit": 2,
+   "topics": [
+    "AI"
+   ],
+   "why": "Career meetup for academics moving into AI safety."
+  },
+  {
+   "id": 1099,
+   "title": "Lynkable: The Partnership Pipeline - Members +3",
+   "start": "2027-02-06T21:00:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/voice-ai-for-real-life Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Frontier Tower & Lynkable .",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Voice-AI business networking, not policy."
+  }
+ ]
+}

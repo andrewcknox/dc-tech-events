@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T14:21:55-05:00",
- "today": "2026-12-28",
- "window_start": "2026-12-28",
+ "generated_at": "2026-12-29T17:12:30-05:00",
+ "today": "2026-12-29",
+ "window_start": "2026-12-29",
  "window_days": 14,
  "map_center": [
   38.905,
@@ -23,7 +23,7 @@
   },
   {
    "name": "Hopkins Bloomberg Center",
-   "failures": 7
+   "failures": 8
   },
   {
    "name": "JHU Data Science and AI Institute",
@@ -51,93 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": 93,
-   "title": "Energy Trading Institute Annual Conference: Power Markets at a Crossroads",
-   "start": "2026-09-29T09:00:00-04:00",
-   "end": null,
-   "host": "JHU Energy Trading Institute and ROSEI",
-   "source": "SAIS T&I mailing list (sais.ti@lists.jh.edu), email of 2026-09-02",
-   "location": "Hopkins Bloomberg Center",
-   "virtual": false,
-   "url": null,
-   "topics": [
-    "energy-tech",
-    "AI"
-   ],
-   "tags": [
-    "eventbrite",
-    "sais",
-    "sais-internal"
-   ],
-   "fit": 3,
-   "why": "Data centers, market design and the new grid; free for Hopkins affiliates via Eventbrite.",
-   "description": "",
-   "speakers": [],
-   "lat": 38.894,
-   "lon": -77.0203,
-   "in_dc": true,
-   "time": "9:00 AM",
-   "where": "Hopkins Bloomberg Center"
-  },
-  {
-   "id": 114,
-   "title": "AI and the American Workforce: A Briefing on the Future of Work",
-   "start": "2026-09-29T12:00:00-04:00",
-   "end": "2026-09-29T13:00:00-04:00",
-   "host": "R Street Institute",
-   "source": "daily page scan 2026-09-15",
-   "location": "R Street Institute, 1411 K St NW",
-   "virtual": false,
-   "url": "https://www.rstreet.org/events/ai-and-the-american-workforce-a-briefing-on-the-future-of-work/",
-   "topics": [
-    "AI",
-    "industrial-policy"
-   ],
-   "tags": [
-    "think-tank",
-    "substack"
-   ],
-   "fit": 3,
-   "why": "Lunchtime briefing on AI and jobs, a live legislative theme.",
-   "description": "In-person briefing with Cornell Atkinson Center on AI and worker displacement.",
-   "speakers": [],
-   "lat": 38.9024,
-   "lon": -77.0326,
-   "in_dc": true,
-   "time": "12:00 PM–1:00 PM",
-   "where": "R Street Institute, 1411 K St NW"
-  },
-  {
-   "id": 167,
-   "title": "Can the U.S. Still Lead in Today's World? A Conversation with Jake Sullivan",
-   "start": "2026-09-29T13:00:00-04:00",
-   "end": "2026-09-29T13:45:00-04:00",
-   "host": "Carnegie Endowment for International Peace",
-   "source": "calebknapp substack backlog 2026-09-15..2026-11-04",
-   "location": null,
-   "virtual": true,
-   "url": "https://carnegieendowment.org/events/2026/09/can-the-us-still-lead-in-todays-world-a-conversation-with-jake-sullivan",
-   "topics": [
-    "tech-geopolitics",
-    "China"
-   ],
-   "tags": [
-    "substack",
-    "think-tank"
-   ],
-   "fit": 4,
-   "why": "Former NSA Jake Sullivan, architect of the tech-controls strategy.",
-   "description": "",
-   "speakers": [
-    "Jake Sullivan"
-   ],
-   "lat": null,
-   "lon": null,
-   "in_dc": false,
-   "time": "1:00 PM–1:45 PM",
-   "where": "Virtual"
-  },
   {
    "id": 112,
    "title": "China's Biopharma Rise: How America Should Respond",
@@ -9386,6 +9299,34 @@
    "where": "Hudson Institute, 1201 Pennsylvania Ave NW, Washington, DC"
   },
   {
+   "id": 1105,
+   "title": "Korea-US AI Conference: What will shape the AI Economy in 2027?",
+   "start": "2027-01-10T15:30:00-08:00",
+   "end": "2027-01-10T20:00:00-08:00",
+   "host": "K-PAI & DLA Piper",
+   "source": "daily page scan",
+   "location": "Computer History Museum, Mountain View, CA",
+   "virtual": false,
+   "url": "https://luma.com/8ctc8n63",
+   "topics": [
+    "AI",
+    "Japan-Korea"
+   ],
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "fit": 3,
+   "why": "Korea-US AI links with policy and security sessions.",
+   "description": "New Year conference with Korean and US AI researchers, policy experts and industry leaders on AI technology, policy and security.",
+   "speakers": [],
+   "lat": 37.4143,
+   "lon": -122.0774,
+   "in_dc": true,
+   "time": "3:30 PM–8:00 PM PT",
+   "where": "Computer History Museum, Mountain View, CA"
+  },
+  {
    "id": 1086,
    "title": "ATIHx DC: January 2027 Responsible Tech Happy Hour",
    "start": "2027-01-11T18:00:00-05:00",
@@ -9400,7 +9341,8 @@
     "trust-and-safety"
    ],
    "tags": [
-    "public"
+    "public",
+    "meetup"
    ],
    "fit": 3,
    "why": "Informal networking with DC's responsible-tech and trust-and-safety community.",
@@ -9868,6 +9810,33 @@
    "where": "location TBD"
   },
   {
+   "id": 1100,
+   "title": "Long-Term Sustainability of Low Earth Orbit Operations with Large Constellations",
+   "start": "2027-01-20T00:00:00-05:00",
+   "end": "2027-01-21T00:00:00-05:00",
+   "host": "National Academies",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/events/1225",
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "tags": [
+    "think-tank"
+   ],
+   "fit": 3,
+   "why": "Space governance and security with government and industry; venue and agenda not yet posted.",
+   "description": "Two-day meeting of government, industry, academia and international partners on the scientific, operational and security challenges of small satellites and mega-constellations in low Earth orbit.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "time TBD",
+   "where": "location TBD"
+  },
+  {
    "id": 1001,
    "title": "Lobito and TAZARA Railways: Ensuring a \"Win-Win\" Approach in Africa's Copperbelt",
    "start": "2027-01-20T09:30:00-05:00",
@@ -10038,6 +10007,34 @@
    "in_dc": true,
    "time": "12:00 PM–1:20 PM PT",
    "where": "Goldman Room E409, Encina Hall, Stanford, CA"
+  },
+  {
+   "id": 1104,
+   "title": "Policy Meets Practice: California's SB 574 and the Ethics of Legal AI",
+   "start": "2027-01-22T13:00:00-08:00",
+   "end": "2027-01-22T16:00:00-08:00",
+   "host": "LexLab, UC Law San Francisco",
+   "source": "daily page scan",
+   "location": "UC Law San Francisco, 198 McAllister St, San Francisco, CA",
+   "virtual": false,
+   "url": "https://luma.com/0k8pa4bw",
+   "topics": [
+    "AI"
+   ],
+   "tags": [
+    "bay-area",
+    "public",
+    "university"
+   ],
+   "fit": 4,
+   "why": "The senator, practitioners and policy leaders on a new California AI law.",
+   "description": "Conversation with State Senator Tom Umberg, practitioners and policy leaders on California's new generative AI law.",
+   "speakers": [],
+   "lat": 37.7811994,
+   "lon": -122.415024,
+   "in_dc": true,
+   "time": "1:00 PM–4:00 PM PT",
+   "where": "UC Law San Francisco, 198 McAllister St, San Francisco, CA"
   },
   {
    "id": 669,
@@ -10830,6 +10827,33 @@
    "in_dc": false,
    "time": "time TBD",
    "where": "Stanford Digital Economy Lab, Stanford, CA"
+  },
+  {
+   "id": 1103,
+   "title": "ATARC: When the Super Intelligence You Depend On Is Compromised (supply chain risk tabletop exercise)",
+   "start": "2027-02-23T08:00:00-05:00",
+   "end": "2027-02-23T12:00:00-05:00",
+   "host": "ATARC / GovExec",
+   "source": "daily page scan",
+   "location": null,
+   "virtual": false,
+   "url": "https://events.atarc.org/atarc-when-the-super-intelligence-you-depend-on-is-compromised-a-supply-chain-risk-management-scrm-incident-tabletop-exercise/",
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "tags": [
+    "public"
+   ],
+   "fit": 3,
+   "why": "Hands-on AI supply-chain security exercise that is open to academia; venue not yet posted.",
+   "description": "Tabletop exercise on a supply-chain compromise of an AI system a federal agency depends on. Open to federal employees, academia and ATARC members.",
+   "speakers": [],
+   "lat": null,
+   "lon": null,
+   "in_dc": false,
+   "time": "8:00 AM–12:00 PM",
+   "where": "location TBD"
   },
   {
    "id": 920,

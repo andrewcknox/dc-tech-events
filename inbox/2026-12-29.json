@@ -1,0 +1,206 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "Long-Term Sustainability of Low Earth Orbit Operations with Large Constellations",
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "location": null,
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/events/1225",
+   "host": "National Academies",
+   "description": "Two-day meeting of government, industry, academia and international partners on the scientific, operational and security challenges of small satellites and mega-constellations in low Earth orbit.",
+   "speakers": [],
+   "topics": [
+    "space",
+    "tech-geopolitics"
+   ],
+   "fit": 3,
+   "why": "Space governance and security with government and industry; venue and agenda not yet posted.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Inaugural CSIS Geopolitics Forecast",
+   "start": "2027-01-07 08:45",
+   "end": "2027-01-07 12:00",
+   "location": "CSIS, 1616 Rhode Island Ave NW, Washington, DC 20036",
+   "virtual": false,
+   "url": "https://www.csis.org/events/inaugural-csis-geopolitics-forecast",
+   "host": "CSIS",
+   "description": "Predictions by CSIS Geopolitics and Foreign Policy Department scholars about key issues to watch in the upcoming year.",
+   "speakers": [],
+   "topics": [
+    "tech-geopolitics"
+   ],
+   "fit": 3,
+   "why": "Year-ahead geopolitics forecast close to SAIS.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Mandate for Change rally, Pause AI Now Contingent",
+   "start": "2027-01-03 08:45",
+   "end": "2027-01-03 11:00",
+   "location": "7th St NW & Madison Dr NW, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/dc-3wrj",
+   "host": "DC AI Safety Collective (DASC)",
+   "description": "AI safety groups including DASC and PauseAI US join FLARE's rally and march to ask Congress to pause AI.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Advocacy rally rather than a policy discussion.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Visit Raskin's office and demand AI safety now!",
+   "start": "2027-01-04 11:00",
+   "end": "2027-01-04 12:00",
+   "location": "Rayburn House Office Building, Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/x30v225v",
+   "host": "Audrey Rappaport (Luma)",
+   "description": "Constituent visit to Rep. Jamie Raskin's office calling for a pause on frontier AI development.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Constituent advocacy visit, not a policy event for students.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "ATARC: When the Super Intelligence You Depend On Is Compromised (supply chain risk tabletop exercise)",
+   "start": "2027-02-23 08:00",
+   "end": "2027-02-23 12:00",
+   "location": null,
+   "virtual": false,
+   "url": "https://events.atarc.org/atarc-when-the-super-intelligence-you-depend-on-is-compromised-a-supply-chain-risk-management-scrm-incident-tabletop-exercise/",
+   "host": "ATARC / GovExec",
+   "description": "Tabletop exercise on a supply-chain compromise of an AI system a federal agency depends on. Open to federal employees, academia and ATARC members.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "fit": 3,
+   "why": "Hands-on AI supply-chain security exercise that is open to academia; venue not yet posted.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Policy Meets Practice: California's SB 574 and the Ethics of Legal AI",
+   "start": "2027-01-22T13:00:00-08:00",
+   "end": "2027-01-22T16:00:00-08:00",
+   "location": "UC Law San Francisco, 198 McAllister St, San Francisco, CA",
+   "virtual": false,
+   "url": "https://luma.com/0k8pa4bw",
+   "host": "LexLab, UC Law San Francisco",
+   "description": "Conversation with State Senator Tom Umberg, practitioners and policy leaders on California's new generative AI law.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 4,
+   "why": "The senator, practitioners and policy leaders on a new California AI law.",
+   "tags": [
+    "bay-area",
+    "university",
+    "public"
+   ]
+  },
+  {
+   "title": "Korea-US AI Conference: What will shape the AI Economy in 2027?",
+   "start": "2027-01-10T15:30:00-08:00",
+   "end": "2027-01-10T20:00:00-08:00",
+   "location": "Computer History Museum, Mountain View, CA",
+   "virtual": false,
+   "url": "https://luma.com/8ctc8n63",
+   "host": "K-PAI & DLA Piper",
+   "description": "New Year conference with Korean and US AI researchers, policy experts and industry leaders on AI technology, policy and security.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "Japan-Korea"
+   ],
+   "fit": 3,
+   "why": "Korea-US AI links with policy and security sessions.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  },
+  {
+   "title": "ControlAI San Francisco Citizen Group Meeting",
+   "start": "2027-01-10T11:00:00-08:00",
+   "end": "2027-01-10T12:30:00-08:00",
+   "location": "1217 Dolores St, San Francisco, CA",
+   "virtual": false,
+   "url": "https://luma.com/xqlvg8sq",
+   "host": "ControlAI San Francisco Citizen Group",
+   "description": "First meeting of Bay Area residents who want to act on risks from advanced AI.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Grassroots AI-safety advocacy meeting.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  },
+  {
+   "title": "The Rules Have Changed: Who Makes the Call in AI-Powered Cyber Defense?",
+   "start": "2027-01-19T17:30:00-08:00",
+   "end": "2027-01-19T20:00:00-08:00",
+   "location": "Sunnyvale, CA",
+   "virtual": false,
+   "url": "https://luma.com/i2ikcx68",
+   "host": "ISSA Silicon Valley",
+   "description": "Conversation with Asaf Kochan on data access, automation and human decision-making in AI-powered cyber defense.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "Practitioner cyber talk with some governance content.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  },
+  {
+   "title": "The Intersection of AI, Fintech & Law",
+   "start": "2027-02-04T17:30:00-08:00",
+   "end": "2027-02-04T20:00:00-08:00",
+   "location": "Haynes Boone, 3000 El Camino Real, Building 5, Palo Alto, CA",
+   "virtual": false,
+   "url": "https://luma.com/8np9453d",
+   "host": "Alma Atma Network / Haynes Boone",
+   "description": "Panel on frontier AI, AI infrastructure and financial technology and the changing legal and regulatory landscape.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "Mostly an investor and lawyer panel with some regulation.",
+   "tags": [
+    "bay-area",
+    "public"
+   ]
+  }
+ ]
+}
