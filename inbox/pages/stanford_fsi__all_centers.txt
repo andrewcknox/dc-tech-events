@@ -1,6 +1,6 @@
 # Stanford FSI (all centers)
 # https://fsi.stanford.edu/events
-# fetched 2026-12-29T16:55:04.042707-05:00
+# fetched 2026-12-30T14:10:49.048068-05:00
 # tags: bay-area, university
 
 FSI Events
@@ -180,13 +180,6 @@ Goldman Room E409, Encina Hall
  Speaker: 
  Xiaobo Lü, Associate Professor of Political Science, University of California, Berkeley 
  Seminars
-A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg <https://fsi.stanford.edu/events/world-without-secrets-international-politics-era-eroding-secrecy-erik-lin-greenberg>
-Tuesday, January 26, 2027
-12:00 PM - 1:15 PM
-(Pacific)
-Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
-William J. Perry Conference Room
- Seminars
 Accepting Asylum Seekers in the Absence of an Asylum Law: Taiwan's Ad Hoc Solutions <https://fsi.stanford.edu/events/accepting-asylum-seekers-absence-asylum-law-taiwans-ad-hoc-solutions>
 Tuesday, January 26, 2027
 12:00 PM - 1:15 PM
@@ -199,6 +192,13 @@ Encina Hall, 3rd Floor
  Angela Ju, Shorenstein APARC Taiwan Program Kwoh-Ting Li Fellow and Associate Professor of International Affairs & Political Science at St. Edward’s University 
  Moderator: 
  Pei-Chia Lan 
+ Seminars
+A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg <https://fsi.stanford.edu/events/world-without-secrets-international-politics-era-eroding-secrecy-erik-lin-greenberg>
+Tuesday, January 26, 2027
+12:00 PM - 1:15 PM
+(Pacific)
+Register to attend in person <https://stanforduniversity.qualtrics.com/jfe/form/SV_5zF3hmsqoNt7BaK>
+William J. Perry Conference Room
  Seminars
 Israel Insights Webinar with Gallia Lindenstrauss & Hay Eytan Cohen Yanarocak — The Future of Israel-Turkey Relations <https://fsi.stanford.edu/events/israel-insights-webinar-gallia-lindenstrauss-hay-eytan-cohen-yanarocak-future-israel-turkey>
 Wednesday, January 27, 2027

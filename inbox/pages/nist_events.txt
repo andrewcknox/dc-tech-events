@@ -1,6 +1,6 @@
 # NIST events
 # https://www.nist.gov/news-events/events/rss.xml
-# fetched 2026-12-29T16:55:04.042707-05:00
+# fetched 2026-12-30T14:10:49.048068-05:00
 # tags: government
 
 ### NIST OWM Fundamentals of Metrology Seminar (Class 2105 January 2027)

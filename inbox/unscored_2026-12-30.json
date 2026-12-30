@@ -1,0 +1,23 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 1109,
+   "title": "Lost Landscapes of San Francisco",
+   "start": "2027-01-19T21:30:00-05:00",
+   "location": "Internet Archive, 300 Funston Avenue, San Francisco, CA, 94118, United States",
+   "virtual": false,
+   "host": "Internet Archive",
+   "source": "Internet Archive",
+   "tags": [
+    "bay-area",
+    "public"
+   ],
+   "description": "LOST LANDSCAPES 2026 — the 21st year — celebrates life, landscape and labor in San Francisco. Made for a noisy audience, this year’s film focuses on the textures and activities of everyday life, known and unknown historical moments, and lost",
+   "url": "https://blog.archive.org/event/lost-landscapes-of-san-francisco/",
+   "fit": 1,
+   "topics": [],
+   "why": "Local-history film screening, not tech policy."
+  }
+ ]
+}

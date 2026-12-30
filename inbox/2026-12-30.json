@@ -1,0 +1,182 @@
+{
+ "source": "daily page scan",
+ "tags": [],
+ "events": [
+  {
+   "title": "Airpower Forum 2027",
+   "start": "2027-01-27",
+   "end": null,
+   "location": "Army Navy Country Club, 1700 Army Navy Dr, Arlington, VA 22202",
+   "virtual": false,
+   "url": "https://www.mitchellaerospacepower.org/events/mi-airpower-forum-2027/",
+   "host": "Mitchell Institute for Aerospace Studies",
+   "description": "Day-long forum with Air Force leaders and industry on airpower strategy, force modernization, lower-cost munitions, collaborative combat aircraft, and a panel on the opportunities and challenges of AI and autonomy.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "space"
+   ],
+   "fit": 3,
+   "why": "Includes an AI and autonomy panel with senior Air Force leaders, just across the river.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Spacepower Security Forum 2027",
+   "start": "2027-03-31 09:00",
+   "end": "2027-03-31 15:00",
+   "location": "Army Navy Country Club, 1700 Army Navy Dr, Arlington, VA 22202",
+   "virtual": false,
+   "url": "https://www.mitchellaerospacepower.org/events/mitchell-institute-spacepower-security-forum-2027/",
+   "host": "Mitchell Institute for Aerospace Studies",
+   "description": "Annual forum taking a deep dive into Space Force priorities with service and industry leaders.",
+   "speakers": [],
+   "topics": [
+    "space"
+   ],
+   "fit": 3,
+   "why": "Space security policy with Space Force leaders, close to DC.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "AI x Audio Journalism Forum",
+   "start": "2027-02-26 09:30",
+   "end": "2027-02-26 16:45",
+   "location": "Washington, DC",
+   "virtual": false,
+   "url": "https://luma.com/ai-audio-journalism-forum-2027",
+   "host": "Hacks/Hackers",
+   "description": "Day-long forum on how newsrooms and audio journalists are using AI, from archive search to translation.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "About AI in newsrooms rather than policy.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Hacks/Hackers AI x Journalism Summit 2027",
+   "start": "2027-05-05 09:00",
+   "end": "2027-05-06 17:00",
+   "location": "The Real News Network, 231 Holliday St, Baltimore, MD 21202",
+   "virtual": false,
+   "url": "https://luma.com/hh-aijournalismsummit-2027",
+   "host": "Hacks/Hackers",
+   "description": "Third annual two-day summit for journalists and technologists building with AI.",
+   "speakers": [],
+   "topics": [
+    "AI"
+   ],
+   "fit": 2,
+   "why": "AI and media in Baltimore; more practice than policy.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "Everyone Is a Developer Now: The Risks of Building With AI",
+   "start": "2027-04-20 12:00",
+   "end": "2027-04-20 13:30",
+   "location": "Refraction Innovation Hub, 7950 Jones Branch Drive, North 8th Floor, McLean, VA 22102",
+   "virtual": false,
+   "url": "https://luma.com/rxvs7xtw",
+   "host": "Refraction (Luma)",
+   "description": "Discussion of the risks when non-engineers across a company use AI to write code, build internal tools and automate work.",
+   "speakers": [],
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "Company risk focus rather than public policy.",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "title": "ATARC Post-Quantum Cryptography Working Group Kickoff: From Guidance to Action",
+   "start": "2027-01-28 11:00",
+   "end": "2027-01-28 12:00",
+   "location": null,
+   "virtual": true,
+   "url": "https://events.govexec.com/",
+   "host": "ATARC / GovExec",
+   "description": "Kickoff of a federal post-quantum cryptography working group on moving from guidance to action.",
+   "speakers": [],
+   "topics": [
+    "quantum",
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "Relevant to federal PQC migration, but a practitioner working group.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "ATARC Cyber Resilience Summit: Securing the Modern Enterprise",
+   "start": "2027-03-23 08:00",
+   "end": "2027-03-23 15:00",
+   "location": "Reston, VA",
+   "virtual": false,
+   "url": "https://events.atarc.org/cyber-resilience-securing-enterprise-summit/",
+   "host": "ATARC / GovExec",
+   "description": "Government and industry summit on enterprise cyber resilience.",
+   "speakers": [],
+   "topics": [
+    "cyber"
+   ],
+   "fit": 2,
+   "why": "Federal IT practitioner event outside DC.",
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "title": "A National Summit on Postsecondary STEM Opportunities, Pathways, and Success",
+   "start": "2027-02-10",
+   "end": "2027-02-11",
+   "location": null,
+   "virtual": false,
+   "url": "https://www.nationalacademies.org/events?page=4",
+   "host": "National Academies",
+   "description": "Summit connecting research, policy and practice on STEM education pathways and workforce preparation.",
+   "speakers": [],
+   "topics": [
+    "industrial-policy"
+   ],
+   "fit": 2,
+   "why": "STEM workforce policy; venue not checked.",
+   "tags": [
+    "think-tank"
+   ]
+  },
+  {
+   "title": "Executive Roundtable with James Crabtree: Geopolitics, Power & the Future of the Indo-Pacific",
+   "start": "2027-02-25T11:00:00-08:00",
+   "end": "2027-02-25T13:00:00-08:00",
+   "location": "San Francisco, CA",
+   "virtual": false,
+   "url": "https://asiasociety.org/northern-california/events/executive-roundtable-james-crabtree-geopolitics-power-future-indo-pacific",
+   "host": "Asia Society Northern California",
+   "description": "Roundtable with James Crabtree, author of The Perimeter, on geopolitics and the Indo-Pacific.",
+   "speakers": [],
+   "topics": [
+    "tech-geopolitics",
+    "China"
+   ],
+   "fit": 2,
+   "why": "US-China strategy rather than technology; executive roundtable format.",
+   "tags": [
+    "bay-area",
+    "think-tank"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-29T16:55:04.042707-05:00
+# fetched 2026-12-30T14:10:49.048068-05:00
 # tags: hill
 
 ### House Science and Oversight Committees Release Investigative Findings on Politicization of National Academies' Climate Reports

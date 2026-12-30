@@ -39,6 +39,10 @@ AEI, FAI, New America, CAP, Hoover, Niskanen, GMF, CFR, Aspen Digital, Third Way
 SPF USA), EPIC, FPF, Alliance for Secure AI, National Academies, House Science, USCC, NIST, JHU DSAI,
 GW Elliott and Georgetown SFS. Then read `inbox/pages/` as DAILY.md step 2 describes.
 
+**Undated feed items:** some RSS sources give a title but no event date (Mitchell Institute, FAI). Open the
+event page for the date and venue before skipping one. Mitchell's Airpower Forum (Jan 27, 2027) and Spacepower
+Security Forum (Mar 31, 2027) sat undated in `inbox/pages/` for weeks and were only added on 2026-12-30.
+
 Note the health table: a source that fails three runs in a row is flagged in the digest footer.
 
 ## Tier 2 — browser-only (Claude in Chrome, ~10 min)
