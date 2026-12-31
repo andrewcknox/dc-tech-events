@@ -1,7 +1,24 @@
 # House Science Committee
 # https://science.house.gov/?a=rss.feed
-# fetched 2026-12-30T14:10:49.048068-05:00
+# fetched 2026-12-31T18:07:53.499644-05:00
 # tags: hill
+
+### Chairman Babin Applauds President Trump's Signing of NASA Authorization Act of 2026 into Law
+Link: https://science.house.gov/2026/12/chairman-babin-applauds-president-trump-s-signing-of-nasa-authorization-act-of-2026-into-law
+Published: Thu, 365 Dec 2026 12:00:00 EST
+(Washington, D.C.) – House Science, Space, and Technology Committee 
+Chairman Brian Babin
+ issued the following statement after President Trump signed the bipartisan, bicameral 
+NASA Authorization Act of 2026 <https://urldefense.com/v3/__https:/www.congress.gov/bill/119th-congress/house-bill/7273?s=2&r=1__;!!BSgrhSFG!FtFryRNzMxO1UrHvofRoaeAwvnfU9BMppIb0LNGIvWogWOMrZPBoYJOpH92QPZobJh93yMAm7e3gMcOBq3tIiUcz70eb0irZkUrHwSPUO_V4ew$>
+ (H.R. 7273) into law on Wednesday, December 30, 2026.
+"President Trump’s signing of the NASA Authorization Act of 2026 into law marks a historic victory for America’s space enterprise and a fitting culmination of this Committee’s work during the 119th Congress," 
+said Chairman Babin
+.
+"At a critical juncture in the global space race, this legislation provides NASA with the direction and flexibility necessary to return American astronauts to the Moon ahead of China, establish a sustained lunar presence, and pave the way for future missions to Mars. It also bolsters our commercial space industry, advances scientific discovery and aeronautics research, and reinforces America’s technological superiority.
+"I am grateful to President Trump for his commitment to American leadership in space and to Ranking Member Lofgren, Chairman Cruz, and Ranking Member Cantwell for their partnership in getting this legislation across the finish line. Together, we are laying the foundation for a new era of American exploration and ensuring that our nation continues to lead humanity into the next great frontier."
+To learn more about the NASA Authorization Act of 2026 and its key provisions, click 
+here <https://science.house.gov/press-releases?id=48AA6A6C-1C89-4EC8-A7D6-A82F6057508C>
+.
 
 ### House Science and Oversight Committees Release Investigative Findings on Politicization of National Academies' Climate Reports
 Link: https://science.house.gov/2026/12/house-science-and-oversight-committees-release-investigative-findings-on-politicization-of-national-academies-climate-reports
@@ -379,34 +396,3 @@ Biotechnology is one of the fastest-growing areas of scientific research and man
 I look forward to hearing from our witnesses about what more we can do to advance American biotechnology research, domestic biomanufacturing, supply chain security, and innovation while ensuring the United States remains competitive with China.
 Thank you to our witnesses for being here today and for sharing your knowledge and expertise. And thank you again, Chairman McCormick, for holding this hearing.
 I yield back.
-
-### Opening Statement of Chairman Rich McCormick at Balancing Biotechnology Innovation and Biosecurity: Securing U.S. Leadership in a Global Race
-Link: https://science.house.gov/2026/9/opening-statement-of-chairman-rich-mccormick-at-balancing biotechnology-innovation-and-biosecurity
-Published: Wed, 259 Sep 2026 12:00:00 EST
-Today’s hearing examines a question that goes to the heart of our national security and our economic future: is America's biotechnology enterprise adequately protected, and are your taxpayer dollars that fund it being spent wisely and safely?
-For decades, American biotechnology has led the world and has become one of our nation’s greatest strategic assets.
-Our researchers, our universities, and our companies have produced vaccines, therapeutics, and innovations that have saved countless lives and driven our economy forward.
-But that leadership is no longer guaranteed.
-The Chinese Communist Party has made biotechnology a national priority, pursuing it with the same coordination and intensity it has applied to semiconductors and artificial intelligence.
-The CCP understands that whoever leads in biotechnology will hold significant advantages in medicine, agriculture, industry, and defense for decades to come.
-We cannot afford to be complacent.
-At the same time, we must ask a question closer to home: has our oversight of high-risk biological research kept pace with the risks we face?
-In 2014, the federal government paused funding for certain gain-of-function research while it evaluated the risks and benefits.
-In 2017, the Department of Health and Human Services established the P3CO Framework, a case-by-case review process.
-Subsequent experience, particularly with federally funded research involving the Wuhan Institute of Virology and EcoHealth Alliance, raised serious questions about how effectively that system worked in practice.
-I am encouraged that this Administration has taken the threat seriously.
-Executive Order 14292 directs federal agencies to restrict support for dangerous gain-of-function and other high-risk biological research where adequate oversight and safeguards are lacking and calls for stronger screening of synthetic nucleic acids.
-These are important, overdue steps.
-But an executive order is only as strong as its implementation, and this Committee has an obligation to ensure these directives are carried out fully, consistently without loopholes for research conducted overseas or outside the scope of federal funding.
-We cannot discuss biosecurity today without also addressing artificial intelligence.
-AI is transforming biotechnology, helping accelerate drug discovery, protein design, and biomanufacturing in ways that strengthen American competitiveness and save lives.
-That’s progress that I welcome.
-But the same tools that accelerate beneficial research can lower the barriers to biological misuse, making it easier to search, organize, and analyze dangerous biological information which can be weaponized.
-We must ensure that federal support, open datasets, and widely accessible AI services do not become a shortcut for adversaries or bad actors.
-That is why I introduced the Biotechnology Workforce Alignment Act—to close the gap between the federal research dollars we invest in biotechnology and the trained workforce needed to build and scale those innovations here at home—not overseas.
-My home state of Georgia is a shining example of this put into action, with schools like Georgia Tech and the University of Georgia (UGA) helping lead the way.
-We need to ensure that American breakthroughs translate into real American jobs, manufacturing capacity, and economic strength.
-I also introduced the Biotechnology Diplomacy Leadership Act to ensure the United States speaks with a coordinated voice on biotechnology policy abroad and confronts the risks posed by adversaries seeking access to our data, technology, and capabilities.
-I welcome our witnesses today, who will help us examine whether federal biosecurity policy and oversight have kept pace with the challenges, how the convergence of AI and biotechnology is reshaping both opportunities and risks, and what additional steps Congress must take to keep
-America's biotechnology enterprise secure, competitive, and worthy of the American people's trust.
-With that, I yield back the balance of my time

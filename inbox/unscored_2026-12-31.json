@@ -1,0 +1,65 @@
+{
+ "instructions": "Fill fit (1-5), topics (from the DAILY.md list) and why for each event; add tags (e.g. bay-area) if needed; then `uv run dte score apply <this file>`. Leave fit null to skip.",
+ "events": [
+  {
+   "id": 1119,
+   "title": "JPM Coffee + Networking (Jan 11) - Members +3",
+   "start": "2027-01-11T11:00:00-05:00",
+   "location": "Frontier Tower @ 8th Floor Coworking Space 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/jpm-coffee-networking-oct-11 Address: Frontier Tower @ 8th Floor Coworking Space 995 Market Street, San Francisco Hosted by Elliot Roth & Morgan Hough",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Members networking coffee, not tech policy."
+  },
+  {
+   "id": 1120,
+   "title": "JPM Coffee + Networking (Jan 13) - Members +3",
+   "start": "2027-01-13T11:00:00-05:00",
+   "location": "Frontier Tower @ 8th Floor Coworking Space 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/jpm-coffee-networking-oct-13 Address: Frontier Tower @ 8th Floor Coworking Space 995 Market Street, San Francisco Hosted by Elliot Roth & Morgan Hough",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [],
+   "why": "Members networking coffee, not tech policy."
+  },
+  {
+   "id": 1121,
+   "title": "HackNight - Secured Agents - Members +3",
+   "start": "2027-02-25T19:30:00-05:00",
+   "location": "Frontier Tower @ Spaceship 995 Market Street, San Francisco",
+   "virtual": false,
+   "host": "Frontier Tower SF (Luma)",
+   "source": "Frontier Tower SF (Luma)",
+   "tags": [
+    "bay-area",
+    "meetup",
+    "public"
+   ],
+   "description": "Get up-to-date information at: https://luma.com/hacknight-secured-agents Address: Frontier Tower @ Spaceship 995 Market Street, San Francisco Hosted by Dev Relations",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Sl7q1nHTRXQzjP2",
+   "fit": 1,
+   "topics": [
+    "AI",
+    "cyber"
+   ],
+   "why": "Hands-on developer hack night on agent security, not policy."
+  }
+ ]
+}

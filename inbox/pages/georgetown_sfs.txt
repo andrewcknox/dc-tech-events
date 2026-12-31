@@ -1,6 +1,6 @@
 # Georgetown SFS
 # https://sfs.georgetown.edu/events-news/
-# fetched 2026-12-30T14:10:49.048068-05:00
+# fetched 2026-12-31T18:07:53.499644-05:00
 # tags: university, georgetown
 
 News & Events
@@ -12,6 +12,11 @@ Browse events <https://events.georgetown.edu/sfs/>
 Latest news
 Discover the latest news stories and updates from the School of Foreign Service.
 View all news <https://sfs.georgetown.edu/news>
+News <https://sfs.georgetown.edu/category/news/>
+Inside Georgetown SFS graduate admissions with Stephanie Gage
+December 29, 2026
+Stephanie Gage, director of SFS graduate admissions and enrollment management, answers questions about graduate applications, programs and student life.
+Read more <https://sfs.georgetown.edu/news/inside-georgetown-sfs-graduate-admissions-with-stephanie-gage/>
 Faculty <https://sfs.georgetown.edu/category/faculty/>
 , 
 News <https://sfs.georgetown.edu/category/news/>
@@ -44,15 +49,6 @@ Understanding the future of U.S. space policy with Professor Matt Daniels
 December 16, 2026
 Matthew Daniels, an adjunct professor in SFS’s Space Studies Program, explains how evolving national security and lunar missions reshape space exploration.
 Read more <https://sfs.georgetown.edu/news/understanding-the-future-of-u-s-space-policy-with-professor-matt-daniels/>
-Faculty <https://sfs.georgetown.edu/category/faculty/>
-, 
-News <https://sfs.georgetown.edu/category/news/>
-, 
-Research <https://sfs.georgetown.edu/category/research/>
-SFS faculty publish 9 new books in 2026
-December 14, 2026
-SFS faculty published nine new books in 2026, spanning multiple disciplines and global issues.
-Read more <https://sfs.georgetown.edu/news/sfs-faculty-publish-9-new-books-in-2026/>
 Upcoming events 
 View all upcoming events <https://events.georgetown.edu/sfs>
 Dec

@@ -1,6 +1,6 @@
 # AEI
 # https://www.aei.org/events/
-# fetched 2026-12-30T14:10:49.048068-05:00
+# fetched 2026-12-31T18:07:53.499644-05:00
 # tags: think-tank
 
 Events
@@ -48,6 +48,16 @@ Lessons from the Life of Margaret Thatcher: A Book Event with Robert Doar and Lo
 AEI President Robert Doar hosts Charles Moore for a conversation about the new, abridged version of his authorized biography of Margaret Thatcher.
 1:00 PM to 2:00 PM ET
 Learn More <https://www.aei.org/events/lessons-from-the-life-of-margaret-thatcher-a-book-event-with-robert-doar-and-sir-charles-moore/>
+In-Person Event
+January 15, 2027
+A Conversation with Federal Reserve Governor Christopher J. Waller <https://www.aei.org/events/a-conversation-with-federal-reserve-governor-christopher-j-waller/>
+with 
+Michael R. Strain <https://www.aei.org/profile/michael-r-strain/>
+In-Person Event  ·  January 15, 2027
+A Conversation with Federal Reserve Governor Christopher J. Waller
+Federal Reserve Governor Christopher J. Waller offers his outlook on economic conditions heading into 2027.
+9:00 AM to 10:00 AM ET
+Learn More <https://www.aei.org/events/a-conversation-with-federal-reserve-governor-christopher-j-waller/>
 Online Event
 January 19, 2027
 Training the Future Workforce for the World of AI by Harnessing the Common Cognitive Core <https://www.aei.org/events/training-the-future-workforce-for-the-world-of-ai-by-harnessing-the-common-cognitive-core/>
@@ -92,18 +102,6 @@ Nothing Serious: A Book Event with Rikki Schlott
 What has gone wrong for young men and women when it comes to dating and sex? And what can they do to reclaim happiness, commitment, boundaries, and self-respect? In her new book, Nothing Serious: How…
 5:00 PM to 6:00 PM ET
 Learn More <https://www.aei.org/events/nothing-serious-a-book-event-with-rikki-schlott/>
-In-Person Event
-February 2, 2027
-How to Speak Freely: A Book Event with Michael Fontaine <https://www.aei.org/events/how-to-speak-freely-a-book-event-with-michael-fontaine/>
-with 
-Joshua T. Katz <https://www.aei.org/profile/joshua-t-katz/>
- | 
-Sally Satel <https://www.aei.org/profile/sally-satel/>
-In-Person Event  ·  February 2, 2027
-How to Speak Freely: A Book Event with Michael Fontaine
-Join Cornell University’s Michael Fontaine and AEI’s Joshua T. Katz and Sally Satel as they discuss the role of free speech in democracy and the academy—from Plato’s time to our own.
-5:00 PM to 6:00 PM ET
-Learn More <https://www.aei.org/events/how-to-speak-freely-a-book-event-with-michael-fontaine/>
 Events Calendar
 Past Events
 December 16, 2026
